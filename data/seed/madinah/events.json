@@ -1,0 +1,4 @@
+[
+  {"id": "evt-ramadan-mad", "name_ar": "رمضان في المدينة المنورة", "name_en": "Ramadan in Madinah", "season_ar": "حسب التقويم الهجري", "months": [], "venue_ar": "المسجد النبوي وساحاته", "area": "mad-haram", "tags": ["religious", "event"], "desc_ar": "سفر الإفطار تمتد في ساحات المسجد النبوي، وأجواء روحانية في ليالي رمضان؛ احجز الفندق مبكرًا.", "dates_confirmed": false},
+  {"id": "evt-madinah-dates", "name_ar": "موسم تمور المدينة المنورة", "name_en": "Madinah Dates Season", "season_ar": "سنويًا مع موسم الصرام، عادةً في الصيف", "months": [7, 8, 9], "venue_ar": "أسواق التمور ومواقع متعددة في المدينة", "area": null, "tags": ["local", "event", "family"], "desc_ar": "موسم بيع وتذوق أصناف التمور، أشهرها العجوة، مع أنشطة للعائلات.", "dates_confirmed": false}
+]

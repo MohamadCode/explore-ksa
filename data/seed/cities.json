@@ -1,0 +1,843 @@
+[
+ {
+  "id": 1,
+  "slug": "jeddah",
+  "name_ar": "جدة",
+  "name_en": "Jeddah",
+  "region_ar": "منطقة مكة المكرمة",
+  "region_en": "Makkah Region",
+  "description_en": "Red Sea port city; historic Al-Balad is a UNESCO World Heritage site.",
+  "center": [
+   21.5433,
+   39.1728
+  ],
+  "bbox": [
+   [
+    21.45,
+    39.08
+   ],
+   [
+    21.8,
+    39.24
+   ]
+  ],
+  "coord_ar": "21.54° ش · 39.17° ق · البحر الأحمر",
+  "headline_ar": "مدينة على البحر الأحمر، تبدأ من البلد وتنتهي عند خليج أبحر",
+  "lede_ar": "أحياء بأطوار مختلفة على امتداد ساحل واحد. اختر ما يناسبك، أو اكتب ما تريده ونرتّب لك يومك بالأماكن والمطاعم والتكلفة.",
+  "map_alt_ar": "خريطة ساحل جدة وأحيائها",
+  "map_cap_ar": "الأحياء مرتبة على الساحل من الجنوب إلى الشمال",
+  "areas_note_ar": "خمس مناطق على خط ساحلي طوله نحو 35 كم",
+  "sea_label_ar": "البحر الأحمر",
+  "words": [
+   "جده",
+   "jeddah",
+   "jedda"
+  ],
+  "hint_words": [
+   "ابحر",
+   "obhur",
+   "البلد التاريخيه"
+  ],
+  "default_interests": [
+   "heritage",
+   "sea"
+  ],
+  "examples": [
+   "أبغى يوم هادي على البحر مع مطعم كويس.",
+   "عندي ميزانية 500 ريال وأبغى أطلع يوم كامل.",
+   "وش الأماكن المناسبة للعائلة في جدة؟",
+   "أبغى أماكن تاريخية ومطعم قريب منها."
+  ],
+  "curated": [
+   {
+    "title": "صباح في البلد",
+    "msg": "يوم اقتصادي في البلد وأكل شعبي بميزانية 150 ريال"
+   },
+   {
+    "title": "غروب على الكورنيش",
+    "msg": "أبغى يوم هادي على البحر مع مطعم كويس بميزانية 400 ريال"
+   },
+   {
+    "title": "يوم للعائلة",
+    "msg": "يوم عائلي في جدة بميزانية 1200 ريال"
+   }
+  ],
+  "plan_placeholder_ar": "مثال: رحلة عائلية 3 أيام بميزانية 4000 ريال",
+  "data_note_ar": "المواقع من OpenStreetMap",
+  "sea_side": "west",
+  "coord_en": "21.54° N · 39.17° E · Red Sea",
+  "headline_en": "A city on the Red Sea, from Al-Balad to the creek of Obhur",
+  "lede_en": "Neighbourhoods of different moods along one coastline. Pick what suits you, or tell us what you want and we'll plan your day with places, restaurants and costs.",
+  "map_cap_en": "Areas along the coast from south to north",
+  "areas_note_en": "Five areas along about 35 km of coastline",
+  "examples_en": [
+   "A calm day by the sea with a good restaurant.",
+   "I have 500 SAR and want a full day out.",
+   "Which places suit families in Jeddah?",
+   "Historic places and a restaurant near them."
+  ],
+  "curated_en": [
+   {
+    "title": "Morning in Al-Balad",
+    "msg": "A budget day in Al-Balad with local food, budget 150 SAR"
+   },
+   {
+    "title": "Sunset on the Corniche",
+    "msg": "A calm day by the sea with a good restaurant, budget 400 SAR"
+   },
+   {
+    "title": "A family day",
+    "msg": "A family day in Jeddah, budget 1200 SAR"
+   }
+  ],
+  "plan_placeholder_en": "e.g. A 3-day family trip with a 4000 SAR budget",
+  "sea_label_en": "Red Sea",
+  "transport": [
+   {
+    "title_ar": "حافلات جدة",
+    "title_en": "Jeddah Buses",
+    "body_ar": "14 مسارًا رئيسيًا (L1 إلى L14) تغطي شمال جدة وجنوبها وشرقها وغربها. تطبيق «حافلات جدة» يعرض مواقع الحافلات مباشرة ويبيع التذاكر، ويمكن الدفع في الحافلة ببطاقة مدى.",
+    "body_en": "14 main routes (L1 to L14) covering north, south, east and west Jeddah. The Jeddah Buses app shows live bus positions and sells tickets; you can also pay on board with a Mada card.",
+    "links": []
+   },
+   {
+    "title_ar": "قطار الحرمين السريع",
+    "title_en": "Haramain High-Speed Railway",
+    "body_ar": "يربط مكة المكرمة وجدة (محطة السليمانية ومحطة مطار الملك عبدالعزيز) ومدينة الملك عبدالله الاقتصادية والمدينة المنورة. احجز مسبقًا في المواسم.",
+    "body_en": "Links Makkah, Jeddah (Sulaymaniyah station and King Abdulaziz Airport station), King Abdullah Economic City and Madinah. Book ahead in peak seasons.",
+    "links": [
+     {
+      "label_ar": "الموقع الرسمي",
+      "label_en": "Official site",
+      "url": "https://hhr.sa"
+     }
+    ]
+   },
+   {
+    "title_ar": "تطبيقات التوصيل (أوبر، كريم، جيني)",
+    "title_en": "Ride-hailing (Uber, Careem, Jeeny)",
+    "body_ar": "الأسهل للتنقل بين المحطات؛ أسعار الخطط في الموقع محسوبة على هذا الأساس. اطلب السيارة من التطبيق، ولا تحتاج نقدًا.",
+    "body_en": "The easiest way between stops; the plan prices on this site assume it. Book in the app — no cash needed.",
+    "links": [
+     {
+      "label_ar": "أوبر",
+      "label_en": "Uber",
+      "url": "https://www.uber.com/sa/en/"
+     },
+     {
+      "label_ar": "كريم",
+      "label_en": "Careem",
+      "url": "https://www.careem.com/"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 2,
+  "slug": "riyadh",
+  "name_ar": "الرياض",
+  "name_en": "Riyadh",
+  "region_ar": "منطقة الرياض",
+  "region_en": "Riyadh Region",
+  "description_en": "The capital in the heart of Najd; At-Turaif in Diriyah is a UNESCO World Heritage site.",
+  "center": [
+   24.69,
+   46.68
+  ],
+  "bbox": [
+   [
+    24.61,
+    46.56
+   ],
+   [
+    24.78,
+    46.74
+   ]
+  ],
+  "coord_ar": "24.69° ش · 46.68° ق · قلب نجد",
+  "headline_ar": "عاصمة تمتد من طين الدرعية إلى أبراج العليا",
+  "lede_ar": "مدينة نجدية نشأت على ضفاف وادي حنيفة: قصور من الطين في الدرعية والديرة، ومتاحف، وشوارع حديثة تسهر حتى الفجر. اختر حيًّا، أو اكتب ما تريده ونرتّب لك يومك بالأماكن والمطاعم والتكلفة.",
+  "map_alt_ar": "خريطة الرياض وأحيائها",
+  "map_cap_ar": "من الدرعية غربًا إلى الرياض القديمة جنوبًا والعليا في الوسط",
+  "areas_note_ar": "خمس مناطق بين الدرعية والرياض القديمة والشمال الحديث",
+  "sea_label_ar": null,
+  "words": [
+   "الرياض",
+   "riyadh"
+  ],
+  "hint_words": [
+   "الدرعيه",
+   "البجيري",
+   "الطريف",
+   "المصمك",
+   "بوليفارد",
+   "diriyah"
+  ],
+  "default_interests": [
+   "heritage",
+   "art"
+  ],
+  "examples": [
+   "أبغى يوم تاريخي في الرياض القديمة ومطعم نجدي.",
+   "عندي ميزانية 600 ريال وأبغى يوم كامل في الرياض.",
+   "وش الأماكن المناسبة للعائلة في الرياض؟",
+   "أبغى مساء رايق في الدرعية مع مطعم كويس."
+  ],
+  "curated": [
+   {
+    "title": "صباح في الديرة",
+    "msg": "يوم اقتصادي في الديرة وأكل شعبي بميزانية 200 ريال"
+   },
+   {
+    "title": "أمسية في الدرعية",
+    "msg": "أبغى يوم هادي في الدرعية مع مطعم كويس بميزانية 600 ريال"
+   },
+   {
+    "title": "يوم للعائلة",
+    "msg": "يوم عائلي في الرياض بميزانية 1200 ريال"
+   }
+  ],
+  "plan_placeholder_ar": "مثال: يومين في الرياض لشخصين بميزانية 3000 ريال",
+  "data_note_ar": "مواقع منسقة يدويًا وتقريبية",
+  "sea_side": null,
+  "coord_en": "24.69° N · 46.68° E · Heart of Najd",
+  "headline_en": "A capital stretching from the mud walls of Diriyah to the towers of Olaya",
+  "lede_en": "A Najdi city that grew along Wadi Hanifa: mud-brick palaces in Diriyah and Ad-Dirah, museums, and modern streets that stay awake till dawn. Pick an area, or tell us what you want and we'll plan your day with places, restaurants and costs.",
+  "map_cap_en": "Diriyah to the west, old Riyadh to the south, Olaya in the middle",
+  "areas_note_en": "Five areas between Diriyah, old Riyadh and the modern north",
+  "examples_en": [
+   "A historic day in old Riyadh with a Najdi restaurant.",
+   "I have 600 SAR for a full day in Riyadh.",
+   "Which places suit families in Riyadh?",
+   "A calm evening in Diriyah with a good restaurant."
+  ],
+  "curated_en": [
+   {
+    "title": "Morning in Ad-Dirah",
+    "msg": "A cheap day in Dirah with local food, budget 200 SAR"
+   },
+   {
+    "title": "Evening in Diriyah",
+    "msg": "A calm day in Diriyah with a good restaurant, budget 600 SAR"
+   },
+   {
+    "title": "A family day",
+    "msg": "A family day in Riyadh, budget 1200 SAR"
+   }
+  ],
+  "plan_placeholder_en": "e.g. 2 days in Riyadh for two, budget 3000 SAR",
+  "transport": [
+   {
+    "title_ar": "مترو الرياض",
+    "title_en": "Riyadh Metro",
+    "body_ar": "ست خطوط ملوّنة (الأزرق، الأحمر، البرتقالي، الأخضر، الأصفر، البنفسجي) بطول نحو 176 كم و84 محطة. التذاكر من تطبيق «درب» فقط: تذكرة الساعتين 4 ريالات للدرجة العادية و10 ريالات للدرجة الأولى، وتوجد تذاكر 3 أيام و7 أيام وشهر.",
+    "body_en": "Six colour-coded lines (Blue, Red, Orange, Green, Yellow, Purple), about 176 km and 84 stations. Tickets only through the Darb app: a 2-hour ticket is SAR 4 standard or SAR 10 first class; 3-day, 7-day and 30-day passes too.",
+    "links": [
+     {
+      "label_ar": "تطبيق درب (iPhone)",
+      "label_en": "Darb app (iPhone)",
+      "url": "https://apps.apple.com/app/id1549817739"
+     }
+    ]
+   },
+   {
+    "title_ar": "حافلات الرياض",
+    "title_en": "Riyadh Bus",
+    "body_ar": "شبكة حافلات واسعة تكمّل المترو وتصل أغلب الأحياء، وتُستخدم بالتطبيق نفسه (درب).",
+    "body_en": "A wide bus network that complements the metro and reaches most districts, using the same Darb app.",
+    "links": []
+   },
+   {
+    "title_ar": "قطار الرياض – الدمام",
+    "title_en": "Riyadh – Dammam train",
+    "body_ar": "قطار ركاب يربط الرياض بالمنطقة الشرقية عبر الهفوف.",
+    "body_en": "A passenger train linking Riyadh with the Eastern Province via Hofuf.",
+    "links": [
+     {
+      "label_ar": "الخطوط الحديدية السعودية",
+      "label_en": "Saudi Arabia Railways",
+      "url": "https://www.sar.com.sa"
+     }
+    ]
+   },
+   {
+    "title_ar": "تطبيقات التوصيل (أوبر، كريم، جيني)",
+    "title_en": "Ride-hailing (Uber, Careem, Jeeny)",
+    "body_ar": "الأسهل للتنقل بين المحطات؛ أسعار الخطط في الموقع محسوبة على هذا الأساس. اطلب السيارة من التطبيق، ولا تحتاج نقدًا.",
+    "body_en": "The easiest way between stops; the plan prices on this site assume it. Book in the app — no cash needed.",
+    "links": [
+     {
+      "label_ar": "أوبر",
+      "label_en": "Uber",
+      "url": "https://www.uber.com/sa/en/"
+     },
+     {
+      "label_ar": "كريم",
+      "label_en": "Careem",
+      "url": "https://www.careem.com/"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "slug": "makkah",
+  "name_ar": "مكة المكرمة",
+  "name_en": "Makkah",
+  "region_ar": "منطقة مكة المكرمة",
+  "region_en": "Makkah Region",
+  "description_en": "The holiest city in Islam, home of Masjid al-Haram. Entry is for Muslims only.",
+  "center": [
+   21.4225,
+   39.8262
+  ],
+  "bbox": [
+   [
+    21.35,
+    39.77
+   ],
+   [
+    21.46,
+    39.99
+   ]
+  ],
+  "coord_ar": "21.42° ش · 39.83° ق · أم القرى",
+  "headline_ar": "حول المسجد الحرام، وعلى طريق المشاعر وجبال السيرة",
+  "lede_ar": "المسجد الحرام في قلبها، والمشاعر المقدسة شرقها، وجبلا النور وثور يحفظان قصص السيرة. دخول مكة المكرمة للمسلمين فقط. اختر منطقة، أو اكتب ما تريده ونرتّب لك يومك بالأماكن والمطاعم والتكلفة.",
+  "map_alt_ar": "خريطة مكة المكرمة ومناطقها",
+  "map_cap_ar": "المنطقة المركزية في الوسط، والمشاعر المقدسة شرقًا",
+  "areas_note_ar": "خمس مناطق من أم الجود غربًا إلى عرفات شرقًا",
+  "sea_label_ar": null,
+  "words": [
+   "مكه",
+   "مكه المكرمه",
+   "makkah",
+   "mecca"
+  ],
+  "hint_words": [
+   "الحرم المكي",
+   "المسجد الحرام",
+   "عمره",
+   "العمره",
+   "غار حراء",
+   "عرفات"
+  ],
+  "default_interests": [
+   "religious",
+   "heritage"
+  ],
+  "examples": [
+   "أبغى يوم زيارة للأماكن التاريخية في مكة.",
+   "عندي ميزانية 500 ريال ليوم في مكة.",
+   "وش الأماكن المناسبة للعائلة في مكة؟",
+   "عمرة 3 أيام بفندق قريب من الحرم بميزانية 6000 ريال."
+  ],
+  "curated": [
+   {
+    "title": "صباح حراء",
+    "msg": "يوم زيارة لجبل النور وحي حراء بميزانية 300 ريال"
+   },
+   {
+    "title": "يوم المشاعر",
+    "msg": "أبغى يوم في المشاعر والأماكن التاريخية بميزانية 400 ريال"
+   },
+   {
+    "title": "عمرة للعائلة",
+    "msg": "عمرة عائلية يومين في مكة بميزانية 4000 ريال"
+   }
+  ],
+  "plan_placeholder_ar": "مثال: عمرة 3 أيام لشخصين بميزانية 5000 ريال",
+  "data_note_ar": "مواقع منسقة يدويًا وتقريبية",
+  "sea_side": null,
+  "coord_en": "21.42° N · 39.83° E · Umm Al-Qura",
+  "headline_en": "Around Masjid al-Haram, on the road of the holy sites and the mountains of the Seerah",
+  "lede_en": "Masjid al-Haram at its heart, the holy sites to the east, and Jabal al-Nour and Jabal Thawr keeping the stories of the Seerah. Entry to Makkah is for Muslims only. Pick an area, or tell us what you want and we'll plan your day with places, restaurants and costs.",
+  "map_cap_en": "The central area in the middle, the holy sites to the east",
+  "areas_note_en": "Five areas from Umm Al-Joud in the west to Arafat in the east",
+  "examples_en": [
+   "A day visiting the historic places of Makkah.",
+   "I have 500 SAR for a day in Makkah.",
+   "Which places suit families in Makkah?",
+   "3-day Umrah with a hotel near the Haram, budget 6000 SAR."
+  ],
+  "curated_en": [
+   {
+    "title": "Morning at Hira",
+    "msg": "A day at Jabal al-Nour and Hira, budget 300 SAR"
+   },
+   {
+    "title": "The holy sites",
+    "msg": "A day at Arafat and Mina and historic places, budget 400 SAR"
+   },
+   {
+    "title": "Family Umrah",
+    "msg": "A family Umrah in Makkah for 2 days, budget 4000 SAR"
+   }
+  ],
+  "plan_placeholder_en": "e.g. 3-day Umrah for two, budget 5000 SAR",
+  "transport": [
+   {
+    "title_ar": "حافلات مكة",
+    "title_en": "Makkah Bus",
+    "body_ar": "12 مسارًا تعمل على مدار الساعة. الرحلة العادية 4 ريالات والسريعة 8 ريالات، وتوجد بطاقات يومية وأسبوعية وشهرية داخل تطبيق «حافلات مكة». الدفع بالبطاقة أو المحفظة الرقمية في التطبيق، أو من أجهزة التذاكر، أو في الحافلة. المسار 7 يصل محطة قطار الحرمين.",
+    "body_en": "12 routes running around the clock. A regular ride is SAR 4, express SAR 8; daily, weekly and monthly passes in the Makkah Bus app. Pay by card or wallet in the app, at ticket machines, or on board. Route 7 reaches the Haramain train station.",
+    "links": []
+   },
+   {
+    "title_ar": "قطار الحرمين السريع",
+    "title_en": "Haramain High-Speed Railway",
+    "body_ar": "يربط مكة المكرمة وجدة (محطة السليمانية ومحطة مطار الملك عبدالعزيز) ومدينة الملك عبدالله الاقتصادية والمدينة المنورة. احجز مسبقًا في المواسم.",
+    "body_en": "Links Makkah, Jeddah (Sulaymaniyah station and King Abdulaziz Airport station), King Abdullah Economic City and Madinah. Book ahead in peak seasons.",
+    "links": [
+     {
+      "label_ar": "الموقع الرسمي",
+      "label_en": "Official site",
+      "url": "https://hhr.sa"
+     }
+    ]
+   },
+   {
+    "title_ar": "تطبيقات التوصيل (أوبر، كريم، جيني)",
+    "title_en": "Ride-hailing (Uber, Careem, Jeeny)",
+    "body_ar": "الأسهل للتنقل بين المحطات؛ أسعار الخطط في الموقع محسوبة على هذا الأساس. اطلب السيارة من التطبيق، ولا تحتاج نقدًا.",
+    "body_en": "The easiest way between stops; the plan prices on this site assume it. Book in the app — no cash needed.",
+    "links": [
+     {
+      "label_ar": "أوبر",
+      "label_en": "Uber",
+      "url": "https://www.uber.com/sa/en/"
+     },
+     {
+      "label_ar": "كريم",
+      "label_en": "Careem",
+      "url": "https://www.careem.com/"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "slug": "madinah",
+  "name_ar": "المدينة المنورة",
+  "name_en": "Madinah",
+  "region_ar": "منطقة المدينة المنورة",
+  "region_en": "Madinah Region",
+  "description_en": "City of the Prophet's Mosque, Quba Mosque and Mount Uhud.",
+  "center": [
+   24.4672,
+   39.6111
+  ],
+  "bbox": [
+   [
+    24.43,
+    39.57
+   ],
+   [
+    24.51,
+    39.63
+   ]
+  ],
+  "coord_ar": "24.47° ش · 39.61° ق · طيبة الطيبة",
+  "headline_ar": "مدينة المسجد النبوي، بين قباء جنوبًا وجبل أحد شمالًا",
+  "lede_ar": "هادئة وعامرة بالسكينة: المسجد النبوي في قلبها، ومسجد قباء جنوبًا، وجبل أحد شمالًا، ومتاحف تحكي السيرة وسكة حديد الحجاز. اختر منطقة، أو اكتب ما تريده ونرتّب لك يومك بالأماكن والمطاعم والتكلفة.",
+  "map_alt_ar": "خريطة المدينة المنورة ومناطقها",
+  "map_cap_ar": "المسجد النبوي في الوسط، وقباء جنوبًا، وأحد شمالًا",
+  "areas_note_ar": "أربع مناطق متقاربة لا تبعد أي منها عن المسجد النبوي أكثر من 6 كم",
+  "sea_label_ar": null,
+  "words": [
+   "المدينه المنوره",
+   "madinah",
+   "medina"
+  ],
+  "hint_words": [
+   "المسجد النبوي",
+   "الحرم النبوي",
+   "مسجد قباء",
+   "جبل احد"
+  ],
+  "default_interests": [
+   "religious",
+   "heritage"
+  ],
+  "examples": [
+   "أبغى يوم زيارة للمساجد التاريخية في المدينة المنورة.",
+   "عندي 400 ريال ليوم في المدينة المنورة.",
+   "وش الأماكن المناسبة للعائلة في المدينة المنورة؟",
+   "يومين في المدينة المنورة بفندق قريب من الحرم."
+  ],
+  "curated": [
+   {
+    "title": "صباح قباء",
+    "msg": "يوم زيارة لقباء والمساجد التاريخية بميزانية 250 ريال"
+   },
+   {
+    "title": "على خطى السيرة",
+    "msg": "يوم متاحف وتاريخ وجبل أحد بميزانية 400 ريال"
+   },
+   {
+    "title": "يوم للعائلة",
+    "msg": "يوم عائلي في المدينة المنورة بميزانية 1000 ريال"
+   }
+  ],
+  "plan_placeholder_ar": "مثال: يومين في المدينة المنورة لعائلة بميزانية 3500 ريال",
+  "data_note_ar": "مواقع منسقة يدويًا وتقريبية",
+  "sea_side": null,
+  "coord_en": "24.47° N · 39.61° E · Taibah",
+  "headline_en": "City of the Prophet's Mosque, between Quba and Mount Uhud",
+  "lede_en": "Calm and full of serenity: the Prophet's Mosque at its heart, Quba Mosque to the south, Mount Uhud to the north, and museums telling the Seerah and the story of the Hejaz Railway. Pick an area, or tell us what you want and we'll plan your day.",
+  "map_cap_en": "The Prophet's Mosque in the middle, Quba to the south, Uhud to the north",
+  "areas_note_en": "Four nearby areas, none more than 6 km from the Prophet's Mosque",
+  "examples_en": [
+   "A day visiting the historic mosques of Madinah.",
+   "I have 400 SAR for a day in Madinah.",
+   "Which places suit families in Madinah?",
+   "2 days in Madinah with a hotel near the Haram."
+  ],
+  "curated_en": [
+   {
+    "title": "Morning at Quba",
+    "msg": "A day visiting Quba and historic mosques, budget 250 SAR"
+   },
+   {
+    "title": "In the Seerah's footsteps",
+    "msg": "A day of museums, history and Mount Uhud, budget 400 SAR"
+   },
+   {
+    "title": "A family day",
+    "msg": "A family day in Madinah, budget 1000 SAR"
+   }
+  ],
+  "plan_placeholder_en": "e.g. 2 days in Madinah for a family, budget 3500 SAR",
+  "transport": [
+   {
+    "title_ar": "حافلات المدينة المنورة",
+    "title_en": "Madinah Bus",
+    "body_ar": "ستة مسارات رئيسية: المسار 400 من المطار إلى المسجد النبوي على مدار الساعة، والمسار 300 إلى محطة قطار الحرمين، والمسار 401 إلى مسجد قباء. التذكرة نحو 3.45 ريال لأغلب المسارات و11.5 ريال للمسارين 300 و400، من الحافلة أو التطبيق.",
+    "body_en": "Six main routes: Route 400 from the airport to the Prophet's Mosque around the clock, Route 300 to the Haramain train station, and Route 401 to Quba Mosque. Tickets are about SAR 3.45 on most routes and SAR 11.5 on routes 300 and 400, on board or in the app.",
+    "links": [
+     {
+      "label_ar": "صفحة سابتكو",
+      "label_en": "SAPTCO page",
+      "url": "https://saptco.com.sa/en/qr-madinah-bus"
+     }
+    ]
+   },
+   {
+    "title_ar": "قطار الحرمين السريع",
+    "title_en": "Haramain High-Speed Railway",
+    "body_ar": "يربط مكة المكرمة وجدة (محطة السليمانية ومحطة مطار الملك عبدالعزيز) ومدينة الملك عبدالله الاقتصادية والمدينة المنورة. احجز مسبقًا في المواسم.",
+    "body_en": "Links Makkah, Jeddah (Sulaymaniyah station and King Abdulaziz Airport station), King Abdullah Economic City and Madinah. Book ahead in peak seasons.",
+    "links": [
+     {
+      "label_ar": "الموقع الرسمي",
+      "label_en": "Official site",
+      "url": "https://hhr.sa"
+     }
+    ]
+   },
+   {
+    "title_ar": "تطبيقات التوصيل (أوبر، كريم، جيني)",
+    "title_en": "Ride-hailing (Uber, Careem, Jeeny)",
+    "body_ar": "الأسهل للتنقل بين المحطات؛ أسعار الخطط في الموقع محسوبة على هذا الأساس. اطلب السيارة من التطبيق، ولا تحتاج نقدًا.",
+    "body_en": "The easiest way between stops; the plan prices on this site assume it. Book in the app — no cash needed.",
+    "links": [
+     {
+      "label_ar": "أوبر",
+      "label_en": "Uber",
+      "url": "https://www.uber.com/sa/en/"
+     },
+     {
+      "label_ar": "كريم",
+      "label_en": "Careem",
+      "url": "https://www.careem.com/"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "slug": "dammam",
+  "name_ar": "الدمام",
+  "name_en": "Dammam",
+  "region_ar": "المنطقة الشرقية",
+  "region_en": "Eastern Province",
+  "description_en": "Capital of the Eastern Province on the Arabian Gulf, close to Tarut island.",
+  "center": [
+   26.434,
+   50.103
+  ],
+  "bbox": [
+   [
+    26.4,
+    50.0
+   ],
+   [
+    26.6,
+    50.14
+   ]
+  ],
+  "coord_ar": "26.43° ش · 50.10° ق · الخليج العربي",
+  "headline_ar": "مدينة على الخليج، كورنيش طويل وقلاع على الجزيرة القريبة",
+  "lede_ar": "عاصمة المنطقة الشرقية: واجهة بحرية للمشي والجلسات العائلية، وجزيرة المرجان، وعلى بعد نصف ساعة قلعة تاروت من أقدم مواقع الاستيطان على الخليج. اختر منطقة، أو اكتب ما تريده ونرتّب لك يومك بالأماكن والمطاعم والتكلفة.",
+  "map_alt_ar": "خريطة الدمام وساحل الخليج",
+  "map_cap_ar": "الكورنيش على الخليج، وتاروت والقطيف شمالًا",
+  "areas_note_ar": "ثلاث مناطق بين الكورنيش ووسط المدينة وجزيرة تاروت",
+  "sea_label_ar": "الخليج العربي",
+  "words": [
+   "الدمام",
+   "dammam"
+  ],
+  "hint_words": [
+   "تاروت",
+   "دارين",
+   "القطيف",
+   "tarut"
+  ],
+  "default_interests": [
+   "sea",
+   "family"
+  ],
+  "examples": [
+   "أبغى يوم على البحر في الدمام مع مطعم كويس.",
+   "عندي 400 ريال ليوم في الدمام.",
+   "وش الأماكن المناسبة للعائلة في الدمام؟",
+   "أبغى أماكن تاريخية قريبة من الدمام."
+  ],
+  "curated": [
+   {
+    "title": "عصر على الكورنيش",
+    "msg": "يوم هادي على البحر في الدمام بميزانية 300 ريال"
+   },
+   {
+    "title": "قلاع الجزيرة",
+    "msg": "يوم تاريخي في تاروت ودارين بميزانية 250 ريال"
+   },
+   {
+    "title": "يوم للعائلة",
+    "msg": "يوم عائلي في الدمام بميزانية 1000 ريال"
+   }
+  ],
+  "plan_placeholder_ar": "مثال: ويكند في الدمام لعائلة بميزانية 2500 ريال",
+  "data_note_ar": "مواقع منسقة يدويًا وتقريبية",
+  "sea_side": "east",
+  "coord_en": "26.43° N · 50.10° E · Arabian Gulf",
+  "headline_en": "A Gulf city with a long corniche and castles on the island nearby",
+  "lede_en": "Capital of the Eastern Province: a seafront for walks and family evenings, Marjan Island, and half an hour away Tarut Castle, one of the oldest sites on the Gulf. Pick an area, or tell us what you want and we'll plan your day.",
+  "map_cap_en": "The Corniche on the Gulf, Tarut and Qatif to the north",
+  "areas_note_en": "Three areas between the Corniche, downtown and Tarut island",
+  "examples_en": [
+   "A day by the sea in Dammam with a good restaurant.",
+   "I have 400 SAR for a day in Dammam.",
+   "Which places suit families in Dammam?",
+   "Historic places near Dammam."
+  ],
+  "curated_en": [
+   {
+    "title": "Afternoon on the Corniche",
+    "msg": "A calm day by the sea in Dammam, budget 300 SAR"
+   },
+   {
+    "title": "Island castles",
+    "msg": "A historic day in Tarut and Darin, budget 250 SAR"
+   },
+   {
+    "title": "A family day",
+    "msg": "A family day in Dammam, budget 1000 SAR"
+   }
+  ],
+  "plan_placeholder_en": "e.g. A weekend in Dammam for a family, budget 2500 SAR",
+  "sea_label_en": "Arabian Gulf",
+  "transport": [
+   {
+    "title_ar": "حافلات الشرقية",
+    "title_en": "Eastern Bus",
+    "body_ar": "تشغلها سابتكو داخل الدمام والخبر والظهران والقطيف: 212 محطة و85 حافلة، يوميًا من 5:30 صباحًا حتى 11:30 مساءً. حمّل التطبيق واستخرج بطاقتك.",
+    "body_en": "Run by SAPTCO within Dammam, Khobar, Dhahran and Qatif: 212 stations and 85 buses, daily from 5:30 am to 11:30 pm. Download the app and issue your card.",
+    "links": [
+     {
+      "label_ar": "صفحة سابتكو",
+      "label_en": "SAPTCO page",
+      "url": "https://saptco.com.sa/en/qr-eastern-bus"
+     }
+    ]
+   },
+   {
+    "title_ar": "قطار الدمام – الرياض",
+    "title_en": "Dammam – Riyadh train",
+    "body_ar": "قطار ركاب يربط الدمام بالرياض عبر الهفوف.",
+    "body_en": "A passenger train linking Dammam with Riyadh via Hofuf.",
+    "links": [
+     {
+      "label_ar": "الخطوط الحديدية السعودية",
+      "label_en": "Saudi Arabia Railways",
+      "url": "https://www.sar.com.sa"
+     }
+    ]
+   },
+   {
+    "title_ar": "تطبيقات التوصيل (أوبر، كريم، جيني)",
+    "title_en": "Ride-hailing (Uber, Careem, Jeeny)",
+    "body_ar": "الأسهل للتنقل بين المحطات؛ أسعار الخطط في الموقع محسوبة على هذا الأساس. اطلب السيارة من التطبيق، ولا تحتاج نقدًا.",
+    "body_en": "The easiest way between stops; the plan prices on this site assume it. Book in the app — no cash needed.",
+    "links": [
+     {
+      "label_ar": "أوبر",
+      "label_en": "Uber",
+      "url": "https://www.uber.com/sa/en/"
+     },
+     {
+      "label_ar": "كريم",
+      "label_en": "Careem",
+      "url": "https://www.careem.com/"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "slug": "khobar",
+  "name_ar": "الخبر",
+  "name_en": "Al Khobar",
+  "region_ar": "المنطقة الشرقية",
+  "region_en": "Eastern Province",
+  "description_en": "Gulf-side city with a long corniche; Ithra cultural centre is in neighbouring Dhahran.",
+  "center": [
+   26.29,
+   50.205
+  ],
+  "bbox": [
+   [
+    26.15,
+    50.03
+   ],
+   [
+    26.34,
+    50.23
+   ]
+  ],
+  "coord_ar": "26.29° ش · 50.21° ق · الخليج العربي",
+  "headline_ar": "كورنيش على الخليج، ومن الظهران تطل إثراء",
+  "lede_ar": "أكثر مدن الشرقية حيوية: كورنيش يمتد كيلومترات، وبرج المياه، ومقاهٍ ومطاعم من كل المطابخ، وعلى أطرافها مركز إثراء وشاطئ نصف القمر. اختر منطقة، أو اكتب ما تريده ونرتّب لك يومك بالأماكن والمطاعم والتكلفة.",
+  "map_alt_ar": "خريطة الخبر والظهران وساحل الخليج",
+  "map_cap_ar": "الكورنيش شرقًا، والظهران غربًا، ونصف القمر جنوبًا",
+  "areas_note_ar": "أربع مناطق بين الكورنيش والظهران وشاطئ نصف القمر",
+  "sea_label_ar": "الخليج العربي",
+  "words": [
+   "الخبر",
+   "khobar",
+   "al khobar"
+  ],
+  "hint_words": [
+   "الظهران",
+   "اثراء",
+   "نصف القمر",
+   "dhahran",
+   "ithra"
+  ],
+  "default_interests": [
+   "sea",
+   "family"
+  ],
+  "examples": [
+   "أبغى يوم على الكورنيش في الخبر مع مطعم كويس.",
+   "عندي 500 ريال ليوم في الخبر.",
+   "وش الأماكن المناسبة للعائلة في الخبر؟",
+   "أحب الفن والمعارض يوم كامل في الخبر."
+  ],
+  "curated": [
+   {
+    "title": "غروب على الكورنيش",
+    "msg": "أبغى يوم هادي على البحر في الخبر مع مطعم كويس بميزانية 400 ريال"
+   },
+   {
+    "title": "يوم في إثراء",
+    "msg": "أحب الفن والمتاحف يوم كامل في الخبر بميزانية 300 ريال"
+   },
+   {
+    "title": "يوم للعائلة",
+    "msg": "يوم عائلي في الخبر بميزانية 1200 ريال"
+   }
+  ],
+  "plan_placeholder_ar": "مثال: يومين في الخبر لشخصين بميزانية 2500 ريال",
+  "data_note_ar": "مواقع منسقة يدويًا وتقريبية",
+  "sea_side": "east",
+  "coord_en": "26.29° N · 50.21° E · Arabian Gulf",
+  "headline_en": "A corniche on the Gulf, with Ithra rising in Dhahran",
+  "lede_en": "The liveliest city of the Eastern Province: a corniche that runs for kilometres, the Water Tower, cafés and restaurants of every cuisine, and on its edges the Ithra centre and Half Moon Beach. Pick an area, or tell us what you want and we'll plan your day.",
+  "map_cap_en": "The Corniche to the east, Dhahran to the west, Half Moon Bay to the south",
+  "areas_note_en": "Four areas between the Corniche, Dhahran and Half Moon Beach",
+  "examples_en": [
+   "A day on the Corniche in Khobar with a good restaurant.",
+   "I have 500 SAR for a day in Khobar.",
+   "Which places suit families in Khobar?",
+   "I love art and exhibitions, a full day in Khobar."
+  ],
+  "curated_en": [
+   {
+    "title": "Sunset on the Corniche",
+    "msg": "A calm day by the sea in Khobar with a good restaurant, budget 400 SAR"
+   },
+   {
+    "title": "A day at Ithra",
+    "msg": "I love art and museums, a full day in Khobar, budget 300 SAR"
+   },
+   {
+    "title": "A family day",
+    "msg": "A family day in Khobar, budget 1200 SAR"
+   }
+  ],
+  "plan_placeholder_en": "e.g. 2 days in Khobar for two, budget 2500 SAR",
+  "sea_label_en": "Arabian Gulf",
+  "transport": [
+   {
+    "title_ar": "حافلات الشرقية",
+    "title_en": "Eastern Bus",
+    "body_ar": "تشغلها سابتكو داخل الدمام والخبر والظهران والقطيف: 212 محطة و85 حافلة، يوميًا من 5:30 صباحًا حتى 11:30 مساءً. حمّل التطبيق واستخرج بطاقتك.",
+    "body_en": "Run by SAPTCO within Dammam, Khobar, Dhahran and Qatif: 212 stations and 85 buses, daily from 5:30 am to 11:30 pm. Download the app and issue your card.",
+    "links": [
+     {
+      "label_ar": "صفحة سابتكو",
+      "label_en": "SAPTCO page",
+      "url": "https://saptco.com.sa/en/qr-eastern-bus"
+     }
+    ]
+   },
+   {
+    "title_ar": "قطار الدمام – الرياض",
+    "title_en": "Dammam – Riyadh train",
+    "body_ar": "قطار ركاب يربط الدمام بالرياض عبر الهفوف.",
+    "body_en": "A passenger train linking Dammam with Riyadh via Hofuf.",
+    "links": [
+     {
+      "label_ar": "الخطوط الحديدية السعودية",
+      "label_en": "Saudi Arabia Railways",
+      "url": "https://www.sar.com.sa"
+     }
+    ]
+   },
+   {
+    "title_ar": "تطبيقات التوصيل (أوبر، كريم، جيني)",
+    "title_en": "Ride-hailing (Uber, Careem, Jeeny)",
+    "body_ar": "الأسهل للتنقل بين المحطات؛ أسعار الخطط في الموقع محسوبة على هذا الأساس. اطلب السيارة من التطبيق، ولا تحتاج نقدًا.",
+    "body_en": "The easiest way between stops; the plan prices on this site assume it. Book in the app — no cash needed.",
+    "links": [
+     {
+      "label_ar": "أوبر",
+      "label_en": "Uber",
+      "url": "https://www.uber.com/sa/en/"
+     },
+     {
+      "label_ar": "كريم",
+      "label_en": "Careem",
+      "url": "https://www.careem.com/"
+     }
+    ]
+   }
+  ]
+ }
+]

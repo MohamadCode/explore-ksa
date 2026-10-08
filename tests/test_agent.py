@@ -1,0 +1,352 @@
+"""
+Agent test suite — run:  python -m unittest -v
+Covers the report's requirements: understands the request (UC-1), respects the budget,
+re-balances when one category changes, picks the right city and rejects unsupported ones
+(UC-1 alternate flow), never crashes when an external API fails (§4.3 safety), and answers
+in < 3 s (§4.3 performance). The planner sweep runs for every city.
+"""
+import itertools
+import time
+import unittest
+from unittest import mock
+
+from agent import core, llm
+from agent.data import get_store, haversine_km, load_cities
+from agent.intent import Intent, rule_parse
+from agent.planner import Planner
+
+CITIES = list(load_cities())
+
+
+class TestRuleParser(unittest.TestCase):
+    def test_brief_examples(self):
+        it = rule_parse("أبغى يوم هادي على البحر مع مطعم كويس.")
+        self.assertEqual((it.mode, it.days, it.pace), ("plan", 1, "relaxed"))
+        self.assertIn("sea", it.interests)
+        self.assertTrue(it.good_food)
+
+        it = rule_parse("عندي ميزانية 500 ريال وأبغى أطلع يوم كامل.")
+        self.assertEqual((it.mode, it.budget_sar, it.days), ("plan", 500, 1))
+
+        it = rule_parse("وش الأماكن المناسبة للعائلة في جدة؟")
+        self.assertEqual((it.mode, it.group), ("recommend", "family"))
+
+        it = rule_parse("أبغى أماكن تاريخية ومطعم قريب منها.")
+        self.assertEqual(it.mode, "recommend")
+        self.assertIn("heritage", it.interests)
+
+    def test_budget_forms(self):
+        cases = {"ميزانيتي 500 ريال": 500, "٥٠٠ ريال بس": 500, "عندي ألفين ريال": 2000,
+                 "معي خمسمية ريال": 500, "budget 2k": 2000, "ميزانيتي 1,500": 1500,
+                 "رحلة بـ 3 آلاف": 3000, "يوم في جدة": None}
+        for text, expected in cases.items():
+            with self.subTest(text=text):
+                self.assertEqual(rule_parse(text).budget_sar, expected)
+
+    def test_days_and_nights(self):
+        cases = {"يوم كامل": 1, "يومين في جدة": 2, "3 أيام": 3, "ويكند": 2, "ليلتين": 3, "أسبوع": 7}
+        for text, expected in cases.items():
+            with self.subTest(text=text):
+                self.assertEqual(rule_parse(text).days, expected)
+
+    def test_group(self):
+        self.assertEqual(rule_parse("رحلة عائلية 3 أيام").travelers, 4)
+        self.assertEqual(rule_parse("أنا وزوجتي نبي ويكند").group, "couple")
+        self.assertEqual(rule_parse("5 أشخاص يوم واحد").travelers, 5)
+        self.assertEqual(rule_parse("أبغى أطلع يوم").travelers, 1)
+
+    def test_city_detection(self):
+        cases = {"أبغى أروح الرياض يومين": "riyadh", "جاي من الرياض لجدة يومين": "jeddah",
+                 "أبغى أروح الرياض من جدة": "riyadh", "عمرة 3 أيام بفندق قريب من الحرم": "makkah",
+                 "يومين في المدينة المنورة": "madinah", "فندق في وسط الدمام": "dammam",
+                 "وش الأماكن المناسبة للعائلة في الخبر؟": "khobar", "يوم في الدرعية": "riyadh",
+                 "2 days in Riyadh budget 2000 SAR": "riyadh", "بالرياض يوم": "riyadh",
+                 "أبغى أزور إثراء": "khobar"}
+        for text, expected in cases.items():
+            with self.subTest(text=text):
+                self.assertEqual(rule_parse(text).city, expected)
+
+    def test_city_from_interface_when_not_named(self):
+        self.assertEqual(rule_parse("يوم عائلي بميزانية 1000 ريال", "madinah").city, "madinah")
+        self.assertEqual(rule_parse("يوم عائلي بميزانية 1000 ريال").city, "jeddah")
+        self.assertEqual(rule_parse("يوم في الرياض", "makkah").city, "riyadh")
+
+    def test_landmark_names_are_not_cities(self):
+        self.assertEqual(rule_parse("أبغى أزور باب مكة", "jeddah").city, "jeddah")      # Bab Makkah is in Jeddah
+        self.assertEqual(rule_parse("فندق على طريق مكة", "jeddah").city, "jeddah")
+
+    def test_scope(self):
+        it = rule_parse("أبغى أروح العلا يومين")
+        self.assertEqual((it.mode, it.other_city), ("out_of_scope", "العلا"))
+        self.assertEqual(rule_parse("أبغى أروح الرياض يومين").mode, "plan")
+        self.assertEqual(rule_parse("جاي من أبها للرياض").city, "riyadh")
+
+    def test_areas_belong_to_the_city(self):
+        self.assertEqual(rule_parse("يوم في التحلية", "jeddah").areas, ["rawdah"])
+        self.assertEqual(rule_parse("يوم في التحلية", "riyadh").areas, ["ruh-olaya"])
+
+    def test_short_keywords_match_whole_words(self):
+        self.assertNotIn("art", rule_parse("يومين بفندق فخم").interests)      # فن ⊄ فندق
+        self.assertIn("art", rule_parse("أحب الفن والمعارض").interests)
+        self.assertIn("sea", rule_parse("أبغى البحر").interests)
+        self.assertNotIn("shopping", rule_parse("a small quiet day in jeddah").interests)
+        self.assertNotIn("sea", rule_parse("jeddah season plan for 2 days").interests)
+
+    def test_greeting_is_not_a_plan(self):
+        self.assertEqual(rule_parse("السلام عليكم").mode, "smalltalk")
+        self.assertEqual(core.handle("مرحبا")["mode"], "smalltalk")
+
+    def test_hotel_level_in_text_is_respected(self):
+        r = core.handle("يومين في جدة بفندق فخم بميزانية 2500 ريال")
+        self.assertEqual(r["plan"]["hotel"]["tier"], "luxury")
+
+    def test_english(self):
+        it = rule_parse("2 days in Jeddah with my family, budget 3000 SAR, beach and seafood")
+        self.assertEqual((it.days, it.budget_sar, it.group), (2, 3000, "family"))
+        self.assertIn("seafood", it.interests)
+
+
+class TestLLMLayer(unittest.TestCase):
+    def test_tool_output_is_validated(self):
+        it = llm.intent_from_tool({"mode": "hack", "budget_sar": -5, "days": 99, "travelers": 0,
+                                   "group": "army", "interests": ["sea", "casino"], "style": "x",
+                                   "hotel_tier": "palace", "areas": ["balad", "mars"], "city": "atlantis"})
+        self.assertEqual((it.mode, it.budget_sar, it.days, it.travelers, it.group, it.style, it.city),
+                         ("plan", None, 7, 1, "solo", "balanced", "jeddah"))
+        self.assertEqual((it.interests, it.hotel_tier, it.areas), (["sea"], None, ["balad"]))
+
+    def test_tool_areas_must_match_city(self):
+        it = llm.intent_from_tool({"mode": "plan", "city": "riyadh", "areas": ["balad", "ruh-diriyah"]})
+        self.assertEqual((it.city, it.areas), ("riyadh", ["ruh-diriyah"]))
+
+    def test_falls_back_to_rules_when_api_fails(self):
+        with mock.patch.dict("os.environ", {"ANTHROPIC_API_KEY": "test"}), \
+             mock.patch.object(llm, "llm_parse", side_effect=TimeoutError()):
+            r = core.handle("عندي ميزانية 500 ريال وأبغى أطلع يوم كامل")
+        self.assertIn("llm error", r["intent"]["parser"])
+        self.assertTrue(r["plan"]["feasible"])
+
+    def test_uses_llm_when_available(self):
+        fake = llm.intent_from_tool({"mode": "plan", "budget_sar": 800, "days": 2, "travelers": 2,
+                                     "group": "couple", "interests": ["heritage"], "style": "balanced",
+                                     "good_food": True, "pace": "normal", "needs_hotel": True, "city": "riyadh"})
+        with mock.patch.dict("os.environ", {"ANTHROPIC_API_KEY": "test"}), \
+             mock.patch.object(llm, "llm_parse", return_value=fake):
+            r = core.handle("anything")
+        self.assertEqual(r["intent"]["parser"], "llm")
+        self.assertEqual((r["plan"]["travelers"], r["city"]), (2, "riyadh"))
+
+
+def plan_for(budget, days, group, interests, style="balanced", city="jeddah"):
+    travelers = {"solo": 1, "couple": 2, "family": 4, "friends": 3}[group]
+    it = Intent(budget_sar=budget, days=days, travelers=travelers, group=group, interests=interests,
+                style=style, needs_hotel=days > 1, city=city)
+    return it, Planner(get_store().for_city(city)).build(it)
+
+
+def in_city(city, lat, lng, pad=0.12):
+    (la0, ln0), (la1, ln1) = load_cities()[city]["bbox"]
+    return la0 - pad < lat < la1 + pad and ln0 - pad < lng < ln1 + pad
+
+
+class TestPlannerInvariants(unittest.TestCase):
+    """Brute-force the planner across budgets × durations × groups × interests."""
+    BUDGETS = [40, 150, 400, 800, 1500, 3000, 6000, 12000]
+    DAYS = [1, 2, 3]
+    GROUPS = ["solo", "couple", "family"]
+    INTERESTS = [[], ["heritage"], ["sea", "seafood"], ["family", "shopping"], ["art", "relax"]]
+    STYLES = ["economy", "balanced", "premium"]
+
+    def check(self, it, p, budget, days, ctx):
+        # 1. the budget promise
+        if p["feasible"]:
+            self.assertLessEqual(p["total"], budget, ctx)
+        else:
+            self.assertGreater(p["gap"], 0, ctx)
+            self.assertGreaterEqual(p["suggested_budget"], p["total"], ctx)
+        # 2. the maths adds up
+        self.assertEqual(p["total"], sum(p["breakdown"].values()), ctx)
+        hotel_total = p["hotel"]["total"] if p["hotel"] else 0
+        self.assertAlmostEqual(sum(d["total"] for d in p["days"]) + hotel_total, p["total"], delta=2, msg=ctx)
+        # 3. no place twice, every stop is in the right city
+        ids = [i["id"] for d in p["days"] for i in d["items"]]
+        self.assertEqual(len(ids), len(set(ids)), ctx)
+        for d in p["days"]:
+            self.assertTrue(d["items"], ctx)
+            for i in d["items"]:
+                self.assertTrue(in_city(it.city, i["lat"], i["lng"], pad=0.3), ctx)
+                if i["leg"]:
+                    if i["leg"]["mode"] == "walk":
+                        self.assertEqual(i["leg"]["cost"], 0)
+                    else:
+                        self.assertGreaterEqual(i["leg"]["cost"], 15)
+        # 4. multi-day trips include a hotel for the right number of nights
+        if days > 1:
+            self.assertIsNotNone(p["hotel"], ctx)
+            self.assertEqual(p["hotel"]["nights"], days - 1, ctx)
+
+    def test_matrix_jeddah(self):
+        n = 0
+        for budget, days, group, interests in itertools.product(self.BUDGETS, self.DAYS, self.GROUPS, self.INTERESTS):
+            for style in (self.STYLES if budget in (800, 3000) else ["balanced"]):
+                it, p = plan_for(budget, days, group, interests, style)
+                n += 1
+                self.check(it, p, budget, days, f"jeddah {budget} SAR, {days}d, {group}, {interests}, {style}")
+                for i in (x for d in p["days"] for x in d["items"]):
+                    self.assertTrue(21.3 < i["lat"] < 21.9 and 39.0 < i["lng"] < 39.4)
+        print(f"\n  planner matrix (Jeddah): {n} scenarios checked")
+
+    def test_matrix_other_cities(self):
+        n = 0
+        interests = [[], ["heritage"], ["religious"], ["sea", "family"], ["art", "relax"]]
+        for city in CITIES[1:]:
+            for budget, days, group, ints in itertools.product([150, 800, 3000, 9000], self.DAYS, self.GROUPS, interests):
+                it, p = plan_for(budget, days, group, ints, city=city)
+                n += 1
+                self.check(it, p, budget, days, f"{city} {budget} SAR, {days}d, {group}, {ints}")
+                self.assertEqual(p["city"], city)
+        print(f"\n  planner matrix (other cities): {n} scenarios checked")
+
+    def test_long_trips_in_small_cities_do_not_crash(self):
+        for city in CITIES:
+            _, p = plan_for(20000, 7, "family", [], city=city)
+            self.assertEqual(len(p["days"]), 7, city)
+
+    def test_generous_budgets_are_always_feasible(self):
+        for city, days, group in itertools.product(CITIES, self.DAYS, self.GROUPS):
+            _, p = plan_for(15000, days, group, [], city=city)
+            self.assertTrue(p["feasible"], (city, days, group))
+
+    def test_missing_hotel_tier_falls_back(self):
+        """Dammam has no luxury hotel in the data: a luxury request gets the closest tier instead of nothing."""
+        r = core.handle("ويكند في الدمام بفندق فخم بميزانية 5000 ريال")
+        self.assertIsNotNone(r["plan"]["hotel"])
+        self.assertEqual(r["plan"]["hotel"]["tier"], "upscale")
+
+    def test_meals_stay_near_the_route(self):
+        """Lunch should be close to the morning stop; no cross-city detours for a price tier."""
+        far = []
+        for budget, days, group in itertools.product([400, 1500, 6000], [1, 3], ["solo", "family"]):
+            _, p = plan_for(budget, days, group, [])
+            for d in p["days"]:
+                items = {i["slot"]: i for i in d["items"]}
+                if "morning" in items and "lunch" in items:
+                    km = haversine_km((items["morning"]["lat"], items["morning"]["lng"]),
+                                      (items["lunch"]["lat"], items["lunch"]["lng"]))
+                    if km > 6:
+                        far.append((budget, days, group, d["day"], round(km, 1)))
+        self.assertEqual(far, [], f"lunch far from morning stop: {far}")
+
+
+class TestRebalancing(unittest.TestCase):
+    def setUp(self):
+        self.first = core.handle("رحلة عائلية 3 أيام بميزانية 4000 ريال")
+        self.prev = self.first["plan"]["selection"]
+        self.intent = self.first["intent"]
+
+    def test_same_request_is_stable(self):
+        again = core.handle(intent=self.intent, previous=self.prev)
+        self.assertEqual(again["plan"]["changes"], [])
+
+    def test_locking_luxury_hotel_keeps_total_within_budget_or_explains_gap(self):
+        r = core.handle(intent=self.intent, previous=self.prev, adjustments={"hotel_tier": "luxury"})
+        p = r["plan"]
+        self.assertEqual(p["hotel"]["tier"], "luxury")
+        self.assertTrue(any(c["key"] == "hotel" for c in p["changes"]))
+        if p["feasible"]:
+            self.assertLessEqual(p["total"], 4000)
+        else:
+            self.assertIn("أعلى من ميزانيتك", r["reply_ar"])
+
+    def test_lowering_budget_refits_plan(self):
+        r = core.handle(intent=self.intent, previous=self.prev, adjustments={"budget_sar": 2500})
+        self.assertTrue(r["plan"]["feasible"])
+        self.assertLessEqual(r["plan"]["total"], 2500)
+        self.assertTrue(r["plan"]["changes"])
+
+    def test_raising_budget_never_breaks_feasibility(self):
+        feasible_seen = False
+        for b in range(200, 6001, 200):
+            p = core.handle(intent=self.intent, adjustments={"budget_sar": b})["plan"]
+            if feasible_seen:
+                self.assertTrue(p["feasible"], f"feasible below {b} but not at {b}")
+            feasible_seen = feasible_seen or p["feasible"]
+
+    def test_replanning_keeps_the_city(self):
+        first = core.handle("رحلة عائلية يومين بميزانية 3000 ريال", city="madinah")
+        r = core.handle(intent=first["intent"], previous=first["plan"]["selection"], adjustments={"days": 3})
+        self.assertEqual(r["city"], "madinah")
+
+
+class TestResponses(unittest.TestCase):
+    def test_out_of_scope_message(self):
+        r = core.handle("أبغى خطة في العلا")
+        self.assertEqual(r["mode"], "out_of_scope")
+        self.assertIn("لا تشمل العلا", r["reply_ar"])
+        self.assertIn("الرياض", r["reply_ar"])
+
+    def test_reply_names_the_city(self):
+        self.assertIn("في الرياض", core.handle("يوم في الرياض بميزانية 500 ريال")["reply_ar"])
+        self.assertIn("في الخبر", core.handle("يوم عائلي بميزانية 900 ريال", city="khobar")["reply_ar"])
+
+    def test_recommend_pairs_each_place_with_a_nearby_restaurant(self):
+        r = core.handle("أبغى أماكن تاريخية ومطعم قريب منها")
+        self.assertTrue(r["places"])
+        for p in r["places"]:
+            self.assertLess(p["nearby_restaurant"]["km"], 2.0, p["name"])
+
+    def test_recommendations_stay_in_the_city(self):
+        store = get_store()
+        for city in CITIES:
+            r = core.handle("وش الأماكن المناسبة للعائلة؟", city=city)
+            self.assertTrue(r["places"], city)
+            for p in r["places"]:
+                self.assertEqual(store.by_id[p["id"]]["city"], city)
+                self.assertEqual(store.by_id[p["nearby_restaurant"]["id"]]["city"], city)
+
+    def test_family_recommendations_are_family_friendly(self):
+        r = core.handle("وش الأماكن المناسبة للعائلة في جدة؟")
+        self.assertTrue(all(p["family"] for p in r["places"]))
+
+    def test_response_time_under_3s(self):
+        for q in ["عندي ميزانية 500 ريال وأبغى أطلع يوم كامل", "رحلة عائلية 3 أيام بميزانية 4000 ريال",
+                  "عمرة 3 أيام بفندق قريب من الحرم بميزانية 6000 ريال"]:
+            t = time.time()
+            core.handle(q)
+            self.assertLess(time.time() - t, 3.0)
+
+
+class TestData(unittest.TestCase):
+    def test_every_city_has_the_basics(self):
+        store = get_store()
+        for city in CITIES:
+            v = store.for_city(city)
+            with self.subTest(city=city):
+                self.assertGreaterEqual(len(v.areas), 3)
+                self.assertGreaterEqual(len(v.attractions), 6)
+                self.assertGreaterEqual(len([r for r in v.restaurants if r["kind"] == "restaurant"]), 6)
+                self.assertTrue([r for r in v.restaurants if r["kind"] == "cafe"])
+                self.assertGreaterEqual(len({h["tier"] for h in v.hotels}), 3)
+                for x in v.attractions + v.restaurants + v.hotels:
+                    self.assertTrue(in_city(city, x["lat"], x["lng"], pad=0.3), x["id"])
+                    self.assertTrue(x["area_id"] is None or x["area_id"] in v.areas, x["id"])
+
+
+class TestDataConnectors(unittest.TestCase):
+    def test_google_normalize(self):
+        from collect.google_places import normalize
+        g = normalize({"id": "ChIJx", "displayName": {"text": "بيت نصيف"},
+                       "location": {"latitude": 21.48, "longitude": 39.18}, "rating": 4.6,
+                       "userRatingCount": 900, "priceLevel": "PRICE_LEVEL_MODERATE",
+                       "priceRange": {"startPrice": {"units": "50"}, "endPrice": {"units": "100"}},
+                       "photos": [{"name": "places/ChIJx/photos/abc"}], "googleMapsUri": "https://maps.google.com/?cid=1"})
+        self.assertEqual((g["price_level"], g["price_range"], g["photo_ref"]), (2, 75, "places/ChIJx/photos/abc"))
+
+    def test_booking_falls_back_to_estimate_without_credentials(self):
+        from collect.hotel_rates import EstimateProvider, get_provider
+        with mock.patch.dict("os.environ", {}, clear=True):
+            self.assertIsInstance(get_provider(), EstimateProvider)
+
+
+if __name__ == "__main__":
+    unittest.main()

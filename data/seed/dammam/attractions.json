@@ -1,0 +1,175 @@
+[
+ {
+  "id": "dmm-corniche",
+  "area": "dmm-corniche",
+  "latlng": [
+   26.442,
+   50.112
+  ],
+  "name_ar": "كورنيش الدمام",
+  "name_en": "Dammam Corniche",
+  "type_ar": "كورنيش وممشى",
+  "tags": [
+   "sea",
+   "relax",
+   "family",
+   "walk",
+   "night"
+  ],
+  "desc_ar": "ممشى ساحلي طويل بمسطحات خضراء وألعاب للأطفال وجلسات تطل على الخليج العربي.",
+  "why_ar": "أسهل مكان لقضاء المغرب على البحر بدون تكلفة.",
+  "duration_min": 90,
+  "slots": [
+   "morning",
+   "afternoon",
+   "evening"
+  ],
+  "fee_sar": 0,
+  "fee_is_estimate": false,
+  "hours_ar": "مفتوح؛ الأجمل وقت الغروب",
+  "family": true,
+  "indoor": false
+ },
+ {
+  "id": "dmm-marjan",
+  "area": "dmm-corniche",
+  "latlng": [
+   26.4505,
+   50.096
+  ],
+  "name_ar": "جزيرة المرجان",
+  "name_en": "Marjan Island",
+  "type_ar": "جزيرة ومنتزه",
+  "tags": [
+   "sea",
+   "relax",
+   "family",
+   "walk"
+  ],
+  "desc_ar": "جزيرة صغيرة متصلة بالكورنيش بجسر، فيها ممرات مشي ونوافير ومساحات للعائلات.",
+  "why_ar": "نهاية مثالية لمشوار الكورنيش.",
+  "duration_min": 60,
+  "slots": [
+   "morning",
+   "afternoon",
+   "evening"
+  ],
+  "fee_sar": 0,
+  "fee_is_estimate": false,
+  "hours_ar": "مفتوح",
+  "family": true,
+  "indoor": false,
+  "location_note": "موقع تقريبي"
+ },
+ {
+  "id": "dmm-heritage-village",
+  "area": "dmm-corniche",
+  "latlng": [
+   26.446,
+   50.099
+  ],
+  "name_ar": "القرية التراثية",
+  "name_en": "Heritage Village",
+  "type_ar": "مطعم ومعرض تراثي",
+  "tags": [
+   "heritage",
+   "culture"
+  ],
+  "desc_ar": "مبنى بطراز البيوت القديمة في المنطقة الشرقية، يجمع مطعمًا شعبيًا ومقتنيات تراثية.",
+  "why_ar": "لتذوق الأكل المحلي وسط ديكور تراثي على الكورنيش.",
+  "duration_min": 60,
+  "slots": [
+   "afternoon",
+   "evening"
+  ],
+  "fee_sar": 0,
+  "fee_is_estimate": false,
+  "hours_ar": "من الظهر حتى منتصف الليل غالبًا",
+  "family": true,
+  "indoor": true,
+  "location_note": "موقع تقريبي"
+ },
+ {
+  "id": "dmm-tarut-castle",
+  "area": "dmm-tarut",
+  "latlng": [
+   26.5711,
+   50.0484
+  ],
+  "name_ar": "قلعة تاروت",
+  "name_en": "Tarut Castle",
+  "type_ar": "قلعة تاريخية",
+  "tags": [
+   "heritage",
+   "landmark"
+  ],
+  "desc_ar": "قلعة يُرجَّح أنها بُنيت في القرن السادس عشر فوق تل أثري تعود طبقاته إلى آلاف السنين.",
+  "why_ar": "أبرز معلم تاريخي قرب الدمام.",
+  "duration_min": 45,
+  "slots": [
+   "morning",
+   "afternoon"
+  ],
+  "fee_sar": 0,
+  "fee_is_estimate": false,
+  "hours_ar": "تُشاهد من الخارج؛ قد يُتاح الدخول في أوقات محددة",
+  "family": true,
+  "indoor": false
+ },
+ {
+  "id": "dmm-darin",
+  "area": "dmm-tarut",
+  "latlng": [
+   26.547,
+   50.07
+  ],
+  "name_ar": "قصر الفيحاني في دارين",
+  "name_en": "Al-Fihani House, Darin",
+  "type_ar": "بيت تاريخي",
+  "tags": [
+   "heritage",
+   "walk"
+  ],
+  "desc_ar": "بيت تاريخي لتاجر لؤلؤ في بلدة دارين، شاهد على زمن الغوص والتجارة البحرية.",
+  "why_ar": "يكمل جولة تاروت ويحكي قصة اللؤلؤ في الخليج.",
+  "duration_min": 30,
+  "slots": [
+   "morning",
+   "afternoon"
+  ],
+  "fee_sar": 0,
+  "fee_is_estimate": false,
+  "hours_ar": "يُشاهد من الخارج",
+  "family": true,
+  "indoor": false,
+  "location_note": "موقع تقريبي"
+ },
+ {
+  "id": "dmm-qatif-market",
+  "area": "dmm-tarut",
+  "latlng": [
+   26.56,
+   50.002
+  ],
+  "name_ar": "سوق الخميس بالقطيف",
+  "name_en": "Qatif Thursday Market",
+  "type_ar": "سوق شعبي",
+  "tags": [
+   "heritage",
+   "shopping",
+   "culture"
+  ],
+  "desc_ar": "سوق شعبي قديم يقام صباح كل خميس، فيه الخوص والفخار والتوابل والأكلات الشعبية.",
+  "why_ar": "أصدق صورة للحياة اليومية في واحة القطيف، إن صادفت زيارتك يوم خميس.",
+  "duration_min": 60,
+  "slots": [
+   "morning"
+  ],
+  "fee_sar": 0,
+  "fee_is_estimate": false,
+  "hours_ar": "صباح يوم الخميس",
+  "family": true,
+  "indoor": false,
+  "location_note": "موقع تقريبي"
+ }
+]

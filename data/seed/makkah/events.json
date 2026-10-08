@@ -1,0 +1,4 @@
+[
+  {"id": "evt-hajj", "name_ar": "موسم الحج", "name_en": "Hajj season", "season_ar": "ذو الحجة من كل عام (يتغير موعده بالتقويم الميلادي)", "months": [], "venue_ar": "المشاعر المقدسة", "area": "mak-mashaer", "tags": ["religious", "event"], "desc_ar": "تستقبل مكة ملايين الحجاج؛ تُغلق بعض المواقع وترتفع أسعار الفنادق كثيرًا، فخطط مبكرًا.", "dates_confirmed": false},
+  {"id": "evt-ramadan-mak", "name_ar": "رمضان والعشر الأواخر", "name_en": "Ramadan", "season_ar": "حسب التقويم الهجري", "months": [], "venue_ar": "المسجد الحرام", "area": "mak-haram", "tags": ["religious", "event"], "desc_ar": "ذروة موسم العمرة: صلاة التراويح والقيام في الحرم، وحجوزات الفنادق القريبة تنفد مبكرًا.", "dates_confirmed": false}
+]

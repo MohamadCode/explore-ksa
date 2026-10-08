@@ -1,0 +1,17 @@
+[
+  {"kind": "restaurant", "name": "Al Baik", "name_ar": "البيك", "cuisine": "chicken", "level": 1, "tags": ["local"], "area": "dmm-center", "latlng": [26.4300, 50.1000]},
+  {"kind": "restaurant", "name": "Al Romansiah", "name_ar": "الرومانسية", "cuisine": "mandi", "level": 1, "tags": ["local"], "area": "dmm-center", "latlng": [26.4280, 50.1060]},
+  {"kind": "restaurant", "name": "Kudu", "name_ar": "كودو", "cuisine": "burger", "level": 1, "tags": ["local"], "area": "dmm-center", "latlng": [26.4360, 50.1080]},
+  {"kind": "restaurant", "name": "Shrimp Nation", "name_ar": "شرمب نيشن", "cuisine": "seafood", "level": 2, "tags": ["seafood"], "area": "dmm-corniche", "latlng": [26.4400, 50.1100]},
+  {"kind": "restaurant", "name": "Heritage Village Restaurant", "name_ar": "مطعم القرية التراثية", "cuisine": "gulf", "level": 2, "tags": ["local", "sea_view"], "area": "dmm-corniche", "latlng": [26.4462, 50.0985]},
+  {"kind": "restaurant", "name": "Maestro Pizza", "name_ar": "مايسترو بيتزا", "cuisine": "pizza", "level": 1, "area": "dmm-corniche", "latlng": [26.4430, 50.1050]},
+  {"kind": "restaurant", "name": "Al Baik", "name_ar": "البيك", "cuisine": "chicken", "level": 1, "tags": ["local"], "area": "dmm-tarut", "latlng": [26.5580, 50.0050]},
+  {"kind": "restaurant", "name": "Kudu", "name_ar": "كودو", "cuisine": "burger", "level": 1, "tags": ["local"], "area": "dmm-tarut", "latlng": [26.5650, 50.0045]},
+  {"kind": "cafe", "name": "Dr.Cafe", "name_ar": "د. كيف", "area": "dmm-center", "latlng": [26.4330, 50.1020]},
+  {"kind": "cafe", "name": "Barn's", "name_ar": "بارنز", "area": "dmm-corniche", "latlng": [26.4450, 50.1030]},
+  {"kind": "cafe", "name": "Half Million", "name_ar": "هاف مليون", "area": "dmm-corniche", "latlng": [26.4410, 50.1080]},
+  {"kind": "hotel", "name": "Sheraton Dammam Hotel & Towers", "name_ar": "شيراتون الدمام", "tier": "upscale", "stars": 5, "area": "dmm-center", "latlng": [26.4310, 50.1060]},
+  {"kind": "hotel", "name": "Park Inn by Radisson Dammam", "name_ar": "بارك إن باي راديسون الدمام", "tier": "midscale", "area": "dmm-center", "latlng": [26.4325, 50.1040]},
+  {"kind": "hotel", "name": "Novotel Dammam Business Park", "name_ar": "نوفوتيل الدمام بزنس بارك", "tier": "midscale", "area": null, "latlng": [26.3830, 50.1580]},
+  {"kind": "hotel", "name": "Braira Dammam", "name_ar": "بريرا الدمام", "tier": "economy", "area": "dmm-center", "latlng": [26.4290, 50.0980]}
+]

@@ -1,0 +1,242 @@
+[
+ {
+  "kind": "restaurant",
+  "name": "Al Baik",
+  "name_ar": "البيك",
+  "cuisine": "chicken",
+  "level": 1,
+  "tags": [
+   "local"
+  ],
+  "area": "mad-haram",
+  "latlng": [
+   24.4652,
+   39.6095
+  ]
+ },
+ {
+  "kind": "restaurant",
+  "name": "Al Tazaj",
+  "name_ar": "الطازج",
+  "cuisine": "chicken",
+  "level": 1,
+  "tags": [
+   "local"
+  ],
+  "area": "mad-haram",
+  "latlng": [
+   24.47,
+   39.608
+  ]
+ },
+ {
+  "kind": "restaurant",
+  "name": "Kudu",
+  "name_ar": "كودو",
+  "cuisine": "burger",
+  "level": 1,
+  "tags": [
+   "local"
+  ],
+  "area": "mad-haram",
+  "latlng": [
+   24.4715,
+   39.613
+  ]
+ },
+ {
+  "kind": "restaurant",
+  "name": "Al Romansiah",
+  "name_ar": "الرومانسية",
+  "cuisine": "mandi",
+  "level": 1,
+  "tags": [
+   "local"
+  ],
+  "area": "mad-haram",
+  "latlng": [
+   24.4625,
+   39.615
+  ]
+ },
+ {
+  "kind": "restaurant",
+  "name": "Maestro Pizza",
+  "name_ar": "مايسترو بيتزا",
+  "cuisine": "pizza",
+  "level": 1,
+  "area": "mad-quba",
+  "latlng": [
+   24.445,
+   39.615
+  ]
+ },
+ {
+  "kind": "restaurant",
+  "name": "Al Romansiah",
+  "name_ar": "الرومانسية",
+  "cuisine": "mandi",
+  "level": 1,
+  "tags": [
+   "local"
+  ],
+  "area": "mad-quba",
+  "latlng": [
+   24.441,
+   39.6195
+  ]
+ },
+ {
+  "kind": "restaurant",
+  "name": "Al Baik",
+  "name_ar": "البيك",
+  "cuisine": "chicken",
+  "level": 1,
+  "tags": [
+   "local"
+  ],
+  "area": "mad-uhud",
+  "latlng": [
+   24.495,
+   39.61
+  ]
+ },
+ {
+  "kind": "restaurant",
+  "name": "Kudu",
+  "name_ar": "كودو",
+  "cuisine": "burger",
+  "level": 1,
+  "tags": [
+   "local"
+  ],
+  "area": "mad-qiblatayn",
+  "latlng": [
+   24.483,
+   39.583
+  ]
+ },
+ {
+  "kind": "cafe",
+  "name": "Dr.Cafe",
+  "name_ar": "د. كيف",
+  "area": "mad-haram",
+  "latlng": [
+   24.4685,
+   39.612
+  ]
+ },
+ {
+  "kind": "cafe",
+  "name": "Barn's",
+  "name_ar": "بارنز",
+  "area": "mad-quba",
+  "latlng": [
+   24.444,
+   39.616
+  ]
+ },
+ {
+  "kind": "cafe",
+  "name": "Barn's",
+  "name_ar": "بارنز",
+  "area": "mad-uhud",
+  "latlng": [
+   24.4975,
+   39.6115
+  ]
+ },
+ {
+  "kind": "hotel",
+  "name": "The Oberoi, Madinah",
+  "name_ar": "أوبروي المدينة المنورة",
+  "tier": "luxury",
+  "stars": 5,
+  "area": "mad-haram",
+  "latlng": [
+   24.4697,
+   39.611
+  ]
+ },
+ {
+  "kind": "hotel",
+  "name": "Dar Al Taqwa Hotel",
+  "name_ar": "فندق دار التقوى",
+  "tier": "luxury",
+  "stars": 5,
+  "area": "mad-haram",
+  "latlng": [
+   24.4688,
+   39.6098
+  ]
+ },
+ {
+  "kind": "hotel",
+  "name": "Anwar Al Madinah Mövenpick",
+  "name_ar": "أنوار المدينة موفنبيك",
+  "tier": "upscale",
+  "stars": 5,
+  "area": "mad-haram",
+  "latlng": [
+   24.4683,
+   39.6104
+  ]
+ },
+ {
+  "kind": "hotel",
+  "name": "Pullman Zamzam Madinah",
+  "name_ar": "بولمان زمزم المدينة",
+  "tier": "upscale",
+  "stars": 5,
+  "area": "mad-haram",
+  "latlng": [
+   24.4648,
+   39.608
+  ]
+ },
+ {
+  "kind": "hotel",
+  "name": "Crowne Plaza Madinah",
+  "name_ar": "كراون بلازا المدينة",
+  "tier": "upscale",
+  "stars": 5,
+  "area": "mad-haram",
+  "latlng": [
+   24.47,
+   39.6088
+  ]
+ },
+ {
+  "kind": "hotel",
+  "name": "Frontel Al Harithia",
+  "name_ar": "فرونتيل الحارثية",
+  "tier": "midscale",
+  "area": "mad-haram",
+  "latlng": [
+   24.4715,
+   39.6125
+  ]
+ },
+ {
+  "kind": "hotel",
+  "name": "Saja Al Madinah",
+  "name_ar": "فندق سجى المدينة",
+  "tier": "midscale",
+  "area": "mad-haram",
+  "latlng": [
+   24.465,
+   39.6135
+  ]
+ },
+ {
+  "kind": "hotel",
+  "name": "Al Eiman Taibah Hotel",
+  "name_ar": "فندق الإيمان طيبة",
+  "tier": "economy",
+  "area": "mad-haram",
+  "latlng": [
+   24.466,
+   39.614
+  ]
+ }
+]

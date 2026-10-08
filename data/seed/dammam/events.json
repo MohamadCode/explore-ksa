@@ -1,0 +1,4 @@
+[
+  {"id": "evt-sharqiah-season", "name_ar": "موسم الشرقية", "name_en": "Sharqiah Season", "season_ar": "موسمي؛ تتغير المواعيد من سنة لأخرى", "months": [], "venue_ar": "مواقع متعددة في الدمام والخبر", "area": null, "tags": ["event", "family"], "desc_ar": "فعاليات ترفيهية وثقافية وبحرية تتوزع على مدن المنطقة الشرقية.", "dates_confirmed": false},
+  {"id": "evt-national-day-dmm", "name_ar": "اليوم الوطني على الكورنيش", "name_en": "Saudi National Day", "season_ar": "23 سبتمبر من كل عام", "months": [9], "venue_ar": "كورنيش الدمام", "area": "dmm-corniche", "tags": ["event", "family"], "desc_ar": "عروض وألعاب نارية واحتفالات عائلية على الواجهة البحرية.", "dates_confirmed": false}
+]

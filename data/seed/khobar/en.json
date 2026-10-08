@@ -1,0 +1,21 @@
+{
+ "areas": {
+  "khb-corniche": "A seafront stretching for kilometres along the Gulf, with the Water Tower at its centre, cafés all around and Ajdan Walk to the north.",
+  "khb-center": "Prince Faisal bin Fahd and King Saud streets: shops, restaurants of every cuisine and hotels at every price.",
+  "khb-dhahran": "West of Khobar: the Ithra centre with its famous building, and the Mall of Dhahran.",
+  "khb-halfmoon": "A calm bay south of Khobar with shallow water, public beaches and resorts."
+ },
+ "attractions": {
+  "khb-corniche": {"type": "Corniche & promenade", "desc": "A long seaside walkway with lawns, playgrounds and benches facing the Arabian Gulf, with the King Fahd Causeway on the horizon.", "why": "The easiest free spot for sunset by the sea.", "hours": "Open; best at sunset"},
+  "khb-water-tower": {"type": "Landmark", "desc": "A famous water tower on the Corniche turned into a landmark with views of the Gulf.", "why": "Khobar's best-known image, loveliest after sunset.", "hours": "Access to the top and prices may vary; check before visiting"},
+  "khb-scitech": {"type": "Science centre", "desc": "An interactive science centre with a planetarium and hands-on exhibits for children on the Khobar Corniche.", "why": "A great air-conditioned option for families in the hot hours.", "hours": "Hours vary; check before visiting"},
+  "khb-ajdan": {"type": "Promenade & dining", "desc": "A modern walk on Khobar's northern waterfront with international and local restaurants and cafés.", "why": "Good for dinner by the sea and coffee after.", "hours": "Evenings until late"},
+  "khb-ithra": {"type": "Cultural centre & museum", "desc": "An iconic building designed by Snøhetta, with a museum, library, theatre, cinema and art exhibitions.", "why": "The most important cultural destination in the Eastern Province; worth half a day.", "hours": "Varies by exhibition and event; check the official website"},
+  "khb-dhahran-mall": {"type": "Shopping mall", "desc": "One of the largest malls in the Eastern Province, with restaurants, a cinema and play areas.", "why": "Air-conditioned shopping and dining in one place.", "hours": "Usually from noon until midnight"},
+  "khb-halfmoon": {"type": "Beach", "desc": "A wide sandy beach with calm, shallow water, a weekend favourite in the Eastern Province.", "why": "For swimming and calm away from the city.", "hours": "Public beaches are free; resorts charge entry"}
+ },
+ "events": {
+  "evt-tanween": {"season": "Yearly, usually in autumn", "venue": "Ithra, Dhahran", "desc": "Ithra's creativity season, with workshops, exhibitions and talks on design and the arts."},
+  "evt-national-day-khb": {"season": "23 September every year", "venue": "Khobar Corniche", "desc": "Shows, fireworks and family celebrations on the seafront."}
+ }
+}

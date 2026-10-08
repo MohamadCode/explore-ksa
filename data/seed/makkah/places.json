@@ -1,0 +1,298 @@
+[
+ {
+  "kind": "restaurant",
+  "name": "Al Baik",
+  "name_ar": "البيك",
+  "cuisine": "chicken",
+  "level": 1,
+  "tags": [
+   "local"
+  ],
+  "area": "mak-haram",
+  "latlng": [
+   21.4185,
+   39.827
+  ]
+ },
+ {
+  "kind": "restaurant",
+  "name": "Al Tazaj",
+  "name_ar": "الطازج",
+  "cuisine": "chicken",
+  "level": 1,
+  "tags": [
+   "local"
+  ],
+  "area": "mak-haram",
+  "latlng": [
+   21.417,
+   39.824
+  ]
+ },
+ {
+  "kind": "restaurant",
+  "name": "Kudu",
+  "name_ar": "كودو",
+  "cuisine": "burger",
+  "level": 1,
+  "tags": [
+   "local"
+  ],
+  "area": "mak-haram",
+  "latlng": [
+   21.4205,
+   39.823
+  ]
+ },
+ {
+  "kind": "restaurant",
+  "name": "Al Romansiah",
+  "name_ar": "الرومانسية",
+  "cuisine": "mandi",
+  "level": 1,
+  "tags": [
+   "local"
+  ],
+  "area": "mak-haram",
+  "latlng": [
+   21.425,
+   39.821
+  ]
+ },
+ {
+  "kind": "restaurant",
+  "name": "Al Baik",
+  "name_ar": "البيك",
+  "cuisine": "chicken",
+  "level": 1,
+  "tags": [
+   "local"
+  ],
+  "area": "mak-aziziyah",
+  "latlng": [
+   21.409,
+   39.869
+  ]
+ },
+ {
+  "kind": "restaurant",
+  "name": "Al Romansiah",
+  "name_ar": "الرومانسية",
+  "cuisine": "mandi",
+  "level": 1,
+  "tags": [
+   "local"
+  ],
+  "area": "mak-aziziyah",
+  "latlng": [
+   21.4065,
+   39.871
+  ]
+ },
+ {
+  "kind": "restaurant",
+  "name": "Maestro Pizza",
+  "name_ar": "مايسترو بيتزا",
+  "cuisine": "pizza",
+  "level": 1,
+  "area": "mak-aziziyah",
+  "latlng": [
+   21.41,
+   39.867
+  ]
+ },
+ {
+  "kind": "restaurant",
+  "name": "Al Tazaj",
+  "name_ar": "الطازج",
+  "cuisine": "chicken",
+  "level": 1,
+  "tags": [
+   "local"
+  ],
+  "area": "mak-hira",
+  "latlng": [
+   21.452,
+   39.851
+  ]
+ },
+ {
+  "kind": "restaurant",
+  "name": "Kudu",
+  "name_ar": "كودو",
+  "cuisine": "burger",
+  "level": 1,
+  "tags": [
+   "local"
+  ],
+  "area": "mak-hira",
+  "latlng": [
+   21.4545,
+   39.856
+  ]
+ },
+ {
+  "kind": "restaurant",
+  "name": "Al Baik",
+  "name_ar": "البيك",
+  "cuisine": "chicken",
+  "level": 1,
+  "tags": [
+   "local"
+  ],
+  "area": "mak-mashaer",
+  "latlng": [
+   21.396,
+   39.91
+  ]
+ },
+ {
+  "kind": "restaurant",
+  "name": "Al Romansiah",
+  "name_ar": "الرومانسية",
+  "cuisine": "mandi",
+  "level": 1,
+  "tags": [
+   "local"
+  ],
+  "area": "mak-ummaljoud",
+  "latlng": [
+   21.447,
+   39.786
+  ]
+ },
+ {
+  "kind": "cafe",
+  "name": "Dr.Cafe",
+  "name_ar": "د. كيف",
+  "area": "mak-haram",
+  "latlng": [
+   21.4195,
+   39.8248
+  ]
+ },
+ {
+  "kind": "cafe",
+  "name": "Barn's",
+  "name_ar": "بارنز",
+  "area": "mak-aziziyah",
+  "latlng": [
+   21.41,
+   39.865
+  ]
+ },
+ {
+  "kind": "cafe",
+  "name": "Barn's",
+  "name_ar": "بارنز",
+  "area": "mak-hira",
+  "latlng": [
+   21.453,
+   39.8535
+  ]
+ },
+ {
+  "kind": "hotel",
+  "name": "Fairmont Makkah Clock Royal Tower",
+  "name_ar": "فيرمونت مكة برج الساعة",
+  "tier": "luxury",
+  "stars": 5,
+  "area": "mak-haram",
+  "latlng": [
+   21.4189,
+   39.8257
+  ]
+ },
+ {
+  "kind": "hotel",
+  "name": "Raffles Makkah Palace",
+  "name_ar": "رافلز قصر مكة",
+  "tier": "luxury",
+  "stars": 5,
+  "area": "mak-haram",
+  "latlng": [
+   21.4197,
+   39.8268
+  ]
+ },
+ {
+  "kind": "hotel",
+  "name": "Swissôtel Makkah",
+  "name_ar": "سويس أوتيل مكة",
+  "tier": "upscale",
+  "stars": 5,
+  "area": "mak-haram",
+  "latlng": [
+   21.4192,
+   39.8248
+  ]
+ },
+ {
+  "kind": "hotel",
+  "name": "Pullman ZamZam Makkah",
+  "name_ar": "بولمان زمزم مكة",
+  "tier": "upscale",
+  "stars": 5,
+  "area": "mak-haram",
+  "latlng": [
+   21.4183,
+   39.8243
+  ]
+ },
+ {
+  "kind": "hotel",
+  "name": "Hilton Suites Makkah",
+  "name_ar": "هيلتون سويتس مكة",
+  "tier": "upscale",
+  "stars": 5,
+  "area": "mak-haram",
+  "latlng": [
+   21.4218,
+   39.8236
+  ]
+ },
+ {
+  "kind": "hotel",
+  "name": "Novotel Makkah Thakher City",
+  "name_ar": "نوفوتيل مكة ذاخر",
+  "tier": "midscale",
+  "area": "mak-haram",
+  "latlng": [
+   21.432,
+   39.814
+  ]
+ },
+ {
+  "kind": "hotel",
+  "name": "Le Méridien Makkah",
+  "name_ar": "لو ميريديان مكة",
+  "tier": "midscale",
+  "area": null,
+  "latlng": [
+   21.399,
+   39.817
+  ]
+ },
+ {
+  "kind": "hotel",
+  "name": "ibis Styles Makkah",
+  "name_ar": "إيبيس ستايلز مكة",
+  "tier": "economy",
+  "area": "mak-aziziyah",
+  "latlng": [
+   21.4105,
+   39.862
+  ]
+ },
+ {
+  "kind": "hotel",
+  "name": "Al Kiswah Towers Hotel",
+  "name_ar": "فندق أبراج الكسوة",
+  "tier": "economy",
+  "area": "mak-aziziyah",
+  "latlng": [
+   21.406,
+   39.866
+  ]
+ }
+]

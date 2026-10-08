@@ -1,0 +1,31 @@
+{
+ "areas": {
+  "ruh-diriyah": "Birthplace of the first Saudi state: the mud-brick At-Turaif district on the UNESCO list, and Bujairi Terrace above Wadi Hanifa.",
+  "ruh-dirah": "Old Riyadh: Masmak Fortress, Souq Al-Zal and the squares of Qasr Al-Hukm, where the modern capital's story began.",
+  "ruh-murabba": "King Abdulaziz Historical Center: the National Museum, Al-Murabba Palace and wide gardens, close to Al-Malaz.",
+  "ruh-olaya": "Riyadh's business heart: Kingdom Centre and Al Faisaliah, with cafés and restaurants along Tahlia Street.",
+  "ruh-north": "The new Riyadh: Boulevard City, the glass towers of KAFD and Riyadh Season nights."
+ },
+ "attractions": {
+  "ruh-turaif": {"type": "Historic district", "desc": "Mud-brick palaces and mosques that were the seat of the first Saudi state, on the UNESCO World Heritage list since 2010.", "why": "The best place to understand the beginnings of the Saudi state and Najdi architecture.", "hours": "Hours and tickets vary; booking ahead is recommended"},
+  "ruh-bujairi": {"type": "Dining terrace & viewpoint", "desc": "A terrace of restaurants and cafés in Najdi style, looking straight onto At-Turaif and Wadi Hanifa.", "why": "Best after sunset, when the walls of At-Turaif are lit.", "hours": "Mostly evenings; free entry, restaurants priced separately"},
+  "ruh-masmak": {"type": "Historic fortress", "desc": "A mud-brick fort in the heart of old Riyadh, linked to the recapture of Riyadh in 1902 and now a museum.", "why": "Where the story of modern Riyadh begins.", "hours": "Usually mornings and late afternoons; check before visiting"},
+  "ruh-souq-zal": {"type": "Traditional souq", "desc": "One of Riyadh's oldest markets, selling Sadu weaving, bishts, carpets and antiques.", "why": "For Najdi gifts and the antiques auction in the late afternoon.", "hours": "Busiest from late afternoon until evening prayer"},
+  "ruh-justice-square": {"type": "Historic square", "desc": "Wide squares around Qasr Al-Hukm and Imam Turki bin Abdullah Mosque, restored in Najdi style.", "why": "A short walk linking Masmak and Souq Al-Zal.", "hours": "Open"},
+  "ruh-salam-park": {"type": "Park", "desc": "A large park with a lake and fountains south of Ad-Dirah, popular with families in the evening.", "why": "Green space close to old Riyadh.", "hours": "Mostly evenings"},
+  "ruh-national-museum": {"type": "Museum", "desc": "A large museum telling the history of the Arabian Peninsula from prehistory to the unification of the Kingdom.", "why": "Air-conditioned and ideal for midday, good for families.", "hours": "Hours vary; check the official website"},
+  "ruh-murabba-palace": {"type": "Historic palace", "desc": "King Abdulaziz's mud-brick palace built in the 1930s, part of King Abdulaziz Historical Center.", "why": "Completes a visit to the National Museum on the same site.", "hours": "Hours vary; check before visiting"},
+  "ruh-zoo": {"type": "Zoo", "desc": "One of the oldest zoos in the Kingdom, in Al-Malaz.", "why": "A morning outing for children.", "hours": "Hours vary; check before visiting"},
+  "ruh-kingdom-sky": {"type": "Viewpoint", "desc": "A glass sky bridge between the two peaks of Kingdom Centre, about 300 m above the city.", "why": "The widest view over Riyadh, best after sunset.", "hours": "Hours and prices vary; check before visiting"},
+  "ruh-faisaliah": {"type": "Mall & landmark", "desc": "Riyadh's first skyscraper, with its famous golden globe and a mall at its base.", "why": "A short shopping stop in the heart of Olaya.", "hours": "Usually from noon until midnight"},
+  "ruh-tahlia": {"type": "Café & dining street", "desc": "Prince Mohammed bin Abdulaziz Road, lined with cafés, restaurants and shops that stay busy late.", "why": "Good for a late dinner and coffee after.", "hours": "Evenings until late"},
+  "ruh-kafd": {"type": "Modern district", "desc": "A financial district of glass towers and elevated walkways, one of Riyadh's landmark modern projects.", "why": "An evening walk among the towers and cafés.", "hours": "Open"},
+  "ruh-boulevard": {"type": "Entertainment zone", "desc": "A huge entertainment zone that opens during Riyadh Season, with shows, restaurants, a lake and fountains.", "why": "The heart of Riyadh Season nights.", "hours": "Mostly open during Riyadh Season (from about October); entry tickets vary"}
+ },
+ "events": {
+  "evt-riyadh-season": {"season": "Yearly, usually October to March", "venue": "Boulevard City and other venues", "desc": "The region's biggest entertainment season: concerts, shows, restaurants and entertainment zones across the city."},
+  "evt-noor-riyadh": {"season": "Yearly, usually late in the year", "venue": "Several venues across the city", "desc": "A festival of light art by Saudi and international artists in the city's public spaces."},
+  "evt-book-fair": {"season": "Yearly, usually in autumn", "venue": "King Saud University", "desc": "One of the largest Arabic book fairs, with publishers, talks and cultural evenings."},
+  "evt-diriyah-biennale": {"season": "Every two years, from early in the year for several months", "venue": "JAX District, Diriyah", "desc": "A contemporary art exhibition by the Diriyah Biennale Foundation, alternating with the Islamic Arts Biennale in Jeddah."}
+ }
+}

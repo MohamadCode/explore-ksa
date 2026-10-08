@@ -1,0 +1,24 @@
+{
+ "areas": {
+  "mad-haram": "The heart of the city: the Prophet's Mosque with its famous umbrellas, Al-Baqi, and hotels and museums a few minutes' walk away.",
+  "mad-quba": "South of the Prophet's Mosque: the first mosque in Islam, and a long pedestrian way leading to it.",
+  "mad-uhud": "North of the city: the battlefield, the Martyrs' cemetery and the Archers' Hill above it.",
+  "mad-qiblatayn": "West Madinah: Masjid al-Qiblatayn, the site of the Battle of the Trench and the Seven Mosques."
+ },
+ "attractions": {
+  "mad-nabawi": {"type": "Religious landmark", "desc": "The second of the Two Holy Mosques, with Al-Rawdah and the Green Dome; giant umbrellas shade its plazas.", "why": "The heart of any visit; visiting Al-Rawdah needs a booking in the Nusuk app.", "hours": "Open around the clock"},
+  "mad-baqi": {"type": "Historic cemetery", "desc": "The cemetery of Madinah since the Prophet's time, where many Companions and members of the Prophet's family are buried.", "why": "Next to the Prophet's Mosque to the east; visits are for men and at set times, usually.", "hours": "Set times after Fajr and Asr, usually"},
+  "mad-seerah": {"type": "Museum", "desc": "A modern museum presenting the Prophet's biography and Islamic civilisation with screens and models.", "why": "An air-conditioned option near the Haram for midday.", "hours": "Hours vary; check before visiting"},
+  "mad-hejaz-railway": {"type": "Museum & historic station", "desc": "The historic Anbariya station, last stop of the Hejaz Railway that linked Damascus to Madinah in 1908.", "why": "A handsome stone building and old train carriages families love to photograph.", "hours": "Hours vary; check before visiting"},
+  "mad-quba": {"type": "Religious landmark", "desc": "The first mosque built in Islam, founded by the Prophet ﷺ when he arrived in Madinah.", "why": "Praying here carries the reward of an Umrah; loveliest in the morning.", "hours": "Open; mind prayer times"},
+  "mad-quba-walk": {"type": "Promenade", "desc": "A long walkway linking the Prophet's Mosque and Quba Mosque, with benches and cafés along the way.", "why": "A calm evening walk between the two mosques.", "hours": "Open; best in the late afternoon"},
+  "mad-uhud": {"type": "Historic site", "desc": "The site of the Battle of Uhud, with the Martyrs' cemetery where Hamza ibn Abdul-Muttalib is buried.", "why": "See the details of the battle between the mountain and the Archers' Hill.", "hours": "Open"},
+  "mad-rumah": {"type": "Historic hill", "desc": "A small hill in front of Mount Uhud where the archers stood on the day of the battle.", "why": "A short climb with a full view of the battlefield.", "hours": "Open; avoid midday"},
+  "mad-qiblatayn": {"type": "Historic mosque", "desc": "The mosque linked to the change of the Qibla from Jerusalem to the Kaaba.", "why": "Easy to combine with the Seven Mosques.", "hours": "Open; mind prayer times"},
+  "mad-seven-mosques": {"type": "Historic mosques", "desc": "A group of small mosques at the site of the Battle of the Trench, the best known being Al-Fath Mosque.", "why": "A short stop for lovers of the Seerah in west Madinah.", "hours": "Open"}
+ },
+ "events": {
+  "evt-ramadan-mad": {"season": "By the Hijri calendar", "venue": "The Prophet's Mosque and its plazas", "desc": "Iftar spreads fill the plazas of the Prophet's Mosque, with a spiritual atmosphere every night; book hotels early."},
+  "evt-madinah-dates": {"season": "Yearly with the harvest, usually in summer", "venue": "Date markets and venues across the city", "desc": "The season of selling and tasting dates, above all Ajwa, with activities for families."}
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "areas": {
+  "dmm-corniche": "A long seafront on the Arabian Gulf with walkways and lawns, ending at Marjan Island.",
+  "dmm-center": "King Saud Street, markets and hotels, a few minutes from the sea.",
+  "dmm-tarut": "About half an hour north: Tarut Castle, the houses of Darin that tell the story of pearling, and the Qatif market."
+ },
+ "attractions": {
+  "dmm-corniche": {"type": "Corniche & promenade", "desc": "A long seaside walkway with lawns, playgrounds and seating overlooking the Arabian Gulf.", "why": "The easiest free spot for sunset by the sea.", "hours": "Open; best at sunset"},
+  "dmm-marjan": {"type": "Island park", "desc": "A small island linked to the Corniche by a bridge, with walkways, fountains and family areas.", "why": "The perfect end to a Corniche walk.", "hours": "Open"},
+  "dmm-heritage-village": {"type": "Restaurant & heritage display", "desc": "A building in the style of old Eastern Province houses, combining a traditional restaurant with heritage pieces.", "why": "Local food in a heritage setting on the Corniche.", "hours": "Usually from noon until midnight"},
+  "dmm-tarut-castle": {"type": "Historic castle", "desc": "A castle probably built in the 16th century on top of an archaeological mound whose layers go back thousands of years.", "why": "The most important historic landmark near Dammam.", "hours": "Viewed from outside; entry may be possible at set times"},
+  "dmm-darin": {"type": "Historic house", "desc": "The historic house of a pearl merchant in the town of Darin, a witness to the age of diving and sea trade.", "why": "Completes the Tarut tour and tells the story of Gulf pearls.", "hours": "Viewed from outside"},
+  "dmm-qatif-market": {"type": "Traditional souq", "desc": "An old market held every Thursday morning, with palm-leaf crafts, pottery, spices and traditional food.", "why": "The most authentic picture of daily life in the Qatif oasis, if your visit falls on a Thursday.", "hours": "Thursday mornings"}
+ },
+ "events": {
+  "evt-sharqiah-season": {"season": "Seasonal; dates change every year", "venue": "Venues across Dammam and Khobar", "desc": "Entertainment, cultural and sea events across the cities of the Eastern Province."},
+  "evt-national-day-dmm": {"season": "23 September every year", "venue": "Dammam Corniche", "desc": "Shows, fireworks and family celebrations on the seafront."}
+ }
+}

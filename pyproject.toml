@@ -1,0 +1,6 @@
+[project]
+name = "explore-ksa"
+version = "0.2.0"
+description = "Explore Kingdom of Saudi Arabia — six-city trip planner demo (SEU senior project)"
+requires-python = ">=3.9"
+dependencies = ["flask>=3.0"]

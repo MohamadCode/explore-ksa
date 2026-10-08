@@ -1,0 +1,4 @@
+[
+  {"id": "evt-tanween", "name_ar": "موسم تنوين للإبداع", "name_en": "Tanween Creativity Season (Ithra)", "season_ar": "سنويًا، عادةً في الخريف", "months": [10, 11], "venue_ar": "إثراء، الظهران", "area": "khb-dhahran", "tags": ["art", "culture", "event"], "desc_ar": "موسم إبداعي في إثراء فيه ورش ومعارض ومحاضرات في التصميم والفنون.", "dates_confirmed": false},
+  {"id": "evt-national-day-khb", "name_ar": "اليوم الوطني على كورنيش الخبر", "name_en": "Saudi National Day", "season_ar": "23 سبتمبر من كل عام", "months": [9], "venue_ar": "كورنيش الخبر", "area": "khb-corniche", "tags": ["event", "family"], "desc_ar": "عروض وألعاب نارية واحتفالات عائلية على الواجهة البحرية.", "dates_confirmed": false}
+]

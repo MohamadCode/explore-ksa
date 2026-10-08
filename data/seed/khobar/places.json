@@ -1,0 +1,23 @@
+[
+  {"kind": "restaurant", "name": "Golden Chimney", "name_ar": "جولدن تشيمني", "cuisine": "international", "level": 3, "area": "khb-center", "latlng": [26.2900, 50.2090]},
+  {"kind": "restaurant", "name": "Shrimp Nation", "name_ar": "شرمب نيشن", "cuisine": "seafood", "level": 2, "tags": ["seafood"], "area": "khb-corniche", "latlng": [26.2960, 50.2110]},
+  {"kind": "restaurant", "name": "Al Baik", "name_ar": "البيك", "cuisine": "chicken", "level": 1, "tags": ["local"], "area": "khb-center", "latlng": [26.2850, 50.2050]},
+  {"kind": "restaurant", "name": "Al Romansiah", "name_ar": "الرومانسية", "cuisine": "mandi", "level": 1, "tags": ["local"], "area": "khb-center", "latlng": [26.2800, 50.2000]},
+  {"kind": "restaurant", "name": "Kudu", "name_ar": "كودو", "cuisine": "burger", "level": 1, "tags": ["local"], "area": "khb-center", "latlng": [26.2880, 50.2070]},
+  {"kind": "restaurant", "name": "Maestro Pizza", "name_ar": "مايسترو بيتزا", "cuisine": "pizza", "level": 1, "area": "khb-corniche", "latlng": [26.3000, 50.2100]},
+  {"kind": "restaurant", "name": "Al Baik", "name_ar": "البيك", "cuisine": "chicken", "level": 1, "tags": ["local"], "area": "khb-dhahran", "latlng": [26.3050, 50.1640]},
+  {"kind": "restaurant", "name": "Al Romansiah", "name_ar": "الرومانسية", "cuisine": "mandi", "level": 1, "tags": ["local"], "area": "khb-dhahran", "latlng": [26.3220, 50.1400]},
+  {"kind": "restaurant", "name": "Al Romansiah", "name_ar": "الرومانسية", "cuisine": "mandi", "level": 1, "tags": ["local"], "area": "khb-halfmoon", "latlng": [26.1900, 50.1000]},
+  {"kind": "cafe", "name": "Brew92", "name_ar": "برو 92", "area": "khb-corniche", "latlng": [26.2950, 50.2105]},
+  {"kind": "cafe", "name": "Dr.Cafe", "name_ar": "د. كيف", "area": "khb-center", "latlng": [26.2870, 50.2060]},
+  {"kind": "cafe", "name": "Barn's", "name_ar": "بارنز", "area": "khb-corniche", "latlng": [26.3200, 50.2105]},
+  {"kind": "cafe", "name": "Half Million", "name_ar": "هاف مليون", "area": "khb-corniche", "latlng": [26.3000, 50.2120]},
+  {"kind": "cafe", "name": "Barn's", "name_ar": "بارنز", "area": "khb-dhahran", "latlng": [26.3240, 50.1350]},
+  {"kind": "hotel", "name": "Kempinski Al Othman Hotel", "name_ar": "كمبنسكي العثمان", "tier": "luxury", "stars": 5, "area": null, "latlng": [26.3040, 50.1770]},
+  {"kind": "hotel", "name": "Sofitel Al Khobar The Corniche", "name_ar": "سوفيتيل الخبر الكورنيش", "tier": "luxury", "stars": 5, "area": "khb-corniche", "latlng": [26.2990, 50.2120]},
+  {"kind": "hotel", "name": "Le Méridien Al Khobar", "name_ar": "لو ميريديان الخبر", "tier": "upscale", "stars": 5, "area": "khb-corniche", "latlng": [26.2930, 50.2115]},
+  {"kind": "hotel", "name": "Mövenpick Hotel Al Khobar", "name_ar": "موفنبيك الخبر", "tier": "upscale", "stars": 5, "area": "khb-center", "latlng": [26.2810, 50.2030]},
+  {"kind": "hotel", "name": "Holiday Inn Al Khobar Corniche", "name_ar": "هوليداي إن الخبر الكورنيش", "tier": "midscale", "area": "khb-corniche", "latlng": [26.2965, 50.2120]},
+  {"kind": "hotel", "name": "Golden Tulip Khobar", "name_ar": "جولدن توليب الخبر", "tier": "midscale", "area": "khb-center", "latlng": [26.2870, 50.2080]},
+  {"kind": "hotel", "name": "Braira Al Khobar", "name_ar": "بريرا الخبر", "tier": "economy", "area": "khb-center", "latlng": [26.2840, 50.2010]}
+]

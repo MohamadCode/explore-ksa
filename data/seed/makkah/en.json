@@ -1,0 +1,26 @@
+{
+ "areas": {
+  "mak-haram": "The heart of Makkah: Masjid al-Haram, the Abraj Al-Bait towers and hotels looking straight onto the plazas.",
+  "mak-hira": "North-east of the Haram: Jabal al-Nour and the Cave of Hira, and the Hira Cultural District with its exhibitions and gardens.",
+  "mak-aziziyah": "A residential district between the Haram and Mina, with hotels and restaurants cheaper than the central area.",
+  "mak-mashaer": "Mina, Muzdalifah and Arafat: the route pilgrims follow every year, open to visit by car outside the Hajj season.",
+  "mak-ummaljoud": "West Makkah: the Kiswa complex where the Kaaba's covering is made, and the Exhibition of the Two Holy Mosques Architecture."
+ },
+ "attractions": {
+  "mak-haram": {"type": "Religious landmark", "desc": "The holiest place on earth for Muslims, with the Holy Kaaba at its centre; it holds millions of worshippers in peak seasons.", "why": "The heart of any visit to Makkah; mid-morning and after the night prayer are usually less crowded.", "hours": "Open around the clock"},
+  "mak-clock-museum": {"type": "Museum & viewpoint", "desc": "A museum high in the Clock Tower explaining astronomy and timekeeping in Islamic tradition, with a view over the Haram.", "why": "A unique view of the Haram from above.", "hours": "Hours and tickets vary; booking ahead is recommended"},
+  "mak-jinn": {"type": "Historic mosque", "desc": "A historic mosque near Al-Ma'la cemetery, named after the events mentioned in Surat Al-Jinn.", "why": "A short stop on the way north of the Haram.", "hours": "Visitors outside prayer times"},
+  "mak-hira": {"type": "Historic mountain", "desc": "The mountain holding the Cave of Hira, where the first revelation came; reached by a long stairway.", "why": "An early-morning climb before the heat, with a wide view over Makkah.", "hours": "Best climbed at dawn or before sunset"},
+  "mak-hira-district": {"type": "Cultural centre & exhibitions", "desc": "A cultural complex at the foot of Jabal al-Nour, with the Revelation Exhibition, Quran exhibitions, restaurants and gardens.", "why": "Completes a visit to Jabal al-Nour with an air-conditioned, family-friendly experience.", "hours": "Hours and tickets vary; check before visiting"},
+  "mak-thawr": {"type": "Historic mountain", "desc": "The mountain with the cave where the Prophet ﷺ and Abu Bakr hid on the way of the Hijra.", "why": "For lovers of the Seerah; a tough climb best done at dawn.", "hours": "Best climbed at dawn"},
+  "mak-arafat": {"type": "Holy site", "desc": "The famous hill on the plain of Arafat, where pilgrims stand on the 9th of Dhul-Hijjah.", "why": "A quiet visit by car outside the Hajj season.", "hours": "Open outside the Hajj season"},
+  "mak-mina": {"type": "Holy site", "desc": "The city of white tents where pilgrims stay, with the Jamarat and Al-Khayf Mosque.", "why": "Seeing the tents stretch away helps you understand the journey of Hajj.", "hours": "Open outside the Hajj season"},
+  "mak-muzdalifah": {"type": "Holy site & mosque", "desc": "Where pilgrims spend the night before Eid, between Arafat and Mina, with Al-Mash'ar Al-Haram Mosque.", "why": "A stop on the road between Arafat and Mina.", "hours": "Open outside the Hajj season"},
+  "mak-kiswa": {"type": "Factory & exhibition", "desc": "Where the Kaaba's covering is woven from silk and embroidered with gold and silver thread.", "why": "See the making of the Kiswa step by step.", "hours": "Visits usually by prior arrangement"},
+  "mak-architecture": {"type": "Museum", "desc": "An exhibition of original pieces from the Two Holy Mosques: old doors, parts of the Kiswa, manuscripts and rare photographs.", "why": "A short air-conditioned visit next to the Kiswa complex.", "hours": "Hours vary; check before visiting"}
+ },
+ "events": {
+  "evt-hajj": {"season": "Dhul-Hijjah every year (the Gregorian date moves)", "venue": "The Holy Sites", "desc": "Makkah receives millions of pilgrims; some sites close and hotel prices rise sharply, so plan early."},
+  "evt-ramadan-mak": {"season": "By the Hijri calendar", "venue": "Masjid al-Haram", "desc": "The peak Umrah season: Taraweeh and night prayers at the Haram, and nearby hotels sell out early."}
+ }
+}
