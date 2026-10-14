@@ -73,12 +73,18 @@ Tarut and Marjan islands are drawn as rough outlines because Natural Earth omits
 
 ```bash
 python -m collect.osm_collect     # Jeddah: real places + coordinates from OpenStreetMap (free, cached)
-python -m collect.google_places   # optional: enrich / verify every city with Google Places (needs key)
+python -m collect.osm_verify      # check every hand-placed place against OpenStreetMap → data/raw/location_report.csv
+python -m collect.wiki_photos     # free Wikimedia Commons photos (with credit) for attractions with a Wikidata ID
 python -m collect.build_db        # → data/explore_ksa.db (all six cities)
 python tools/make_sea.py          # Gulf coastline polygons for Dammam & Khobar maps (needs shapely, once)
 python -m collect.export_static   # → static/data.js (map + UI data)
 python tools/build_preview.py     # → dist/explore-ksa-preview.html (one-file offline version)
 ```
+
+Location checks: `osm_verify` marks each place OK / FIXED / BRANCH (used automatically) or REVIEW / NOT_FOUND
+(a person decides). Decisions go in `data/seed/location_overrides.json` (`{"latlng": [lat, lng]}` or
+`{"remove": true}`, keyed by place id) and win over every automatic source. `collect.google_places` still works
+if a Google Maps key becomes available, but nothing depends on it.
 
 ```
 data/seed/cities.json             the six cities: names, map frame, parser keywords, UI copy, example requests
