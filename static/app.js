@@ -215,6 +215,10 @@
     $("#plan-input").placeholder = cf(c, "plan_placeholder");
     $("#plan-empty-title").textContent = L.emptyH(cityName());
     $("#plan-empty-text").textContent = L.emptyP(cityName());
+    $("#plan-how").innerHTML = L.how.map(([h, t]) => `<li><strong>${esc(h)}</strong><span>${esc(t)}</span></li>`).join("");
+    const starts = EN() ? C().curated_en || C().curated : C().curated;
+    $("#plan-starts-h").textContent = L.startsH;
+    $("#plan-starts").innerHTML = (starts || []).map((cd) => `<button type="button" class="start" data-try="${esc(cd.msg)}"><strong>${esc(cd.title)}</strong><span>“${esc(cd.msg)}”</span></button>`).join("");
     $("#area-filter").innerHTML = `<option value="">${esc(L.allAreas)}</option>` + cityAreas().map((a) => `<option value="${a.id}">${esc(areaName(a.id))}</option>`).join("");
     const tries = triesHTML(EN() ? c.examples_en || c.examples : c.examples);
     $("#home-tries").innerHTML = tries; $("#plan-tries").innerHTML = tries;
@@ -607,7 +611,10 @@
     }
     const P = state.plan; P.resp = r; P.intent = r.intent; P.isReplan = relabel ? P.isReplan : isReplan;
     setBusy(false);
-    $("#reply").textContent = replyText(r);
+    // T6: when the server sends a reply Claude wrote from this plan (checked against the plan's data), show it.
+    const ai = r.reply_source === "claude" && r.reply_ai;
+    $("#reply").textContent = ai || replyText(r);
+    $("#reply-src").hidden = !ai; $("#reply-src").textContent = ai ? T().aiNote : "";
     const chips = chipsOf(r.intent);
     $("#understood").hidden = !chips.length;
     $("#chips").innerHTML = chips.map((c) => `<li>${esc(c)}</li>`).join("");
@@ -686,7 +693,7 @@
       const blurb = it.kind === "attraction" ? (EN() ? x.why_en || x.desc_en : it.why_ar || it.desc_ar) : "";
       return legHTML(it.leg) + `<li class="stop-item">
         <div class="when"><span class="time">${it.time}</span><span class="slot">${esc(EN() ? SLOT_EN[it.slot] : it.slot_ar)}</span></div>
-        <div class="what"><button type="button" class="nm linkish-plain" data-place="${it.id}"><span class="n">${n}</span>${bidi(itemName(it))}</button>
+        <div class="what">${x.photo_url ? `<button type="button" class="stop-photo" data-place="${it.id}" aria-label="${esc(itemName(it))}"><img src="${esc(x.photo_url)}" alt="" loading="lazy"></button>` : ""}<button type="button" class="nm linkish-plain" data-place="${it.id}"><span class="n">${n}</span>${bidi(itemName(it))}</button>
           <span class="meta">${esc(type || "")} · ${esc(areaName(it.area_id))} · ${esc(L.minutes(it.duration_min))}</span>
           ${blurb ? `<p class="desc">${esc(blurb)}</p>` : ""}</div>
         <div class="cost">${cost}</div></li>`;

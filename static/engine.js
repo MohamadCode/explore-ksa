@@ -168,9 +168,15 @@
     for (const [w, v] of byLenDesc(NIGHT_WORDS)) if (match(t, w)) return v;
     return null;
   }
+  const NUM_WORDS = { "اثنين": 2, "ثلاث": 3, "ثلاثه": 3, "اربع": 4, "اربعه": 4, "خمس": 5, "خمسه": 5, "ست": 6, "سته": 6,
+    "سبع": 7, "سبعه": 7, "ثمان": 8, "ثمانيه": 8, two: 2, three: 3, four: 4, five: 5, six: 6 };
+  const PEOPLE = "(?:اشخاص|شخص|افراد|نفر|people|persons|pax|adults)";
   function parseTravelers(t) {
-    const m = t.match(/(\d+)\s*(?:اشخاص|شخص|افراد|نفر|people|persons|pax)/u);
-    if (m) { const n = +m[1]; return [n, any(t, INTEREST_WORDS.family) ? "family" : n > 2 ? "friends" : n === 2 ? "couple" : "solo"]; }
+    const m = t.match(new RegExp("(\\d+)\\s*" + PEOPLE, "u"));
+    const w = t.match(new RegExp("(?<!\\S)(" + Object.keys(NUM_WORDS).join("|") + ")\\s+" + PEOPLE, "u"));
+    const dual = /(?<!\S)(?:ل|ب)?(?:شخصين|نفرين|فردين)(?!\S)|(?<!\S)(?:two of us|2 of us)(?!\S)/u.test(t);
+    const n = m ? +m[1] : w ? NUM_WORDS[w[1]] : dual ? 2 : null;
+    if (n) return [n, any(t, INTEREST_WORDS.family) ? "family" : n > 2 ? "friends" : n === 2 ? "couple" : "solo"];
     if (any(t, INTEREST_WORDS.family)) return [4, "family"];
     if (any(t, ["زوجتي", "زوجي", "انا وزوجتي", "شهر عسل", "مع خطيبتي", "my wife", "my husband", "couple", "honeymoon"])) return [2, "couple"];
     if (any(t, ["ربعي", "اصحابي", "اصدقايي", "اخوياي", "الشباب", "friends"])) return [3, "friends"];

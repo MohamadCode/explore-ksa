@@ -203,10 +203,17 @@ def _nights(t: str):
     return None
 
 
+_NUM_WORDS = {"اثنين": 2, "ثلاث": 3, "ثلاثه": 3, "اربع": 4, "اربعه": 4, "خمس": 5, "خمسه": 5, "ست": 6, "سته": 6,
+              "سبع": 7, "سبعه": 7, "ثمان": 8, "ثمانيه": 8, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6}
+_PEOPLE = r"(?:اشخاص|شخص|افراد|نفر|people|persons|pax|adults)"
+
+
 def _travelers(t: str):
-    m = re.search(r"(\d+)\s*(?:اشخاص|شخص|افراد|نفر|people|persons|pax)", t)
-    if m:
-        n = int(m.group(1))
+    m = re.search(r"(\d+)\s*" + _PEOPLE, t)
+    w = re.search(r"(?<!\S)(" + "|".join(_NUM_WORDS) + r")\s+" + _PEOPLE, t)
+    dual = re.search(r"(?<!\S)(?:ل|ب)?(?:شخصين|نفرين|فردين)(?!\S)|(?<!\S)(?:two of us|2 of us)(?!\S)", t)
+    n = int(m.group(1)) if m else _NUM_WORDS[w.group(1)] if w else 2 if dual else None
+    if n:
         return n, ("family" if _any(t, INTEREST_WORDS["family"]) else "friends" if n > 2 else "couple" if n == 2 else "solo")
     if _any(t, INTEREST_WORDS["family"]):
         return 4, "family"

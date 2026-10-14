@@ -70,6 +70,10 @@ class TestRuleParser(unittest.TestCase):
         self.assertEqual(rule_parse("يوم عائلي بميزانية 1000 ريال", "madinah").city, "madinah")
         self.assertEqual(rule_parse("يوم عائلي بميزانية 1000 ريال").city, "jeddah")
         self.assertEqual(rule_parse("يوم في الرياض", "makkah").city, "riyadh")
+        # travellers written as a dual or a number word (found while testing the planner page)
+        self.assertEqual(rule_parse("يومين في الرياض لشخصين بميزانية 2500 ريال").travelers, 2)
+        self.assertEqual(rule_parse("ثلاثة اشخاص في جدة").travelers, 3)
+        self.assertEqual(rule_parse("two people one day in riyadh").travelers, 2)
 
     def test_landmark_names_are_not_cities(self):
         self.assertEqual(rule_parse("أبغى أزور باب مكة", "jeddah").city, "jeddah")      # Bab Makkah is in Jeddah
