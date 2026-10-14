@@ -103,11 +103,35 @@ def load_json(path, default):
     return json.loads(path.read_text("utf-8")) if path.exists() else default
 
 
+# Plan B location checks (collect/osm_verify.py) and human decisions (data/seed/location_overrides.json).
+VERIFY: dict = {}
+OVERRIDES: dict = {}
+
+
+def human(pid):
+    """A person's decision for this place: {"remove": true} or {"latlng": [lat, lng]} (see data/seed/location_overrides.json)."""
+    return OVERRIDES.get(pid) or {}
+
+
+def verified(pid):
+    """OpenStreetMap match that collect/osm_verify accepted automatically, else {}."""
+    v = VERIFY.get(pid) or {}
+    return v if v.get("apply") else {}
+
+
 def insert_attraction(db, a, cid, areas, osm, google, stats):
     g = google.get(a["id"], {})
     o = osm.get(a["id"])
-    if g.get("lat"):
+    h, v = human(a["id"]), verified(a["id"])
+    if h.get("remove"):
+        stats["skipped"] += 1
+        return
+    if h.get("latlng"):
+        (lat, lng), src = h["latlng"], "checked by hand"
+    elif g.get("lat"):
         lat, lng, src = g["lat"], g["lng"], "google"
+    elif v:
+        lat, lng, src = v["lat"], v["lng"], "osm (verified)"
     elif o:
         lat, lng, src = o["lat"], o["lng"], "osm"
     elif a.get("latlng"):
@@ -142,6 +166,11 @@ def insert_osm_places(db, places, cid, areas, google, stats):
             continue
         seen.add(key)
         pid = p["osm_id"].replace("/", "-")
+        if human(pid).get("remove"):
+            stats["skipped"] += 1
+            continue
+        if human(pid).get("latlng"):
+            p = {**p, "lat": human(pid)["latlng"][0], "lng": human(pid)["latlng"][1]}
         g = google.get(pid, {})
         area_id = p.get("area_hint") or nearest_area(p["lat"], p["lng"], areas)
         name_ar = p.get("name_ar") if p.get("name_ar") and p.get("name_ar") != name else None
@@ -193,12 +222,24 @@ def insert_curated_places(db, places, city, areas, google, stats):
         kind = p["kind"]
         group = "hotel" if kind == "hotel" else "restaurant"
         n[group] += 1
-        pid = f"{slug}-{n[group]:02d}"
+        pid = p.get("id") or f"{slug}-{n[group]:02d}"
         g = google.get(pid, {})
-        lat, lng = g.get("lat", p["latlng"][0]), g.get("lng", p["latlng"][1])
+        h, v = human(pid), verified(pid)
+        if h.get("remove"):
+            stats["skipped"] += 1
+            continue
+        if h.get("latlng"):
+            (lat, lng), source = h["latlng"], "curated+checked by hand"
+        elif g.get("lat"):
+            lat, lng, source = g["lat"], g["lng"], "curated+google"
+        elif v:
+            lat, lng, source = v["lat"], v["lng"], "curated+osm (verified)"
+        else:
+            (lat, lng), source = p["latlng"], "curated"
         area_id = p.get("area") or nearest_area(lat, lng, areas)
-        note = p.get("note") or (None if g else CURATED_NOTE)
-        source = "curated+google" if g else "curated"
+        note = p.get("note") or (None if source != "curated" else CURATED_NOTE)
+        if not p.get("hours") and v.get("opening_hours"):
+            p = {**p, "hours": v["opening_hours"]}
         if kind == "hotel":
             tier = p.get("tier") or pricing.hotel_tier(p["name"], str(p.get("stars") or ""))
             price, src = pricing.HOTEL_RATE_BY_TIER[tier], "estimate: tier rule"
@@ -235,6 +276,8 @@ def main():
     cities = load_json(SEED / "cities.json", [])
     osm = load_json(RAW / "osm_places.json", {"attractions": {}, "places": []})
     google = load_json(RAW / "google_enrich.json", {})  # {our_id: {...}}
+    VERIFY.update(load_json(RAW / "osm_verify.json", {}))
+    OVERRIDES.update({k: v for k, v in load_json(SEED / "location_overrides.json", {}).items() if not k.startswith("_")})
 
     if DB_PATH.exists():
         DB_PATH.unlink()

@@ -454,7 +454,9 @@
     if (x.stars) facts.push([F.stars, F.starsV(x.stars)]);
     if (x.location_note) facts.push([F.location, esc(L.approx)]);
     facts.push([F.coords, `<bdi dir="ltr">${x.lat.toFixed(4)}° N, ${x.lng.toFixed(4)}° E</bdi>`]);
-    const photo = x.photo_ref && serverOK ? `<img class="photo" alt="" src="/api/photo/${encodeURI(x.photo_ref)}">` : "";
+    const credit = x.photo_url ? `<figcaption>${esc(L.photoBy(x.photo_credit))} · ${x.photo_license_url ? `<a href="${esc(x.photo_license_url)}" target="_blank" rel="noopener">${esc(x.photo_license)}</a>` : esc(x.photo_license)} · <a href="${esc(x.photo_page)}" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption>` : "";
+    const photo = x.photo_ref && serverOK ? `<img class="photo" alt="" src="/api/photo/${encodeURI(x.photo_ref)}">`
+      : x.photo_url ? `<figure class="photo-fig"><img class="photo" alt="${esc(nm(x))}" src="${esc(x.photo_url)}" loading="lazy">${credit}</figure>` : "";
     const area = AREAS[x.area_id];
     const latin = EN() ? x.name_ar : x.name;
     const desc = descOf(x) || `${typeOf(x)}${L.in(areaName(x.area_id))}.`;

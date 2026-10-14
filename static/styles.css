@@ -569,3 +569,8 @@ input[type="range"] { width: 100%; accent-color: var(--sea); }
 .cmp-go:hover { text-decoration: underline; }
 .cmp-note { margin: 0; font-size: .75rem; color: var(--ink-2); }
 @media (max-width: 560px) { .cmp-fields { grid-template-columns: 1fr 1fr; } }
+
+/* ---------- free photos (Wikimedia Commons) with the credit their licence requires */
+.photo-fig { margin: 0; display: grid; gap: 4px; }
+.photo-fig figcaption { font-size: .75rem; color: var(--ink-2); }
+.photo-fig figcaption a { color: inherit; }

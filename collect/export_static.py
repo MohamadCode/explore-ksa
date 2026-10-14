@@ -25,7 +25,7 @@ CITY_FIELDS = ["slug", "name_ar", "name_en", "region_ar", "center", "bbox", "coo
                "map_alt_ar", "map_cap_ar", "areas_note_ar", "sea_label_ar", "sea_side", "words", "hint_words", "default_interests",
                "examples", "curated", "plan_placeholder_ar", "data_note_ar",
                "coord_en", "headline_en", "lede_en", "map_cap_en", "areas_note_en", "examples_en", "curated_en",
-               "plan_placeholder_en", "sea_label_en", "region_en", "transport"]
+               "plan_placeholder_en", "sea_label_en", "region_en", "transport", "official_stats", "webook_url"]
 
 
 def pick(row, fields):
@@ -63,6 +63,16 @@ def sea_for(slug):
     return json.loads(f.read_text()) if f.exists() else []
 
 
+def photos():
+    """Free Wikimedia Commons photos with credit (collect/wiki_photos.py)."""
+    f = RAW / "wiki_photos.json"
+    if not f.exists():
+        return {}
+    return {k: {"photo_url": v["thumb"], "photo_credit": v["artist"], "photo_license": v["license"],
+                "photo_license_url": v.get("license_url"), "photo_page": v["page"]}
+            for k, v in json.loads(f.read_text("utf-8")).items()}
+
+
 def english(slug):
     f = ROOT / "data" / "seed" / slug / "en.json"
     return json.loads(f.read_text("utf-8")) if f.exists() else {"areas": {}, "attractions": {}, "events": {}}
@@ -71,6 +81,7 @@ def english(slug):
 def main():
     s = Store()
     en = {slug: english(slug) for slug in s.cities}
+    pics = photos()
     cities = []
     for slug, c in s.cities.items():
         v = s.for_city(slug)
@@ -83,7 +94,8 @@ def main():
                    "lede_ar": a["lede_ar"], "lat": a["lat"], "lng": a["lng"], "order": a["sort"],
                    "words": a["words"], "plan_word": a["plan_word"],
                    "lede_en": en[a["city"]]["areas"].get(a["area_id"])} for a in s.areas.values()],
-        "attractions": [{**pick(a, ATTR_FIELDS), **{f"{k}_en": v for k, v in en[a["city"]]["attractions"].get(a["id"], {}).items()}}
+        "attractions": [{**pick(a, ATTR_FIELDS), **pics.get(a["id"], {}),
+                         **{f"{k}_en": v for k, v in en[a["city"]]["attractions"].get(a["id"], {}).items()}}
                         for a in s.attractions],
         "hotels": [pick(h, HOTEL_FIELDS) for h in s.hotels],
         "restaurants": [pick(r, REST_FIELDS) for r in s.restaurants],

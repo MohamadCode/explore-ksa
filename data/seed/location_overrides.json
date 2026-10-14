@@ -1,0 +1,3 @@
+{
+ "_how": "A person's decision after checking a place by hand. Key = the place id from data/raw/location_report.csv. Use {\"latlng\": [lat, lng], \"reason\": \"...\"} to set the pin, or {\"remove\": true, \"reason\": \"...\"} to leave the place out. These win over every automatic source."
+}

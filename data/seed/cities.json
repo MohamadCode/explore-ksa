@@ -199,7 +199,7 @@
    }
   ],
   "plan_placeholder_ar": "مثال: يومين في الرياض لشخصين بميزانية 3000 ريال",
-  "data_note_ar": "مواقع منسقة يدويًا وتقريبية",
+  "data_note_ar": "مواقع منسقة يدويًا ومطابَقة مع OpenStreetMap حيث أمكن",
   "sea_side": null,
   "coord_en": "24.69° N · 46.68° E · Heart of Najd",
   "headline_en": "A capital stretching from the mud walls of Diriyah to the towers of Olaya",
@@ -349,7 +349,7 @@
    }
   ],
   "plan_placeholder_ar": "مثال: عمرة 3 أيام لشخصين بميزانية 5000 ريال",
-  "data_note_ar": "مواقع منسقة يدويًا وتقريبية",
+  "data_note_ar": "مواقع منسقة يدويًا ومطابَقة مع OpenStreetMap حيث أمكن",
   "sea_side": null,
   "coord_en": "21.42° N · 39.83° E · Umm Al-Qura",
   "headline_en": "Around Masjid al-Haram, on the road of the holy sites and the mountains of the Seerah",
@@ -483,7 +483,7 @@
    }
   ],
   "plan_placeholder_ar": "مثال: يومين في المدينة المنورة لعائلة بميزانية 3500 ريال",
-  "data_note_ar": "مواقع منسقة يدويًا وتقريبية",
+  "data_note_ar": "مواقع منسقة يدويًا ومطابَقة مع OpenStreetMap حيث أمكن",
   "sea_side": null,
   "coord_en": "24.47° N · 39.61° E · Taibah",
   "headline_en": "City of the Prophet's Mosque, between Quba and Mount Uhud",
@@ -622,7 +622,7 @@
    }
   ],
   "plan_placeholder_ar": "مثال: ويكند في الدمام لعائلة بميزانية 2500 ريال",
-  "data_note_ar": "مواقع منسقة يدويًا وتقريبية",
+  "data_note_ar": "مواقع منسقة يدويًا ومطابَقة مع OpenStreetMap حيث أمكن",
   "sea_side": "east",
   "coord_en": "26.43° N · 50.10° E · Arabian Gulf",
   "headline_en": "A Gulf city with a long corniche and castles on the island nearby",
@@ -764,7 +764,7 @@
    }
   ],
   "plan_placeholder_ar": "مثال: يومين في الخبر لشخصين بميزانية 2500 ريال",
-  "data_note_ar": "مواقع منسقة يدويًا وتقريبية",
+  "data_note_ar": "مواقع منسقة يدويًا ومطابَقة مع OpenStreetMap حيث أمكن",
   "sea_side": "east",
   "coord_en": "26.29° N · 50.21° E · Arabian Gulf",
   "headline_en": "A corniche on the Gulf, with Ithra rising in Dhahran",
