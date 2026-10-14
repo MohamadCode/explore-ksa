@@ -168,7 +168,7 @@
     $$(".view").forEach((s) => { s.hidden = s.dataset.view !== sec; });
     $$(".nav a, .tabbar a").forEach((a) => { if (a.dataset.view === v) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
     document.documentElement.dataset.city = v === "ksa" ? "ksa" : state.city;
-    document.title = v === "ksa" ? T().title : `${cityName()} · ${v === "home" ? T().title : T().nav[v]} · ${T().title}`;
+    document.title = v === "ksa" ? T().title : v === "home" ? `${cityName()} · ${T().title}` : `${cityName()} · ${T().nav[v]} · ${T().title}`;
     if (v === "ksa") renderKsa();
     if (LIST_VIEWS[v]) renderExplore();
     if (v === "transport") renderTransport();
