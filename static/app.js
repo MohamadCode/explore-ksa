@@ -24,7 +24,7 @@
   ];
   const BY_ID = Object.fromEntries(ALL.map((x) => [x.id, x]));
   const LIST_VIEWS = { places: "attraction", food: "food", stay: "hotel" };
-  const VIEWS = ["home", "places", "food", "stay", "transport", "plan"];
+  const VIEWS = ["ksa", "home", "places", "food", "stay", "transport", "plan"];
 
   // ------------------------------------------------------------------ preferences
   const pref = {
@@ -146,12 +146,12 @@
 
   // ------------------------------------------------------------------ router
   function parseHash() {
-    const parts = (location.hash || "#home").slice(1).split("/").filter(Boolean);
+    const parts = (location.hash || "#ksa").slice(1).split("/").filter(Boolean);
     let city = state.city, view = "home";
     parts.forEach((p) => { if (CITIES[p]) city = p; else if (VIEWS.includes(p)) view = p; else if (p === "explore") view = "places"; });
     return { city, view };
   }
-  const hashFor = (view, city = state.city) => `#${city}/${view}`;
+  const hashFor = (view, city = state.city) => (view === "ksa" ? "#ksa" : `#${city}/${view}`);
   function go(view) { const h = hashFor(view); if (location.hash === h) route(); else location.hash = h; }
   function route() {
     const { city, view } = parseHash();
@@ -167,7 +167,9 @@
     const v = state.view, sec = LIST_VIEWS[v] ? "explore" : v;
     $$(".view").forEach((s) => { s.hidden = s.dataset.view !== sec; });
     $$(".nav a, .tabbar a").forEach((a) => { if (a.dataset.view === v) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
-    document.title = `${cityName()} · ${v === "home" ? T().title : T().nav[v]} · ${T().title}`;
+    document.documentElement.dataset.city = v === "ksa" ? "ksa" : state.city;
+    document.title = v === "ksa" ? T().title : `${cityName()} · ${v === "home" ? T().title : T().nav[v]} · ${T().title}`;
+    if (v === "ksa") renderKsa();
     if (LIST_VIEWS[v]) renderExplore();
     if (v === "transport") renderTransport();
     if (v === "plan") { renderPlanMap(); if (state.pending) { const m = state.pending; state.pending = null; $("#plan-input").value = m; runPlan(m); } }
@@ -232,6 +234,34 @@
       points: cityAttractions().map((a) => ({ id: a.id, lat: a.lat, lng: a.lng, r: 4, cls: "pt-attr", label: nm(a) })),
       onSelect: (id) => openPlace(id), onArea: (id) => { state.area = id; state.selected = null; state.keepSelection = true; go("places"); },
     });
+  }
+  // ------------------------------------------------------------------ country home
+  function renderKsa() {
+    const L = T(), K = L.ksa;
+    $("#ksa-h").textContent = K.h; $("#ksa-lede").textContent = K.lede;
+    $("#ksa-label").textContent = K.label; $("#ksa-input").placeholder = K.ph;
+    $("#ksa-tries").innerHTML = CITY_ORDER.slice(0, 4).map((s) => {
+      const ex = (EN() ? CITIES[s].examples_en || CITIES[s].examples : CITIES[s].examples) || [];
+      return ex[0] ? `<li><button type="button" class="linkish" data-try="${esc(ex[0])}">${esc(ex[0])}</button></li>` : "";
+    }).join("");
+    $("#ksa-cities-h").textContent = K.citiesH;
+    $("#ksa-cities").innerHTML = CITY_ORDER.map((s) => {
+      const x = CITIES[s];
+      return `<li class="pano-city" data-theme-city="${s}"><a href="${hashFor("home", s)}">
+        <span class="pano-sky" aria-hidden="true">${EJSkyline(s, "")}</span>
+        <span class="pano-name">${esc(EN() ? x.name_en : x.name_ar)}</span><span class="pano-en">${esc(EN() ? x.name_ar : x.name_en)}</span>
+        <span class="pano-line">${esc(cf(x, "headline"))}</span>
+        <span class="pano-meta">${L.cnt.attraction(x.counts.attractions)} · ${L.cnt.food(x.counts.restaurants)} · ${L.cnt.hotel(x.counts.hotels)}</span></a></li>`;
+    }).join("");
+    $("#ksa-how-h").textContent = K.howH;
+    $("#ksa-how").innerHTML = L.how.map(([h, t]) => `<li><strong>${esc(h)}</strong><span>${esc(t)}</span></li>`).join("");
+    // Only list a source once its data is really on the site.
+    const src = [K.src.osm, K.src.commons];
+    if (CITY_ORDER.some((s) => CITIES[s].official_stats)) src.push(K.src.mot);
+    if (DATA.attractions.some((a) => a.source_url)) src.push(K.src.official);
+    src.push(K.src.est);
+    $("#ksa-src-h").textContent = K.srcH;
+    $("#ksa-src").innerHTML = src.map((t) => `<li>${esc(t)}</li>`).join("");
   }
   // Commons licences require the author, the licence and a link back with every photo.
   const photoCredit = (x) => `${esc(T().photoBy(x.photo_credit))} · ${x.photo_license_url ? `<a href="${esc(x.photo_license_url)}" target="_blank" rel="noopener">${esc(x.photo_license)}</a>` : esc(x.photo_license)} · <a href="${esc(x.photo_page)}" target="_blank" rel="noopener">Wikimedia Commons</a>`;
@@ -755,7 +785,7 @@
     document.addEventListener("click", (e) => {
       const t = e.target.closest("button[data-city],[data-try],[data-place],[data-area],[data-day],[data-step],[data-tier],[data-food],[data-filter],[data-mode]");
       if (!t) return;
-      if (t.dataset.city) { e.preventDefault(); if (t.dataset.city !== state.city) { location.hash = hashFor(t.closest("#city-cards") ? "home" : state.view, t.dataset.city); } return; }
+      if (t.dataset.city) { e.preventDefault(); if (state.view === "ksa") { location.hash = hashFor("home", t.dataset.city); return; } if (t.dataset.city !== state.city) { location.hash = hashFor(t.closest("#city-cards") ? "home" : state.view, t.dataset.city); } return; }
       if (t.dataset.try) { goPlan(t.dataset.try); return; }
       if (t.dataset.place) { openPlace(t.dataset.place); return; }
       if (t.dataset.area) { e.preventDefault(); state.area = t.dataset.area; state.selected = null; if (state.view === "places") renderExplore(); else { state.keepSelection = true; go("places"); } return; }
@@ -767,6 +797,7 @@
       if (t.dataset.mode && t.closest("#tr-mode")) { state.tr.mode = t.dataset.mode; updateRoute(); }
     });
     $("#home-composer").addEventListener("submit", (e) => { e.preventDefault(); const m = $("#home-input").value.trim(); if (m) goPlan(m); });
+    $("#ksa-composer").addEventListener("submit", (e) => { e.preventDefault(); const m = $("#ksa-input").value.trim(); if (m) goPlan(m); });
     $("#plan-composer").addEventListener("submit", (e) => { e.preventDefault(); const m = $("#plan-input").value.trim(); if (m) runPlan(m); });
     [$("#home-input"), $("#plan-input")].forEach((ta) => ta.addEventListener("keydown", (e) => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); ta.form.requestSubmit(); } }));
     $("#area-filter").addEventListener("change", (e) => { state.area = e.target.value; state.shown = 20; state.selected = null; renderExplore(); });

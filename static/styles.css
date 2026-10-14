@@ -608,3 +608,38 @@ input[type="range"] { width: 100%; accent-color: var(--sea); }
 .stop-photo { justify-self: start; width: max-content; margin-bottom: 6px; padding: 0; border: 0; background: var(--land); border-radius: var(--radius); overflow: hidden; cursor: pointer; }
 .stop-photo img { display: block; width: 132px; height: 88px; object-fit: cover; }
 @media (max-width: 520px) { .stop-photo img { width: 112px; height: 76px; } }
+
+/* ---------- country home: one sentence to start, six skylines on one horizon */
+.ksa { padding-block: clamp(24px, 4vw, 48px) 48px; display: grid; gap: clamp(32px, 6vw, 64px); }
+.ksa-hero { display: grid; gap: 18px; max-width: 46rem; }
+.ksa-h { font-size: clamp(2.4rem, 6vw, 4.4rem); line-height: 1.15; }
+.ksa-lede { font: 400 var(--s1)/1.9 var(--f-lede); margin: 0; color: var(--ink); max-width: 38em; }
+.ksa-composer { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px; align-items: stretch; }
+.ksa-composer textarea { resize: vertical; min-height: 64px; background: var(--paper); border: 1px solid var(--rule); border-radius: var(--radius); padding: 12px 14px; font-size: var(--s1); }
+.ksa-composer .btn { padding-inline: 26px; }
+.ksa-tries { display: grid; gap: 4px; }
+.pano { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 36px; }
+.pano-city a { display: grid; grid-template-rows: auto auto auto 1fr auto; gap: 4px; height: 100%; padding: 0 14px 18px 0; color: var(--ink); text-decoration: none; }
+[dir="rtl"] .pano-city a { padding: 0 0 18px 14px; }
+.pano-sky { display: flex; align-items: flex-end; height: 104px; border-bottom: 2px solid var(--ink); margin-bottom: 10px; color: var(--sk-ink); }
+.pano-sky svg { width: 100%; height: auto; max-height: 104px; }
+.pano-name { font: 600 var(--s2)/1.2 var(--f-display); }
+.pano-en { font-size: var(--s-1); color: var(--ink-2); }
+.pano-line { font: 400 var(--s0)/1.7 var(--f-lede); color: var(--ink); max-width: 30em; }
+.pano-meta { font-size: .75rem; color: var(--roshan); }
+.pano-city a:hover .pano-name, .pano-city a:focus-visible .pano-name { color: var(--sk-ink); }
+.pano-city a:hover .pano-sky { border-bottom-color: var(--sk-ink); }
+.pano-city[data-theme-city="makkah"] { --sk-ink: #2a2620; --gold: #c4972f; }
+.pano-city[data-theme-city="madinah"] { --sk-ink: #1d6a44; }
+.pano-city[data-theme-city="riyadh"] { --sk-ink: #2f4a75; }
+.pano-city[data-theme-city="jeddah"] { --sk-ink: #0c5b69; }
+.pano-city[data-theme-city="dammam"] { --sk-ink: #1a4e6e; }
+.pano-city[data-theme-city="khobar"] { --sk-ink: #2366a5; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .pano-city { --sk-ink: var(--ink-2) !important; } }
+:root[data-theme="dark"] .pano-city { --sk-ink: var(--ink-2) !important; }
+.ksa-cols { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--gap); }
+.ksa-cols .how { margin-top: 14px; }
+.src-list { margin: 14px 0 0; padding-inline-start: 1.2em; display: grid; gap: 8px; color: var(--ink); font-size: var(--s-1); line-height: 1.8; }
+
+@media (max-width: 760px) { .ksa-cols { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 520px) { .pano { grid-template-columns: repeat(2, minmax(0, 1fr)); } .ksa-composer { grid-template-columns: minmax(0, 1fr); } .pano-sky { height: 64px; } }

@@ -14,7 +14,7 @@
 <!--APP-->
 <header class="top">
   <div class="top-in">
-    <a class="brand" href="#home" data-view="home" data-i18n-aria="brandAria">
+    <a class="brand" href="#ksa" data-view="ksa" data-i18n-aria="brandAria">
       <span class="brand-mark" data-i18n="brand">اكتشف المملكة</span>
       <span class="brand-sub" data-i18n="brandSub"></span>
     </a>
@@ -34,6 +34,28 @@
 </header>
 
 <main id="main">
+  <!-- ============================== COUNTRY HOME (first page for new visitors) -->
+  <section class="view" id="view-ksa" data-view="ksa" hidden>
+    <div class="wrap ksa">
+      <div class="ksa-hero">
+        <h1 class="display ksa-h" id="ksa-h"></h1>
+        <p class="ksa-lede" id="ksa-lede"></p>
+        <form class="ksa-composer" id="ksa-composer" autocomplete="off">
+          <label class="sr" for="ksa-input" id="ksa-label"></label>
+          <textarea id="ksa-input" rows="2"></textarea>
+          <button class="btn btn-primary" type="submit" data-i18n="go"></button>
+        </form>
+        <ul class="tries-list ksa-tries" id="ksa-tries"></ul>
+      </div>
+      <h2 class="sr" id="ksa-cities-h"></h2>
+      <ol class="pano" id="ksa-cities" aria-labelledby="ksa-cities-h"></ol>
+      <div class="ksa-cols">
+        <section><h2 class="h3" id="ksa-how-h"></h2><ol class="how" id="ksa-how"></ol></section>
+        <section><h2 class="h3" id="ksa-src-h"></h2><ul class="src-list" id="ksa-src"></ul></section>
+      </div>
+    </div>
+  </section>
+
   <!-- ============================== HOME -->
   <section class="view" id="view-home" data-view="home">
     <div class="hero">
