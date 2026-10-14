@@ -331,7 +331,7 @@ input[type="range"] { width: 100%; accent-color: var(--sea); }
   .area.lead .area-name { font-size: var(--s3); }
   .curated, .food { grid-template-columns: minmax(0, 1fr); }
   .explore-map { order: -1; }
-  .sticky-map { position: static; height: 260px; min-height: 0; }
+  .sticky-map { position: static; top: auto; height: 260px; min-height: 0; }
   .planner { grid-template-columns: minmax(0, 1fr); }
   .desk { display: contents; }
   .composer-plan { order: 1; } .understood { order: 2; } .result { order: 3; } .ledger-col { order: 4; } .controls { order: 5; }
@@ -548,3 +548,24 @@ input[type="range"] { width: 100%; accent-color: var(--sea); }
 
 /* dark street map: invert the OSM tiles */
 .lf-dark .leaflet-tile-pane { filter: invert(1) hue-rotate(180deg) brightness(0.9) contrast(0.9); }
+
+/* ---------- hotel price comparison */
+.compare { background: var(--paper); border: 1px solid var(--rule); border-radius: var(--radius); padding: 16px 18px; display: grid; gap: 12px; }
+.compare .h4 { margin: 0; }
+.cmp-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)) repeat(2, minmax(64px, .5fr)); gap: 10px; }
+.cmp-fields label { display: grid; gap: 4px; font-size: var(--s-1); color: var(--ink-2); }
+.cmp-fields input, .cmp-fields select { background: var(--salt); border: 1px solid var(--rule); border-radius: var(--radius); padding: 8px 10px; width: 100%; min-width: 0; color: var(--ink); }
+.cmp-nights { margin: -4px 0 0; font-size: var(--s-1); color: var(--ink-2); }
+.cmp-ests { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+.cmp-est { margin: 0; background: var(--sea-wash); border-radius: var(--radius); padding: 10px 12px; display: grid; gap: 2px; }
+.cmp-est span { font-size: var(--s-1); color: var(--ink-2); }
+.cmp-est strong { color: var(--roshan); font-size: var(--s1); }
+.cmp-est small { font-size: .75rem; color: var(--ink-2); }
+.cmp-list { list-style: none; margin: 0; padding: 0; }
+.cmp-list li { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 0; border-top: 1px solid var(--rule); }
+.cmp-site { display: grid; }
+.cmp-site small { font-size: .75rem; color: var(--ink-2); }
+.cmp-go { font-weight: 600; text-decoration: none; white-space: nowrap; }
+.cmp-go:hover { text-decoration: underline; }
+.cmp-note { margin: 0; font-size: .75rem; color: var(--ink-2); }
+@media (max-width: 560px) { .cmp-fields { grid-template-columns: 1fr 1fr; } }

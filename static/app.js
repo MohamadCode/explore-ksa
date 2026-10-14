@@ -79,8 +79,16 @@
     const mid = q.slice(1, -1);
     return `https://www.google.com/maps/dir/?api=1&origin=${enc(q[0])}&destination=${enc(q[q.length - 1])}${mid.length ? `&waypoints=${enc(mid.join("|"))}` : ""}&travelmode=${mode}&hl=${hl()}`;
   };
-  const bookingUrl = (h, adults = 2, rooms = 1) => `https://www.booking.com/searchresults.html?ss=${enc(`${h.name || h.name_ar}, ${CITIES[h.city].name_en}`)}&group_adults=${adults}&no_rooms=${rooms}&lang=${EN() ? "en-gb" : "ar"}`;
-  const gHotelsUrl = (h) => `https://www.google.com/travel/search?q=${enc(`${h.name || h.name_ar} ${CITIES[h.city].name_en}`)}&hl=${hl()}`;
+  // Booking-site search links. `st` (optional) = { in, out, adults, rooms } from the price panel.
+  // Formats checked by hand: Booking.com and Expedia accept dates in the link; Google Hotels opens the hotel's own price page.
+  const hotelQ = (h) => `${h.name || h.name_ar}, ${CITIES[h.city].name_en}`;
+  const bookingUrl = (h, adults = 2, rooms = 1, st = null) => `https://www.booking.com/searchresults.html?ss=${enc(hotelQ(h))}${st ? `&checkin=${st.in}&checkout=${st.out}` : ""}&group_adults=${st ? st.adults : adults}&no_rooms=${st ? st.rooms : rooms}&lang=${EN() ? "en-gb" : "ar"}`;
+  const gHotelsUrl = (h, st = null) => `https://www.google.com/travel/search?q=${enc(`${h.name || h.name_ar} ${CITIES[h.city].name_en}`)}${st ? `&checkin=${st.in}&checkout=${st.out}&adults=${st.adults}` : ""}&hl=${hl()}`;
+  const expediaUrl = (h, st) => `https://www.expedia.com/Hotel-Search?destination=${enc(hotelQ(h))}&startDate=${st.in}&endDate=${st.out}&adults=${st.adults}&rooms=${st.rooms}`;
+  const isoDay = (d) => d.toLocaleDateString("en-CA");
+  const addDays = (iso, n) => { const d = new Date(`${iso}T12:00:00`); d.setDate(d.getDate() + n); return isoDay(d); };
+  const stay = { in: addDays(isoDay(new Date()), 1), out: addDays(isoDay(new Date()), 2), adults: 2, rooms: 1 };
+  const nightsOf = (st) => Math.max(1, Math.round((new Date(`${st.out}T12:00:00`) - new Date(`${st.in}T12:00:00`)) / 864e5));
   const transitLayer = (c) => `https://www.google.com/maps/@${c.center[0]},${c.center[1]},12z/data=!5m1!1e2?hl=${hl()}`;
 
   const mapBase = () => ({ city: C(), gmapsLabel: T().gmapsBtn, hotelGlyph: T().hotelGlyph, seaLabel: cf(C(), "sea_label"), northLabel: T().north, kmLabel: T().km, mLabel: T().m });
@@ -378,6 +386,56 @@
   function nearbyOf(x) {
     return ALL.filter((y) => y.id !== x.id && y.city === x.city).map((y) => ({ y, km: hav([x.lat, x.lng], [y.lat, y.lng]) })).filter((o) => o.km <= 2).sort((a, b) => a.km - b.km);
   }
+  // ------------------------------------------------------------------ hotel price comparison (links)
+  // Every hotel gets a "compare prices" panel: dates + guests + rooms → ready search links on each site.
+  // Our own figure is clearly labelled as an estimate; the city average comes from the Ministry of Tourism when present.
+  function compareSites(x) {
+    const L = T().cmp;
+    return [
+      ["google", L.google, L.googleNote, gHotelsUrl(x, stay)],
+      ["booking", "Booking.com", "", bookingUrl(x, 2, 1, stay)],
+      ["expedia", "Expedia", "", expediaUrl(x, stay)],
+    ];
+  }
+  function compareRows(x) {
+    const L = T().cmp;
+    return compareSites(x).map(([k, name, note, href]) => `<li><span class="cmp-site"><strong>${esc(name)}</strong>${note ? `<small>${esc(note)}</small>` : ""}</span>
+      <a class="cmp-go" data-site="${k}" href="${esc(href)}" target="_blank" rel="noopener">${esc(k === "google" ? L.compareAll : L.check)}</a></li>`).join("");
+  }
+  function comparePanel(x) {
+    const L = T().cmp, os = (C() || {}).official_stats;
+    const opt = (n, v) => Array.from({ length: n }, (_, i) => `<option value="${i + 1}"${i + 1 === v ? " selected" : ""}>${T().num(i + 1)}</option>`).join("");
+    const today = isoDay(new Date());
+    const est = x.price_per_night ? `<p class="cmp-est"><span>${esc(L.ours)}</span><strong>${esc(T().perNight(sar(x.price_per_night)))}</strong><small>${esc(L.oursNote)}</small></p>` : "";
+    const avg = os && os.hotel_adr_sar ? `<p class="cmp-est"><span>${esc(L.cityAvg(cityName()))}</span><strong>${esc(T().perNight(sar(os.hotel_adr_sar)))}</strong><small>${os.source_url ? `<a href="${esc(os.source_url)}" target="_blank" rel="noopener">${esc(L.mot(os.period || ""))}</a>` : esc(L.mot(os.period || ""))}</small></p>` : "";
+    return `<section class="compare" aria-labelledby="cmp-h">
+      <h3 class="h4" id="cmp-h">${esc(L.title)}</h3>
+      <div class="cmp-fields">
+        <label>${esc(L.checkin)}<input type="date" id="cmp-in" value="${stay.in}" min="${today}"></label>
+        <label>${esc(L.checkout)}<input type="date" id="cmp-out" value="${stay.out}" min="${addDays(stay.in, 1)}"></label>
+        <label>${esc(L.guests)}<select id="cmp-ad">${opt(8, stay.adults)}</select></label>
+        <label>${esc(L.rooms)}<select id="cmp-rm">${opt(4, stay.rooms)}</select></label>
+      </div>
+      <p class="cmp-nights" id="cmp-nights">${esc(L.nights(nightsOf(stay)))}</p>
+      ${est || avg ? `<div class="cmp-ests">${est}${avg}</div>` : ""}
+      <ul class="cmp-list" id="cmp-list">${compareRows(x)}</ul>
+      <p class="cmp-note">${esc(L.note)}</p>
+    </section>`;
+  }
+  function wireCompare(x) {
+    const fin = $("#cmp-in"), fout = $("#cmp-out"), fad = $("#cmp-ad"), frm = $("#cmp-rm");
+    if (!fin) return;
+    const sync = () => {
+      if (fin.value) stay.in = fin.value;
+      if (!fout.value || fout.value <= stay.in) fout.value = addDays(stay.in, 1);
+      stay.out = fout.value; fout.min = addDays(stay.in, 1);
+      stay.adults = +fad.value; stay.rooms = +frm.value;
+      $("#cmp-nights").textContent = T().cmp.nights(nightsOf(stay));
+      const hrefs = Object.fromEntries(compareSites(x).map(([k, , , h]) => [k, h]));
+      $$("#cmp-list .cmp-go").forEach((a) => { a.href = hrefs[a.dataset.site]; });
+    };
+    [fin, fout, fad, frm].forEach((el) => el.addEventListener("change", sync));
+  }
   function renderDetail(x) {
     const L = T(), F = L.facts;
     $("#rows").hidden = true; $("#more").hidden = true; $("#count").textContent = "";
@@ -409,14 +467,16 @@
       <p class="d-desc">${esc(desc)}</p>
       ${why ? `<p class="d-why">${esc(why)}</p>` : ""}
       <dl class="facts">${facts.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${v}</dd>`).join("")}</dl>
+      ${x.kind === "hotel" ? comparePanel(x) : ""}
       <div class="d-actions">
-        ${x.kind === "hotel" ? ext(bookingUrl(x), L.booking, "btn btn-primary") + ext(gHotelsUrl(x), L.gHotels, "btn btn-quiet") : area ? `<button class="btn btn-primary" type="button" data-try="${esc(planMsg)}">${esc(L.planHere(areaName(area.id)))}</button>` : ""}
+        ${x.kind === "hotel" ? "" : area ? `<button class="btn btn-primary" type="button" data-try="${esc(planMsg)}">${esc(L.planHere(areaName(area.id)))}</button>` : ""}
         ${ext(gSearch(x), L.gmaps, "btn btn-quiet")}${ext(gDir(gq(x)), L.directions, "btn btn-quiet")}
       </div>
       ${group(["attraction"], L.near.attraction)}${group(["restaurant"], L.near.restaurant)}${group(["cafe"], L.near.cafe)}${group(["hotel"], L.near.hotel)}`;
     const pts = near.slice(0, 20).map((o) => ({ id: o.y.id, lat: o.y.lat, lng: o.y.lng, r: 4.5, cls: { attraction: "pt-attr", hotel: "pt-hotel" }[o.y.kind] || "pt", label: nm(o.y) }));
     EJMap.render($("#explore-map"), { ...mapBase(), fit: [[x.lat, x.lng], ...near.slice(0, 8).map((o) => [o.y.lat, o.y.lng])], minSpanKm: 1.2, points: [...pts, { id: x.id, lat: x.lat, lng: x.lng, r: 8, cls: "pt-attr", label: nm(x) }], selected: x.id, onSelect: (id) => openPlace(id) });
     $("#back").addEventListener("click", () => { state.selected = null; renderExplore(); });
+    if (x.kind === "hotel") wireCompare(x);
   }
 
   // ------------------------------------------------------------------ transport
