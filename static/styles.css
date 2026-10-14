@@ -574,3 +574,20 @@ input[type="range"] { width: 100%; accent-color: var(--sea); }
 .photo-fig { margin: 0; display: grid; gap: 4px; }
 .photo-fig figcaption { font-size: .75rem; color: var(--ink-2); }
 .photo-fig figcaption a { color: inherit; }
+
+/* ---------- photos on the city page and in the places list (real Commons photos only) */
+.area-photo { margin: 0 0 6px; display: grid; gap: 6px; }
+.area-photo button { padding: 0; border: 0; background: var(--land); border-radius: var(--radius); overflow: hidden; cursor: pointer; display: block; }
+.area-photo img { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; transition: transform .4s ease; }
+.area.lead .area-photo img { aspect-ratio: 16 / 8; }
+.area-photo button:hover img { transform: scale(1.02); }
+.area-photo figcaption { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; font-size: .75rem; color: var(--ink-2); }
+.area-photo figcaption span { font-weight: 600; color: var(--ink); font-size: var(--s-1); }
+.area-photo figcaption a { color: inherit; }
+.row.with-thumb button { grid-template-columns: 84px minmax(0, 1fr); gap: 14px; align-items: start; }
+.r-body { display: grid; gap: 2px; min-width: 0; }
+.r-thumb { width: 84px; height: 64px; border-radius: var(--radius); object-fit: cover; background: var(--land); display: block; }
+.r-glyph { display: grid; place-items: center; background: var(--sea-wash); }
+.r-glyph svg { width: 24px; height: 24px; fill: none; stroke: var(--sea); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; opacity: .7; }
+@media (prefers-reduced-motion: reduce) { .area-photo img { transition: none; } }
+@media (max-width: 520px) { .row.with-thumb button { grid-template-columns: 68px minmax(0, 1fr); } .r-thumb { width: 68px; height: 56px; } }

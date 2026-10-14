@@ -229,6 +229,8 @@
       onSelect: (id) => openPlace(id), onArea: (id) => { state.area = id; state.selected = null; state.keepSelection = true; go("places"); },
     });
   }
+  // Commons licences require the author, the licence and a link back with every photo.
+  const photoCredit = (x) => `${esc(T().photoBy(x.photo_credit))} · ${x.photo_license_url ? `<a href="${esc(x.photo_license_url)}" target="_blank" rel="noopener">${esc(x.photo_license)}</a>` : esc(x.photo_license)} · <a href="${esc(x.photo_page)}" target="_blank" rel="noopener">Wikimedia Commons</a>`;
   let homeToken = 0;
   function renderHome() {
     const c = C(), L = T(), areas = cityAreas(), attrs = cityAttractions(), rests = cityRestaurants(), hotels = cityHotels();
@@ -242,13 +244,16 @@
 
     $("#areas-list").innerHTML = areas.map((a, i) => {
       const own = attrs.filter((x) => x.area_id === a.id);
+      const pic = own.find((x) => x.photo_url);
       const food = rests.filter((x) => x.area_id === a.id).length;
       const hc = hotels.filter((x) => x.area_id === a.id).length;
       const lead = i === 0;
       const picks = own.slice(0, 3).map((x) => `<button type="button" class="linkish" data-place="${x.id}">${esc(nm(x))}</button>`).join(EN() ? ", " : "، ");
       const meta = [own.length ? L.cnt.attraction(own.length) : "", food ? L.cnt.food(food) : "", hc ? L.cnt.hotel(hc) : ""].filter(Boolean).join(" · ");
       const leadList = lead ? `<ul class="lead-list">${own.map((x) => `<li><button type="button" class="linkish" data-place="${x.id}">${esc(nm(x))}</button><span>${esc(whyOf(x) || descOf(x))}</span></li>`).join("")}</ul>` : "";
-      return `<li class="area${lead ? " lead" : ""}">
+      return `<li class="area${lead ? " lead" : ""}${pic ? " has-photo" : ""}">
+        ${pic ? `<figure class="area-photo"><button type="button" data-place="${pic.id}" aria-label="${esc(nm(pic))}"><img src="${esc(pic.photo_url)}" alt="" loading="lazy"></button>
+          <figcaption><span>${bidi(nm(pic))}</span><small>${photoCredit(pic)}</small></figcaption></figure>` : ""}
         <div class="area-top"><span class="area-n">${i + 1}</span><h3 class="area-name"><a href="${hashFor("places")}" data-area="${a.id}">${esc(areaName(a.id))}</a></h3></div>
         <p class="area-lede">${esc(EN() ? a.lede_en || a.lede_ar : a.lede_ar)}</p>
         <p class="area-meta">${meta}</p>
@@ -359,12 +364,14 @@
     const f = state.filter[v];
     const unit = kind === "attraction" ? L.cnt.place : kind === "hotel" ? L.cnt.hotel : f === "cafe" ? L.cnt.cafe : f === "restaurant" ? L.cnt.restaurant : L.cnt.food;
     $("#count").textContent = list.length ? `${unit(list.length)}${L.in(state.area ? areaName(state.area) : cityName())}` : L.noResults;
+    const thumbs = kind === "attraction" && cityAttractions().some((x) => x.photo_url);
     $("#rows").innerHTML = list.slice(0, state.shown).map((x) => {
       const desc = descOf(x);
-      return `<li class="row"><button type="button" data-place="${x.id}">
+      const thumb = !thumbs ? "" : x.photo_url ? `<img class="r-thumb" src="${esc(x.photo_url)}" alt="" loading="lazy">` : `<span class="r-thumb r-glyph" aria-hidden="true">${ICONS.places}</span>`;
+      return `<li class="row${thumbs ? " with-thumb" : ""}"><button type="button" data-place="${x.id}">${thumb}<span class="r-body">
         <span class="r-top"><span class="r-name">${bidi(nm(x))}</span><span class="r-cost">${esc(costLine(x))}</span></span>
         <span class="r-meta">${esc(typeOf(x))} · ${esc(areaName(x.area_id))}${x.stars ? ` · ${"★".repeat(x.stars)}` : ""}</span>
-        ${desc ? `<span class="r-desc">${esc(desc)}</span>` : ""}</button>${rowLinks(x)}</li>`;
+        ${desc ? `<span class="r-desc">${esc(desc)}</span>` : ""}</span></button>${rowLinks(x)}</li>`;
     }).join("");
     $("#more").hidden = list.length <= state.shown;
     const cls = kind === "attraction" ? "pt-attr" : kind === "hotel" ? "pt-hotel" : "pt";
@@ -454,7 +461,7 @@
     if (x.stars) facts.push([F.stars, F.starsV(x.stars)]);
     if (x.location_note) facts.push([F.location, esc(L.approx)]);
     facts.push([F.coords, `<bdi dir="ltr">${x.lat.toFixed(4)}° N, ${x.lng.toFixed(4)}° E</bdi>`]);
-    const credit = x.photo_url ? `<figcaption>${esc(L.photoBy(x.photo_credit))} · ${x.photo_license_url ? `<a href="${esc(x.photo_license_url)}" target="_blank" rel="noopener">${esc(x.photo_license)}</a>` : esc(x.photo_license)} · <a href="${esc(x.photo_page)}" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption>` : "";
+    const credit = x.photo_url ? `<figcaption>${photoCredit(x)}</figcaption>` : "";
     const photo = x.photo_ref && serverOK ? `<img class="photo" alt="" src="/api/photo/${encodeURI(x.photo_ref)}">`
       : x.photo_url ? `<figure class="photo-fig"><img class="photo" alt="${esc(nm(x))}" src="${esc(x.photo_url)}" loading="lazy">${credit}</figure>` : "";
     const area = AREAS[x.area_id];
