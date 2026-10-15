@@ -9,6 +9,8 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Noto+Naskh+Arabic:wght@400;600&family=Reem+Kufi:wght@500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
 <link rel="stylesheet" href="/static/vendor/leaflet/leaflet.css">
 <link rel="stylesheet" href="/static/styles.css">
+<script>/* light / dark chosen with the header button (else the device setting) — set before paint, no flash */
+try { var t = localStorage.getItem("ksa-theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}</script>
 </head>
 <body>
 <!--APP-->
@@ -26,7 +28,10 @@
       <a href="#transport" data-view="transport" data-i18n="nav.transport"></a>
       <a href="#plan" data-view="plan" data-i18n="nav.plan"></a>
     </nav>
-    <button type="button" class="lang-btn" id="lang-btn" data-i18n="langBtn" data-i18n-aria="langAria">English</button>
+    <div class="top-acts">
+      <button type="button" class="theme-btn" id="theme-btn"></button>
+      <button type="button" class="lang-btn" id="lang-btn" data-i18n="langBtn" data-i18n-aria="langAria">English</button>
+    </div>
   </div>
   <div class="cities-bar">
     <div class="cities" id="cities" role="tablist" data-i18n-aria="cityAria"></div>

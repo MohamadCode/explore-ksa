@@ -140,9 +140,26 @@
     $$("[data-i18n-aria]").forEach((el) => { el.setAttribute("aria-label", pick(L, el.dataset.i18nAria)); });
     $("#foot").innerHTML = L.foot;
   }
+  // ------------------------------------------------------------------ light / dark
+  // The device setting decides until the visitor presses the button; then the choice is remembered.
+  const darkQuery = window.matchMedia ? matchMedia("(prefers-color-scheme: dark)") : null;
+  const themeNow = () => document.documentElement.dataset.theme || (darkQuery && darkQuery.matches ? "dark" : "light");
+  function paintThemeBtn() {
+    const b = $("#theme-btn"), dark = themeNow() === "dark", label = dark ? T().themeToLight : T().themeToDark;
+    if (!b) return;
+    b.classList.toggle("is-dark", dark);
+    b.setAttribute("aria-label", label); b.title = label;
+    const meta = document.querySelector('meta[name="color-scheme"]');
+    if (meta) meta.content = dark ? "dark" : "light";
+  }
+  function setTheme(t) {
+    document.documentElement.dataset.theme = t; pref.set("ksa-theme", t);
+    paintThemeBtn(); EJMap.redrawAll();
+  }
+
   function setLang(lang) {
     state.lang = lang; pref.set("ksa-lang", lang);
-    applyLang(); renderCityChrome(); renderHome(); setModeNote();
+    applyLang(); paintThemeBtn(); renderCityChrome(); renderHome(); setModeNote();
     if (state.plan.resp) show(state.plan.resp, false, { relabel: true });
     renderView();
   }
@@ -839,6 +856,9 @@
   function bind() {
     window.addEventListener("hashchange", route);
     $("#lang-btn").addEventListener("click", () => setLang(EN() ? "ar" : "en"));
+    $("#theme-btn").addEventListener("click", () => setTheme(themeNow() === "dark" ? "light" : "dark"));
+    paintThemeBtn();
+    if (darkQuery) darkQuery.addEventListener?.("change", paintThemeBtn);
     document.addEventListener("click", (e) => {
       const t = e.target.closest("button[data-city],[data-try],[data-place],[data-area],[data-day],[data-step],[data-tier],[data-food],[data-filter],[data-mode]");
       if (!t) return;

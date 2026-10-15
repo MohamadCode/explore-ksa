@@ -383,6 +383,12 @@ input[type="range"] { width: 100%; accent-color: var(--sea); }
 }
 :root[lang="en"] .lede, :root[lang="en"] .area-lede, :root[lang="en"] .reply, :root[lang="en"] .empty p { line-height: 1.7; }
 
+.top-acts { display: flex; align-items: center; gap: 8px; }
+.theme-btn { width: 34px; height: 34px; flex: none; border: 1px solid var(--rule); background: var(--paper); color: var(--ink); border-radius: 999px; cursor: pointer; padding: 0; display: grid; place-items: center; }
+.theme-btn:hover { border-color: var(--sea); color: var(--sea); }
+.theme-btn::before { content: ""; width: 16px; height: 16px; background: currentColor;
+  -webkit-mask: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="black"><path d="M20.5 14.6A8.5 8.5 0 0 1 9.4 3.5a8.5 8.5 0 1 0 11.1 11.1z"/></svg>') center / contain no-repeat; mask: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="black"><path d="M20.5 14.6A8.5 8.5 0 0 1 9.4 3.5a8.5 8.5 0 1 0 11.1 11.1z"/></svg>') center / contain no-repeat; }
+.theme-btn.is-dark::before { -webkit-mask-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="black" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>'); mask-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="black" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>'); }
 .lang-btn { border: 1px solid var(--rule); background: var(--paper); color: var(--ink); border-radius: 999px; padding: 5px 14px; cursor: pointer; font-weight: 600; font-size: var(--s-1); white-space: nowrap; }
 .lang-btn:hover { border-color: var(--sea); color: var(--sea); }
 .lang-btn::before { content: ""; display: inline-block; width: .95em; height: .95em; margin-inline-end: 6px; vertical-align: -.12em;
@@ -557,7 +563,7 @@ input[type="range"] { width: 100%; accent-color: var(--sea); }
   .skyline-sm { display: none; }
   .transport { grid-template-columns: minmax(0, 1fr); }
   .route-card { position: static; }
-  .top-in .lang-btn { margin-inline-start: auto; }
+  .top-in .top-acts { margin-inline-start: auto; }
 }
 @media (max-width: 520px) {
   .sections { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
@@ -685,3 +691,22 @@ input[type="range"] { width: 100%; accent-color: var(--sea); }
 
 @media (max-width: 760px) { .ksa-cols { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 520px) { .pano { grid-template-columns: repeat(2, minmax(0, 1fr)); } .ksa-composer { grid-template-columns: minmax(0, 1fr); } .pano-sky { height: 64px; } }
+
+/* ---------- the theme button (data-theme="dark") repeats every system-dark rule above */
+:root[data-theme="dark"] { --hero-a: #13282b; --hero-b: #0d1719; --sk-fill: #132124; --kaaba: #050505; }
+:root[data-theme="dark"][data-city="makkah"] { --salt: #12110e; --paper: #1b1915; --ink: #ece6d8; --ink-2: #a89f8c; --rule: #332e25; --sea: #d6b25a; --sea-wash: #2c2718;
+    --roshan: #e2c278; --land: #201d17; --water: #142228; --hero-a: #262013; --hero-b: #12110e; --sk-ink: #d6b25a; --sk-fill: #1b1915; }
+:root[data-theme="dark"][data-city="madinah"] { --salt: #0e1612; --paper: #14201a; --ink: #e3ece6; --ink-2: #94a89b; --rule: #24362c; --sea: #6cc595; --sea-wash: #173027;
+    --roshan: #d6ae6c; --land: #19251f; --water: #0f2a2c; --hero-a: #13291f; --hero-b: #0e1612; --sk-ink: #6cc595; --sk-fill: #14201a; }
+:root[data-theme="dark"][data-city="riyadh"] { --salt: #0f131a; --paper: #161c25; --ink: #e4e8ef; --ink-2: #97a1b1; --rule: #283141; --sea: #8eb0e4; --sea-wash: #1c2840;
+    --roshan: #dc9a62; --land: #1c2027; --water: #121e2c; --hero-a: #172238; --hero-b: #0f131a; --sk-ink: #8eb0e4; --sk-fill: #161c25; }
+:root[data-theme="dark"][data-city="dammam"] { --salt: #0d151b; --paper: #132029; --ink: #e2eaf0; --ink-2: #93a5b3; --rule: #243644; --sea: #72b4dc; --sea-wash: #16303f;
+    --roshan: #d5a06c; --land: #18232b; --water: #0e2a3b; --hero-a: #122b3b; --hero-b: #0d151b; --sk-ink: #72b4dc; --sk-fill: #132029; }
+:root[data-theme="dark"][data-city="khobar"] { --salt: #0e141b; --paper: #141d27; --ink: #e3e9f0; --ink-2: #95a3b3; --rule: #263444; --sea: #7fb2ea; --sea-wash: #1a2d44;
+    --roshan: #ee9a6a; --land: #19212a; --water: #102840; --hero-a: #2a1d1a; --hero-b: #102135; --sk-ink: #7fb2ea; --sk-fill: #141d27; }
+:root[data-theme="dark"][data-city="abha"] { --salt: #15100e; --paper: #1e1714; --ink: #eee4df; --ink-2: #ab9b94; --rule: #3a2c27; --sea: #e39a82; --sea-wash: #35211b;
+    --roshan: #e8b24a; --land: #221b18; --water: #12202a; --hero-a: #2e1d18; --hero-b: #15100e; --sk-ink: #e39a82; --sk-fill: #1e1714; }
+:root[data-theme="dark"][data-city="taif"] { --salt: #160e12; --paper: #1f151a; --ink: #f0e4e9; --ink-2: #ae9aa3; --rule: #3a2a31; --sea: #ec8fb0; --sea-wash: #3a1d29;
+    --roshan: #9cc47e; --land: #221a1e; --water: #12202a; --hero-a: #2f1824; --hero-b: #160e12; --sk-ink: #ec8fb0; --sk-fill: #1f151a; }
+:root[data-theme="dark"] .city-card { --sk-ink: var(--ink-2) !important; --sea: var(--ink) !important; }
+:root[data-theme="dark"] .lf-area .t { background: rgba(20,28,30,.88); color: #e8eeee; }
