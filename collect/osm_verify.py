@@ -226,6 +226,13 @@ def check(item: dict, city: dict, kind: str, taken: set, osm_attr: dict) -> dict
     return res
 
 
+def decision(o) -> str:
+    """The person's decision recorded in data/seed/location_overrides.json (task T1), for the report."""
+    if not o:
+        return ""
+    return ("REMOVED: " if o.get("remove") else "PIN SET: ") + o.get("reason", "")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--city", default="")
@@ -234,6 +241,8 @@ def main():
     out = json.loads(OUT.read_text("utf-8")) if OUT.exists() else {}
     osm_file = RAW / "osm_places.json"
     osm_attr = json.loads(osm_file.read_text("utf-8")).get("attractions", {}) if osm_file.exists() else {}
+    overrides = {k: v for k, v in json.loads((SEED / "location_overrides.json").read_text("utf-8")).items()
+                 if not k.startswith("_")} if (SEED / "location_overrides.json").exists() else {}
     rows = []
     for city in cities:
         slug = city["slug"]
@@ -260,6 +269,8 @@ def main():
                 "our_pin": f"https://www.google.com/maps?q={ours[0]},{ours[1]}" if ours else "",
                 "osm_pin": f"https://www.google.com/maps?q={r['lat']},{r['lng']}" if "lat" in r else "",
                 "osm_link": f"https://www.openstreetmap.org/{r['osm']}" if "osm" in r else "",
+                "pin_source": item.get("latlng_source") or ("osm" if slug == "jeddah" and pid in osm_attr else "curated"),
+                "decision": decision(overrides.get(pid)),
             })
             OUT.write_text(json.dumps(out, ensure_ascii=False, indent=1), "utf-8")
         print(f"  {city['name_en']:<10} {counts}")

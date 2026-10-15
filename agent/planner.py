@@ -42,6 +42,7 @@ INTEREST_TAG_WEIGHTS = {
     "relax": {"relax": 2, "sea": 1},
     "night": {"night": 2},
     "religious": {"religious": 3, "heritage": 1},
+    "nature": {"nature": 3, "relax": 1},
 }
 
 

@@ -1,7 +1,7 @@
 # Explore Kingdom of Saudi Arabia — اكتشف المملكة العربية السعودية
 
-Working prototype of the Senior Project: an Arabic/English tourism guide for **six Saudi cities — Jeddah, Riyadh,
-Makkah, Madinah, Dammam and Al Khobar** — with an AI agent that understands a free-text request, plans a
+Working prototype of the Senior Project: an Arabic/English tourism guide for **eight Saudi cities — Jeddah, Riyadh,
+Makkah, Madinah, Dammam, Al Khobar, Abha and Taif** — with an AI agent that understands a free-text request, plans a
 day-by-day itinerary from a real places database, and keeps the whole trip inside the user's budget
 (and re-balances it when the user changes one thing).
 
@@ -24,7 +24,7 @@ The script creates a private Python environment, installs Flask, starts the serv
 ```bash
 pip install -r requirements.txt
 python app.py                 # http://localhost:5000
-python -m unittest -v         # 37 tests, incl. a 1,440-scenario planner sweep over all six cities
+python -m unittest -v         # 42 tests, incl. a 2,000-scenario planner sweep over all eight cities
 ```
 
 **Showing it to colleagues on the same Wi-Fi:** the server prints a second address such as
@@ -44,27 +44,33 @@ Optional keys — copy `.env.example` to `.env`:
 | `GOOGLE_MAPS_API_KEY` | `python -m collect.google_places` adds ratings, Google price levels, opening hours, photos — and verifies the coordinates of the hand-curated cities. |
 | `BOOKING_API_TOKEN` + `BOOKING_AFFILIATE_ID` | Live hotel prices from the Booking.com Demand API (requires an approved Booking.com affiliate account). |
 
-## The six cities
+## The eight cities
 
 | City | Areas | Attractions | Restaurants & cafés | Hotels | Location source |
 |---|---|---|---|---|---|
-| Jeddah | 5 | 16 | 193 | 43 | OpenStreetMap (verified) |
-| Riyadh | 5 | 14 | 23 | 9 | hand-curated, approximate |
-| Makkah | 5 | 11 | 14 | 9 | hand-curated, approximate |
-| Madinah | 4 | 10 | 11 | 8 | hand-curated, approximate |
-| Dammam | 3 | 6 | 11 | 4 | hand-curated, approximate |
-| Al Khobar | 4 | 7 | 14 | 7 | hand-curated, approximate |
+| Jeddah | 5 | 18 | 193 | 43 | OpenStreetMap |
+| Riyadh | 5 | 14 | 17 | 7 | OSM / Visit Saudi, checked |
+| Makkah | 5 | 11 | 17 | 7 | OSM / Visit Saudi, checked |
+| Madinah | 4 | 9 | 12 | 5 | OSM / Visit Saudi, checked |
+| Dammam | 3 | 6 | 7 | 6 | OSM / Visit Saudi, checked |
+| Al Khobar | 4 | 7 | 11 | 6 | OSM / Visit Saudi, checked |
+| Abha | 4 | 13 | 19 | 7 | Visit Saudi official pages + OSM |
+| Taif | 4 | 12 | 14 | 7 | Visit Saudi official pages + OSM |
+
+Official data (tasks T1–T4): every city shows the Ministry of Tourism's average hotel and serviced-apartment
+rate (H1 2026); 72 attractions link to their official Visit Saudi page; events carry officially announced dates
+with their source and a ticket button (webook or the official site). Sources: `docs/sources.md`.
+Location checks: `docs/data_verification.md`.
 
 Each city has its own areas, curated attractions with Arabic descriptions, annual events, restaurants,
 cafés and hotels across price tiers, its own example requests and ready-made days, and its own map.
 Jeddah's data is unchanged from the original Jeddah build (byte-identical rows).
 
-**Honest limits of the new cities:** their places were curated by hand (famous landmarks, well-known
-local chains and hotels). Coordinates are approximate — a branch may sit a few hundred metres from the
-pin — and every such place is labelled "موقع تقريبي" in the UI. Running
-`python -m collect.google_places --city riyadh` (with a Google key) snaps them to Google's exact
-location and adds ratings and photos. Dammam has no luxury hotel in the data, so a luxury request
-there falls back to the nearest available tier.
+**Honest limits:** every pin now comes from OpenStreetMap, an official Visit Saudi page, or a recorded
+decision with its evidence; places that could not be confirmed were removed rather than guessed
+(`docs/data_verification.md`). Abha and Taif pins rest mostly on Visit Saudi alone, because OSM is thin there.
+Prices are still estimates (`collect/pricing.py`) next to the Ministry's city average. Dammam, Madinah and
+Khobar lack some hotel tiers, so such requests fall back to the nearest available tier.
 
 The Gulf coastline on the Dammam/Khobar maps comes from Natural Earth (1:10m, public domain);
 Tarut and Marjan islands are drawn as rough outlines because Natural Earth omits them.
@@ -73,9 +79,11 @@ Tarut and Marjan islands are drawn as rough outlines because Natural Earth omits
 
 ```bash
 python -m collect.osm_collect     # Jeddah: real places + coordinates from OpenStreetMap (free, cached)
+python -m collect.visitsaudi --sitemap --section aseer taif   # official Visit Saudi pages (name, pin, description), cached
 python -m collect.osm_verify      # check every hand-placed place against OpenStreetMap → data/raw/location_report.csv
+python -m collect.visitsaudi --check   # re-open every official source link used in the data
 python -m collect.wiki_photos     # free Wikimedia Commons photos (with credit) for attractions with a Wikidata ID
-python -m collect.build_db        # → data/explore_ksa.db (all six cities)
+python -m collect.build_db        # → data/explore_ksa.db (all eight cities)
 python tools/make_sea.py          # Gulf coastline polygons for Dammam & Khobar maps (needs shapely, once)
 python -m collect.export_static   # → static/data.js (map + UI data)
 python tools/build_preview.py     # → dist/explore-ksa-preview.html (one-file offline version)
@@ -87,7 +95,7 @@ Location checks: `osm_verify` marks each place OK / FIXED / BRANCH (used automat
 if a Google Maps key becomes available, but nothing depends on it.
 
 ```
-data/seed/cities.json             the six cities: names, map frame, parser keywords, UI copy, example requests
+data/seed/cities.json             the eight cities: names, map frame, parser keywords, UI copy, example requests
 data/seed/<city>/areas.json       areas (with the words that name them in a request)
 data/seed/<city>/attractions.json curated attractions with Arabic descriptions
 data/seed/<city>/events.json      annual events and seasons
@@ -95,7 +103,7 @@ data/seed/<city>/places.json      curated restaurants, cafés, hotels (all citie
 data/raw/osm_places.json          Jeddah places from OpenStreetMap
 ```
 
-**Adding a seventh city** = one entry in `cities.json` + a `data/seed/<slug>/` folder with the four files,
+**Adding a ninth city** = one entry in `cities.json` + a `data/seed/<slug>/` folder with the four files,
 then `build_db` and `export_static`. No code changes.
 
 Prices: OSM has none, so costs come from the rules in `collect/pricing.py` (restaurant price level by
@@ -114,7 +122,7 @@ Schema = the report's ER diagram (CITY, ATTRACTION, HOTEL, RESTAURANT, USER, ITI
    If the API is missing, slow or fails, the rule parser takes over (report §4.3: never crash).
 2. **Which city** — the city named in the request wins ("يومين في الرياض", "عمرة…" → Makkah, "الدرعية" → Riyadh);
    "from Riyadh to Jeddah" means Jeddah; "باب مكة" (a Jeddah landmark) is not Makkah. Otherwise the city open
-   in the interface is used. Cities outside the six (AlUla, Abha, Dubai…) get a polite out-of-scope reply.
+   in the interface is used. Cities outside the eight (AlUla, Tabuk, Dubai…) get a polite out-of-scope reply.
 3. **Plan** (`agent/planner.py`) — deterministic, so totals are exact and never invented:
    attractions by interest + time of day + proximity → hotel near the stops → restaurants near each stop
    at an affordable price level → walk/ride legs → repair until within budget → spend leftover (by style).
@@ -122,7 +130,7 @@ Schema = the report's ER diagram (CITY, ATTRACTION, HOTEL, RESTAURANT, USER, ITI
 4. **Re-balance** — lock one category (e.g. luxury hotel) or change the budget: the other categories are
    re-fitted and the reply lists exactly what changed. If it cannot fit, it says by how much.
 
-Tests (`tests/test_agent.py`, 37 tests): budget never exceeded when a plan is reported feasible; totals add up;
+Tests (`tests/test_agent.py`, 42 tests): budget never exceeded when a plan is reported feasible; totals add up;
 no duplicate stops; every stop is in the requested city; lunch stays near the morning stop; same request =
 same plan; city detection; LLM failure falls back; responses well under the 3 s requirement.
 
@@ -136,7 +144,7 @@ Pages for every city:
 
 | Page | What it shows |
 |---|---|
-| Home | the city's landmark drawing and theme, opening map, the four city sections, areas, ready-made days, food, events, the six cities |
+| Home | the city's landmark drawing and theme, opening map, the four city sections, areas, ready-made days, food, events, the eight cities |
 | Places to visit (`#…/places`) | attractions with category chips (heritage, religious, sea, family, museums, shopping, evenings), list + map + detail |
 | Food & drinks (`#…/food`) | restaurants and cafés, list + map + detail with nearby places |
 | Stay (`#…/stay`) | hotels by level, each with **Booking.com** and **Google Hotels** links |
@@ -160,7 +168,7 @@ browser from the same plan data (no invented facts). The rule parser understands
 ("2 days in Riyadh with my family, budget 3000 SAR").
 
 `static/engine.js` is a JavaScript port of the agent used only when there is no server (the one-file preview).
-Python is the source of truth; `python tests/parity.py` checks both give identical answers (142/142).
+Python is the source of truth; `python tests/parity.py` checks both give identical answers (153/153).
 
 ## Live transport and hotel links — what is possible
 

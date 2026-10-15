@@ -7,27 +7,123 @@
   "obhur": "The north of the city: beaches, water sports and quiet creeks."
  },
  "attractions": {
-  "att-balad-walk": {"type": "Historic district", "desc": "The historic quarter, a UNESCO World Heritage Site since 2014, with narrow lanes, coral-stone houses and wooden roshan balconies.", "why": "The best place to start understanding Jeddah before oil and towers.", "hours": "Open all day; loveliest for a walk in the late afternoon"},
-  "att-nasseef": {"type": "Historic house", "desc": "One of Al-Balad's most famous houses, with a wooden façade and several floors overlooking a square in the heart of the old town.", "why": "See from the inside how Hijazi houses were built to stay cool in Jeddah's heat.", "hours": "Hours vary; check before visiting"},
-  "att-alawi": {"type": "Traditional souq", "desc": "An old market running through Al-Balad, selling spices, perfumes, fabrics and traditional sweets.", "why": "For local gifts and a look at everyday life in the old town.", "hours": "Most shops open in the morning and again from late afternoon into the evening"},
-  "att-bab-makkah": {"type": "Historic gate", "desc": "One of the gates of Jeddah's old city wall, once the road towards Makkah.", "why": "A well-known meeting point at the edge of Al-Balad and a good start for the walk.", "hours": "Open"},
-  "att-waterfront": {"type": "Corniche & promenade", "desc": "A redeveloped stretch of the Corniche with walkways, small beaches, playgrounds and open views of the Red Sea.", "why": "The easiest free spot to watch the sunset by the sea.", "hours": "Open; best at sunset"},
-  "att-fountain": {"type": "Sea landmark", "desc": "One of the tallest fountains in the world, pumping seawater high into the sky and lit up at night.", "why": "Seen from the Corniche after sunset, it is one of Jeddah's iconic views.", "hours": "Usually runs in the evening"},
-  "att-rahma": {"type": "Religious landmark", "desc": "A mosque built over the water on the North Corniche; at high tide it seems to float on the sea.", "why": "A calm, unusual view, close to the North Corniche restaurants.", "hours": "Visitors outside prayer times"},
-  "att-fakieh": {"type": "Aquarium", "desc": "Aquarium tanks showing the marine life of the Red Sea and beyond, close to the Corniche.", "why": "An air-conditioned, family-friendly option for the hot hours.", "hours": "Hours vary; book and check prices ahead"},
-  "att-redsea-mall": {"type": "Shopping mall", "desc": "One of Jeddah's largest malls, with restaurants and family entertainment.", "why": "Air-conditioned shopping and dining in one place.", "hours": "Usually from noon until midnight"},
-  "att-mall-arabia": {"type": "Shopping mall", "desc": "A large mall in the east of the city with international brands and restaurants.", "why": "Handy if you are staying near Madinah Road or the airport.", "hours": "Usually from noon until midnight"},
-  "att-obhur-beach": {"type": "Beach", "desc": "Obhur creek in north Jeddah, with public and private beaches and water-sports and diving clubs.", "why": "For swimming and calm away from the Corniche crowds.", "hours": "Public beaches are free; private beaches charge varying entry fees"},
-  "att-matbouli": {"type": "Historic house & museum", "desc": "A historic house in Al-Balad turned into a museum of everyday life in old Jeddah.", "why": "The details of a Jeddah home inside: furniture, utensils and old photographs.", "hours": "Hours vary; check before visiting"},
-  "att-sharbatly": {"type": "Historic house", "desc": "One of Al-Balad's historic houses, admired from outside for its façade and roshan balconies.", "why": "A quick photo stop between Nassif House and Souq Al-Alawi.", "hours": "Viewed from outside"},
-  "att-yacht-club": {"type": "Marina", "desc": "A yacht marina on the North Corniche surrounded by restaurants and cafés overlooking the water.", "why": "A quiet evening by the water near Al-Rahma Mosque.", "hours": "Mostly evenings; entry policy may vary"},
-  "att-stars-avenue": {"type": "Shopping mall", "desc": "A mall close to the Corniche in Ash-Shati.", "why": "A short shopping stop near the sea.", "hours": "Usually from noon until midnight"},
-  "att-andalus-mall": {"type": "Shopping mall", "desc": "A large mall in east Jeddah with shops, restaurants and a play area.", "why": "Fairly close to Al-Balad and the road to Makkah.", "hours": "Usually from noon until midnight"}
+  "att-balad-walk": {
+   "type": "Historic district",
+   "desc": "The historic quarter, a UNESCO World Heritage Site since 2014, with narrow lanes, coral-stone houses and wooden roshan balconies.",
+   "why": "The best place to start understanding Jeddah before oil and towers.",
+   "hours": "Open all day; loveliest for a walk in the late afternoon"
+  },
+  "att-nasseef": {
+   "type": "Historic house",
+   "desc": "One of Al-Balad's most famous houses, with a wooden façade and several floors overlooking a square in the heart of the old town.",
+   "why": "See from the inside how Hijazi houses were built to stay cool in Jeddah's heat.",
+   "hours": "Hours vary; check before visiting"
+  },
+  "att-alawi": {
+   "type": "Traditional souq",
+   "desc": "An old market running through Al-Balad, selling spices, perfumes, fabrics and traditional sweets.",
+   "why": "For local gifts and a look at everyday life in the old town.",
+   "hours": "Most shops open in the morning and again from late afternoon into the evening"
+  },
+  "att-bab-makkah": {
+   "type": "Historic gate",
+   "desc": "One of the gates of Jeddah's old city wall, once the road towards Makkah.",
+   "why": "A well-known meeting point at the edge of Al-Balad and a good start for the walk.",
+   "hours": "Open"
+  },
+  "att-waterfront": {
+   "type": "Corniche & promenade",
+   "desc": "A redeveloped stretch of the Corniche with walkways, small beaches, playgrounds and open views of the Red Sea.",
+   "why": "The easiest free spot to watch the sunset by the sea.",
+   "hours": "Open; best at sunset"
+  },
+  "att-fountain": {
+   "type": "Sea landmark",
+   "desc": "One of the tallest fountains in the world, pumping seawater high into the sky and lit up at night.",
+   "why": "Seen from the Corniche after sunset, it is one of Jeddah's iconic views.",
+   "hours": "Usually runs in the evening"
+  },
+  "att-rahma": {
+   "type": "Religious landmark",
+   "desc": "A mosque built over the water on the North Corniche; at high tide it seems to float on the sea.",
+   "why": "A calm, unusual view, close to the North Corniche restaurants.",
+   "hours": "Visitors outside prayer times"
+  },
+  "att-fakieh": {
+   "type": "Aquarium",
+   "desc": "Aquarium tanks showing the marine life of the Red Sea and beyond, close to the Corniche.",
+   "why": "An air-conditioned, family-friendly option for the hot hours.",
+   "hours": "Hours vary; book and check prices ahead"
+  },
+  "att-redsea-mall": {
+   "type": "Shopping mall",
+   "desc": "One of Jeddah's largest malls, with restaurants and family entertainment.",
+   "why": "Air-conditioned shopping and dining in one place.",
+   "hours": "Usually from noon until midnight"
+  },
+  "att-mall-arabia": {
+   "type": "Shopping mall",
+   "desc": "A large mall in the east of the city with international brands and restaurants.",
+   "why": "Handy if you are staying near Madinah Road or the airport.",
+   "hours": "Usually from noon until midnight"
+  },
+  "att-obhur-beach": {
+   "type": "Beach",
+   "desc": "Obhur creek in north Jeddah, with public and private beaches and water-sports and diving clubs.",
+   "why": "For swimming and calm away from the Corniche crowds.",
+   "hours": "Public beaches are free; private beaches charge varying entry fees"
+  },
+  "att-matbouli": {
+   "type": "Historic house & museum",
+   "desc": "A historic house in Al-Balad turned into a museum of everyday life in old Jeddah.",
+   "why": "The details of a Jeddah home inside: furniture, utensils and old photographs.",
+   "hours": "Hours vary; check before visiting"
+  },
+  "att-sharbatly": {
+   "type": "Historic house",
+   "desc": "One of Al-Balad's historic houses, admired from outside for its façade and roshan balconies.",
+   "why": "A quick photo stop between Nassif House and Souq Al-Alawi.",
+   "hours": "Viewed from outside"
+  },
+  "att-yacht-club": {
+   "type": "Marina",
+   "desc": "A yacht marina on the North Corniche surrounded by restaurants and cafés overlooking the water.",
+   "why": "A quiet evening by the water near Al-Rahma Mosque.",
+   "hours": "Mostly evenings; entry policy may vary"
+  },
+  "att-stars-avenue": {
+   "type": "Shopping mall",
+   "desc": "A mall close to the Corniche in Ash-Shati.",
+   "why": "A short shopping stop near the sea.",
+   "hours": "Usually from noon until midnight"
+  },
+  "att-andalus-mall": {
+   "type": "Shopping mall",
+   "desc": "A large mall in east Jeddah with shops, restaurants and a play area.",
+   "why": "Fairly close to Al-Balad and the road to Makkah.",
+   "hours": "Usually from noon until midnight"
+  }
  },
  "events": {
-  "evt-rsiff": {"season": "Yearly, usually in December", "venue": "Historic Jeddah", "desc": "An annual film festival screening Arab and international films in Jeddah."},
-  "evt-f1": {"season": "Yearly, usually in spring", "venue": "Jeddah Corniche Circuit", "desc": "A night race on the Jeddah Corniche Circuit, one of the fastest street circuits in the championship."},
-  "evt-biennale": {"season": "Every two years, from about January for several months", "venue": "Western Hajj Terminal, King Abdulaziz Airport", "desc": "A major exhibition on Islamic arts and civilisation organised by the Diriyah Biennale Foundation."},
-  "evt-season": {"season": "Seasonal; dates change every year", "venue": "Several venues across the city", "desc": "A programme of entertainment and cultural events across Jeddah."}
+  "evt-rsiff": {
+   "season": "The December 2026 edition was postponed to Q4 2027; new dates not announced yet",
+   "venue": "Historic Jeddah",
+   "desc": "An annual film festival screening Arab and international films in Jeddah."
+  },
+  "evt-f1": {
+   "season": "19–21 March 2027",
+   "venue": "Jeddah Corniche Circuit",
+   "desc": "A night race on the Jeddah Corniche Circuit, one of the fastest street circuits in the championship."
+  },
+  "evt-biennale": {
+   "season": "1 November 2027 – 1 March 2028 (third edition)",
+   "venue": "Western Hajj Terminal, King Abdulaziz Airport",
+   "desc": "A major exhibition on Islamic arts and civilisation organised by the Diriyah Biennale Foundation."
+  },
+  "evt-season": {
+   "season": "Seasonal; dates change every year",
+   "venue": "Several venues across the city",
+   "desc": "A programme of entertainment and cultural events across Jeddah."
+  }
  }
 }

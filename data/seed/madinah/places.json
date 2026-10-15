@@ -17,5 +17,10 @@
   {"id": "madinah-h05", "kind": "hotel", "name": "Crowne Plaza Madinah", "name_ar": "كراون بلازا المدينة", "tier": "upscale", "stars": 5, "area": "mad-haram", "latlng": [24.47, 39.6088]},
   {"id": "madinah-h06", "kind": "hotel", "name": "Frontel Al Harithia", "name_ar": "فرونتيل الحارثية", "tier": "midscale", "area": "mad-haram", "latlng": [24.4715, 39.6125]},
   {"id": "madinah-h07", "kind": "hotel", "name": "Saja Al Madinah", "name_ar": "فندق سجى المدينة", "tier": "midscale", "area": "mad-haram", "latlng": [24.465, 39.6135]},
-  {"id": "madinah-h08", "kind": "hotel", "name": "Al Eiman Taibah Hotel", "name_ar": "فندق الإيمان طيبة", "tier": "economy", "area": "mad-haram", "latlng": [24.466, 39.614]}
+  {"id": "madinah-h08", "kind": "hotel", "name": "Al Eiman Taibah Hotel", "name_ar": "فندق الإيمان طيبة", "tier": "economy", "area": "mad-haram", "latlng": [24.466, 39.614]},
+  {"id": "madinah-r12", "kind": "cafe", "name": "Lider Cafe", "name_ar": "لايدر كاف", "latlng": [24.464847, 39.610726], "latlng_source": "osm", "osm_id": "node/6245373583"},
+  {"id": "madinah-r13", "kind": "cafe", "name": "أريس كافيه", "name_ar": "أريس كافيه", "latlng": [24.449698, 39.621468], "latlng_source": "osm", "osm_id": "node/8025519511"},
+  {"id": "madinah-r14", "kind": "cafe", "name": "قهوة موكا", "name_ar": "قهوة موكا", "latlng": [24.450086, 39.622436], "latlng_source": "osm", "osm_id": "node/8025522518"},
+  {"id": "madinah-r15", "kind": "cafe", "name": "MOODY CAFFE", "name_ar": "مودي كافيه", "latlng": [24.421684, 39.636174], "latlng_source": "osm", "osm_id": "node/9091417248"},
+  {"id": "madinah-r16", "kind": "cafe", "name": "Taste of Morocco", "name_ar": "المذاق المغربي", "latlng": [24.441199, 39.620066], "latlng_source": "osm", "osm_id": "node/5086631723"}
 ]

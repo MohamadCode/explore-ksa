@@ -7,7 +7,7 @@ Two parsers produce the same Intent:
 The agent tries the LLM first and silently falls back to the rules, so the demo
 works offline and never breaks if the API is down (report §4.3 safety requirement).
 
-City: the platform covers six cities (data/seed/cities.json). The city the user names wins;
+City: the platform covers eight cities (data/seed/cities.json). The city the user names wins;
 otherwise the city currently open in the interface is used. Unsupported cities → out_of_scope.
 """
 from __future__ import annotations
@@ -22,7 +22,7 @@ from agent.data import DEFAULT_CITY, load_cities
 SEED = Path(__file__).resolve().parent.parent / "data" / "seed"
 
 INTERESTS = ["heritage", "sea", "art", "shopping", "family", "relax", "night",
-             "seafood", "local_food", "coffee", "beach", "religious"]
+             "seafood", "local_food", "coffee", "beach", "religious", "nature"]
 STYLES = ["economy", "balanced", "premium"]
 HOTEL_TIERS = ["economy", "midscale", "upscale", "luxury"]
 
@@ -98,11 +98,11 @@ def _n(w: str) -> str:
 
 
 # ---------------------------------------------------------------- cities
-OTHER_CITIES = {"ابها": "أبها", "العلا": "العلا", "الطايف": "الطائف", "الطائف": "الطائف", "تبوك": "تبوك",
+OTHER_CITIES = {"العلا": "العلا", "تبوك": "تبوك",
                 "ينبع": "ينبع", "حايل": "حائل", "حائل": "حائل", "جازان": "جازان", "جيزان": "جازان",
                 "نجران": "نجران", "الباحه": "الباحة", "الاحساء": "الأحساء", "القصيم": "القصيم", "بريده": "بريدة",
-                "دبي": "دبي", "القاهره": "القاهرة", "dubai": "دبي", "alula": "العلا", "abha": "أبها",
-                "taif": "الطائف", "tabuk": "تبوك", "yanbu": "ينبع", "cairo": "القاهرة"}
+                "دبي": "دبي", "القاهره": "القاهرة", "dubai": "دبي", "alula": "العلا",
+                "tabuk": "تبوك", "yanbu": "ينبع", "cairo": "القاهرة"}
 # a city name right after these words is not the destination: "من الرياض" (from), "باب مكة", "طريق مكة"
 _NOT_DEST_BEFORE = {"من", "باب", "طريق", "from"}
 
@@ -164,6 +164,7 @@ INTEREST_WORDS = {
     "coffee": ["قهوه", "كوفي", "كافيه", "مقهي", "coffee", "cafe"],
     "religious": ["ديني", "دينيه", "روحاني", "روحانيه", "مساجد", "مزارات", "عمره", "السيره النبويه",
                   "religious", "mosques", "umrah", "ziyarah"],
+    "nature": ["طبيعه", "الطبيعه", "جبال", "الجبال", "ضباب", "الضباب", "مطلات", "اطلاله", "خضره", "الورد", "مزارع", "nature", "mountain", "mountains", "hiking", "fog", "views"],
 }
 
 
@@ -294,7 +295,8 @@ def describe(it: Intent) -> list[str]:
                 "friends": f"أصدقاء ({it.travelers})"}[it.group])
     names = {"heritage": "تاريخ وتراث", "sea": "البحر", "beach": "شواطئ", "art": "فنون", "shopping": "تسوق",
              "family": "مناسب للعائلة", "relax": "هدوء", "night": "سهرة", "seafood": "مأكولات بحرية",
-             "local_food": "أكل محلي", "coffee": "قهوة", "religious": "زيارة دينية"}
+             "local_food": "أكل محلي", "coffee": "قهوة", "religious": "زيارة دينية",
+             "nature": "طبيعة وجبال"}
     out += [names[i] for i in it.interests if i in names and not (i == "family" and it.group == "family")]
     if it.good_food:
         out.append("مطعم مميز")

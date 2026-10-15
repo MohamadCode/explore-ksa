@@ -1,0 +1,100 @@
+{
+ "areas": {
+  "abh-center": "The old heart of the city: Al-Muftaha village with its painted walls, the Art Street, the Tuesday market, and cafés on the heights above the fog.",
+  "abh-east": "The hills east of the city: Abha View Point, Aryash, the Al-Qatt Al-Aseeri museum, and cafés and seating for the sunset.",
+  "abh-rijal": "West of Abha on the Sarawat slopes: the stone village of Rijal Almaa and its visitor centre, and the Al-Sammaa pass viewpoint on the road from Al-Soudah.",
+  "abh-khamis": "The neighbouring city to the east: the historic Al-Mushait palaces and the boulevard with its shops and restaurants."
+ },
+ "attractions": {
+  "abh-muftaha": {
+   "type": "Heritage village & art",
+   "desc": "A heritage quarter in the heart of Abha turned art village: narrow alleys, walls painted with the geometric Al-Qatt Al-Asiri patterns, and studios of local artists.",
+   "why": "The best start for understanding Al-Qatt art and the spirit of Abha.",
+   "hours": "Open to walk around; gallery hours vary"
+  },
+  "abh-art-street": {
+   "type": "Art street",
+   "desc": "A street in central Abha with around ten art galleries and a theatre, plus restaurants and cafés.",
+   "why": "An evening walk between galleries and cafés.",
+   "hours": "Mostly in the evening"
+  },
+  "abh-thulatha": {
+   "type": "Traditional market",
+   "desc": "One of Aseer's oldest markets, in central Abha, mixing local products and traditional crafts with modern shops.",
+   "why": "For Aseer products and traditional gifts.",
+   "hours": "Busiest on Tuesdays; check hours before you go"
+  },
+  "abh-raqdi-museum": {
+   "type": "Heritage museum",
+   "desc": "An old Aseeri house showing the region's heritage and examples of Al-Qatt Al-Asiri, the wall art of Aseer's women.",
+   "why": "A short indoor visit that rounds off Al-Muftaha.",
+   "hours": "Check opening hours before you go"
+  },
+  "abh-qatt-museum": {
+   "type": "Art museum",
+   "desc": "A museum devoted to Al-Qatt Al-Asiri and the life of Aseer's women: walls covered in geometric colour and traditional household pieces.",
+   "why": "To see Al-Qatt art up close, inside a home.",
+   "hours": "Check opening hours before you go"
+  },
+  "abh-viewpoint": {
+   "type": "Viewpoint",
+   "desc": "A high point over Abha's green mountains, popular with photographers at sunset, with cafés and seating nearby.",
+   "why": "Best at sunset.",
+   "hours": "Open"
+  },
+  "abh-aryash": {
+   "type": "Viewpoint & outdoor seating",
+   "desc": "A viewpoint and outdoor seating area known for its cool breeze and views over Abha's green highlands; for sunsets, picnics and stargazing.",
+   "why": "A calm sit above the fog in the late afternoon.",
+   "hours": "Check opening hours before you go"
+  },
+  "abh-rashid-mall": {
+   "type": "Shopping mall",
+   "desc": "A hilltop mall with known brands, restaurants, a cinema and a kids' zone, looking over the valley.",
+   "why": "An indoor family option for the evening.",
+   "hours": "Usually afternoon to midnight; check before you go"
+  },
+  "abh-rijal": {
+   "type": "Heritage village",
+   "desc": "A village of multi-storey stone houses about 45 km from Abha, with some 700 years of history and a 20-section museum of local objects.",
+   "why": "Aseer's best-known heritage site; give it half a day.",
+   "hours": "Check opening hours before you go"
+  },
+  "abh-rijal-center": {
+   "type": "Visitor centre & museum",
+   "desc": "A centre telling the history of Aseer from prehistoric times to the Saudi era, with modern displays.",
+   "why": "Start here before walking the village.",
+   "hours": "Check opening hours before you go"
+  },
+  "abh-sammaa": {
+   "type": "Mountain viewpoint",
+   "desc": "A viewpoint on the pass road linking the Al-Soudah peaks with the villages of Rijal Almaa, with wide views of mountains and valleys.",
+   "why": "A short stop on the way to Rijal Almaa.",
+   "hours": "Open"
+  },
+  "abh-mushait-palaces": {
+   "type": "Historic palace",
+   "desc": "A landmark from the era of King Abdulaziz in Khamis Mushait, in traditional Aseeri architecture, restored to host cultural events.",
+   "why": "Khamis Mushait's main historic sight.",
+   "hours": "Check opening hours before you go"
+  },
+  "abh-khamis-boulevard": {
+   "type": "Shopping & dining street",
+   "desc": "A lively street of shops, restaurants and cafés in Khamis Mushait.",
+   "why": "An evening of shopping and dinner.",
+   "hours": "Mostly in the evening"
+  }
+ },
+ "events": {
+  "evt-aseer-season": {
+   "season": "Summer; the 2026 edition ran from June to September",
+   "venue": "Venues across Abha and the Aseer region",
+   "desc": "A summer season of cultural and entertainment events and outdoor activities in the Aseer highlands."
+  },
+  "evt-maraya-view": {
+   "season": "Every summer, 1 June to 30 September",
+   "venue": "Hills east of Abha",
+   "desc": "Summer evenings with daily theatre, folk music and laser shows, with open-air cafés and restaurants."
+  }
+ }
+}

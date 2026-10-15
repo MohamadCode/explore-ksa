@@ -1,0 +1,94 @@
+{
+ "areas": {
+  "tif-balad": "Old Taif: alleys and markets for perfume and spices, Al-Kaaki Palace on Al-Salama Street, and restaurants in heritage houses.",
+  "tif-east": "East of the centre: Ar-Ruddaf park among the rocks, the Earus Almasayif and Al Shareef museums, and City Walk for the evening.",
+  "tif-hada": "On the mountain road to Makkah: Al-Hada Mountain, rose farms and rosewater factories, and Berry Village.",
+  "tif-shafa": "Taif's highest ground to the south: Al-Shafa Mountain with its fog and juniper, rose farms and mountain cafés."
+ },
+ "attractions": {
+  "tif-balad": {
+   "type": "Historic district & markets",
+   "desc": "Old Taif: narrow alleys, heritage buildings and old mosques, with markets for perfume, spices and crafts; once a major stop on the pilgrim route.",
+   "why": "For rosewater and perfume from the old market.",
+   "hours": "Markets are busiest after Asr"
+  },
+  "tif-kaaki": {
+   "type": "Historic palace",
+   "desc": "A palace on Al-Salama Street built of juniper wood, granite and coloured glass, mixing a Roman style with Hijazi decoration.",
+   "why": "A short photo stop on an Al-Balad walk.",
+   "hours": "Check whether it is open to visitors before you go"
+  },
+  "tif-earus-museum": {
+   "type": "Heritage museum",
+   "desc": "A museum in a heritage building showing objects and traditional crafts from Taif's history.",
+   "why": "A good introduction to Taif before exploring.",
+   "hours": "Check opening hours before you go"
+  },
+  "tif-shareef-museum": {
+   "type": "Museum",
+   "desc": "A private museum in a traditional building: old weapons, coins, costumes and household items from the Hejaz, with guided tours.",
+   "why": "For lovers of old objects.",
+   "hours": "Check opening hours before you go"
+  },
+  "tif-ruddaf": {
+   "type": "Park",
+   "desc": "A park among Taif's granite rocks and fresh air, with interactive fountains and live music shows.",
+   "why": "A family stroll in the late afternoon.",
+   "hours": "Mostly in the evening"
+  },
+  "tif-city-walk": {
+   "type": "Promenade",
+   "desc": "A modern promenade for families and young people with restaurants, cafés, shops and seasonal pop-ups; lively at night.",
+   "why": "An easy evening out with dinner.",
+   "hours": "Evenings until late"
+  },
+  "tif-hada-mountain": {
+   "type": "Mountain & viewpoint",
+   "desc": "One of the best-known Sarawat mountains on the Taif–Makkah road, with a winding road that gets cooler as you climb.",
+   "why": "The view over the winding road at sunset.",
+   "hours": "Open"
+  },
+  "tif-rose-farm": {
+   "type": "Rose farm",
+   "desc": "Farms of the famous Taif rose, prized for its scent and oil; in spring the fields bloom and you can watch traditional distillation.",
+   "why": "Best in the rose season.",
+   "hours": "Best in spring (rose season); check before you go"
+  },
+  "tif-rose-factories": {
+   "type": "Rosewater factories",
+   "desc": "Factories showing how rosewater and rose oil are made, selling Taif rose products.",
+   "why": "Rosewater straight from the source.",
+   "hours": "Check opening hours before you go"
+  },
+  "tif-berry-village": {
+   "type": "Family farm",
+   "desc": "A family farm for picking strawberries and berries in season, with local produce stalls, juices and picnic spots.",
+   "why": "A fun activity for children.",
+   "hours": "Seasonal; check before you go"
+  },
+  "tif-shafa-mountain": {
+   "type": "Mountain & viewpoint",
+   "desc": "A peak over 2,500 m, wrapped in fog and juniper scent, looking over the Tihama plains and orchards of pomegranate, grapes and figs.",
+   "why": "The coolest spot in Taif in summer.",
+   "hours": "Open"
+  },
+  "tif-sufyani-roses": {
+   "type": "Rose farm",
+   "desc": "A family-run rose farm known for its inherited distillation methods; watch rosewater being made and buy oils and perfumes.",
+   "why": "The full traditional distillation experience.",
+   "hours": "Best in spring; check before you go"
+  }
+ },
+ "events": {
+  "evt-taif-seasons": {
+   "season": "Summer; the 2025 edition ran from 27 July to 30 September",
+   "venue": "Al-Hada and Al-Kar",
+   "desc": "A daily event in the Taif highlands: food trucks, a farmers' and crafts market, music and cultural shows, and children's activities."
+  },
+  "evt-taif-roses": {
+   "season": "Spring, when the roses bloom and are picked",
+   "venue": "Rose farms in Al-Hada and Al-Shafa",
+   "desc": "Taif roses bloom in spring: the farms fill with visitors and the distilleries work at full capacity."
+  }
+ }
+}
