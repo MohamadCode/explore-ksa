@@ -404,6 +404,89 @@ class TestOfficialSources(unittest.TestCase):
         self.assertEqual({c["slug"] for c in data["cities"]} >= {"abha", "taif"}, True)
 
 
+class TestLivePrices(unittest.TestCase):
+    """Live hotel prices (Google Hotels via SerpApi). Responses below follow SerpApi's documented shape;
+    no network and no key are needed to run them."""
+    HOTEL = {"id": "h-taif-h01", "name": "Warwick Taif Hotel", "name_ar": "فندق ورويك الطائف", "city": "taif"}
+
+    def stay(self):
+        from datetime import date, timedelta
+        d = date.today() + timedelta(days=20)
+        return d.isoformat(), (d + timedelta(days=2)).isoformat()
+
+    def setUp(self):
+        from collect import live_prices
+        live_prices._cache.clear()
+        self.lp = live_prices
+
+    def test_list_then_details(self):
+        calls = []
+
+        def fake(params):
+            calls.append(params)
+            if "property_token" not in params:
+                return {"properties": [
+                    {"type": "hotel", "name": "Swiss International Taif", "property_token": "x", "prices": []},
+                    {"type": "hotel", "name": "Warwick Taif", "property_token": "tok1", "link": "https://w.example",
+                     "prices": [{"source": "Booking.com", "rate_per_night": {"extracted_lowest": 420}}]}]}
+            return {"name": "Warwick Taif", "featured_prices": [
+                {"source": "Warwick Hotels", "official": True, "link": "https://warwick.example",
+                 "rate_per_night": {"extracted_lowest": 405, "extracted_before_taxes_fees": 350},
+                 "total_rate": {"extracted_lowest": 810}}],
+                "prices": [{"source": "Booking.com", "link": "https://b.example", "rate_per_night": {"extracted_lowest": 420}},
+                           {"source": "Agoda", "link": "https://a.example", "rate_per_night": {"extracted_lowest": 398}},
+                           {"source": "Expedia", "rate_per_night": {"extracted_lowest": 0}}]}
+        cin, cout = self.stay()
+        r = self.lp.live_prices(self.HOTEL, "Taif", cin, cout, 2, fetch=fake)
+        self.assertEqual(calls[0]["q"], "Warwick Taif Hotel Taif")
+        self.assertEqual((calls[0]["currency"], calls[0]["gl"]), ("SAR", "sa"))
+        self.assertEqual(calls[1]["property_token"], "tok1")
+        self.assertEqual([o["site"] for o in r["offers"]], ["Agoda", "Warwick Hotels", "Booking.com"])  # cheapest first, no zero price
+        self.assertEqual((r["cheapest"], r["nights"], r["offers"][0]["total"]), ("Agoda", 2, 796))
+        self.assertTrue(r["offers"][1]["official"])
+        # the same stay again comes from the cache: no new search is spent
+        self.assertTrue(self.lp.live_prices(self.HOTEL, "Taif", cin, cout, 2, fetch=lambda p: self.fail("not cached"))["cached"])
+
+    def test_direct_property_answer_needs_one_search(self):
+        calls = []
+
+        def fake(params):
+            calls.append(params)
+            return {"name": "Warwick Taif Hotel", "property_token": "t",
+                    "prices": [{"source": "Trip.com", "rate_per_night": {"extracted_lowest": 380}},
+                               {"source": "Booking.com", "rate_per_night": {"extracted_lowest": 410}}]}
+        cin, cout = self.stay()
+        r = self.lp.live_prices(self.HOTEL, "Taif", cin, cout, 1, fetch=fake)
+        self.assertEqual((len(calls), r["cheapest"]), (1, "Trip.com"))
+
+    def test_wrong_hotel_is_not_shown(self):
+        cin, cout = self.stay()
+        with self.assertRaises(self.lp.PriceError) as e:
+            self.lp.live_prices(self.HOTEL, "Taif", cin, cout, 2,
+                                fetch=lambda p: {"properties": [{"type": "hotel", "name": "Hilton Garden Inn Riyadh"}]})
+        self.assertEqual(e.exception.reason, "not_found")
+
+    def test_bad_dates_and_missing_key(self):
+        with self.assertRaises(self.lp.PriceError):
+            self.lp.check_stay("2020-01-01", "2020-01-03", 2)
+        cin, cout = self.stay()
+        with self.assertRaises(self.lp.PriceError):
+            self.lp.check_stay(cout, cin, 2)
+        with mock.patch.dict("os.environ", {}, clear=True):
+            self.assertFalse(self.lp.available())
+            with self.assertRaises(self.lp.PriceError) as e:
+                self.lp.live_prices(self.HOTEL, "Taif", cin, cout, 2)
+            self.assertEqual(e.exception.reason, "no_key")
+
+    def test_endpoint_without_key_falls_back_cleanly(self):
+        import app
+        cin, cout = self.stay()
+        with mock.patch.dict("os.environ", {}, clear=True):
+            r = app.app.test_client().get(f"/api/hotel-prices/h-taif-h01?check_in={cin}&check_out={cout}&adults=2")
+        self.assertEqual((r.status_code, r.get_json()["reason"]), (503, "no_key"))
+        self.assertEqual(app.app.test_client().get("/api/hotel-prices/att-nasseef").status_code, 404)
+
+
 class TestDataConnectors(unittest.TestCase):
     def test_google_normalize(self):
         from collect.google_places import normalize

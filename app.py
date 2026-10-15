@@ -6,7 +6,8 @@ Run:
     pip install -r requirements.txt
     python app.py                     # → http://localhost:5000  (and http://<this-computer's-IP>:5000 on the same Wi-Fi)
 
-Optional keys (see .env.example): ANTHROPIC_API_KEY, GOOGLE_MAPS_API_KEY, BOOKING_API_TOKEN/BOOKING_AFFILIATE_ID
+Optional keys (see .env.example): ANTHROPIC_API_KEY, SERPAPI_API_KEY (live hotel prices), GOOGLE_MAPS_API_KEY,
+BOOKING_API_TOKEN/BOOKING_AFFILIATE_ID
 """
 import os
 import socket
@@ -18,6 +19,7 @@ from flask import Flask, Response, abort, jsonify, request, send_from_directory
 from agent import llm
 from agent.core import handle
 from agent.data import get_store
+from collect import live_prices
 from collect.hotel_rates import get_provider
 
 ROOT = Path(__file__).resolve().parent
@@ -54,6 +56,7 @@ def health():
         "llm": "claude" if llm.available() else "rules only (set ANTHROPIC_API_KEY)",
         "google_places": bool(os.environ.get("GOOGLE_MAPS_API_KEY")),
         "hotel_prices": get_provider().name,
+        "live_hotel_prices": live_prices.available(),
         "counts": {"attractions": len(s.attractions), "hotels": len(s.hotels), "restaurants": len(s.restaurants)},
         "cities": {slug: {"attractions": len(v.attractions), "hotels": len(v.hotels), "restaurants": len(v.restaurants)}
                    for slug, v in ((c, s.for_city(c)) for c in s.cities)},
@@ -83,6 +86,22 @@ def place(pid):
     view = s.for_city(item["city"])
     near = [{"id": x["id"], "name": view.display_name(x), "kind": x.get("kind"), "km": d} for d, x in view.nearby(item, limit=8)]
     return jsonify({"place": {k: v for k, v in item.items() if k != "lat_lng"}, "nearby": near})
+
+
+@app.get("/api/hotel-prices/<hid>")
+def hotel_prices(hid):
+    """Live prices from many booking sites for one hotel and stay (collect/live_prices.py).
+    The SerpApi key stays on the server; without it the browser keeps the search links."""
+    s = get_store()
+    hotel = s.by_id.get(hid)
+    if not hotel or hotel.get("kind") != "hotel":
+        abort(404)
+    a = request.args
+    try:
+        return jsonify(live_prices.live_prices(hotel, s.cities[hotel["city"]]["name_en"], a.get("check_in", ""),
+                                               a.get("check_out", ""), a.get("adults", 2), a.get("lang", "en")))
+    except live_prices.PriceError as e:
+        return jsonify({"ok": False, "reason": e.reason}), e.status
 
 
 @app.get("/api/photo/<path:photo_ref>")
