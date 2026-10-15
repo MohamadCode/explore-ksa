@@ -127,7 +127,7 @@
     if (!serverOK) { n.textContent = T().modeNoServer; return; }
     try {
       if (!health) health = await (await fetch("/api/health")).json();
-      n.textContent = T().modeServer(health.llm === "claude", health.hotel_prices === "booking");
+      n.textContent = T().modeServer(health.llm === "claude", health.hotel_prices === "booking" || !!health.live_hotel_prices);
     } catch { serverOK = false; setModeNote(); }
   }
 
@@ -472,6 +472,7 @@
       </div>
       <p class="cmp-nights" id="cmp-nights">${esc(L.nights(nightsOf(stay)))}</p>
       ${est || avg ? `<div class="cmp-ests">${est}${avg}</div>` : ""}
+      <div class="cmp-live" id="cmp-live" hidden></div>
       <ul class="cmp-list" id="cmp-list">${compareRows(x)}</ul>
       <p class="cmp-note">${esc(L.note)}</p>
     </section>`;
@@ -487,8 +488,48 @@
       $("#cmp-nights").textContent = T().cmp.nights(nightsOf(stay));
       const hrefs = Object.fromEntries(compareSites(x).map(([k, , , h]) => [k, h]));
       $$("#cmp-list .cmp-go").forEach((a) => { a.href = hrefs[a.dataset.site]; });
+      liveIdle(x);
     };
     [fin, fout, fad, frm].forEach((el) => el.addEventListener("change", sync));
+    liveIdle(x);
+  }
+  // Live prices: the server asks Google Hotels (via SerpApi) for every booking site's price for these dates.
+  // Shown only when the server has a key (health.live_hotel_prices); otherwise the links above stay the way to compare.
+  async function liveOK() {
+    if (!serverOK) return false;
+    try { if (!health) health = await (await fetch("/api/health")).json(); } catch { return false; }
+    return !!health.live_hotel_prices;
+  }
+  async function liveIdle(x) {
+    const box = $("#cmp-live");
+    if (!box || !(await liveOK())) return;
+    const L = T().cmp.live;
+    box.hidden = false;
+    box.innerHTML = `<button type="button" class="btn btn-primary btn-sm" id="cmp-live-go">${esc(L.go)}</button><small>${esc(L.hint)}</small>`;
+    $("#cmp-live-go").addEventListener("click", () => liveFetch(x));
+  }
+  async function liveFetch(x) {
+    const box = $("#cmp-live"), L = T().cmp.live;
+    box.innerHTML = `<p class="cmp-live-wait">${esc(L.wait)}</p>`;
+    const q = new URLSearchParams({ check_in: stay.in, check_out: stay.out, adults: stay.adults, lang: EN() ? "en" : "ar" });
+    let r;
+    try { r = await (await fetch(`/api/hotel-prices/${encodeURIComponent(x.id)}?${q}`)).json(); } catch { r = { ok: false, reason: "upstream" }; }
+    if (!$("#cmp-live")) return;                           // the user left the page meanwhile
+    if (!r.ok) {
+      box.innerHTML = `<p class="cmp-live-miss">${esc(L.miss[r.reason] || L.miss.upstream)}</p><button type="button" class="linkish" id="cmp-live-go">${esc(L.retry)}</button>`;
+      $("#cmp-live-go").addEventListener("click", () => liveFetch(x));
+      return;
+    }
+    const low = r.offers[0], vsEst = x.price_per_night ? low.per_night - x.price_per_night : null;
+    const time = new Date(r.fetched_at).toLocaleTimeString(EN() ? "en-GB" : "ar-SA", { hour: "2-digit", minute: "2-digit" });
+    box.innerHTML = `<p class="cmp-live-best"><span>${esc(L.best)}</span><strong>${esc(L.night(sar(low.per_night)))}</strong>
+        <small>${esc(L.on(low.site))}${vsEst !== null ? ` · ${esc(L.vsEst(vsEst, sar(Math.abs(vsEst))))}` : ""}</small></p>
+      <ul class="cmp-live-list">${r.offers.map((o, i) => `<li${i === 0 ? ' class="low"' : ""}>
+        <span class="cmp-site">${o.logo ? `<img src="${esc(o.logo)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : ""}<strong>${esc(o.site)}</strong>
+          ${o.official ? `<em>${esc(L.official)}</em>` : ""}${o.free_cancellation ? `<em>${esc(L.freeCancel)}</em>` : ""}</span>
+        <span class="cmp-price"><strong>${esc(sar(o.per_night))}</strong><small>${esc(L.total(sar(o.total), r.nights))}</small></span>
+        ${o.link ? `<a class="cmp-go" href="${esc(o.link)}" target="_blank" rel="noopener">${esc(L.book)}</a>` : "<span></span>"}</li>`).join("")}</ul>
+      <p class="cmp-note">${esc(L.foot(time, stay.rooms > 1))}${r.google_link ? ` · <a href="${esc(r.google_link)}" target="_blank" rel="noopener">Google Hotels ↗</a>` : ""}</p>`;
   }
   function renderDetail(x) {
     const L = T(), F = L.facts;

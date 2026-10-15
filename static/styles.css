@@ -593,6 +593,20 @@ input[type="range"] { width: 100%; accent-color: var(--sea); }
 .cmp-go { font-weight: 600; text-decoration: none; white-space: nowrap; }
 .cmp-go:hover { text-decoration: underline; }
 .cmp-note { margin: 0; font-size: .75rem; color: var(--ink-2); }
+.cmp-live { display: grid; gap: 10px; justify-items: start; padding: 12px; border: 1px dashed var(--rule); border-radius: var(--radius); }
+.cmp-live > small, .cmp-live-wait, .cmp-live-miss { margin: 0; font-size: var(--s-1); color: var(--ink-2); }
+.cmp-live-best { margin: 0; display: grid; gap: 2px; }
+.cmp-live-best span { font-size: var(--s-1); color: var(--ink-2); }
+.cmp-live-best strong { font-size: var(--s1); color: var(--sea); }
+.cmp-live-best small { font-size: .75rem; color: var(--ink-2); }
+.cmp-live-list { list-style: none; margin: 0; padding: 0; width: 100%; }
+.cmp-live-list li { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; align-items: center; gap: 12px; padding: 8px 0; border-top: 1px solid var(--rule); }
+.cmp-live-list li.low .cmp-price strong { color: var(--ok, var(--sea)); }
+.cmp-live-list .cmp-site { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.cmp-live-list img { width: 18px; height: 18px; border-radius: 4px; }
+.cmp-live-list em { font-style: normal; font-size: .7rem; padding: 1px 6px; border-radius: 999px; background: var(--sea-wash); color: var(--sea); }
+.cmp-price { display: grid; text-align: end; }
+.cmp-price small { font-size: .7rem; color: var(--ink-2); }
 @media (max-width: 560px) { .cmp-fields { grid-template-columns: 1fr 1fr; } }
 
 /* ---------- free photos (Wikimedia Commons) with the credit their licence requires */

@@ -41,6 +41,7 @@ Optional keys — copy `.env.example` to `.env`:
 | Key | What it switches on |
 |---|---|
 | `ANTHROPIC_API_KEY` | Claude reads the request (better understanding of free Arabic). Without it, the rule-based Saudi-dialect parser is used. |
+| `SERPAPI_API_KEY` | **Live hotel prices**: the hotel panel gets a "Show live prices" button that lists every booking site's price for the chosen dates (Booking.com, Agoda, Expedia, Trip.com, the hotel's own site…), cheapest first, from Google Hotels via [SerpApi](https://serpapi.com/google-hotels-api). Free plan: 250 searches a month; answers are cached 6 h and `LIVE_PRICES_DAILY_CAP` (default 60) protects the quota. Without the key the panel keeps its search links. |
 | `GOOGLE_MAPS_API_KEY` | `python -m collect.google_places` adds ratings, Google price levels, opening hours, photos — and verifies the coordinates of the hand-curated cities. |
 | `BOOKING_API_TOKEN` + `BOOKING_AFFILIATE_ID` | Live hotel prices from the Booking.com Demand API (requires an approved Booking.com affiliate account). |
 
