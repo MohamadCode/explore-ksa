@@ -21,5 +21,17 @@
   {"id": "makkah-h06", "kind": "hotel", "name": "Novotel Makkah Thakher City", "name_ar": "نوفوتيل مكة ذاخر", "tier": "midscale", "area": "mak-haram", "latlng": [21.432, 39.814]},
   {"id": "makkah-h07", "kind": "hotel", "name": "Le Méridien Makkah", "name_ar": "لو ميريديان مكة", "tier": "midscale", "area": null, "latlng": [21.399, 39.817]},
   {"id": "makkah-h08", "kind": "hotel", "name": "ibis Styles Makkah", "name_ar": "إيبيس ستايلز مكة", "tier": "economy", "area": "mak-aziziyah", "latlng": [21.4105, 39.862]},
-  {"id": "makkah-h09", "kind": "hotel", "name": "Al Kiswah Towers Hotel", "name_ar": "فندق أبراج الكسوة", "tier": "economy", "area": "mak-aziziyah", "latlng": [21.406, 39.866]}
+  {"id": "makkah-h09", "kind": "hotel", "name": "Al Kiswah Towers Hotel", "name_ar": "فندق أبراج الكسوة", "tier": "economy", "area": "mak-aziziyah", "latlng": [21.406, 39.866]},
+  {"id": "makkah-r15", "kind": "restaurant", "name": "Kabab bin Ali", "name_ar": "مطاعم ومطابخ بن علي", "cuisine": "kebab", "latlng": [21.43396, 39.81789], "latlng_source": "osm", "osm_id": "node/5101109809"},
+  {"id": "makkah-r16", "kind": "restaurant", "name": "Restaurant Afandim", "name_ar": "مطعم أفندم", "cuisine": "turkish", "latlng": [21.440172, 39.80144], "latlng_source": "osm", "osm_id": "node/4585761064"},
+  {"id": "makkah-r17", "kind": "restaurant", "name": "Restaurant Makarim as-Sham", "name_ar": "مكارم الشام", "cuisine": "syrian", "latlng": [21.437335, 39.797934], "latlng_source": "osm", "osm_id": "node/4586113662"},
+  {"id": "makkah-r18", "kind": "restaurant", "name": "Restaurant Abdullah as-Sendi", "name_ar": "مطبق السندي", "cuisine": "regional", "tags": ["local"], "latlng": [21.439066, 39.833627], "latlng_source": "osm", "osm_id": "node/3998027190"},
+  {"id": "makkah-r19", "kind": "restaurant", "name": "ad-Dar Mischwaat as-Shamia", "name_ar": "الدار للمشويات الشامية", "cuisine": "grill", "latlng": [21.442131, 39.811523], "latlng_source": "osm", "osm_id": "node/5081787576"},
+  {"id": "makkah-r20", "kind": "restaurant", "name": "Raydan Restaurant", "name_ar": "مطابخ ومطاعم ريدان", "cuisine": "regional", "latlng": [21.413523, 39.86461], "latlng_source": "osm", "osm_id": "way/676112543"},
+  {"id": "makkah-r21", "kind": "restaurant", "name": "AmoHamza", "name_ar": "عمو حمزة", "cuisine": "seafood", "latlng": [21.38502, 39.877296], "latlng_source": "osm", "osm_id": "node/5076848801"},
+  {"id": "makkah-r22", "kind": "restaurant", "name": "Turkish Al Mazaq (Turkish Taste)", "name_ar": "المذاق التركي", "cuisine": "turkish", "latlng": [21.428177, 39.85601], "latlng_source": "osm", "osm_id": "node/4585884067"},
+  {"id": "makkah-r23", "kind": "cafe", "name": "Narjes Tea Lounge", "name_ar": null, "latlng": [21.419176, 39.825051], "latlng_source": "osm", "osm_id": "node/6286923964"},
+  {"id": "makkah-r24", "kind": "cafe", "name": "Ashoor Cafe - 4th Floor", "name_ar": null, "latlng": [21.420961, 39.821761], "latlng_source": "osm", "osm_id": "node/6336272614"},
+  {"id": "makkah-r25", "kind": "cafe", "name": "Barn's", "name_ar": "بارنز", "latlng": [21.417671, 39.859646], "latlng_source": "osm", "osm_id": "node/6333122479"},
+  {"id": "makkah-r26", "kind": "cafe", "name": "im coffee", "name_ar": "أي أم كوفي", "latlng": [21.390884, 39.882373], "latlng_source": "osm", "osm_id": "node/9739615213"}
 ]

@@ -13,5 +13,9 @@
   {"id": "dammam-h01", "kind": "hotel", "name": "Sheraton Dammam Hotel & Towers", "name_ar": "شيراتون الدمام", "tier": "upscale", "stars": 5, "area": "dmm-center", "latlng": [26.431, 50.106]},
   {"id": "dammam-h02", "kind": "hotel", "name": "Park Inn by Radisson Dammam", "name_ar": "بارك إن باي راديسون الدمام", "tier": "midscale", "area": "dmm-center", "latlng": [26.4325, 50.104]},
   {"id": "dammam-h03", "kind": "hotel", "name": "Novotel Dammam Business Park", "name_ar": "نوفوتيل الدمام بزنس بارك", "tier": "midscale", "area": null, "latlng": [26.383, 50.158]},
-  {"id": "dammam-h04", "kind": "hotel", "name": "Braira Dammam", "name_ar": "بريرا الدمام", "tier": "economy", "area": "dmm-center", "latlng": [26.429, 50.098]}
+  {"id": "dammam-h04", "kind": "hotel", "name": "Braira Dammam", "name_ar": "بريرا الدمام", "tier": "economy", "area": "dmm-center", "latlng": [26.429, 50.098]},
+  {"id": "dammam-h05", "kind": "hotel", "name": "Boudl Alshatea", "name_ar": "بودل الشاطئ", "latlng": [26.453982, 50.121306], "latlng_source": "osm", "osm_id": "way/278058353"},
+  {"id": "dammam-h06", "kind": "hotel", "name": "Watheer", "name_ar": "وثير", "latlng": [26.453282, 50.124788], "latlng_source": "osm", "osm_id": "way/278059893"},
+  {"id": "dammam-h07", "kind": "hotel", "name": "Ramada by Wyndham", "name_ar": null, "latlng": [26.459479, 50.090738], "latlng_source": "osm", "osm_id": "node/11840775269"},
+  {"id": "dammam-h08", "kind": "hotel", "name": "Dana Rayhaan by Rotana", "name_ar": null, "latlng": [26.454583, 50.112468], "latlng_source": "osm", "osm_id": "node/11459874069"}
 ]

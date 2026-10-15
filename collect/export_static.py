@@ -16,7 +16,7 @@ BOUNDARY = RAW / "jeddah_boundary.geojson"
 
 ATTR_FIELDS = ["id", "city", "name_ar", "name", "type_ar", "area_id", "entry_fee", "fee_is_estimate", "duration_min",
                "slots", "tags", "desc_ar", "why_ar", "hours_ar", "family", "indoor", "lat", "lng", "location_note",
-               "rating", "photo_ref", "maps_url"]
+               "rating", "photo_ref", "maps_url", "source_name", "source_url"]
 HOTEL_FIELDS = ["id", "city", "name", "name_ar", "tier", "stars", "price_per_night", "price_source", "area_id", "lat",
                 "lng", "website", "rating", "photo_ref", "location_note"]
 REST_FIELDS = ["id", "city", "name", "name_ar", "kind", "cuisine", "cuisine_ar", "price_level", "avg_cost", "price_source", "tags",
@@ -26,6 +26,7 @@ CITY_FIELDS = ["slug", "name_ar", "name_en", "region_ar", "center", "bbox", "coo
                "examples", "curated", "plan_placeholder_ar", "data_note_ar",
                "coord_en", "headline_en", "lede_en", "map_cap_en", "areas_note_en", "examples_en", "curated_en",
                "plan_placeholder_en", "sea_label_en", "region_en", "transport", "official_stats", "webook_url"]
+EVENT_FIELDS = ["dates_confirmed", "date_start", "date_end", "dates_source_url", "source_url", "tickets_url", "tickets_source"]
 
 
 def pick(row, fields):
@@ -101,6 +102,7 @@ def main():
         "restaurants": [pick(r, REST_FIELDS) for r in s.restaurants],
         "events": [{"id": e["event_id"], "city": e["city"],
                     **{k: e[k] for k in ("name_ar", "name_en", "season_ar", "months", "venue_ar", "desc_ar", "area_id")},
+                    **pick(e, EVENT_FIELDS),
                     **{f"{k}_en": v for k, v in en[e["city"]]["events"].get(e["event_id"], {}).items()}}
                    for e in s.events],
     }

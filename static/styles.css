@@ -90,6 +90,7 @@ bdi { unicode-bidi: isolate; }
 /* ---------- buttons & inputs */
 .btn { border: 1px solid transparent; border-radius: var(--radius); padding: 10px 18px; cursor: pointer; font-weight: 600; line-height: 1.3; }
 .btn-primary { background: var(--sea); color: var(--salt); }
+.btn-sm { padding: 6px 12px; font-size: .8rem; text-decoration: none; }
 .btn-primary:hover { filter: brightness(1.08); }
 .btn-quiet { background: transparent; border-color: var(--rule); color: var(--ink); }
 .btn-quiet:hover { border-color: var(--sea); color: var(--sea); }
@@ -161,6 +162,9 @@ main { padding-bottom: 48px; }
 .events .ev-name { font-weight: 600; }
 .events .ev-when { font-size: var(--s-1); color: var(--roshan); }
 .events .ev-desc { font-size: var(--s-1); color: var(--ink-2); margin: 0; }
+.events .ev-ok { margin-inline-start: 6px; padding: 1px 8px; border-radius: 999px; background: var(--sea-wash); color: var(--sea); font-size: .75rem; font-weight: 600; text-decoration: none; white-space: nowrap; }
+.events .ev-acts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
+.events-more { margin: 14px 0 0; font-size: var(--s-1); }
 
 /* the six cities, as an index at the foot of the home page */
 .city-cards { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: var(--gap); }
@@ -390,7 +394,8 @@ input[type="range"] { width: 100%; accent-color: var(--sea); }
 /* ---------- city themes
    Jeddah: Red Sea teal + roshan wood (the original palette) · Makkah: the black of the Kiswa + its gold ·
    Madinah: the green of the Green Dome + marble white · Riyadh: Kingdom Centre's night steel + Najdi mud ·
-   Dammam: Gulf navy + dhow teak · Khobar: Water Tower blue + Corniche sunset. */
+   Dammam: Gulf navy + dhow teak · Khobar: Water Tower blue + Corniche sunset ·
+   Abha: Rijal Almaa stone red + Al-Qatt yellow, fog-grey sky · Taif: Taif rose + leaf green. */
 :root { --hero-a: #e3eeee; --hero-b: #f3f5f3; --sk-ink: var(--sea); --sk-fill: var(--paper); --gold: #b88a2e; --dome: #2f8a57; --kaaba: #161616; }
 :root[data-city="makkah"] { --salt: #f7f4ec; --paper: #fffdf8; --ink: #1d1a14; --ink-2: #6a6152; --rule: #e1d9c6; --sea: #2a2620; --sea-wash: #efe6cf;
   --roshan: #94701c; --land: #ece5d6; --water: #d6dfe0; --seg-food: #b98a3e; --seg-act: #7d7464; --hero-a: #ece2c6; --hero-b: #f7f4ec; --sk-ink: #2a2620; --gold: #c4972f; }
@@ -402,6 +407,10 @@ input[type="range"] { width: 100%; accent-color: var(--sea); }
   --roshan: #8a5a2c; --land: #e9e4da; --water: #c9dde8; --hero-a: #d3e3ee; --hero-b: #f1f4f6; --sk-ink: #1a4e6e; }
 :root[data-city="khobar"] { --salt: #f2f5f8; --paper: #ffffff; --ink: #142233; --ink-2: #576779; --rule: #d6dee8; --sea: #2366a5; --sea-wash: #dde8f4;
   --roshan: #bf5a2a; --land: #ece6dc; --water: #c8dcef; --hero-a: #fbe3d2; --hero-b: #dbe8f5; --sk-ink: #2366a5; }
+:root[data-city="abha"] { --salt: #f6f3f1; --paper: #ffffff; --ink: #241a17; --ink-2: #6d5f5a; --rule: #e2d8d3; --sea: #8c3b2a; --sea-wash: #f1e1da;
+  --roshan: #b07a12; --land: #ebe5dd; --water: #d5dfe3; --seg-act: #a2685c; --hero-a: #efe0d6; --hero-b: #e3ebee; --sk-ink: #8c3b2a; }
+:root[data-city="taif"] { --salt: #f7f2f4; --paper: #ffffff; --ink: #26161d; --ink-2: #6e5a63; --rule: #e6d6dd; --sea: #a3375e; --sea-wash: #f4dfe7;
+  --roshan: #4d7a3a; --land: #ebe6df; --water: #d6e0e2; --seg-act: #b06f88; --hero-a: #f5dde6; --hero-b: #e6efe1; --sk-ink: #a3375e; }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) { --hero-a: #13282b; --hero-b: #0d1719; --sk-fill: #132124; --kaaba: #050505; }
   :root:not([data-theme="light"])[data-city="makkah"] { --salt: #12110e; --paper: #1b1915; --ink: #ece6d8; --ink-2: #a89f8c; --rule: #332e25; --sea: #d6b25a; --sea-wash: #2c2718;
@@ -414,6 +423,10 @@ input[type="range"] { width: 100%; accent-color: var(--sea); }
     --roshan: #d5a06c; --land: #18232b; --water: #0e2a3b; --hero-a: #122b3b; --hero-b: #0d151b; --sk-ink: #72b4dc; --sk-fill: #132029; }
   :root:not([data-theme="light"])[data-city="khobar"] { --salt: #0e141b; --paper: #141d27; --ink: #e3e9f0; --ink-2: #95a3b3; --rule: #263444; --sea: #7fb2ea; --sea-wash: #1a2d44;
     --roshan: #ee9a6a; --land: #19212a; --water: #102840; --hero-a: #2a1d1a; --hero-b: #102135; --sk-ink: #7fb2ea; --sk-fill: #141d27; }
+  :root:not([data-theme="light"])[data-city="abha"] { --salt: #15100e; --paper: #1e1714; --ink: #eee4df; --ink-2: #ab9b94; --rule: #3a2c27; --sea: #e39a82; --sea-wash: #35211b;
+    --roshan: #e8b24a; --land: #221b18; --water: #12202a; --hero-a: #2e1d18; --hero-b: #15100e; --sk-ink: #e39a82; --sk-fill: #1e1714; }
+  :root:not([data-theme="light"])[data-city="taif"] { --salt: #160e12; --paper: #1f151a; --ink: #f0e4e9; --ink-2: #ae9aa3; --rule: #3a2a31; --sea: #ec8fb0; --sea-wash: #3a1d29;
+    --roshan: #9cc47e; --land: #221a1e; --water: #12202a; --hero-a: #2f1824; --hero-b: #160e12; --sk-ink: #ec8fb0; --sk-fill: #1f151a; }
 }
 
 /* ---------- hero: the city's landmarks as a line drawing */
@@ -442,6 +455,16 @@ input[type="range"] { width: 100%; accent-color: var(--sea); }
 .sk-wave { fill: none; stroke: var(--sea); stroke-width: 2; opacity: .6; stroke-linecap: round; }
 .sk-sail { fill: var(--sk-fill); stroke: var(--sk-ink); stroke-width: 2; stroke-linejoin: round; }
 .sk-hull { fill: color-mix(in srgb, var(--roshan) 55%, var(--sk-fill)); stroke: var(--roshan); stroke-width: 2; stroke-linejoin: round; }
+.sk-mount { fill: color-mix(in srgb, var(--sea) 12%, var(--sk-fill)); stroke: var(--sk-ink); stroke-width: 2; stroke-linejoin: round; }
+.sk-fog { fill: none; stroke: var(--ink-2); stroke-width: 2; stroke-dasharray: 3 6; stroke-linecap: round; opacity: .7; }
+.sk-stone { fill: color-mix(in srgb, var(--sea) 30%, var(--sk-fill)); }
+.sk-band { fill: none; stroke: var(--paper); stroke-width: 2.5; }
+.sk-win { fill: var(--paper); stroke: var(--sk-ink); stroke-width: 1; }
+.sk-qatt { fill: var(--roshan); }
+.sk-cabin { fill: var(--roshan); stroke: var(--sk-ink); stroke-width: 1.5; }
+.sk-road { fill: none; stroke: var(--roshan); stroke-width: 2; stroke-dasharray: 5 4; stroke-linecap: round; }
+.sk-rose { fill: var(--sea); stroke: var(--sk-ink); stroke-width: 1.5; }
+.sk-leaf { fill: var(--roshan); }
 .skyline-sm svg { max-height: 96px; }
 
 /* ---------- home: the city's sections */
@@ -463,6 +486,8 @@ input[type="range"] { width: 100%; accent-color: var(--sea); }
 .city-card[data-theme-city="jeddah"] { --sk-ink: #0c5b69; --sea: #0c5b69; }
 .city-card[data-theme-city="dammam"] { --sk-ink: #1a4e6e; --sea: #1a4e6e; }
 .city-card[data-theme-city="khobar"] { --sk-ink: #2366a5; --sea: #2366a5; }
+.city-card[data-theme-city="abha"] { --sk-ink: #8c3b2a; --sea: #8c3b2a; --roshan: #b07a12; }
+.city-card[data-theme-city="taif"] { --sk-ink: #a3375e; --sea: #a3375e; --roshan: #4d7a3a; }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) .city-card { --sk-ink: var(--ink-2) !important; --sea: var(--ink) !important; }
 }
@@ -635,6 +660,8 @@ input[type="range"] { width: 100%; accent-color: var(--sea); }
 .pano-city[data-theme-city="jeddah"] { --sk-ink: #0c5b69; }
 .pano-city[data-theme-city="dammam"] { --sk-ink: #1a4e6e; }
 .pano-city[data-theme-city="khobar"] { --sk-ink: #2366a5; }
+.pano-city[data-theme-city="abha"] { --sk-ink: #8c3b2a; --sea: #8c3b2a; --roshan: #b07a12; }
+.pano-city[data-theme-city="taif"] { --sk-ink: #a3375e; --sea: #a3375e; --roshan: #4d7a3a; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .pano-city { --sk-ink: var(--ink-2) !important; } }
 :root[data-theme="dark"] .pano-city { --sk-ink: var(--ink-2) !important; }
 .ksa-cols { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--gap); }

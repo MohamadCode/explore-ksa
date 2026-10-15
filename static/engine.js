@@ -93,7 +93,7 @@
   const any = (t, words) => words.some((w) => match(t, w));
 
   // cities
-  const OTHER_CITIES = { "ابها": "أبها", "العلا": "العلا", "الطايف": "الطائف", "الطائف": "الطائف", "تبوك": "تبوك", "ينبع": "ينبع", "حايل": "حائل", "حائل": "حائل", "جازان": "جازان", "جيزان": "جازان", "نجران": "نجران", "الباحه": "الباحة", "الاحساء": "الأحساء", "القصيم": "القصيم", "بريده": "بريدة", "دبي": "دبي", "القاهره": "القاهرة", "dubai": "دبي", "alula": "العلا", "abha": "أبها", "taif": "الطائف", "tabuk": "تبوك", "yanbu": "ينبع", "cairo": "القاهرة" };
+  const OTHER_CITIES = { "العلا": "العلا", "تبوك": "تبوك", "ينبع": "ينبع", "حايل": "حائل", "حائل": "حائل", "جازان": "جازان", "جيزان": "جازان", "نجران": "نجران", "الباحه": "الباحة", "الاحساء": "الأحساء", "القصيم": "القصيم", "بريده": "بريدة", "دبي": "دبي", "القاهره": "القاهرة", "dubai": "دبي", "alula": "العلا", "tabuk": "تبوك", "yanbu": "ينبع", "cairo": "القاهرة" };
   const NOT_DEST_BEFORE = new Set(["من", "باب", "طريق", "from"]);
   function cityPattern(word) {
     const w = _n(word);
@@ -141,6 +141,7 @@
     local_food: ["اكل شعبي", "شعبي", "اكل محلي", "حجازي", "سعودي", "مطبق", "فول", "نجدي", "local food"],
     coffee: ["قهوه", "كوفي", "كافيه", "مقهي", "coffee", "cafe"],
     religious: ["ديني", "دينيه", "روحاني", "روحانيه", "مساجد", "مزارات", "عمره", "السيره النبويه", "religious", "mosques", "umrah", "ziyarah"],
+    nature: ["طبيعه", "الطبيعه", "جبال", "الجبال", "ضباب", "الضباب", "مطلات", "اطلاله", "خضره", "الورد", "مزارع", "nature", "mountain", "mountains", "hiking", "fog", "views"],
   };
   const byLenDesc = (obj) => Object.entries(obj).sort((a, b) => b[0].length - a[0].length);
   const num = (s) => parseFloat(s.replace(/,/g, ""));
@@ -224,7 +225,7 @@
     if (it.budget_sar) out.push(`الميزانية ${Math.trunc(it.budget_sar).toLocaleString("en-US")} ريال`);
     if (it.mode === "plan") out.push({ 1: "يوم واحد", 2: "يومان" }[it.days] || `${it.days} أيام`);
     out.push({ solo: "شخص واحد", couple: "شخصان", family: `عائلة (${it.travelers})`, friends: `أصدقاء (${it.travelers})` }[it.group]);
-    const names = { heritage: "تاريخ وتراث", sea: "البحر", beach: "شواطئ", art: "فنون", shopping: "تسوق", family: "مناسب للعائلة", relax: "هدوء", night: "سهرة", seafood: "مأكولات بحرية", local_food: "أكل محلي", coffee: "قهوة", religious: "زيارة دينية" };
+    const names = { heritage: "تاريخ وتراث", sea: "البحر", beach: "شواطئ", art: "فنون", shopping: "تسوق", family: "مناسب للعائلة", relax: "هدوء", night: "سهرة", seafood: "مأكولات بحرية", local_food: "أكل محلي", coffee: "قهوة", religious: "زيارة دينية", nature: "طبيعة وجبال" };
     it.interests.forEach((i) => { if (names[i] && !(i === "family" && it.group === "family")) out.push(names[i]); });
     if (it.good_food) out.push("مطعم مميز");
     out.push({ economy: "أسلوب اقتصادي", balanced: "أسلوب متوازن", premium: "أسلوب فاخر" }[it.style]);
@@ -238,7 +239,7 @@
   const STYLE_MAX_TIER = { economy: "midscale", balanced: "upscale", premium: "luxury" };
   const STYLE_FOOD = { economy: [1, 2], balanced: [2, 3], premium: [3, 4] };
   const WALK_KM = 1.2;
-  const INTEREST_TAG_WEIGHTS = { heritage: { heritage: 3, culture: 1.5, museum: 1 }, sea: { sea: 3, night: 0.5 }, beach: { beach: 3.5, sea: 1 }, art: { art: 3, museum: 1.5, culture: 1 }, shopping: { shopping: 3 }, family: { family: 1.5, indoor: 0.5 }, relax: { relax: 2, sea: 1 }, night: { night: 2 }, religious: { religious: 3, heritage: 1 } };
+  const INTEREST_TAG_WEIGHTS = { heritage: { heritage: 3, culture: 1.5, museum: 1 }, sea: { sea: 3, night: 0.5 }, beach: { beach: 3.5, sea: 1 }, art: { art: 3, museum: 1.5, culture: 1 }, shopping: { shopping: 3 }, family: { family: 1.5, indoor: 0.5 }, relax: { relax: 2, sea: 1 }, night: { night: 2 }, religious: { religious: 3, heritage: 1 }, nature: { nature: 3, relax: 1 } };
   const ORDER = ["morning", "lunch", "afternoon", "evening", "dinner"];
   const NOT_A_MEAL = ["ايسكريم", "آيس", "ice cream", "juice", "عصير", "icepresso", "آيسبريسو", "donut"];
   const ll = (x) => [x.lat, x.lng];

@@ -46,7 +46,8 @@ CREATE TABLE attraction (
   name TEXT, name_ar TEXT, type TEXT, type_ar TEXT, entry_fee REAL, fee_is_estimate INTEGER,
   duration_min INTEGER, slots TEXT, tags TEXT, desc_ar TEXT, why_ar TEXT, hours_ar TEXT,
   family INTEGER, indoor INTEGER, lat REAL, lng REAL, location_note TEXT,
-  source TEXT, osm_id TEXT, google_place_id TEXT, rating REAL, rating_count INTEGER, photo_ref TEXT, maps_url TEXT
+  source TEXT, osm_id TEXT, google_place_id TEXT, rating REAL, rating_count INTEGER, photo_ref TEXT, maps_url TEXT,
+  source_name TEXT, source_url TEXT
 );
 CREATE TABLE hotel (
   hotel_id TEXT PRIMARY KEY, city_id INTEGER REFERENCES city(city_id), area_id TEXT REFERENCES area(area_id),
@@ -64,7 +65,8 @@ CREATE TABLE restaurant (
 );
 CREATE TABLE event (
   event_id TEXT PRIMARY KEY, city_id INTEGER REFERENCES city(city_id), area_id TEXT,
-  name_ar TEXT, name_en TEXT, season_ar TEXT, months TEXT, venue_ar TEXT, tags TEXT, desc_ar TEXT, dates_confirmed INTEGER
+  name_ar TEXT, name_en TEXT, season_ar TEXT, months TEXT, venue_ar TEXT, tags TEXT, desc_ar TEXT, dates_confirmed INTEGER,
+  date_start TEXT, date_end TEXT, dates_source_url TEXT, source_url TEXT, tickets_url TEXT, tickets_source TEXT
 );
 CREATE TABLE user (
   user_id INTEGER PRIMARY KEY, name TEXT, email TEXT UNIQUE, password_hash TEXT, created_at TEXT
@@ -135,7 +137,7 @@ def insert_attraction(db, a, cid, areas, osm, google, stats):
     elif o:
         lat, lng, src = o["lat"], o["lng"], "osm"
     elif a.get("latlng"):
-        (lat, lng), src = a["latlng"], "curated"
+        (lat, lng), src = a["latlng"], a.get("latlng_source") or "curated"
     elif a.get("fallback_latlng"):
         (lat, lng), src = a["fallback_latlng"], "curated"
     else:
@@ -143,12 +145,13 @@ def insert_attraction(db, a, cid, areas, osm, google, stats):
         stats["skipped"] += 1
         return
     area_id = a.get("area") or nearest_area(lat, lng, areas)
-    db.execute("INSERT INTO attraction VALUES (" + ",".join("?" * 27) + ")", (
+    db.execute("INSERT INTO attraction VALUES (" + ",".join("?" * 29) + ")", (
         a["id"], cid, area_id, a["name_en"], a["name_ar"], a["tags"][0], a["type_ar"],
         a["fee_sar"], int(a["fee_is_estimate"]), a["duration_min"], json.dumps(a["slots"]),
         json.dumps(a["tags"]), a["desc_ar"], a["why_ar"], a["hours_ar"], int(a["family"]), int(a["indoor"]),
-        lat, lng, a.get("location_note"), src, (o or {}).get("osm_id"),
-        g.get("place_id"), g.get("rating"), g.get("rating_count"), g.get("photo_ref"), g.get("maps_url")))
+        lat, lng, h.get("note") if h.get("latlng") else a.get("location_note"), src, (o or {}).get("osm_id"),
+        g.get("place_id"), g.get("rating"), g.get("rating_count"), g.get("photo_ref"), g.get("maps_url"),
+        a.get("source_name"), a.get("source_url")))
     stats["attraction"] += 1
 
 
@@ -235,9 +238,10 @@ def insert_curated_places(db, places, city, areas, google, stats):
         elif v:
             lat, lng, source = v["lat"], v["lng"], "curated+osm (verified)"
         else:
-            (lat, lng), source = p["latlng"], "curated"
-        area_id = p.get("area") or nearest_area(lat, lng, areas)
-        note = p.get("note") or (None if source != "curated" else CURATED_NOTE)
+            (lat, lng), source = p["latlng"], p.get("latlng_source") or "curated"
+        moved = source != "curated" and p.get("latlng") and haversine_km((lat, lng), p["latlng"]) > 1.0
+        area_id = nearest_area(lat, lng, areas) if moved or not p.get("area") else p["area"]
+        note = h.get("note") or p.get("note") or (None if source != "curated" else CURATED_NOTE)
         if not p.get("hours") and v.get("opening_hours"):
             p = {**p, "hours": v["opening_hours"]}
         if kind == "hotel":
@@ -308,9 +312,11 @@ def main():
         insert_curated_places(db, places, city, areas, google, stats)
 
         for e in events:
-            db.execute("INSERT INTO event VALUES (?,?,?,?,?,?,?,?,?,?,?)", (
+            db.execute("INSERT INTO event VALUES (" + ",".join("?" * 17) + ")", (
                 e["id"], cid, e["area"], e["name_ar"], e["name_en"], e["season_ar"], json.dumps(e["months"]),
-                e["venue_ar"], json.dumps(e["tags"]), e["desc_ar"], int(e["dates_confirmed"])))
+                e["venue_ar"], json.dumps(e["tags"]), e["desc_ar"], int(e["dates_confirmed"]),
+                e.get("date_start"), e.get("date_end"), e.get("dates_source_url"), e.get("source_url"),
+                e.get("tickets_url"), e.get("tickets_source")))
         print(f"  {city['name_en']:<10} {stats}")
 
     db.commit()

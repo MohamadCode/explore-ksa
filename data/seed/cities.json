@@ -131,7 +131,17 @@
      }
     ]
    }
-  ]
+  ],
+  "official_stats": {
+   "hotel_adr_sar": 486,
+   "apartment_adr_sar": 205,
+   "period": "H1 2026",
+   "source_name": "Ministry of Tourism — Hospitality Report H1 2026",
+   "source_name_ar": "وزارة السياحة — تقرير الضيافة للنصف الأول 2026",
+   "source_url": "https://cdn.mt.gov.sa/mtweb/prod/uploads/202608_H1_Hospitality_Report_AR_5d75d2a4cd.pdf",
+   "stats_page": "https://mt.gov.sa/ar/tourism-in-numbers"
+  },
+  "webook_url": "https://webook.com/en/explore"
  },
  {
   "id": 2,
@@ -279,7 +289,17 @@
      }
     ]
    }
-  ]
+  ],
+  "official_stats": {
+   "hotel_adr_sar": 665,
+   "apartment_adr_sar": 242,
+   "period": "H1 2026",
+   "source_name": "Ministry of Tourism — Hospitality Report H1 2026",
+   "source_name_ar": "وزارة السياحة — تقرير الضيافة للنصف الأول 2026",
+   "source_url": "https://cdn.mt.gov.sa/mtweb/prod/uploads/202608_H1_Hospitality_Report_AR_5d75d2a4cd.pdf",
+   "stats_page": "https://mt.gov.sa/ar/tourism-in-numbers"
+  },
+  "webook_url": "https://webook.com/en/explore"
  },
  {
   "id": 3,
@@ -416,7 +436,17 @@
      }
     ]
    }
-  ]
+  ],
+  "official_stats": {
+   "hotel_adr_sar": 443,
+   "apartment_adr_sar": 223,
+   "period": "H1 2026",
+   "source_name": "Ministry of Tourism — Hospitality Report H1 2026",
+   "source_name_ar": "وزارة السياحة — تقرير الضيافة للنصف الأول 2026",
+   "source_url": "https://cdn.mt.gov.sa/mtweb/prod/uploads/202608_H1_Hospitality_Report_AR_5d75d2a4cd.pdf",
+   "stats_page": "https://mt.gov.sa/ar/tourism-in-numbers"
+  },
+  "webook_url": "https://webook.com/en/explore"
  },
  {
   "id": 4,
@@ -556,7 +586,17 @@
      }
     ]
    }
-  ]
+  ],
+  "official_stats": {
+   "hotel_adr_sar": 524,
+   "apartment_adr_sar": 245,
+   "period": "H1 2026",
+   "source_name": "Ministry of Tourism — Hospitality Report H1 2026",
+   "source_name_ar": "وزارة السياحة — تقرير الضيافة للنصف الأول 2026",
+   "source_url": "https://cdn.mt.gov.sa/mtweb/prod/uploads/202608_H1_Hospitality_Report_AR_5d75d2a4cd.pdf",
+   "stats_page": "https://mt.gov.sa/ar/tourism-in-numbers"
+  },
+  "webook_url": "https://webook.com/en/explore"
  },
  {
   "id": 5,
@@ -696,7 +736,17 @@
      }
     ]
    }
-  ]
+  ],
+  "official_stats": {
+   "hotel_adr_sar": 456,
+   "apartment_adr_sar": 221,
+   "period": "H1 2026",
+   "source_name": "Ministry of Tourism — Hospitality Report H1 2026",
+   "source_name_ar": "وزارة السياحة — تقرير الضيافة للنصف الأول 2026",
+   "source_url": "https://cdn.mt.gov.sa/mtweb/prod/uploads/202608_H1_Hospitality_Report_AR_5d75d2a4cd.pdf",
+   "stats_page": "https://mt.gov.sa/ar/tourism-in-numbers"
+  },
+  "webook_url": "https://webook.com/en/explore"
  },
  {
   "id": 6,
@@ -838,6 +888,248 @@
      }
     ]
    }
-  ]
+  ],
+  "official_stats": {
+   "hotel_adr_sar": 456,
+   "apartment_adr_sar": 221,
+   "period": "H1 2026",
+   "source_name": "Ministry of Tourism — Hospitality Report H1 2026",
+   "source_name_ar": "وزارة السياحة — تقرير الضيافة للنصف الأول 2026",
+   "source_url": "https://cdn.mt.gov.sa/mtweb/prod/uploads/202608_H1_Hospitality_Report_AR_5d75d2a4cd.pdf",
+   "stats_page": "https://mt.gov.sa/ar/tourism-in-numbers",
+   "note_en": "The report gives one figure for Dammam (Eastern Province cities); Khobar uses it.",
+   "note_ar": "التقرير يذكر رقمًا واحدًا للدمام، ويُستخدم هنا للخبر."
+  },
+  "webook_url": "https://webook.com/en/explore"
+ },
+ {
+  "id": 7,
+  "slug": "abha",
+  "name_ar": "أبها",
+  "name_en": "Abha",
+  "region_ar": "منطقة عسير",
+  "region_en": "Aseer Region",
+  "description_en": "Mountain capital of Aseer: painted Al-Muftaha village, the stone village of Rijal Almaa and cool summers above the fog.",
+  "center": [
+   18.2164,
+   42.5053
+  ],
+  "bbox": [
+   [
+    18.17,
+    42.26
+   ],
+   [
+    18.34,
+    42.77
+   ]
+  ],
+  "coord_ar": "18.22° ش · 42.51° ق · جبال السروات",
+  "headline_ar": "مدينة الضباب، بين قرى الحجر وجدران القط العسيري",
+  "lede_ar": "عاصمة عسير على جبال السروات: قرية المفتاحة بنقوشها الملونة، ورجال ألمع الحجرية غربًا، ومطلات ومقاهٍ فوق الضباب، وصيف معتدل. اختر منطقة، أو اكتب ما تريده ونرتّب لك يومك بالأماكن والمطاعم والتكلفة.",
+  "map_alt_ar": "خريطة أبها ومناطقها",
+  "map_cap_ar": "رجال ألمع غربًا، ووسط أبها في المنتصف، وخميس مشيط شرقًا",
+  "areas_note_ar": "أربع مناطق بين رجال ألمع غربًا وخميس مشيط شرقًا",
+  "sea_label_ar": null,
+  "words": [
+   "ابها",
+   "أبها",
+   "abha"
+  ],
+  "hint_words": [
+   "المفتاحه",
+   "رجال المع",
+   "خميس مشيط",
+   "السوده",
+   "عسير",
+   "aseer"
+  ],
+  "default_interests": [
+   "heritage",
+   "nature"
+  ],
+  "examples": [
+   "أبغى يوم تراثي في أبها مع مطعم شعبي.",
+   "عندي 500 ريال ليوم في أبها.",
+   "وش الأماكن المناسبة للعائلة في أبها؟",
+   "يومين في أبها وأبغى أزور رجال ألمع."
+  ],
+  "curated": [
+   {
+    "title": "صباح المفتاحة",
+    "msg": "يوم فنون وتراث في وسط أبها بميزانية 300 ريال"
+   },
+   {
+    "title": "رحلة رجال ألمع",
+    "msg": "يوم في رجال ألمع والمطلات بميزانية 500 ريال"
+   },
+   {
+    "title": "يوم للعائلة",
+    "msg": "يوم عائلي في أبها بميزانية 900 ريال"
+   }
+  ],
+  "plan_placeholder_ar": "مثال: يومين في أبها لشخصين بميزانية 2500 ريال",
+  "data_note_ar": "الأماكن ومواقعها من صفحات Visit Saudi الرسمية",
+  "sea_side": null,
+  "coord_en": "18.22° N · 42.51° E · Sarawat mountains",
+  "headline_en": "City of fog, between stone villages and painted Al-Qatt walls",
+  "lede_en": "Aseer's capital in the Sarawat mountains: Al-Muftaha village with its painted walls, stone Rijal Almaa to the west, viewpoints and cafés above the fog, and mild summers. Pick an area, or tell us what you want and we'll plan your day with places, restaurants and costs.",
+  "map_cap_en": "Rijal Almaa to the west, central Abha in the middle, Khamis Mushait to the east",
+  "areas_note_en": "Four areas between Rijal Almaa in the west and Khamis Mushait in the east",
+  "examples_en": [
+   "A heritage day in Abha with a traditional restaurant.",
+   "I have 500 SAR for a day in Abha.",
+   "Which places suit families in Abha?",
+   "2 days in Abha and I want to visit Rijal Almaa."
+  ],
+  "curated_en": [
+   {
+    "title": "Morning in Al-Muftaha",
+    "msg": "A day of art and heritage in central Abha, budget 300 SAR"
+   },
+   {
+    "title": "Trip to Rijal Almaa",
+    "msg": "A day in Rijal Almaa and the viewpoints, budget 500 SAR"
+   },
+   {
+    "title": "A family day",
+    "msg": "A family day in Abha, budget 900 SAR"
+   }
+  ],
+  "plan_placeholder_en": "e.g. 2 days in Abha for two, budget 2500 SAR",
+  "transport": [
+   {
+    "title_ar": "السيارة وتطبيقات التوصيل",
+    "title_en": "Car and ride-hailing",
+    "body_ar": "المعالم متباعدة على الجبال (رجال ألمع على بعد نحو 45 كم من وسط أبها)، فالأسهل التنقل بسيارة أو بسيارة أجرة أو تطبيق توصيل. أسعار التنقل في الخطط محسوبة على أساس المسافة.",
+    "body_en": "Sights are spread across the mountains (Rijal Almaa is about 45 km from central Abha), so a car, taxi or ride-hailing app is easiest. Plan transport costs are worked out from distance.",
+    "links": []
+   }
+  ],
+  "official_stats": {
+   "period": "H1 2026",
+   "source_name": "Ministry of Tourism — Hospitality Report H1 2026",
+   "source_name_ar": "وزارة السياحة — تقرير الضيافة للنصف الأول 2026",
+   "source_url": "https://cdn.mt.gov.sa/mtweb/prod/uploads/202608_H1_Hospitality_Report_AR_5d75d2a4cd.pdf",
+   "stats_page": "https://mt.gov.sa/ar/tourism-in-numbers",
+   "hotel_adr_sar": 300,
+   "apartment_adr_sar": 131
+  },
+  "webook_url": "https://webook.com/en/explore"
+ },
+ {
+  "id": 8,
+  "slug": "taif",
+  "name_ar": "الطائف",
+  "name_en": "Taif",
+  "region_ar": "منطقة مكة المكرمة",
+  "region_en": "Makkah Region",
+  "description_en": "City of roses on the Sarawat heights: rose farms, the old market of Al-Balad, and the mountain roads of Al-Hada and Al-Shafa.",
+  "center": [
+   21.27,
+   40.415
+  ],
+  "bbox": [
+   [
+    21.05,
+    40.25
+   ],
+   [
+    21.39,
+    40.47
+   ]
+  ],
+  "coord_ar": "21.27° ش · 40.42° ق · مدينة الورد",
+  "headline_ar": "مدينة الورد، بين جبل الهدا وقمة الشفا",
+  "lede_ar": "مصيف الحجاز على جبال السروات: مزارع الورد الطائفي ومصانع ماء الورد، وأسواق البلد القديمة، وطرق الهدا والشفا الجبلية. اختر منطقة، أو اكتب ما تريده ونرتّب لك يومك بالأماكن والمطاعم والتكلفة.",
+  "map_alt_ar": "خريطة الطائف ومناطقها",
+  "map_cap_ar": "الهدا شمالًا، ووسط الطائف في المنتصف، والشفا جنوبًا",
+  "areas_note_ar": "أربع مناطق بين الهدا شمالًا والشفا جنوبًا",
+  "sea_label_ar": null,
+  "words": [
+   "الطائف",
+   "الطايف",
+   "taif"
+  ],
+  "hint_words": [
+   "الهدا",
+   "الشفا",
+   "الورد الطايفي",
+   "الردف",
+   "hada",
+   "shafa"
+  ],
+  "default_interests": [
+   "nature",
+   "heritage"
+  ],
+  "examples": [
+   "أبغى يوم في الهدا ومزارع الورد.",
+   "عندي 400 ريال ليوم في الطائف.",
+   "وش الأماكن المناسبة للعائلة في الطائف؟",
+   "يومين في الطائف بفندق متوسط."
+  ],
+  "curated": [
+   {
+    "title": "طريق الورد",
+    "msg": "يوم في الهدا ومزارع الورد بميزانية 400 ريال"
+   },
+   {
+    "title": "البلد والمتاحف",
+    "msg": "يوم تراثي في وسط الطائف بميزانية 250 ريال"
+   },
+   {
+    "title": "يوم للعائلة",
+    "msg": "يوم عائلي في الطائف بميزانية 900 ريال"
+   }
+  ],
+  "plan_placeholder_ar": "مثال: يومين في الطائف لعائلة بميزانية 3000 ريال",
+  "data_note_ar": "الأماكن ومواقعها من صفحات Visit Saudi الرسمية",
+  "sea_side": null,
+  "coord_en": "21.27° N · 40.42° E · City of roses",
+  "headline_en": "City of roses, between Al-Hada and the Al-Shafa peak",
+  "lede_en": "The Hijaz's summer retreat in the Sarawat mountains: Taif rose farms and rosewater factories, the old markets of Al-Balad, and the mountain roads of Al-Hada and Al-Shafa. Pick an area, or tell us what you want and we'll plan your day with places, restaurants and costs.",
+  "map_cap_en": "Al-Hada to the north, central Taif in the middle, Al-Shafa to the south",
+  "areas_note_en": "Four areas between Al-Hada in the north and Al-Shafa in the south",
+  "examples_en": [
+   "A day in Al-Hada and the rose farms.",
+   "I have 400 SAR for a day in Taif.",
+   "Which places suit families in Taif?",
+   "2 days in Taif with a mid-range hotel."
+  ],
+  "curated_en": [
+   {
+    "title": "The rose road",
+    "msg": "A day in Al-Hada and the rose farms, budget 400 SAR"
+   },
+   {
+    "title": "Al-Balad & museums",
+    "msg": "A heritage day in central Taif, budget 250 SAR"
+   },
+   {
+    "title": "A family day",
+    "msg": "A family day in Taif, budget 900 SAR"
+   }
+  ],
+  "plan_placeholder_en": "e.g. 2 days in Taif for a family, budget 3000 SAR",
+  "transport": [
+   {
+    "title_ar": "السيارة وتطبيقات التوصيل",
+    "title_en": "Car and ride-hailing",
+    "body_ar": "الهدا شمالًا والشفا جنوبًا يبعدان نحو 20–25 كم عن وسط المدينة، فالأسهل التنقل بسيارة أو بسيارة أجرة أو تطبيق توصيل. أسعار التنقل في الخطط محسوبة على أساس المسافة.",
+    "body_en": "Al-Hada to the north and Al-Shafa to the south are about 20–25 km from the centre, so a car, taxi or ride-hailing app is easiest. Plan transport costs are worked out from distance.",
+    "links": []
+   }
+  ],
+  "official_stats": {
+   "period": "H1 2026",
+   "source_name": "Ministry of Tourism — Hospitality Report H1 2026",
+   "source_name_ar": "وزارة السياحة — تقرير الضيافة للنصف الأول 2026",
+   "source_url": "https://cdn.mt.gov.sa/mtweb/prod/uploads/202608_H1_Hospitality_Report_AR_5d75d2a4cd.pdf",
+   "stats_page": "https://mt.gov.sa/ar/tourism-in-numbers",
+   "hotel_adr_sar": 402,
+   "apartment_adr_sar": 166
+  },
+  "webook_url": "https://webook.com/en/explore"
  }
 ]

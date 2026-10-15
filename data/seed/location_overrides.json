@@ -1,3 +1,571 @@
 {
- "_how": "A person's decision after checking a place by hand. Key = the place id from data/raw/location_report.csv. Use {\"latlng\": [lat, lng], \"reason\": \"...\"} to set the pin, or {\"remove\": true, \"reason\": \"...\"} to leave the place out. These win over every automatic source."
+ "_how": "A person's decision after checking a place by hand. Key = the place id from data/raw/location_report.csv. Use {\"latlng\": [lat, lng], \"reason\": \"...\"} to set the pin, or {\"remove\": true, \"reason\": \"...\"} to leave the place out. These win over every automatic source. Method and evidence: docs/data_verification.md",
+ "att-alawi": {
+  "latlng": [
+   21.484621,
+   39.188258
+  ],
+  "reason": "OSM street 'سوق العلوي' (way/45204112) and the Visit Saudi pin agree within 20 m; flagged only because OSM maps the souq as a street"
+ },
+ "att-shafii": {
+  "latlng": [
+   21.486101,
+   39.18743
+  ],
+  "reason": "OSM attraction 'Al-Shafi'i' (node/12526093201) and the Visit Saudi pin agree within 34 m (the automatic check had picked a different mosque 6 km away)"
+ },
+ "att-flagpole": {
+  "latlng": [
+   21.507843,
+   39.169732
+  ],
+  "reason": "Coordinates from Wikipedia 'Jeddah Flagpole' (centre of King Abdullah Square); OSM reverse lookup at that point is King Abdullah Roundabout"
+ },
+ "att-obhur-beach": {
+  "latlng": [
+   21.727587,
+   39.116993
+  ],
+  "reason": "Visit Saudi pin for Obhur Corniche; OSM reverse lookup at that point is the North Corniche road in Obhur Al-Janubiyah",
+  "note": "موقع كورنيش أبحر حسب Visit Saudi"
+ },
+ "att-hayy-jameel": {
+  "remove": true,
+  "reason": "No source with a location: not in OSM, and the Visit Saudi page has no map pin. Add it back once a pin is confirmed"
+ },
+ "att-sculpture": {
+  "remove": true,
+  "reason": "No source with a location (OSM, Visit Saudi and Wikipedia searched)"
+ },
+ "ruh-bujairi": {
+  "latlng": [
+   24.73664,
+   46.574604
+  ],
+  "reason": "Visit Saudi pin of the restaurants on Bujairi Terrace (Maiz, Villa Mama's); OSM neighbourhood 'Al-Bujairi' is 150 m away. The Visit Saudi pin on the Bujairi Terrace page itself is 4 km west, in Wadi Hanifa, so it was not used"
+ },
+ "ruh-murabba-palace": {
+  "latlng": [
+   24.646755,
+   46.709336
+  ],
+  "reason": "Visit Saudi official page pin (330 m from our old pin); OSM only has the district, not the palace"
+ },
+ "ruh-kingdom-sky": {
+  "latlng": [
+   24.712116,
+   46.674508
+  ],
+  "reason": "Visit Saudi official page pin, 90 m from our pin; the automatic check had matched a footbridge in KAFD with the same name"
+ },
+ "ruh-tahlia": {
+  "latlng": [
+   24.69655,
+   46.68369
+  ],
+  "reason": "OSM: 'طريق الأمير محمد بن عبد العزيز' (Tahlia Street) segment 70 m from our pin"
+ },
+ "ruh-justice-square": {
+  "latlng": [
+   24.62863,
+   46.71609
+  ],
+  "reason": "OSM building 'قصر الحكم' (Qasr Al-Hukm metro station) on the square; OSM has no separate object for Justice Square"
+ },
+ "mak-kiswa": {
+  "latlng": [
+   21.434255,
+   39.756369
+  ],
+  "reason": "OSM 'The Kiswa Factory of the Holy Ka'aba' (way/444240921) and the Visit Saudi pin agree within 115 m; our old pin was 2.8 km off"
+ },
+ "mad-seerah": {
+  "latlng": [
+   24.466011,
+   39.60937
+  ],
+  "reason": "Visit Saudi official page pin, 310 m from our old pin"
+ },
+ "mad-uhud": {
+  "latlng": [
+   24.50374,
+   39.61175
+  ],
+  "reason": "OSM 'مقبرة شهداء أحد' and the Visit Saudi pin for Uhud Martyrs Square agree within 60 m"
+ },
+ "mad-quba-walk": {
+  "latlng": [
+   24.45263,
+   39.61057
+  ],
+  "reason": "OSM pedestrian way 'جادة قباء' (the Quba walkway), 450 m from our old pin"
+ },
+ "mad-hejaz-railway": {
+  "remove": true,
+  "reason": "Location confirmed (Wikipedia and our pin agree within 110 m), but Wikipedia says the museum is closed for refurbishment and no official page says it has reopened"
+ },
+ "dmm-heritage-village": {
+  "latlng": [
+   26.492,
+   50.120583
+  ],
+  "reason": "Only source: the Visit Saudi pin (on King Abdullah Road, Dammam); not in OSM. Our old pin was 5.5 km away",
+  "note": "موقع حسب Visit Saudi فقط"
+ },
+ "dmm-tarut-castle": {
+  "latlng": [
+   26.56929,
+   50.06596
+  ],
+  "reason": "OSM 'قلعة تاروت' (building:castle), 1.8 km from our old pin"
+ },
+ "dmm-qatif-market": {
+  "latlng": [
+   26.55686,
+   49.999173
+  ],
+  "reason": "OSM 'سوق الخميس بالقطيف', 450 m from our pin"
+ },
+ "dmm-darin": {
+  "remove": true,
+  "reason": "Al-Fihani House is not in OSM and has no Visit Saudi page; location could not be confirmed"
+ },
+ "riyadh-r03": {
+  "latlng": [
+   24.750261,
+   46.623631
+  ],
+  "reason": "OSM amenity:restaurant 'Lusin' (node/13670078647) has the same name and is inside the city; our pin was 8461 m away"
+ },
+ "riyadh-r18": {
+  "latlng": [
+   24.759117,
+   46.674312
+  ],
+  "reason": "OSM amenity:cafe 'هاف مليون' (way/1305904812) has the same name and is inside the city; our pin was 7084 m away"
+ },
+ "riyadh-r19": {
+  "latlng": [
+   24.692621,
+   46.732495
+  ],
+  "reason": "OSM amenity:cafe 'د.كيف' (node/674207117) has the same name and is inside the city; our pin was 6987 m away"
+ },
+ "riyadh-r21": {
+  "latlng": [
+   24.769342,
+   46.691014
+  ],
+  "reason": "OSM amenity:cafe 'Camel Step' (node/13154007617) has the same name and is inside the city; our pin was 5374 m away"
+ },
+ "riyadh-r22": {
+  "latlng": [
+   24.73433,
+   46.611247
+  ],
+  "reason": "OSM amenity:cafe 'اكسير البن' (node/3645300298) has the same name and is inside the city; our pin was 4064 m away"
+ },
+ "riyadh-h08": {
+  "latlng": [
+   24.712335,
+   46.67641
+  ],
+  "reason": "OSM tourism:hotel 'Ibis Olaya' (node/5523656321) has the same name and is inside the city; our pin was 682 m away"
+ },
+ "makkah-h07": {
+  "latlng": [
+   21.420263,
+   39.829164
+  ],
+  "reason": "OSM tourism:hotel 'فندق مريديان' (way/374569579) has the same name and is inside the city; our pin was 2679 m away"
+ },
+ "makkah-h08": {
+  "latlng": [
+   21.432859,
+   39.852744
+  ],
+  "reason": "OSM tourism:hotel 'فندق ايبيس ستايلس' (way/661879821) has the same name and is inside the city; our pin was 2664 m away"
+ },
+ "makkah-h09": {
+  "latlng": [
+   21.429023,
+   39.8138
+  ],
+  "reason": "OSM tourism:hotel 'أبراج الكسوة' (relation/9385065) has the same name and is inside the city; our pin was 5979 m away"
+ },
+ "dammam-h01": {
+  "latlng": [
+   26.452105,
+   50.121166
+  ],
+  "reason": "OSM tourism:hotel 'فندق شراتون' (way/1035770357) has the same name and is inside the city; our pin was 2791 m away"
+ },
+ "dammam-h03": {
+  "latlng": [
+   26.407628,
+   50.138073
+  ],
+  "reason": "OSM tourism:hotel 'Novotel Dammam Business park' (way/431461302) has the same name and is inside the city; our pin was 3382 m away"
+ },
+ "khobar-r02": {
+  "latlng": [
+   26.202465,
+   50.195085
+  ],
+  "reason": "OSM amenity:fast_food 'Shrimp Nation' (node/7244822486) has the same name and is inside the city; our pin was 10521 m away"
+ },
+ "khobar-h02": {
+  "latlng": [
+   26.276646,
+   50.2199
+  ],
+  "reason": "OSM building:hotel 'Sofitel' (way/958627098) has the same name and is inside the city; our pin was 2607 m away"
+ },
+ "khobar-h04": {
+  "latlng": [
+   26.322269,
+   50.217035
+  ],
+  "reason": "OSM tourism:hotel 'Moevenpick Al Khobar' (node/1636256258) has the same name and is inside the city; our pin was 4797 m away"
+ },
+ "khobar-h05": {
+  "latlng": [
+   26.316994,
+   50.217993
+  ],
+  "reason": "OSM tourism:hotel 'Holiday Inn' (way/328952797) has the same name and is inside the city; our pin was 2356 m away"
+ },
+ "khobar-h06": {
+  "latlng": [
+   26.267006,
+   50.21588
+  ],
+  "reason": "OSM tourism:hotel 'Golden Tulip Al Khobar' (node/4340917290) has the same name and is inside the city; our pin was 2358 m away"
+ },
+ "riyadh-h02": {
+  "latlng": [
+   24.69,
+   46.6858
+  ],
+  "reason": "Our pin is inside the Al Faisaliah complex (72 m from OSM 'Al Faisaliah Mall'; the hotel is in the same complex) and 130 m from the Visit Saudi pin for Al Faisaliah Tower"
+ },
+ "riyadh-r16": {
+  "remove": true,
+  "reason": "Najd Village (North): no branch with this name found in OSM (the automatic match was a vending machine)"
+ },
+ "madinah-h06": {
+  "remove": true,
+  "reason": "Frontel Al Harithia: OSM has a different hotel (Maysan Al Harithia) near our pin; not confirmed"
+ },
+ "dammam-r04": {
+  "remove": true,
+  "reason": "Shrimp Nation: the only branch in OSM is in Khobar, not Dammam (Khobar's entry keeps it)"
+ },
+ "dammam-r11": {
+  "remove": true,
+  "reason": "Half Million: the only branch in OSM is in Khobar, not Dammam"
+ },
+ "riyadh-r04": {
+  "remove": true,
+  "reason": "Not found in OSM under its English or Arabic name (or common spellings) inside the city; the old pin was approximate"
+ },
+ "riyadh-r05": {
+  "latlng": [
+   24.751153,
+   46.672513
+  ],
+  "reason": "OSM amenity:fast_food 'البيك' (way/1557264275): nearest confirmed branch inside the city, 5.28 km from our old (approximate) pin"
+ },
+ "riyadh-r06": {
+  "latlng": [
+   24.599775,
+   46.74862
+  ],
+  "reason": "OSM amenity:restaurant 'الرومانسية' (node/4212955791): nearest confirmed branch inside the city, 4.9 km from our old (approximate) pin"
+ },
+ "riyadh-r09": {
+  "latlng": [
+   24.674297,
+   46.668217
+  ],
+  "reason": "OSM amenity:restaurant 'مايسترو بيتزا' (node/5951211685): nearest confirmed branch inside the city, 6.13 km from our old (approximate) pin"
+ },
+ "riyadh-r10": {
+  "latlng": [
+   24.73664,
+   46.574604
+  ],
+  "reason": "Visit Saudi official page (Maiz, Bujairi Terrace); 200 m from our old pin"
+ },
+ "riyadh-r11": {
+  "latlng": [
+   24.73664,
+   46.574604
+  ],
+  "reason": "Visit Saudi official page (Villa Mama's, Bujairi Terrace); 150 m from our old pin"
+ },
+ "riyadh-r12": {
+  "remove": true,
+  "reason": "Not found in OSM under its English or Arabic name (or common spellings) inside the city; the old pin was approximate"
+ },
+ "riyadh-r13": {
+  "latlng": [
+   24.808456,
+   46.649402
+  ],
+  "reason": "OSM amenity:restaurant 'الرومانسية' (node/9365798620): nearest confirmed branch inside the city, 10.05 km from our old (approximate) pin"
+ },
+ "riyadh-r14": {
+  "remove": true,
+  "reason": "Only a different branch/property was found (OSM 'الرومانسية', 14.77 km away, or outside the city); not the same place"
+ },
+ "riyadh-r15": {
+  "latlng": [
+   24.81145,
+   46.626135
+  ],
+  "reason": "OSM amenity:fast_food 'شاورمر' (node/7798231552): nearest confirmed branch inside the city, 5.06 km from our old (approximate) pin"
+ },
+ "riyadh-r17": {
+  "latlng": [
+   24.816898,
+   46.687688
+  ],
+  "reason": "OSM amenity:cafe 'برو٩٢' (node/7184858978): nearest confirmed branch inside the city, 12.99 km from our old (approximate) pin"
+ },
+ "riyadh-r20": {
+  "remove": true,
+  "reason": "Only a different branch/property was found (OSM 'Barn's', 20.66 km away, or outside the city); not the same place"
+ },
+ "riyadh-r23": {
+  "remove": true,
+  "reason": "Not found in OSM under its English or Arabic name (or common spellings) inside the city; the old pin was approximate"
+ },
+ "riyadh-h06": {
+  "latlng": [
+   24.706368,
+   46.675587
+  ],
+  "reason": "OSM building 'برج العنود' (Al Anoud Tower, where the hotel is) 110 m from our pin: nearest confirmed branch inside the city, 0.11 km from our old (approximate) pin"
+ },
+ "riyadh-h07": {
+  "remove": true,
+  "reason": "Not found in OSM under its English or Arabic name (or common spellings) inside the city; the old pin was approximate"
+ },
+ "riyadh-h09": {
+  "remove": true,
+  "reason": "Only a different branch/property was found (OSM 'Boudl Furnished Apartments', 3.47 km away, or outside the city); not the same place"
+ },
+ "makkah-r02": {
+  "remove": true,
+  "reason": "Not found in OSM under its English or Arabic name (or common spellings) inside the city; the old pin was approximate"
+ },
+ "makkah-r03": {
+  "latlng": [
+   21.424005,
+   39.781834
+  ],
+  "reason": "OSM amenity:restaurant 'كودو' (node/4112420701): nearest confirmed branch inside the city, 4.28 km from our old (approximate) pin"
+ },
+ "makkah-r04": {
+  "remove": true,
+  "reason": "Not found in OSM under its English or Arabic name (or common spellings) inside the city; the old pin was approximate"
+ },
+ "makkah-r06": {
+  "remove": true,
+  "reason": "Not found in OSM under its English or Arabic name (or common spellings) inside the city; the old pin was approximate"
+ },
+ "makkah-r07": {
+  "remove": true,
+  "reason": "Not found in OSM under its English or Arabic name (or common spellings) inside the city; the old pin was approximate"
+ },
+ "makkah-r08": {
+  "remove": true,
+  "reason": "Not found in OSM under its English or Arabic name (or common spellings) inside the city; the old pin was approximate"
+ },
+ "makkah-r10": {
+  "latlng": [
+   21.422917,
+   39.87321
+  ],
+  "reason": "OSM amenity:fast_food 'al-Baik' (way/824323164): nearest confirmed branch inside the city, 4.84 km from our old (approximate) pin"
+ },
+ "makkah-r11": {
+  "remove": true,
+  "reason": "Not found in OSM under its English or Arabic name (or common spellings) inside the city; the old pin was approximate"
+ },
+ "makkah-r12": {
+  "remove": true,
+  "reason": "Not found in OSM under its English or Arabic name (or common spellings) inside the city; the old pin was approximate"
+ },
+ "makkah-r13": {
+  "remove": true,
+  "reason": "Not found in OSM under its English or Arabic name (or common spellings) inside the city; the old pin was approximate"
+ },
+ "makkah-r14": {
+  "remove": true,
+  "reason": "Not found in OSM under its English or Arabic name (or common spellings) inside the city; the old pin was approximate"
+ },
+ "makkah-h04": {
+  "remove": true,
+  "reason": "Not found in OSM under its English or Arabic name (or common spellings) inside the city; the old pin was approximate"
+ },
+ "makkah-h06": {
+  "remove": true,
+  "reason": "Not found in OSM under its English or Arabic name (or common spellings) inside the city; the old pin was approximate"
+ },
+ "madinah-r04": {
+  "latlng": [
+   24.47009,
+   39.641602
+  ],
+  "reason": "OSM amenity:restaurant 'مطاعم الرومانسية  Al-Romansiah Restaurants' (node/13626137201): nearest confirmed branch inside the city, 2.82 km from our old (approximate) pin"
+ },
+ "madinah-r05": {
+  "latlng": [
+   24.447894,
+   39.645268
+  ],
+  "reason": "OSM amenity:restaurant 'مايسترو بيتزا' (node/8007263910): nearest confirmed branch inside the city, 3.08 km from our old (approximate) pin"
+ },
+ "madinah-r06": {
+  "remove": true,
+  "reason": "Not found in OSM under its English or Arabic name (or common spellings) inside the city; the old pin was approximate"
+ },
+ "madinah-r07": {
+  "latlng": [
+   24.444543,
+   39.650248
+  ],
+  "reason": "OSM amenity:fast_food 'Al Baik' (node/4108764201): nearest confirmed branch inside the city, 6.93 km from our old (approximate) pin"
+ },
+ "madinah-r09": {
+  "remove": true,
+  "reason": "Not found in OSM under its English or Arabic name (or common spellings) inside the city; the old pin was approximate"
+ },
+ "madinah-r10": {
+  "remove": true,
+  "reason": "Not found in OSM under its English or Arabic name (or common spellings) inside the city; the old pin was approximate"
+ },
+ "madinah-r11": {
+  "remove": true,
+  "reason": "Not found in OSM under its English or Arabic name (or common spellings) inside the city; the old pin was approximate"
+ },
+ "madinah-h01": {
+  "remove": true,
+  "reason": "Not found in OSM under its English or Arabic name (or common spellings) inside the city; the old pin was approximate"
+ },
+ "madinah-h08": {
+  "remove": true,
+  "reason": "Only a different branch/property was found (OSM 'فندق نسك الإيمان', 0.49 km away, or outside the city); not the same place"
+ },
+ "dammam-r01": {
+  "latlng": [
+   26.456963,
+   50.108523
+  ],
+  "reason": "OSM amenity:fast_food 'البيك' (node/12006257803): nearest confirmed branch inside the city, 3.12 km from our old (approximate) pin"
+ },
+ "dammam-r02": {
+  "latlng": [
+   26.455672,
+   50.113677
+  ],
+  "reason": "OSM amenity:restaurant 'alromansia restaurant مطعم الرومانسية' (node/5100203125): nearest confirmed branch inside the city, 3.17 km from our old (approximate) pin"
+ },
+ "dammam-r05": {
+  "remove": true,
+  "reason": "Not found in OSM under its English or Arabic name (or common spellings) inside the city; the old pin was approximate"
+ },
+ "dammam-r06": {
+  "latlng": [
+   26.396225,
+   50.042854
+  ],
+  "reason": "OSM amenity:restaurant 'Maestro' (node/14090220609): nearest confirmed branch inside the city, 8.08 km from our old (approximate) pin"
+ },
+ "dammam-r07": {
+  "latlng": [
+   26.395666,
+   50.041117
+  ],
+  "reason": "OSM amenity:fast_food 'Albaik' (node/14065820424): nearest confirmed branch inside the city, 18.41 km from our old (approximate) pin"
+ },
+ "dammam-r09": {
+  "remove": true,
+  "reason": "Not found in OSM under its English or Arabic name (or common spellings) inside the city; the old pin was approximate"
+ },
+ "dammam-r10": {
+  "latlng": [
+   26.398999,
+   50.047402
+  ],
+  "reason": "OSM amenity:cafe 'Barns' (node/14065965893): nearest confirmed branch inside the city, 7.54 km from our old (approximate) pin"
+ },
+ "dammam-h02": {
+  "remove": true,
+  "reason": "Only a different branch/property was found (OSM 'Park Inn AlKhobar', 15.68 km away, or outside the city); not the same place"
+ },
+ "dammam-h04": {
+  "remove": true,
+  "reason": "Not found in OSM under its English or Arabic name (or common spellings) inside the city; the old pin was approximate"
+ },
+ "khobar-r01": {
+  "remove": true,
+  "reason": "Not found in OSM under its English or Arabic name (or common spellings) inside the city; the old pin was approximate"
+ },
+ "khobar-r03": {
+  "latlng": [
+   26.372859,
+   50.088521
+  ],
+  "reason": "OSM amenity:fast_food 'البيك' (node/14103509587): nearest confirmed branch inside the city, 15.17 km from our old (approximate) pin"
+ },
+ "khobar-r04": {
+  "remove": true,
+  "reason": "Only a different branch/property was found (OSM 'alromansiyah', 19.64 km away, or outside the city); not the same place"
+ },
+ "khobar-r06": {
+  "remove": true,
+  "reason": "Not found in OSM under its English or Arabic name (or common spellings) inside the city; the old pin was approximate"
+ },
+ "khobar-r07": {
+  "remove": true,
+  "reason": "Not found in OSM under its English or Arabic name (or common spellings) inside the city; the old pin was approximate"
+ },
+ "khobar-r08": {
+  "remove": true,
+  "reason": "Not found in OSM under its English or Arabic name (or common spellings) inside the city; the old pin was approximate"
+ },
+ "khobar-r09": {
+  "remove": true,
+  "reason": "Not found in OSM under its English or Arabic name (or common spellings) inside the city; the old pin was approximate"
+ },
+ "khobar-r10": {
+  "remove": true,
+  "reason": "Not found in OSM under its English or Arabic name (or common spellings) inside the city; the old pin was approximate"
+ },
+ "khobar-r11": {
+  "remove": true,
+  "reason": "Not found in OSM under its English or Arabic name (or common spellings) inside the city; the old pin was approximate"
+ },
+ "khobar-r12": {
+  "remove": true,
+  "reason": "Not found in OSM under its English or Arabic name (or common spellings) inside the city; the old pin was approximate"
+ },
+ "khobar-r14": {
+  "remove": true,
+  "reason": "Not found in OSM under its English or Arabic name (or common spellings) inside the city; the old pin was approximate"
+ },
+ "khobar-h01": {
+  "latlng": [
+   26.36676,
+   50.177799
+  ],
+  "reason": "OSM tourism:hotel 'Kimpinski Al-Othman Hotel and Business Center' (node/5976614526): nearest confirmed branch inside the city, 6.98 km from our old (approximate) pin"
+ },
+ "khobar-h07": {
+  "remove": true,
+  "reason": "Not found in OSM under its English or Arabic name (or common spellings) inside the city; the old pin was approximate"
+ }
 }

@@ -19,5 +19,12 @@
   {"id": "khobar-h04", "kind": "hotel", "name": "Mövenpick Hotel Al Khobar", "name_ar": "موفنبيك الخبر", "tier": "upscale", "stars": 5, "area": "khb-center", "latlng": [26.281, 50.203]},
   {"id": "khobar-h05", "kind": "hotel", "name": "Holiday Inn Al Khobar Corniche", "name_ar": "هوليداي إن الخبر الكورنيش", "tier": "midscale", "area": "khb-corniche", "latlng": [26.2965, 50.212]},
   {"id": "khobar-h06", "kind": "hotel", "name": "Golden Tulip Khobar", "name_ar": "جولدن توليب الخبر", "tier": "midscale", "area": "khb-center", "latlng": [26.287, 50.208]},
-  {"id": "khobar-h07", "kind": "hotel", "name": "Braira Al Khobar", "name_ar": "بريرا الخبر", "tier": "economy", "area": "khb-center", "latlng": [26.284, 50.201]}
+  {"id": "khobar-h07", "kind": "hotel", "name": "Braira Al Khobar", "name_ar": "بريرا الخبر", "tier": "economy", "area": "khb-center", "latlng": [26.284, 50.201]},
+  {"id": "khobar-r15", "kind": "restaurant", "name": "Mama Noura", "name_ar": "ماما نورة", "cuisine": "shawarma", "latlng": [26.292037, 50.220065], "latlng_source": "osm", "osm_id": "node/12318792546"},
+  {"id": "khobar-r16", "kind": "restaurant", "name": "Meshwar", "name_ar": "مشوار", "cuisine": "grill", "latlng": [26.288794, 50.214895], "latlng_source": "osm", "osm_id": "node/8202972216"},
+  {"id": "khobar-r17", "kind": "restaurant", "name": "Manoosha Alreef", "name_ar": "منؤشة الريف", "cuisine": "arab", "latlng": [26.288712, 50.214883], "latlng_source": "osm", "osm_id": "node/13328371421"},
+  {"id": "khobar-r18", "kind": "restaurant", "name": "Kaiseki Sushi & Noodles", "name_ar": "كايسيكي سوشي ونودلز", "cuisine": "japanese", "latlng": [26.296007, 50.218177], "latlng_source": "osm", "osm_id": "node/13180251101"},
+  {"id": "khobar-r19", "kind": "restaurant", "name": "Armin", "name_ar": "ارمين", "latlng": [26.292961, 50.222856], "latlng_source": "osm", "osm_id": "way/551400321"},
+  {"id": "khobar-r20", "kind": "restaurant", "name": "Loqmt zad", "name_ar": "لقمة زاد", "cuisine": "arab", "latlng": [26.314328, 50.147785], "latlng_source": "osm", "osm_id": "node/13200997767"},
+  {"id": "khobar-r21", "kind": "cafe", "name": "B laban", "name_ar": "ب لبن", "latlng": [26.304637, 50.223298], "latlng_source": "osm", "osm_id": "node/13789148401"}
 ]

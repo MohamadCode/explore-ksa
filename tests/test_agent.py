@@ -61,7 +61,8 @@ class TestRuleParser(unittest.TestCase):
                  "يومين في المدينة المنورة": "madinah", "فندق في وسط الدمام": "dammam",
                  "وش الأماكن المناسبة للعائلة في الخبر؟": "khobar", "يوم في الدرعية": "riyadh",
                  "2 days in Riyadh budget 2000 SAR": "riyadh", "بالرياض يوم": "riyadh",
-                 "أبغى أزور إثراء": "khobar"}
+                 "أبغى أزور إثراء": "khobar", "يومين في أبها": "abha", "a day in Abha": "abha",
+                 "أبغى أروح الطائف": "taif", "يوم في الطايف": "taif", "يوم في الهدا": "taif", "أبغى أزور رجال ألمع": "abha"}
         for text, expected in cases.items():
             with self.subTest(text=text):
                 self.assertEqual(rule_parse(text).city, expected)
@@ -84,6 +85,8 @@ class TestRuleParser(unittest.TestCase):
         self.assertEqual((it.mode, it.other_city), ("out_of_scope", "العلا"))
         self.assertEqual(rule_parse("أبغى أروح الرياض يومين").mode, "plan")
         self.assertEqual(rule_parse("جاي من أبها للرياض").city, "riyadh")
+        self.assertEqual(rule_parse("جاي من الطائف لجدة").city, "jeddah")
+        self.assertEqual(rule_parse("أبغى أروح أبها يومين").mode, "plan")    # Abha and Taif are supported now
 
     def test_areas_belong_to_the_city(self):
         self.assertEqual(rule_parse("يوم في التحلية", "jeddah").areas, ["rawdah"])
@@ -95,6 +98,8 @@ class TestRuleParser(unittest.TestCase):
         self.assertIn("sea", rule_parse("أبغى البحر").interests)
         self.assertNotIn("shopping", rule_parse("a small quiet day in jeddah").interests)
         self.assertNotIn("sea", rule_parse("jeddah season plan for 2 days").interests)
+        self.assertIn("nature", rule_parse("أبغى يوم في الطبيعة والجبال").interests)
+        self.assertIn("nature", rule_parse("mountains and fog in Abha").interests)
 
     def test_greeting_is_not_a_plan(self):
         self.assertEqual(rule_parse("السلام عليكم").mode, "smalltalk")
@@ -202,7 +207,7 @@ class TestPlannerInvariants(unittest.TestCase):
 
     def test_matrix_other_cities(self):
         n = 0
-        interests = [[], ["heritage"], ["religious"], ["sea", "family"], ["art", "relax"]]
+        interests = [[], ["heritage"], ["religious"], ["sea", "family"], ["art", "relax"], ["nature"]]
         for city in CITIES[1:]:
             for budget, days, group, ints in itertools.product([150, 800, 3000, 9000], self.DAYS, self.GROUPS, interests):
                 it, p = plan_for(budget, days, group, ints, city=city)
@@ -334,6 +339,69 @@ class TestData(unittest.TestCase):
                 for x in v.attractions + v.restaurants + v.hotels:
                     self.assertTrue(in_city(city, x["lat"], x["lng"], pad=0.3), x["id"])
                     self.assertTrue(x["area_id"] is None or x["area_id"] in v.areas, x["id"])
+
+
+class TestOfficialSources(unittest.TestCase):
+    """Task T2/T4: official figures, source links and ticket links are present, checked and reach the website."""
+    ROOT = __import__("pathlib").Path(__file__).resolve().parent.parent
+
+    def load(self, rel):
+        return __import__("json").loads((self.ROOT / rel).read_text("utf-8"))
+
+    def test_every_city_has_ministry_of_tourism_figures(self):
+        for slug, c in load_cities().items():
+            st = c.get("official_stats") or {}
+            with self.subTest(city=slug):
+                self.assertGreater(st.get("hotel_adr_sar", 0), 0)
+                self.assertGreater(st.get("apartment_adr_sar", 0), 0)
+                self.assertTrue(st.get("source_url", "").startswith("https://cdn.mt.gov.sa/"))
+                self.assertTrue(c.get("webook_url", "").startswith("https://webook.com/"))
+
+    def test_attraction_source_links_were_opened(self):
+        pages = self.load("data/raw/visitsaudi_pages.json")
+        n = 0
+        for slug in load_cities():
+            for a in self.load(f"data/seed/{slug}/attractions.json"):
+                if a.get("source_url"):
+                    n += 1
+                    for url in (a["source_url"], a["source_url"].replace("/en/", "/ar/")):
+                        self.assertEqual((pages.get(url) or {}).get("status"), 200, url)
+        self.assertGreater(n, 70)
+
+    def test_events_have_valid_ticket_and_date_fields(self):
+        for slug in load_cities():
+            for e in self.load(f"data/seed/{slug}/events.json"):
+                with self.subTest(event=e["id"]):
+                    self.assertIn(e.get("tickets_source"), (None, "webook", "official"))
+                    self.assertEqual(bool(e.get("tickets_url")), bool(e.get("tickets_source")))
+                    for k in ("tickets_url", "source_url", "dates_source_url"):
+                        self.assertTrue(e.get(k) is None or e[k].startswith("https://"), k)
+                    if e.get("dates_confirmed"):
+                        self.assertTrue(e.get("dates_source_url") and e.get("date_start"))
+                    if e.get("date_start") and e.get("date_end"):
+                        self.assertLessEqual(e["date_start"], e["date_end"])
+
+    def test_location_decisions_have_reasons_and_stay_in_the_city(self):
+        overrides = {k: v for k, v in self.load("data/seed/location_overrides.json").items() if not k.startswith("_")}
+        self.assertGreater(len(overrides), 50)
+        store = get_store()
+        for pid, d in overrides.items():
+            with self.subTest(place=pid):
+                self.assertTrue(d.get("reason"))
+                self.assertTrue(d.get("remove") or len(d.get("latlng", [])) == 2)
+                if d.get("remove"):
+                    self.assertNotIn(pid, store.by_id)
+                    self.assertNotIn("r-" + pid, store.by_id)
+                    self.assertNotIn("h-" + pid, store.by_id)
+
+    def test_fields_reach_the_website(self):
+        text = (self.ROOT / "static" / "data.js").read_text("utf-8")
+        data = __import__("json").loads(text[text.index("{"):text.rstrip().rstrip(";").rindex("}") + 1])
+        self.assertTrue(all(c.get("official_stats") for c in data["cities"]))
+        self.assertTrue(any(a.get("source_url") for a in data["attractions"]))
+        f1 = next(e for e in data["events"] if e["id"] == "evt-f1")
+        self.assertEqual((f1["tickets_source"], f1["date_start"]), ("official", "2027-03-19"))
+        self.assertEqual({c["slug"] for c in data["cities"]} >= {"abha", "taif"}, True)
 
 
 class TestDataConnectors(unittest.TestCase):

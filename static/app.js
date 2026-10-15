@@ -12,6 +12,9 @@
   const bidi = (s) => `<bdi>${esc(s)}</bdi>`;
   const enc = encodeURIComponent;
   const hav = (a, b) => window.EJEngine.haversineKm(a, b);
+  // Visit Saudi pages exist in both languages: /en/... and /ar/...
+  const localized = (u) => (/^https:\/\/www\.visitsaudi\.com\/en\//.test(u) && !EN() ? u.replace("/en/", "/ar/") : u);
+  const hostOf = (u) => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch (e) { return u; } };
   const ext = (href, label, cls = "ext") => `<a class="${cls}" href="${esc(href)}" target="_blank" rel="noopener">${esc(label)}</a>`;
 
   const CITIES = Object.fromEntries(DATA.cities.map((c) => [c.slug, c]));
@@ -313,7 +316,16 @@
     $("#food").innerHTML = blocks.map((b) => `<div><h3>${esc(b.t)}</h3><ul>${b.picks.map((r) => `<li><button type="button" class="linkish nm" data-place="${r.id}">${bidi(nm(r))}</button><span class="mt">${esc(areaName(r.area_id))} · ${esc(L.perPerson(sar(r.avg_cost)))}</span></li>`).join("")}</ul></div>`).join("");
     $("#food-note").textContent = L.foodNote(rests.length);
 
-    $("#events").innerHTML = DATA.events.filter(inCity).map((e) => `<li><span class="ev-name">${esc(EN() ? e.name_en || e.name_ar : e.name_ar)}</span><span class="ev-when">${esc(EN() ? e.season_en : e.season_ar)} · ${esc(EN() ? e.venue_en : e.venue_ar)}</span><p class="ev-desc">${esc(EN() ? e.desc_en : e.desc_ar)}</p></li>`).join("");
+    const E = L.ev;
+    $("#events").innerHTML = DATA.events.filter(inCity).map((e) => {
+      const when = `${esc(EN() ? e.season_en || e.season_ar : e.season_ar)} · ${esc(EN() ? e.venue_en || e.venue_ar : e.venue_ar)}`;
+      const badge = e.dates_confirmed && e.dates_source_url ? ` <a class="ev-ok" href="${esc(e.dates_source_url)}" target="_blank" rel="noopener">${esc(E.confirmed)}</a>` : "";
+      const acts = [e.tickets_url ? ext(e.tickets_url, E.tickets[e.tickets_source] || E.tickets.official, "btn btn-primary btn-sm") : "",
+        e.source_url && e.source_url !== e.tickets_url ? ext(localized(e.source_url), E.info, "btn btn-quiet btn-sm") : ""].join("");
+      return `<li><span class="ev-name">${esc(EN() ? e.name_en || e.name_ar : e.name_ar)}</span><span class="ev-when">${when}${badge}</span><p class="ev-desc">${esc(EN() ? e.desc_en || e.desc_ar : e.desc_ar)}</p>${acts ? `<div class="ev-acts">${acts}</div>` : ""}</li>`;
+    }).join("");
+    const wb = CITIES[state.city].webook_url;
+    $("#events-more").innerHTML = wb ? ext(wb, E.webook, "ext") : "";
 
     $("#city-cards").innerHTML = CITY_ORDER.map((s) => {
       const x = CITIES[s];
@@ -354,6 +366,7 @@
     museum: (x) => x.tags.some((t) => ["museum", "art", "culture"].includes(t)),
     shopping: (x) => x.tags.includes("shopping"),
     night: (x) => x.tags.includes("night"),
+    nature: (x) => x.tags.includes("nature"),
   };
   function filterDefs() {
     const L = T(), v = state.view;
@@ -494,6 +507,7 @@
     if (x.kind === "attraction") facts.push([F.family, x.family ? F.familyY : F.familyN], [F.place, x.indoor ? F.indoor : F.outdoor]);
     if (x.stars) facts.push([F.stars, F.starsV(x.stars)]);
     if (x.location_note) facts.push([F.location, esc(L.approx)]);
+    if (x.source_url) facts.push([F.source, ext(localized(x.source_url), x.source_name || hostOf(x.source_url))]);
     facts.push([F.coords, `<bdi dir="ltr">${x.lat.toFixed(4)}° N, ${x.lng.toFixed(4)}° E</bdi>`]);
     const credit = x.photo_url ? `<figcaption>${photoCredit(x)}</figcaption>` : "";
     const photo = x.photo_ref && serverOK ? `<img class="photo" alt="" src="/api/photo/${encodeURI(x.photo_ref)}">`
@@ -575,7 +589,7 @@
     if (it.mode === "plan") out.push(it.days === 1 ? "1 day" : `${it.days} days`);
     out.push({ solo: "1 person", couple: "2 people", family: `Family (${it.travelers})`, friends: `Friends (${it.travelers})` }[it.group]);
     const names = { heritage: "History & heritage", sea: "The sea", beach: "Beaches", art: "Art", shopping: "Shopping", family: "Family-friendly", relax: "Calm",
-      night: "Evenings out", seafood: "Seafood", local_food: "Local food", coffee: "Coffee", religious: "Religious visit" };
+      night: "Evenings out", seafood: "Seafood", local_food: "Local food", coffee: "Coffee", religious: "Religious visit", nature: "Nature & mountains" };
     (it.interests || []).forEach((i) => { if (names[i] && !(i === "family" && it.group === "family")) out.push(names[i]); });
     if (it.good_food) out.push("A good restaurant");
     out.push({ economy: "Budget style", balanced: "Balanced style", premium: "Premium style" }[it.style]);

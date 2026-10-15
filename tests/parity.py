@@ -26,8 +26,10 @@ MESSAGES = [
     "يوم زيارة لقباء والمساجد التاريخية بميزانية 250 ريال", "يوم هادي على البحر في الدمام بميزانية 300 ريال",
     "أحب الفن والمتاحف يوم كامل في الخبر بميزانية 300 ريال", "جاي من الرياض لجدة يومين", "أبغى خطة في العلا",
     "ويكند في الدمام لعائلة بفندق فخم بميزانية 2500 ريال", "2 days in Riyadh, budget 2000 SAR",
+    "يومين في أبها وأبغى أزور رجال ألمع بميزانية 2500 ريال", "أبغى يوم في الطبيعة والجبال في الطائف بميزانية 400 ريال",
+    "يوم تراثي في المفتاحة ومطعم شعبي", "يوم في الهدا ومزارع الورد لعائلة بميزانية 900 ريال", "جاي من أبها للطائف",
 ]
-CITY_CONTEXT = ["jeddah", "riyadh", "makkah", "madinah", "dammam", "khobar"]
+CITY_CONTEXT = ["jeddah", "riyadh", "makkah", "madinah", "dammam", "khobar", "abha", "taif"]
 KEYS = ["mode", "reply_ar", "city"]
 PLAN_KEYS = ["selection", "total", "breakdown", "feasible", "gap", "suggested_budget", "cuts", "changes", "remaining"]
 INTENT_KEYS = ["mode", "budget_sar", "days", "nights", "travelers", "group", "interests", "style", "good_food",
