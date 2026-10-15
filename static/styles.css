@@ -601,6 +601,7 @@ input[type="range"] { width: 100%; accent-color: var(--sea); }
 .cmp-live-best small { font-size: .75rem; color: var(--ink-2); }
 .cmp-live-list { list-style: none; margin: 0; padding: 0; width: 100%; }
 .cmp-live-list li { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; align-items: center; gap: 12px; padding: 8px 0; border-top: 1px solid var(--rule); }
+.cmp-live-list li[hidden] { display: none; }
 .cmp-live-list li.low .cmp-price strong { color: var(--ok, var(--sea)); }
 .cmp-live-list .cmp-site { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
 .cmp-live-list img { width: 18px; height: 18px; border-radius: 4px; }

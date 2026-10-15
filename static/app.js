@@ -520,15 +520,17 @@
       $("#cmp-live-go").addEventListener("click", () => liveFetch(x));
       return;
     }
+    setTimeout(() => { const b = $("#cmp-live-all"); if (b) b.addEventListener("click", () => { $$(".cmp-live-list li[hidden]").forEach((li) => { li.hidden = false; }); b.remove(); }); });
     const low = r.offers[0], vsEst = x.price_per_night ? low.per_night - x.price_per_night : null;
     const time = new Date(r.fetched_at).toLocaleTimeString(EN() ? "en-GB" : "ar-SA", { hour: "2-digit", minute: "2-digit" });
     box.innerHTML = `<p class="cmp-live-best"><span>${esc(L.best)}</span><strong>${esc(L.night(sar(low.per_night)))}</strong>
         <small>${esc(L.on(low.site))}${vsEst !== null ? ` · ${esc(L.vsEst(vsEst, sar(Math.abs(vsEst))))}` : ""}</small></p>
-      <ul class="cmp-live-list">${r.offers.map((o, i) => `<li${i === 0 ? ' class="low"' : ""}>
+      <ul class="cmp-live-list">${r.offers.map((o, i) => `<li${i === 0 ? ' class="low"' : ""}${i >= 6 ? " hidden" : ""}>
         <span class="cmp-site">${o.logo ? `<img src="${esc(o.logo)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : ""}<strong>${esc(o.site)}</strong>
           ${o.official ? `<em>${esc(L.official)}</em>` : ""}${o.free_cancellation ? `<em>${esc(L.freeCancel)}</em>` : ""}</span>
         <span class="cmp-price"><strong>${esc(sar(o.per_night))}</strong><small>${esc(L.total(sar(o.total), r.nights))}</small></span>
         ${o.link ? `<a class="cmp-go" href="${esc(o.link)}" target="_blank" rel="noopener">${esc(L.book)}</a>` : "<span></span>"}</li>`).join("")}</ul>
+      ${r.offers.length > 6 ? `<button type="button" class="linkish" id="cmp-live-all">${esc(L.all(r.offers.length))}</button>` : ""}
       <p class="cmp-note">${esc(L.foot(time, stay.rooms > 1))}${r.google_link ? ` · <a href="${esc(r.google_link)}" target="_blank" rel="noopener">Google Hotels ↗</a>` : ""}</p>`;
   }
   function renderDetail(x) {
