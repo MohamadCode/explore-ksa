@@ -91,7 +91,7 @@ the decisions and their reasons are in `data/seed/google_maps_review.json`.
 ### Riyadh, Makkah, Madinah, Dammam, Khobar (65 searches)
 
 Compared against the pins the site really uses (after the decisions above), Google agrees with our hotel and
-landmark pins: 41 places matched, almost all within 100 m (for example Kempinski Al Othman 30 m, Mövenpick
+landmark pins: 43 places matched automatically, almost all within 100 m (for example Kempinski Al Othman 30 m, Mövenpick
 Al Khobar 20 m, Novotel Dammam Business Park 30 m, Al Kiswah Towers 50 m). That confirms the OSM-based fixes.
 
 - **Two Dammam hotels restored**: Park Inn by Radisson Dammam and Braira Al Dammam had been removed because
