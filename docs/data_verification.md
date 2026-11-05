@@ -76,7 +76,7 @@ and in the `decision` column of `data/raw/location_report.csv`.
 ## Third source: Google Maps (November 2026)
 
 `python -m collect.google_maps_serp` compared our Abha and Taif places with Google Maps (through SerpApi,
-33 searches). A place is matched when the names agree (words every place shares, like "restaurant" or the city,
+26 searches). A place is matched when the names agree (words every place shares, like "restaurant" or the city,
 are ignored) and the pins are within 1.5 km. A person checked every match, conflict and nearby pair;
 the decisions and their reasons are in `data/seed/google_maps_review.json`.
 
