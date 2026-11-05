@@ -39,7 +39,8 @@ Rules (a program checks your text and throws it away if you break one):
   English and "ريال" in Arabic.
 - At most 3 short sentences (about 60 words), no lists, no headings, no emojis, no markdown.
 - No praise or descriptions that are not in the JSON: no "famous", "luxurious", "stunning", "delicious",
-  "best"… Describe a place only with its "type" or its "why" text.
+  "wonderful", "best"… (in Arabic: no رائع/رائعة، شهير، فاخر، خلاب، لذيذ، أفضل، مميز). Describe a place only
+  with its "type" or its "why" text, and do not promise how the trip will feel.
 - Language: {lang}. Arabic = clear, friendly Modern Standard Arabic a Saudi reader finds natural.
 - For a plan: say how the first day starts (one or two places), the hotel if there is one, and the total
   cost against the budget when a budget is given. If "feasible" is false, say plainly that the budget is
