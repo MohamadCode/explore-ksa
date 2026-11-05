@@ -52,6 +52,7 @@ KINDS_AR = {"restaurant": "مطاعم", "cafe": "مقاهي", "hotel": "فناد
 TEST_KINDS = ("restaurant", "cafe", "hotel")
 MATCH_KM = 1.5
 NEW_MIN_RATING, NEW_MIN_REVIEWS = 4.0, 50
+OFFLINE = False   # --offline: use cached searches only, never spend one
 
 
 def load_env():
@@ -74,6 +75,8 @@ def fetch(params: dict, cache: dict, used: list) -> dict:
     ck = json.dumps(params, sort_keys=True, ensure_ascii=False)
     if ck in cache:
         return cache[ck]
+    if OFFLINE:
+        return {}
     key = os.environ.get("SERPAPI_API_KEY")
     if not key:
         raise SystemExit("SERPAPI_API_KEY is not set (local .env or environment).")
@@ -138,14 +141,32 @@ def score(names: list, theirs: str) -> float:
     return name_score([strip(n) for n in names if n], strip(theirs))
 
 
+def review() -> dict:
+    f = SEED / "google_maps_review.json"
+    r = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
+    return {k: r.get(k, {}) for k in ("reject", "same", "skip", "names")}
+
+
 def compare(ours: list[dict], google: list[dict], city: dict, used: set) -> dict:
     """`google` is every result of the city (all kinds): Google may file a place of ours under another kind.
-    `used` collects the place_ids that matched, so they are not offered again as new places."""
+    `used` collects the place_ids that matched, so they are not offered again as new places.
+    A person's decisions in data/seed/google_maps_review.json win over the automatic match."""
+    rv = review()
     matched, conflicts, near = [], [], []
     for p in ours:
         names = [p.get("name") or p.get("name_en"), p.get("name_ar")]
         best = None
+        forced = rv["same"].get(p["id"])
+        if forced:
+            g = next((g for g in google if g["place_id"] == forced["place_id"]), None)
+            if g:
+                used.add(g["place_id"])
+                matched.append({"ours": p["id"], "ours_name": names[1] or names[0], "score": None, "by": "person",
+                                "km": round(haversine_km(p["latlng"], g["latlng"]), 2), "google": g})
+            continue
         for g in google:
+            if p["id"] in rv["reject"]:
+                break
             if not g["latlng"] or not g["latlng"][0] or g["place_id"] in used:
                 continue
             s = score(names, g["name"] or "")
@@ -170,7 +191,8 @@ def compare(ours: list[dict], google: list[dict], city: dict, used: set) -> dict
 
 
 def new_places(google: list[dict], city: dict, used: set) -> list[dict]:
-    new = [g for g in google if g["place_id"] not in used and inside(g["latlng"], city) and not g["permanently_closed"]
+    skip = review()["skip"]
+    new = [g for g in google if g["place_id"] not in used and g["place_id"] not in skip and inside(g["latlng"], city) and not g["permanently_closed"]
            and (g["rating"] or 0) >= NEW_MIN_RATING and (g["reviews"] or 0) >= NEW_MIN_REVIEWS]
     return sorted(new, key=lambda g: -(g["reviews"] or 0))
 
@@ -221,6 +243,157 @@ def summary(out: dict) -> str:
     return "\n".join(lines)
 
 
+
+# ---------------------------------------------------------------- export to the site
+ENRICH = RAW / "google_maps_enrich.json"          # our id -> rating, hours, photo, Google pin
+CAP = {"restaurant": 30, "cafe": 25, "hotel": 20}   # new places per city, most-reviewed first
+DAYS = ["saturday", "sunday", "monday", "tuesday", "wednesday", "thursday", "friday"]
+AR = re.compile(r"[؀-ۿ]")
+LATIN = re.compile(r"[A-Za-z]")
+SPLIT = re.compile(r"\s+[-–—|]\s+|\s*\|\s*|\s*\(|\)|(?<=[A-Za-z])-(?=[؀-ۿ])|(?<=[؀-ۿ])-(?=[A-Za-z])")
+HOTEL_T = ["hotel", "serviced apartment", "extended stay", "resort", "inn", "lodge", "فندق", "شقة مخدومة", "شقق فندقية", "منتجع", "نزل"]
+CAFE_T = ["coffee", "cafe", "café", "espresso", "pastry", "bakery", "tea house", "dessert", "كافيه", "مقهى", "قهوة", "حلويات", "مخبز"]
+FOOD_T = ["restaurant", "grill", "diner", "steak", "pizza", "burger", "shawarma", "مطعم", "مشويات"]
+CUISINE_EN = {"hamburger": "burger", "fast food": "fast_food", "meat dish": "grill", "fine dining": "international",
+              "family": None, "continental": "international", "asian": "international", "arab": "arab",
+              "middle eastern": "middle_eastern", "barbecue": "barbecue", "seafood": "seafood"}
+CUISINE_AR_T = {"إيطالية": "italian", "هندية": "indian", "تركية": "turkish", "لبنانية": "lebanese", "مشوية": "grill",
+                "اللحوم": "grill", "عربي": "arab", "للإفطار": "breakfast", "بحرية": "seafood", "أسماك": "seafood"}
+
+
+def split_name(title: str) -> tuple[str | None, str | None]:
+    """'Olive Garden Abha-مطعم أوليف جاردن أبها' -> ('Olive Garden Abha', 'مطعم أوليف جاردن أبها');
+    'بنباستك برجر bunbastic burger' -> ('bunbastic burger', 'بنباستك برجر'). Branch names are kept."""
+    clean = re.sub(r"[\u200e\u200f\ufe0f\u2600-\u27bf\U0001F000-\U0001FAFF]", "", title or "")
+    lat_parts, ar_parts = [], []
+    for x in SPLIT.split(clean):
+        x = (x or "").strip(" ,")
+        if not x:
+            continue
+        words = x.split()
+        ar = " ".join(w for w in words if AR.search(w))
+        la = " ".join(w for w in words if not AR.search(w) and (LATIN.search(w) or w in ("&", "'", "-") or w.isdigit()))
+        if AR.search(x) and LATIN.search(x) and ar and la:      # two scripts in one part: split them
+            ar_parts.append(ar)
+            lat_parts.append(la)
+        elif AR.search(x):
+            ar_parts.append(x)
+        elif LATIN.search(x) or x[:1].isdigit():
+            lat_parts.append(x)
+    return (lat_parts[0] if lat_parts else None), (" - ".join(ar_parts) if ar_parts else None)
+
+
+def hours_text(oh) -> str | None:
+    if not isinstance(oh, dict) or not oh:
+        return None
+    vals = [oh.get(d) for d in DAYS]
+    if all(v and v == vals[0] for v in vals):
+        return f"Daily {vals[0]}"
+    return " · ".join(f"{d[:3].title()} {oh[d]}" for d in DAYS if oh.get(d))
+
+
+def kind_of(g: dict) -> str | None:
+    t = " ".join([g.get("type") or "", *(g.get("types") or [])]).lower()
+    if any(w in t for w in HOTEL_T):
+        return "hotel"
+    if any(w in t for w in CAFE_T):
+        return "cafe"
+    if any(w in t for w in FOOD_T):
+        return "restaurant"
+    return None
+
+
+NAME_CUISINE = ["indian", "lebanese", "italian", "turkish", "pakistani", "burger", "pizza", "sushi", "chinese", "seafood",
+                "هندي", "لبناني", "إيطالي", "تركي", "باكستاني", "برجر", "بيتزا", "سوشي", "صيني", "حجازي"]
+NAME_CUISINE_AR = {"هندي": "indian", "لبناني": "lebanese", "إيطالي": "italian", "تركي": "turkish", "باكستاني": "pakistani",
+                   "برجر": "burger", "بيتزا": "pizza", "سوشي": "sushi", "صيني": "chinese", "حجازي": "regional"}
+
+
+def cuisine_of(g: dict, name: str = "") -> str | None:
+    n = (name or "").lower()
+    for w in NAME_CUISINE:                       # the name says it best ("Kinara Indian Restaurant")
+        if w in n:
+            return NAME_CUISINE_AR.get(w, w)
+    t = (g.get("type") or "").lower()
+    if AR.search(t):
+        return next((v for k, v in CUISINE_AR_T.items() if k in t), None)
+    t = t.replace(" restaurant", "").strip()
+    if t in ("restaurant", ""):
+        return None
+    return CUISINE_EN.get(t, t.replace(" ", "_"))
+
+
+def titles(cache: dict) -> dict:
+    """place_id -> {"en": title, "ar": title}, from the English and the Arabic searches."""
+    out: dict = {}
+    for ck, data in cache.items():
+        lang = json.loads(ck).get("hl", "en")
+        for r in data.get("local_results") or []:
+            if r.get("place_id"):
+                out.setdefault(r["place_id"], {}).setdefault(lang, r.get("title"))
+    return out
+
+
+def google_fields(g: dict) -> dict:
+    return {k: v for k, v in {
+        "place_id": g["place_id"], "rating": g["rating"], "rating_count": g["reviews"],
+        "hours": hours_text(g["hours"]), "photo_url": g["thumbnail"],
+        "maps_url": f"https://www.google.com/maps/place/?q=place_id:{g['place_id']}",
+    }.items() if v not in (None, "")}
+
+
+def export(slug: str) -> dict:
+    """Matched places -> data/raw/google_maps_enrich.json; new places -> data/seed/<city>/places_google.json."""
+    import hashlib
+    from collect import pricing
+    city = next(c for c in json.loads((SEED / "cities.json").read_text(encoding="utf-8")) if c["slug"] == slug)
+    rep = json.loads((RAW / f"google_maps_{slug}.json").read_text(encoding="utf-8"))
+    names, rv = titles(_cache()), review()
+    enrich = json.loads(ENRICH.read_text(encoding="utf-8")) if ENRICH.exists() else {}
+    enrich = {k: v for k, v in enrich.items() if v.get("city") != slug}
+    for k in rep["kinds"].values():
+        for m in k["matched"]:
+            g = m["google"]
+            enrich[m["ours"]] = {"city": slug, "lat": g["latlng"][0], "lng": g["latlng"][1], **google_fields(g)}
+    town = (city["name_en"].lower(), city["name_ar"], city["name_ar"].replace("أ", "ا"))
+    picked, seen = {"restaurant": [], "cafe": [], "hotel": []}, set()
+    for searched in ("restaurant", "cafe", "hotel"):
+        for g in (rep["kinds"].get(searched) or {}).get("new", []):
+            kind = kind_of(g)
+            addr = (g.get("address") or "").lower()
+            if not kind or g["place_id"] in seen or len(picked[kind]) >= CAP[kind]:
+                continue
+            if not any(w in addr for w in town) and haversine_km(city["center"], g["latlng"]) > 15:
+                continue
+            t = names.get(g["place_id"], {})
+            en_l, en_a = split_name(t.get("en") or g["name"])
+            ar_l, ar_a = split_name(t.get("ar") or "")
+            latin, arabic = en_l or ar_l, ar_a or en_a
+            fix = rv["names"].get(g["place_id"], {})
+            latin, arabic = fix.get("name", latin), fix.get("name_ar", arabic)
+            if pricing.should_skip(f"{latin or ''} {arabic or ''}"):
+                continue
+            seen.add(g["place_id"])
+            pid = f"{slug}-g" + hashlib.md5(g["place_id"].encode()).hexdigest()[:8]
+            row = {"id": pid, "kind": kind, "name": latin or arabic, "name_ar": arabic,
+                   "latlng": [round(g["latlng"][0], 6), round(g["latlng"][1], 6)], "latlng_source": "google maps",
+                   "source_name": "Google Maps"}
+            if kind == "restaurant":
+                row["cuisine"] = cuisine_of(g, f"{latin or ''} {arabic or ''}")
+                if "fine dining" in (g.get("type") or "").lower():
+                    row["level"] = 3
+            if kind == "hotel":
+                row["tier"] = pricing.hotel_tier(f"{latin or ''} {arabic or ''}", None)
+            picked[kind].append(row)
+            enrich[pid] = {"city": slug, **google_fields(g)}
+    rows = [r for k in ("restaurant", "cafe", "hotel") for r in picked[k]]
+    (SEED / slug / "places_google.json").write_text(json.dumps(
+        {"_source": "Google Maps via SerpApi, chosen by collect.google_maps_serp --export (rating >= 4.0, >= 50 reviews, "
+                    "still open, inside the city; person's decisions in data/seed/google_maps_review.json)",
+         "places": rows}, ensure_ascii=False, indent=1), encoding="utf-8")
+    ENRICH.write_text(json.dumps(dict(sorted(enrich.items())), ensure_ascii=False, indent=1), encoding="utf-8")
+    return {k: len(v) for k, v in picked.items()} | {"enriched": sum(1 for v in enrich.values() if v.get("city") == slug)}
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--city", required=True)
@@ -228,6 +401,11 @@ if __name__ == "__main__":
     ap.add_argument("--pages", type=int, default=1)
     ap.add_argument("--arabic-pages", type=int, default=0, help="extra pages of the same searches in Arabic")
     ap.add_argument("--kinds", nargs="*", default=list(KINDS))
+    ap.add_argument("--offline", action="store_true", help="rebuild the report from cached searches only")
+    ap.add_argument("--export", action="store_true", help="write the reviewed places for the site (no searches)")
     a = ap.parse_args()
+    OFFLINE = a.offline
+    if a.export:
+        raise SystemExit(print(a.city, export(a.city)))
     print(summary(run(a.city, TEST_KINDS if a.test else a.kinds, 1 if a.test else a.pages,
                       0 if a.test else a.arabic_pages)))

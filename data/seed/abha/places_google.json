@@ -1,0 +1,956 @@
+{
+ "_source": "Google Maps via SerpApi, chosen by collect.google_maps_serp --export (rating >= 4.0, >= 50 reviews, still open, inside the city; person's decisions in data/seed/google_maps_review.json)",
+ "places": [
+  {
+   "id": "abha-gf0f6bf00",
+   "kind": "restaurant",
+   "name": "Mahrani Restaurant",
+   "name_ar": "مطعم مهرانى فرع أبها",
+   "latlng": [
+    18.217437,
+    42.52255
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "indian"
+  },
+  {
+   "id": "abha-gc7a0344c",
+   "kind": "restaurant",
+   "name": "Indianights",
+   "name_ar": "مطعم ليالي الهند",
+   "latlng": [
+    18.227798,
+    42.543629
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "indian"
+  },
+  {
+   "id": "abha-g7295c12e",
+   "kind": "restaurant",
+   "name": "Tonir",
+   "name_ar": "تونير",
+   "latlng": [
+    18.254909,
+    42.630683
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "international",
+   "level": 3
+  },
+  {
+   "id": "abha-g4bd8b012",
+   "kind": "restaurant",
+   "name": "KOFTECI",
+   "name_ar": "كفتجي",
+   "latlng": [
+    18.201421,
+    42.507508
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "turkish"
+  },
+  {
+   "id": "abha-g2dea619b",
+   "kind": "restaurant",
+   "name": "Olive Garden Abha",
+   "name_ar": "مطعم أوليف جاردن أبها",
+   "latlng": [
+    18.256225,
+    42.491297
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "italian"
+  },
+  {
+   "id": "abha-g925c3761",
+   "kind": "restaurant",
+   "name": "bunbastic burger",
+   "name_ar": "بنباستك برجر",
+   "latlng": [
+    18.218957,
+    42.528929
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "burger"
+  },
+  {
+   "id": "abha-gff70be68",
+   "kind": "restaurant",
+   "name": "Saraya Palace",
+   "name_ar": "قصر سرايا",
+   "latlng": [
+    18.200735,
+    42.495675
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "abha-g2f738767",
+   "kind": "restaurant",
+   "name": "Meshraq Restaurant",
+   "name_ar": "مطعم مشراق في ابها",
+   "latlng": [
+    18.231535,
+    42.498632
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "abha-g9beb4c22",
+   "kind": "restaurant",
+   "name": "RAJ Abha",
+   "name_ar": null,
+   "latlng": [
+    18.21379,
+    42.492268
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "indian"
+  },
+  {
+   "id": "abha-g2fda8fce",
+   "kind": "restaurant",
+   "name": "Turkish House Restaurant",
+   "name_ar": null,
+   "latlng": [
+    18.23921,
+    42.58136
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "turkish"
+  },
+  {
+   "id": "abha-g06463db0",
+   "kind": "restaurant",
+   "name": "مطعم فارفيلي الإيطالي",
+   "name_ar": "مطعم فارفيلي الإيطالي",
+   "latlng": [
+    18.229759,
+    42.546849
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "italian"
+  },
+  {
+   "id": "abha-g8455ef9c",
+   "kind": "restaurant",
+   "name": "street corner restaurant",
+   "name_ar": "مطعم زاوية الشارع",
+   "latlng": [
+    18.219264,
+    42.529264
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "takeout"
+  },
+  {
+   "id": "abha-g61d16947",
+   "kind": "restaurant",
+   "name": "WBJ ABHA",
+   "name_ar": null,
+   "latlng": [
+    18.256837,
+    42.491414
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "burger"
+  },
+  {
+   "id": "abha-g7ab7a90d",
+   "kind": "restaurant",
+   "name": "La-Scene",
+   "name_ar": null,
+   "latlng": [
+    18.237187,
+    42.579812
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "abha-gb7af35f4",
+   "kind": "restaurant",
+   "name": "مطعم روستيكانا ابها",
+   "name_ar": "مطعم روستيكانا ابها",
+   "latlng": [
+    18.210106,
+    42.490605
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "grill"
+  },
+  {
+   "id": "abha-g00df893a",
+   "kind": "restaurant",
+   "name": "Bergley",
+   "name_ar": null,
+   "latlng": [
+    18.233133,
+    42.504757
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "burger"
+  },
+  {
+   "id": "abha-g0a81aa08",
+   "kind": "restaurant",
+   "name": "Kaya Grilled",
+   "name_ar": null,
+   "latlng": [
+    18.252944,
+    42.597438
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "turkish"
+  },
+  {
+   "id": "abha-gb60d8f67",
+   "kind": "restaurant",
+   "name": "CABI",
+   "name_ar": "كابي",
+   "latlng": [
+    18.219383,
+    42.529389
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "abha-g664620df",
+   "kind": "restaurant",
+   "name": "صباحك",
+   "name_ar": "صباحك",
+   "latlng": [
+    18.239431,
+    42.580642
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "breakfast"
+  },
+  {
+   "id": "abha-g00805385",
+   "kind": "restaurant",
+   "name": "اشاز الهندي",
+   "name_ar": "اشاز الهندي",
+   "latlng": [
+    18.217779,
+    42.524918
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "indian"
+  },
+  {
+   "id": "abha-g1b3e47e4",
+   "kind": "restaurant",
+   "name": "Quartz Executive",
+   "name_ar": "كوارتز التنفيذية",
+   "latlng": [
+    18.225508,
+    42.595831
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "abha-g03e764d9",
+   "kind": "restaurant",
+   "name": "ElMoez ST Restaurant",
+   "name_ar": "مطعم شارع المعز",
+   "latlng": [
+    18.219906,
+    42.511816
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "egyptian"
+  },
+  {
+   "id": "abha-g085af632",
+   "kind": "restaurant",
+   "name": "Rice & Sushi House I",
+   "name_ar": "رايس اند سوشي هاوس",
+   "latlng": [
+    18.219983,
+    42.551575
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "sushi"
+  },
+  {
+   "id": "abha-g88db509e",
+   "kind": "restaurant",
+   "name": "Senso Abha",
+   "name_ar": null,
+   "latlng": [
+    18.20001,
+    42.499257
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "italian"
+  },
+  {
+   "id": "abha-gc1d1db0e",
+   "kind": "restaurant",
+   "name": "W Sandwich",
+   "name_ar": null,
+   "latlng": [
+    18.196196,
+    42.524305
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "abha-gb3a4e2cc",
+   "kind": "restaurant",
+   "name": "Lorenzo Pizza",
+   "name_ar": "لورينزو بيتزا",
+   "latlng": [
+    18.216648,
+    42.522276
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "pizza"
+  },
+  {
+   "id": "abha-g39692b41",
+   "kind": "restaurant",
+   "name": "RIZZO",
+   "name_ar": "ريزو",
+   "latlng": [
+    18.240547,
+    42.604515
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "abha-gbb76ca17",
+   "kind": "restaurant",
+   "name": "Grills Garden",
+   "name_ar": null,
+   "latlng": [
+    18.220626,
+    42.51782
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "grill"
+  },
+  {
+   "id": "abha-g34e34d64",
+   "kind": "restaurant",
+   "name": "Asha's Indian Taste Restaurant",
+   "name_ar": null,
+   "latlng": [
+    18.21784,
+    42.524821
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "indian"
+  },
+  {
+   "id": "abha-gd65a41dc",
+   "kind": "restaurant",
+   "name": "Tikka Plus Indian Restaurant",
+   "name_ar": null,
+   "latlng": [
+    18.225095,
+    42.499773
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "indian"
+  },
+  {
+   "id": "abha-g7faf65f8",
+   "kind": "cafe",
+   "name": "8oz Coffee",
+   "name_ar": "ايت اوز كوفي",
+   "latlng": [
+    18.242694,
+    42.611372
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "abha-g14270308",
+   "kind": "cafe",
+   "name": "بلومنق - مطعم ومقهى",
+   "name_ar": "بلومنق - مطعم ومقهى",
+   "latlng": [
+    18.204979,
+    42.492016
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "abha-gbd2d8930",
+   "kind": "cafe",
+   "name": "CULT Abha",
+   "name_ar": null,
+   "latlng": [
+    18.221053,
+    42.523395
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "abha-ge3d298c6",
+   "kind": "cafe",
+   "name": "Kangaroo cafe",
+   "name_ar": "كانقرو كافيه",
+   "latlng": [
+    18.240035,
+    42.604526
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "abha-g03b4ef17",
+   "kind": "cafe",
+   "name": "مقهى بكر",
+   "name_ar": "مقهى بكر",
+   "latlng": [
+    18.212935,
+    42.520898
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "abha-gbc0e809b",
+   "kind": "cafe",
+   "name": "Croi Bakehouse Abha",
+   "name_ar": null,
+   "latlng": [
+    18.256373,
+    42.49158
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "abha-gf41838dd",
+   "kind": "cafe",
+   "name": "Caffeine Lab",
+   "name_ar": null,
+   "latlng": [
+    18.241924,
+    42.505789
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "abha-g31d8d42b",
+   "kind": "cafe",
+   "name": "Kaya Cafe",
+   "name_ar": "كايا كافيه",
+   "latlng": [
+    18.214023,
+    42.492817
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "abha-gb8107edd",
+   "kind": "cafe",
+   "name": "Camel Step",
+   "name_ar": null,
+   "latlng": [
+    18.210178,
+    42.494345
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "abha-gc1793327",
+   "kind": "cafe",
+   "name": "ايسز كوفي - النميص",
+   "name_ar": "ايسز كوفي - النميص",
+   "latlng": [
+    18.213866,
+    42.541215
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "abha-g9dc5f27f",
+   "kind": "cafe",
+   "name": "La Dose Café",
+   "name_ar": "لادوز كافيه - لا دوز",
+   "latlng": [
+    18.20378,
+    42.493406
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "abha-g181adcc9",
+   "kind": "cafe",
+   "name": "مقهى جيا",
+   "name_ar": "مقهى جيا",
+   "latlng": [
+    18.226129,
+    42.508489
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "abha-g5607cd1b",
+   "kind": "cafe",
+   "name": "Hatay Café",
+   "name_ar": null,
+   "latlng": [
+    18.199433,
+    42.500934
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "abha-gb139d544",
+   "kind": "cafe",
+   "name": "Flag Cafe",
+   "name_ar": "فلاق كافيه",
+   "latlng": [
+    18.221663,
+    42.523469
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "abha-g898b3770",
+   "kind": "cafe",
+   "name": "LA PAZ cafe",
+   "name_ar": null,
+   "latlng": [
+    18.254473,
+    42.628665
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "abha-g7cbda655",
+   "kind": "cafe",
+   "name": "CAVC CAFE",
+   "name_ar": "مقهى كافيك",
+   "latlng": [
+    18.213392,
+    42.492895
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "abha-g06df80f2",
+   "kind": "cafe",
+   "name": "Nestretto Coffee",
+   "name_ar": "نستريتو كوفي",
+   "latlng": [
+    18.200272,
+    42.497026
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "abha-g882a663e",
+   "kind": "cafe",
+   "name": "Mamma Bunz Cafe",
+   "name_ar": "ماما بنز كافيه",
+   "latlng": [
+    18.237634,
+    42.580074
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "abha-gd2700eba",
+   "kind": "cafe",
+   "name": "MEMORY LANE",
+   "name_ar": "ميموري لين",
+   "latlng": [
+    18.2,
+    42.498672
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "abha-gb71df16f",
+   "kind": "cafe",
+   "name": "Dorm Cafe",
+   "name_ar": "دورم",
+   "latlng": [
+    18.214867,
+    42.521254
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "abha-gf18c9473",
+   "kind": "cafe",
+   "name": "Coffee Address",
+   "name_ar": "عنوان القهوة",
+   "latlng": [
+    18.227982,
+    42.559132
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "abha-g067f14ce",
+   "kind": "cafe",
+   "name": "Steps cafe",
+   "name_ar": null,
+   "latlng": [
+    18.213294,
+    42.514516
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "abha-g439f9b50",
+   "kind": "cafe",
+   "name": "مقهى مَثل",
+   "name_ar": "مقهى مَثل",
+   "latlng": [
+    18.219382,
+    42.51329
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "abha-ga2746eb6",
+   "kind": "cafe",
+   "name": "Bevanda Abha",
+   "name_ar": null,
+   "latlng": [
+    18.20027,
+    42.496422
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "abha-ge3cef957",
+   "kind": "cafe",
+   "name": "دازال",
+   "name_ar": "دازال",
+   "latlng": [
+    18.202039,
+    42.515511
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "abha-g214c8cdf",
+   "kind": "hotel",
+   "name": "Citadines Abha",
+   "name_ar": "سيتادينز ابها",
+   "latlng": [
+    18.240855,
+    42.60715
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "abha-g71ecead9",
+   "kind": "hotel",
+   "name": "Msharef Al Moden Suites",
+   "name_ar": null,
+   "latlng": [
+    18.187596,
+    42.663276
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "abha-g7293d8eb",
+   "kind": "hotel",
+   "name": "Boudl Abha",
+   "name_ar": "فندق بودل ابها",
+   "latlng": [
+    18.23379,
+    42.505745
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "midscale"
+  },
+  {
+   "id": "abha-gc9878a56",
+   "kind": "hotel",
+   "name": "Aber Abha Hotel",
+   "name_ar": "فندق عابر ابها",
+   "latlng": [
+    18.230044,
+    42.508842
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "abha-gfdd7d9bc",
+   "kind": "hotel",
+   "name": "STwin hotel",
+   "name_ar": "فندق إس توين",
+   "latlng": [
+    18.251171,
+    42.627613
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "abha-g96ffe5c6",
+   "kind": "hotel",
+   "name": "June hotel",
+   "name_ar": null,
+   "latlng": [
+    18.218305,
+    42.490493
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "abha-g11f2fb04",
+   "kind": "hotel",
+   "name": "Eva Inn Hotel",
+   "name_ar": "فندق ايفا ان",
+   "latlng": [
+    18.211079,
+    42.496002
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "abha-ge97145c4",
+   "kind": "hotel",
+   "name": "EWAA EXPRESS HOTEL",
+   "name_ar": null,
+   "latlng": [
+    18.221216,
+    42.476324
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "abha-g297861e0",
+   "kind": "hotel",
+   "name": "فندق فصل الصيف امان - المنسك",
+   "name_ar": "فندق فصل الصيف امان - المنسك",
+   "latlng": [
+    18.218284,
+    42.561886
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "abha-ga911a822",
+   "kind": "hotel",
+   "name": "Pearly Hotel",
+   "name_ar": "فندق بيرلي",
+   "latlng": [
+    18.193797,
+    42.524123
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "abha-g75929bb8",
+   "kind": "hotel",
+   "name": "فندق جاردن ميلينيوم - أبها",
+   "name_ar": "فندق جاردن ميلينيوم - أبها",
+   "latlng": [
+    18.226218,
+    42.488
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "abha-gca2ff2f2",
+   "kind": "hotel",
+   "name": "فندق امان ابها - المعالي",
+   "name_ar": "فندق امان ابها - المعالي",
+   "latlng": [
+    18.243088,
+    42.585236
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "abha-gf2241ea2",
+   "kind": "hotel",
+   "name": "Ferbion hotel apartment Abha",
+   "name_ar": "فربيون للشقق الفندقية ابها",
+   "latlng": [
+    18.223637,
+    42.473638
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "abha-g28a78ebd",
+   "kind": "hotel",
+   "name": "Golden Balcony Hotel",
+   "name_ar": "فندق جولدن بلكون",
+   "latlng": [
+    18.19949,
+    42.50127
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "abha-g99fab3ef",
+   "kind": "hotel",
+   "name": "Rhenium Hotel",
+   "name_ar": null,
+   "latlng": [
+    18.249337,
+    42.618651
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "abha-g7b49a1b4",
+   "kind": "hotel",
+   "name": "الحياة إن للشقق الفندقية",
+   "name_ar": "الحياة إن للشقق الفندقية",
+   "latlng": [
+    18.192552,
+    42.532118
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "abha-g9620ea8a",
+   "kind": "hotel",
+   "name": "Garden In Hotel Suites",
+   "name_ar": "جاردن إن للشقق الفندقية",
+   "latlng": [
+    18.230804,
+    42.48172
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "abha-g69b723a5",
+   "kind": "hotel",
+   "name": "فندق دبليو سويتس - سما أبها",
+   "name_ar": "فندق دبليو سويتس - سما أبها",
+   "latlng": [
+    18.248987,
+    42.490114
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "abha-gbf907626",
+   "kind": "hotel",
+   "name": "Al Qasar",
+   "name_ar": null,
+   "latlng": [
+    18.203808,
+    42.526786
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "abha-g8245e0ee",
+   "kind": "hotel",
+   "name": "فندق ريف سويت للاجنحة الفندقية",
+   "name_ar": "فندق ريف سويت للاجنحة الفندقية",
+   "latlng": [
+    18.242002,
+    42.486319
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  }
+ ]
+}

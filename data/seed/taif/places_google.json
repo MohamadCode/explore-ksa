@@ -1,0 +1,959 @@
+{
+ "_source": "Google Maps via SerpApi, chosen by collect.google_maps_serp --export (rating >= 4.0, >= 50 reviews, still open, inside the city; person's decisions in data/seed/google_maps_review.json)",
+ "places": [
+  {
+   "id": "taif-g34a95758",
+   "kind": "restaurant",
+   "name": "Zahra Restaurant",
+   "name_ar": "مطعم زهرة",
+   "latlng": [
+    21.305229,
+    40.43118
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "international",
+   "level": 3
+  },
+  {
+   "id": "taif-gb4cda411",
+   "kind": "restaurant",
+   "name": "Mabshoor Altaif",
+   "name_ar": "مبشور الطائف",
+   "latlng": [
+    21.287325,
+    40.423063
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "barbecue"
+  },
+  {
+   "id": "taif-g8d395840",
+   "kind": "restaurant",
+   "name": "مطعم خيال",
+   "name_ar": "مطعم خيال",
+   "latlng": [
+    21.280355,
+    40.44583
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "barbecue"
+  },
+  {
+   "id": "taif-g9c92a58c",
+   "kind": "restaurant",
+   "name": "Marella",
+   "name_ar": "مطعم وكافيه ماريلا",
+   "latlng": [
+    21.287783,
+    40.416145
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "international"
+  },
+  {
+   "id": "taif-ge744ca7b",
+   "kind": "restaurant",
+   "name": "Asal Mabshoor Rice & Grills Restaurant",
+   "name_ar": "اصل مبشور الطائف العباس البلد",
+   "latlng": [
+    21.271273,
+    40.408823
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "taif-g7a74e3b0",
+   "kind": "restaurant",
+   "name": "Kinara Indian Restaurant",
+   "name_ar": "مطعم كينارا الهندي",
+   "latlng": [
+    21.253615,
+    40.40866
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "indian"
+  },
+  {
+   "id": "taif-g491fe585",
+   "kind": "restaurant",
+   "name": "Aylul Lebanon Restaurant",
+   "name_ar": "مطعم ايلول لبنان",
+   "latlng": [
+    21.283209,
+    40.445617
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "lebanese"
+  },
+  {
+   "id": "taif-g8db37cae",
+   "kind": "restaurant",
+   "name": "Meshraq Restaurant",
+   "name_ar": "مطعم مشراق",
+   "latlng": [
+    21.280305,
+    40.445214
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "taif-gadc10c5f",
+   "kind": "restaurant",
+   "name": "Althuaibi Restaurant",
+   "name_ar": null,
+   "latlng": [
+    21.266092,
+    40.417858
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "breakfast"
+  },
+  {
+   "id": "taif-g8e7318de",
+   "kind": "restaurant",
+   "name": "HASKRAL Restaurant and Speciality Cafe",
+   "name_ar": "هاس كرال مطعم و كافيه مختص",
+   "latlng": [
+    21.234126,
+    40.416675
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "turkish"
+  },
+  {
+   "id": "taif-gfecca611",
+   "kind": "restaurant",
+   "name": "Baytoti",
+   "name_ar": "بيتوتي",
+   "latlng": [
+    21.279203,
+    40.445591
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "chinese"
+  },
+  {
+   "id": "taif-ga9905924",
+   "kind": "restaurant",
+   "name": "Al Nadeg",
+   "name_ar": "الناضج",
+   "latlng": [
+    21.28533,
+    40.444124
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "taif-g08fdaf03",
+   "kind": "restaurant",
+   "name": "مطعم جست، الطائف",
+   "name_ar": "مطعم جست، الطائف",
+   "latlng": [
+    21.217688,
+    40.413788
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "italian"
+  },
+  {
+   "id": "taif-g8ca9636a",
+   "kind": "restaurant",
+   "name": "مطعم وكافيه روشن",
+   "name_ar": "مطعم وكافيه روشن",
+   "latlng": [
+    21.309545,
+    40.432433
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "taif-g78ad6503",
+   "kind": "restaurant",
+   "name": "ZULU",
+   "name_ar": null,
+   "latlng": [
+    21.247344,
+    40.415236
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "international",
+   "level": 3
+  },
+  {
+   "id": "taif-gda402ec4",
+   "kind": "restaurant",
+   "name": "دار بيروت",
+   "name_ar": "دار بيروت",
+   "latlng": [
+    21.280008,
+    40.441732
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "lebanese"
+  },
+  {
+   "id": "taif-g71f2b503",
+   "kind": "restaurant",
+   "name": "مطعم الروشة اللبناني",
+   "name_ar": "مطعم الروشة اللبناني",
+   "latlng": [
+    21.244179,
+    40.412598
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "lebanese"
+  },
+  {
+   "id": "taif-g322c61c9",
+   "kind": "restaurant",
+   "name": "Bajila Restaurants",
+   "name_ar": "مطابخ ومطاعم بجيلة",
+   "latlng": [
+    21.251129,
+    40.409368
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "arab"
+  },
+  {
+   "id": "taif-g50260f21",
+   "kind": "restaurant",
+   "name": "THE HAT",
+   "name_ar": "ذا هات",
+   "latlng": [
+    21.279287,
+    40.418368
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "taif-g9e0e5771",
+   "kind": "restaurant",
+   "name": "Moataz Restaurant & Grills",
+   "name_ar": null,
+   "latlng": [
+    21.268487,
+    40.400236
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "international",
+   "level": 3
+  },
+  {
+   "id": "taif-gad6abab4",
+   "kind": "restaurant",
+   "name": "Kabisat",
+   "name_ar": "كبيسات",
+   "latlng": [
+    21.341809,
+    40.448368
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "taif-ga07926a7",
+   "kind": "restaurant",
+   "name": "Ozone Restaurant",
+   "name_ar": null,
+   "latlng": [
+    21.239608,
+    40.420076
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "seafood"
+  },
+  {
+   "id": "taif-gf9afe29c",
+   "kind": "restaurant",
+   "name": "مطعم التعتيمة الحجازية بالطائف",
+   "name_ar": "مطعم التعتيمة الحجازية بالطائف",
+   "latlng": [
+    21.271704,
+    40.411928
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "regional"
+  },
+  {
+   "id": "taif-g3512b99a",
+   "kind": "restaurant",
+   "name": "Sufra Jabaliyah Lebanese Restaurant",
+   "name_ar": "مطعم سفرة جبلية للمأكولات اللبنانية",
+   "latlng": [
+    21.273816,
+    40.398029
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "lebanese"
+  },
+  {
+   "id": "taif-g44c00fbf",
+   "kind": "restaurant",
+   "name": "Deep Fries",
+   "name_ar": null,
+   "latlng": [
+    21.239001,
+    40.411343
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "fast_food"
+  },
+  {
+   "id": "taif-gb2746f6a",
+   "kind": "restaurant",
+   "name": "Vender Oasis Restaurant",
+   "name_ar": "مطعم واحة فندر - فندر أواسيس",
+   "latlng": [
+    21.278043,
+    40.440373
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "international",
+   "level": 3
+  },
+  {
+   "id": "taif-g9f01f93d",
+   "kind": "restaurant",
+   "name": "Harman Restaurant",
+   "name_ar": null,
+   "latlng": [
+    21.268804,
+    40.401905
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "arab"
+  },
+  {
+   "id": "taif-g6ecd9c45",
+   "kind": "restaurant",
+   "name": "مطاعم فيروز العرب الطائف",
+   "name_ar": "مطاعم فيروز العرب الطائف",
+   "latlng": [
+    21.27559,
+    40.433522
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "arab"
+  },
+  {
+   "id": "taif-gf1211d33",
+   "kind": "restaurant",
+   "name": "Mehran Restaurant",
+   "name_ar": null,
+   "latlng": [
+    21.257954,
+    40.450391
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "pakistani"
+  },
+  {
+   "id": "taif-gd40dbafd",
+   "kind": "restaurant",
+   "name": "Punjab Restaurant",
+   "name_ar": "مطعم بنجاب",
+   "latlng": [
+    21.257062,
+    40.434562
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "pakistani"
+  },
+  {
+   "id": "taif-g0ccf9c3f",
+   "kind": "cafe",
+   "name": "YARIVAN REST&LOUNGE",
+   "name_ar": null,
+   "latlng": [
+    21.261272,
+    40.394681
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "taif-g7fecad09",
+   "kind": "cafe",
+   "name": "OPTIONS CAFE",
+   "name_ar": "اوبشنز كافيه المقهى الزجاجي محمصة وقهوة مختصة",
+   "latlng": [
+    21.240791,
+    40.411517
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "taif-g7becdbcd",
+   "kind": "cafe",
+   "name": "Karaz Albun",
+   "name_ar": "محمصة ومقهى كرز البن السداد",
+   "latlng": [
+    21.234574,
+    40.411485
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "taif-g9ff1fd1b",
+   "kind": "cafe",
+   "name": "RATIO Speciality Coffee",
+   "name_ar": null,
+   "latlng": [
+    21.278234,
+    40.442154
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "taif-ga2149f0c",
+   "kind": "cafe",
+   "name": "Namq Cafe",
+   "name_ar": null,
+   "latlng": [
+    21.280078,
+    40.441856
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "taif-gae509326",
+   "kind": "cafe",
+   "name": "Le Reve Cafe & Restaurant",
+   "name_ar": "لاونج لوريف",
+   "latlng": [
+    21.248733,
+    40.413456
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "taif-g66e86057",
+   "kind": "cafe",
+   "name": "MERLO CAFE",
+   "name_ar": "ميرلو كافيه",
+   "latlng": [
+    21.29941,
+    40.432983
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "taif-g364a0e40",
+   "kind": "cafe",
+   "name": "8Oz Cafe",
+   "name_ar": null,
+   "latlng": [
+    21.280306,
+    40.445019
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "taif-g1a0ef019",
+   "kind": "cafe",
+   "name": "Osla Cafe",
+   "name_ar": null,
+   "latlng": [
+    21.280229,
+    40.444803
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "taif-gec3d28ad",
+   "kind": "cafe",
+   "name": "Rada cafe",
+   "name_ar": "رادا كافيه",
+   "latlng": [
+    21.234639,
+    40.417079
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "taif-g9ce35d52",
+   "kind": "cafe",
+   "name": "حكاية مقهى مختص ومحمصة",
+   "name_ar": "حكاية مقهى مختص ومحمصة",
+   "latlng": [
+    21.336621,
+    40.438883
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "taif-gaca12b81",
+   "kind": "cafe",
+   "name": "perfecto cup",
+   "name_ar": "بيرفكتو كوب - قهوة مختصة",
+   "latlng": [
+    21.290902,
+    40.43295
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "taif-g7c6e1b4a",
+   "kind": "cafe",
+   "name": "Sun Ray",
+   "name_ar": null,
+   "latlng": [
+    21.342515,
+    40.440131
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "taif-g24f76f3d",
+   "kind": "cafe",
+   "name": "North Cafe",
+   "name_ar": "نورث كافيه",
+   "latlng": [
+    21.278571,
+    40.443131
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "taif-g246ef8cd",
+   "kind": "cafe",
+   "name": "Chemistry Coffee",
+   "name_ar": null,
+   "latlng": [
+    21.234208,
+    40.411858
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "taif-g7b38df86",
+   "kind": "cafe",
+   "name": "Etoile Cafe",
+   "name_ar": "ايتوال كافيه",
+   "latlng": [
+    21.251616,
+    40.411761
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "taif-gc3d62ece",
+   "kind": "cafe",
+   "name": "Cuprary",
+   "name_ar": null,
+   "latlng": [
+    21.28292,
+    40.397334
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "taif-g6b5e2746",
+   "kind": "cafe",
+   "name": "Fandeer Coffee",
+   "name_ar": null,
+   "latlng": [
+    21.243087,
+    40.417566
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "taif-g95d192b5",
+   "kind": "cafe",
+   "name": "Boulevard Cafe",
+   "name_ar": "مقهى البوليفارد",
+   "latlng": [
+    21.265976,
+    40.414027
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "taif-g97239fbf",
+   "kind": "cafe",
+   "name": "PULSE",
+   "name_ar": null,
+   "latlng": [
+    21.238867,
+    40.411354
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "taif-g2d13a6d4",
+   "kind": "cafe",
+   "name": "selected coffee",
+   "name_ar": "القهوة المختارة",
+   "latlng": [
+    21.288386,
+    40.416045
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "taif-gc8bd2519",
+   "kind": "cafe",
+   "name": "3DOTS Cafe",
+   "name_ar": null,
+   "latlng": [
+    21.341011,
+    40.450807
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "taif-g5e71925c",
+   "kind": "cafe",
+   "name": "Ever cafe",
+   "name_ar": null,
+   "latlng": [
+    21.280509,
+    40.446917
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "taif-g57e0e374",
+   "kind": "cafe",
+   "name": "24Cafe",
+   "name_ar": "كافيه 24",
+   "latlng": [
+    21.27984,
+    40.442423
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "taif-g561bcee5",
+   "kind": "cafe",
+   "name": "Sky cafe",
+   "name_ar": "سكاي كافيه",
+   "latlng": [
+    21.264268,
+    40.455177
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "taif-g6c18d183",
+   "kind": "hotel",
+   "name": "InterContinental Taif by IHG",
+   "name_ar": null,
+   "latlng": [
+    21.370743,
+    40.462659
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "upscale"
+  },
+  {
+   "id": "taif-g28968df9",
+   "kind": "hotel",
+   "name": "Le Reve hotel",
+   "name_ar": "لوريڤ هوتل",
+   "latlng": [
+    21.248545,
+    40.413826
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "taif-g5d241b8a",
+   "kind": "hotel",
+   "name": "Boudl Al Taif",
+   "name_ar": "فندق بودل الطائف",
+   "latlng": [
+    21.233937,
+    40.411187
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "midscale"
+  },
+  {
+   "id": "taif-g7de5ef73",
+   "kind": "hotel",
+   "name": "Awaliv International Hotel",
+   "name_ar": "فندق أوالف - 4 نجوم",
+   "latlng": [
+    21.288073,
+    40.419412
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "taif-g28771329",
+   "kind": "hotel",
+   "name": "Meral Oasis Hotel Villas",
+   "name_ar": null,
+   "latlng": [
+    21.217436,
+    40.413137
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "taif-g83240a8c",
+   "kind": "hotel",
+   "name": "Sudfah Hotel",
+   "name_ar": "فندق صدفة",
+   "latlng": [
+    21.304029,
+    40.372697
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "taif-g06f3f4cb",
+   "kind": "hotel",
+   "name": "Taif Iridium Hotel",
+   "name_ar": null,
+   "latlng": [
+    21.264917,
+    40.414703
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "taif-gbc1746a5",
+   "kind": "hotel",
+   "name": "Bellevue Park Hotel",
+   "name_ar": "فندق بلفيو بارك",
+   "latlng": [
+    21.277829,
+    40.440951
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "taif-g608f8be4",
+   "kind": "hotel",
+   "name": "Seven Garden Hotel",
+   "name_ar": "سفن جاردنز-البيعة",
+   "latlng": [
+    21.284342,
+    40.445162
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "taif-gce9a8b70",
+   "kind": "hotel",
+   "name": "فندق ذكرى",
+   "name_ar": "فندق ذكرى",
+   "latlng": [
+    21.33097,
+    40.437109
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "taif-gc9b8ae79",
+   "kind": "hotel",
+   "name": "سفن جاردنز - وادي وج",
+   "name_ar": "سفن جاردنز - وادي وج",
+   "latlng": [
+    21.268365,
+    40.418046
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "taif-gae4c84cc",
+   "kind": "hotel",
+   "name": "Armada Residence Hotel",
+   "name_ar": "فندق ارمادا ريزيدنس",
+   "latlng": [
+    21.228168,
+    40.4112
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "taif-g6e16d5ca",
+   "kind": "hotel",
+   "name": "Vender Hotel",
+   "name_ar": "فندق فندر",
+   "latlng": [
+    21.277681,
+    40.440492
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "taif-g4e82a80f",
+   "kind": "hotel",
+   "name": "فندق كيان الطائف",
+   "name_ar": "فندق كيان الطائف",
+   "latlng": [
+    21.2944,
+    40.435093
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "taif-g2e17ce61",
+   "kind": "hotel",
+   "name": "فندق فيوري",
+   "name_ar": "فندق فيوري",
+   "latlng": [
+    21.264,
+    40.409578
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "taif-g61a1602a",
+   "kind": "hotel",
+   "name": "Swiss International Taif",
+   "name_ar": null,
+   "latlng": [
+    21.230671,
+    40.378641
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "midscale"
+  },
+  {
+   "id": "taif-g801dcdc9",
+   "kind": "hotel",
+   "name": "فندق ياز",
+   "name_ar": "فندق ياز",
+   "latlng": [
+    21.28603,
+    40.443766
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "taif-g7f1f4d9a",
+   "kind": "hotel",
+   "name": "Naseem Al Shafa Hotel",
+   "name_ar": "نسيم الشفا للشقق الفندقية",
+   "latlng": [
+    21.230128,
+    40.410988
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "taif-g024c6dfc",
+   "kind": "hotel",
+   "name": "Royal Diamond Hotel",
+   "name_ar": "فندق رويال دايموند",
+   "latlng": [
+    21.321557,
+    40.434219
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "taif-gbbb632cf",
+   "kind": "hotel",
+   "name": "Luxury Suites Hotel",
+   "name_ar": null,
+   "latlng": [
+    21.287005,
+    40.419698
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  }
+ ]
+}

@@ -8,7 +8,9 @@ Inputs
   data/seed/<city>/events.json            annual events / seasons
   data/seed/<city>/places.json            curated restaurants, cafes, hotels (all cities except Jeddah)
   data/raw/osm_places.json                Jeddah places from collect.osm_collect (real OSM coordinates)
+  data/seed/<city>/places_google.json     restaurants, cafes, hotels from Google Maps via SerpApi (Abha, Taif)
   data/raw/google_enrich.json             optional, from collect.google_places (ratings, prices, photos)
+  data/raw/google_maps_enrich.json        Google Maps via SerpApi: rating, hours, photo, pin (collect.google_maps_serp)
 
 Output
   data/explore_ksa.db
@@ -279,7 +281,8 @@ def insert_curated_places(db, places, city, areas, google, stats):
 def main():
     cities = load_json(SEED / "cities.json", [])
     osm = load_json(RAW / "osm_places.json", {"attractions": {}, "places": []})
-    google = load_json(RAW / "google_enrich.json", {})  # {our_id: {...}}
+    google = load_json(RAW / "google_enrich.json", {})  # {our_id: {...}}  (official Places API, if ever connected)
+    google.update(load_json(RAW / "google_maps_enrich.json", {}))  # Google Maps via SerpApi (collect.google_maps_serp)
     VERIFY.update(load_json(RAW / "osm_verify.json", {}))
     OVERRIDES.update({k: v for k, v in load_json(SEED / "location_overrides.json", {}).items() if not k.startswith("_")})
 
@@ -295,6 +298,7 @@ def main():
         attractions = load_json(folder / "attractions.json", [])
         events = load_json(folder / "events.json", [])
         places = load_json(folder / "places.json", [])
+        places += load_json(folder / "places_google.json", {}).get("places", [])  # Google Maps via SerpApi
         stats = {"attraction": 0, "hotel": 0, "restaurant": 0, "skipped": 0}
 
         db.execute("INSERT INTO city VALUES (?,?,?,?,?,?,?,?,?,?)", (

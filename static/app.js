@@ -53,6 +53,7 @@
   const cf = (c, key) => (EN() && c[`${key}_en`] != null ? c[`${key}_en`] : c[`${key}_ar`] ?? c[key]);
   const nm = (x) => (EN() ? x.name_en || x.name || x.name_ar : x.name_ar || x.name);
   const areaName = (id) => (AREAS[id] ? (EN() ? AREAS[id].name_en : AREAS[id].name_ar) : cityName());
+  const num = (v) => Number(v).toLocaleString(EN() ? "en" : "ar-SA-u-nu-latn");
   const km = (v) => (EN() ? v.toFixed(1) : v.toLocaleString("ar-SA-u-nu-latn", { maximumFractionDigits: 1 }));
   const CUISINE_EN = { "فلبيني": "Filipino", "إندونيسي": "Indonesian", "مطعم": "Restaurant", "مأكولات بحرية": "Seafood", "محلي": "Local", "مقهى": "Café",
     "تركي": "Turkish", "برازيلي": "Brazilian", "كوري": "Korean", "ياباني": "Japanese", "مشويات": "Grills", "هندي": "Indian", "أمريكي": "American",
@@ -279,12 +280,13 @@
     const src = [K.src.osm, K.src.commons];
     if (CITY_ORDER.some((s) => CITIES[s].official_stats)) src.push(K.src.mot);
     if (DATA.attractions.some((a) => a.source_url)) src.push(K.src.official);
+    if (DATA.restaurants.some((r) => r.photo_src === "google")) src.push(K.src.google);
     src.push(K.src.est);
     $("#ksa-src-h").textContent = K.srcH;
     $("#ksa-src").innerHTML = src.map((t) => `<li>${esc(t)}</li>`).join("");
   }
   // Commons licences require the author, the licence and a link back with every photo.
-  const photoCredit = (x) => `${esc(T().photoBy(x.photo_credit))} · ${x.photo_license_url ? `<a href="${esc(x.photo_license_url)}" target="_blank" rel="noopener">${esc(x.photo_license)}</a>` : esc(x.photo_license)} · <a href="${esc(x.photo_page)}" target="_blank" rel="noopener">Wikimedia Commons</a>`;
+  const photoCredit = (x) => x.photo_src === "google" ? `<a href="${esc(x.photo_page || "https://maps.google.com")}" target="_blank" rel="noopener">${esc(T().photoGoogle)}</a>` : `${esc(T().photoBy(x.photo_credit))} · ${x.photo_license_url ? `<a href="${esc(x.photo_license_url)}" target="_blank" rel="noopener">${esc(x.photo_license)}</a>` : esc(x.photo_license)} · <a href="${esc(x.photo_page)}" target="_blank" rel="noopener">Wikimedia Commons</a>`;
   let homeToken = 0;
   function renderHome() {
     const c = C(), L = T(), areas = cityAreas(), attrs = cityAttractions(), rests = cityRestaurants(), hotels = cityHotels();
@@ -399,7 +401,7 @@
     const v = state.view, f = state.filter[v], q = state.q.trim().toLowerCase();
     let list;
     if (v === "places") list = cityAttractions().filter((x) => !f || CATS[f](x));
-    else if (v === "food") list = cityRestaurants().filter((x) => !f || x.kind === f);
+    else if (v === "food") list = cityRestaurants().filter((x) => !f || x.kind === f).sort((a, b) => (b.rating_count || 0) - (a.rating_count || 0));  // most-reviewed first (stable, so unrated keep their order)
     else list = cityHotels().filter((x) => !f || x.tier === f).sort((a, b) => a.price_per_night - b.price_per_night);
     return list.filter((x) => (!state.area || x.area_id === state.area) &&
       (!q || [x.name, x.name_ar, x.type_ar, x.type_en, x.cuisine_ar, CUISINE_EN[x.cuisine_ar], x.tier && T().tiers[x.tier]].some((s) => s && String(s).toLowerCase().includes(q))));
@@ -428,13 +430,13 @@
     const f = state.filter[v];
     const unit = kind === "attraction" ? L.cnt.place : kind === "hotel" ? L.cnt.hotel : f === "cafe" ? L.cnt.cafe : f === "restaurant" ? L.cnt.restaurant : L.cnt.food;
     $("#count").textContent = list.length ? `${unit(list.length)}${L.in(state.area ? areaName(state.area) : cityName())}` : L.noResults;
-    const thumbs = kind === "attraction" && cityAttractions().some((x) => x.photo_url);
+    const thumbs = list.some((x) => x.photo_url);
     $("#rows").innerHTML = list.slice(0, state.shown).map((x) => {
       const desc = descOf(x);
-      const thumb = !thumbs ? "" : x.photo_url ? `<img class="r-thumb" src="${esc(x.photo_url)}" alt="" loading="lazy">` : `<span class="r-thumb r-glyph" aria-hidden="true">${ICONS.places}</span>`;
+      const thumb = !thumbs ? "" : x.photo_url ? `<img class="r-thumb" src="${esc(x.photo_url)}" alt="" loading="lazy">` : `<span class="r-thumb r-glyph" aria-hidden="true">${ICONS[viewOfKind(x.kind)]}</span>`;
       return `<li class="row${thumbs ? " with-thumb" : ""}"><button type="button" data-place="${x.id}">${thumb}<span class="r-body">
         <span class="r-top"><span class="r-name">${bidi(nm(x))}</span><span class="r-cost">${esc(costLine(x))}</span></span>
-        <span class="r-meta">${esc(typeOf(x))} · ${esc(areaName(x.area_id))}${x.stars ? ` · ${"★".repeat(x.stars)}` : ""}</span>
+        <span class="r-meta">${esc(typeOf(x))} · ${esc(areaName(x.area_id))}${x.stars ? ` · ${"★".repeat(x.stars)}` : ""}${x.rating ? ` · ★ ${x.rating}` : ""}</span>
         ${desc ? `<span class="r-desc">${esc(desc)}</span>` : ""}</span></button>${rowLinks(x)}</li>`;
     }).join("");
     $("#more").hidden = list.length <= state.shown;
@@ -561,6 +563,7 @@
     };
     const facts = [];
     facts.push([F.cost, esc(costLine(x) + (x.kind !== "attraction" && (x.price_source || "").includes("estimate") ? ` · ${L.estimate}` : ""))]);
+    if (x.rating) facts.push([F.rating, `${esc(F.ratingV(x.rating, num(x.rating_count || 0)))}${x.maps_url ? ` · ${ext(x.maps_url, "Google Maps")}` : ""}`]);
     if (x.duration_min) facts.push([F.duration, F.durationV(x.duration_min)]);
     if (hoursOf(x)) facts.push([F.hours, esc(hoursOf(x))]);
     if (x.hours) facts.push([F.opening, `<bdi dir="ltr">${esc(x.hours)}</bdi>`]);
