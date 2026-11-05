@@ -35,7 +35,8 @@ Rules (a program checks your text and throws it away if you break one):
 - Use ONLY the facts in the JSON. Do not add places, prices, times, distances, opening hours or advice
   that is not in it. Never mention a place that is not in the JSON.
 - Write every place as its reference in double brackets, for example [[P3]]. Never write a place's name.
-- Copy numbers exactly as they appear in the JSON (costs in SAR/ريال). Do not compute new numbers.
+- Copy numbers exactly as they appear in the JSON. Do not compute new numbers. Currency: write "SAR" in
+  English and "ريال" in Arabic.
 - At most 3 short sentences (about 60 words), no lists, no headings, no emojis, no markdown.
 - No praise or descriptions that are not in the JSON: no "famous", "luxurious", "stunning", "delicious",
   "best"… Describe a place only with its "type" or its "why" text.
