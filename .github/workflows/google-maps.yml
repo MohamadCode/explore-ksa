@@ -4,7 +4,8 @@
 #
 # Start a run by changing .github/maps-run.json on this branch, e.g.
 #   {"city": "abha", "test": true}                      3 searches: restaurants, cafes, hotels
-#   {"city": "abha", "pages": 3}                        full pass for one city
+#   {"city": "abha", "pages": 3, "arabic_pages": 1}     full pass for one city
+#   {"runs": [{...}, {...}]}                            several runs in one go
 name: Google Maps via SerpApi
 
 on:
@@ -35,19 +36,20 @@ jobs:
         run: |
           python - <<'PY' > data/raw/google_maps_last_run.txt 2>&1 || true
           import json, os, subprocess, sys
-          run = json.load(open(".github/maps-run.json"))
+          spec = json.load(open(".github/maps-run.json"))
           if not os.environ.get("SERPAPI_API_KEY"):
               sys.exit("FAILED: the repository secret SERPAPI_API_KEY is missing")
-          args = ["python", "-m", "collect.google_maps_serp", "--city", run["city"]]
-          if run.get("test"):
-              args.append("--test")
-          else:
-              args += ["--pages", str(run.get("pages", 1))]
-              if run.get("kinds"):
-                  args += ["--kinds", *run["kinds"]]
-          r = subprocess.run(args, capture_output=True, text=True)
-          print(r.stdout + r.stderr[-3000:])
-          print("exit", r.returncode)
+          for run in spec.get("runs", [spec]):
+              args = ["python", "-m", "collect.google_maps_serp", "--city", run["city"]]
+              if run.get("test"):
+                  args.append("--test")
+              else:
+                  args += ["--pages", str(run.get("pages", 1)), "--arabic-pages", str(run.get("arabic_pages", 0))]
+                  if run.get("kinds"):
+                      args += ["--kinds", *run["kinds"]]
+              r = subprocess.run(args, capture_output=True, text=True)
+              print(r.stdout + r.stderr[-3000:])
+              print("exit", r.returncode)
           PY
           cat data/raw/google_maps_last_run.txt | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Commit the results
@@ -55,5 +57,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
           git add data/raw/google_maps_*.json data/raw/google_maps_last_run.txt || true
-          git diff --cached --quiet || git commit -m "Google Maps results: $(python -c 'import json;print(json.load(open(".github/maps-run.json"))["city"])')"
+          git diff --cached --quiet || git commit -m "Google Maps results: $(python -c 'import json;s=json.load(open(".github/maps-run.json"));print(", ".join(r["city"] for r in s.get("runs",[s])))')"
           git push

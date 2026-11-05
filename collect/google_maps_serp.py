@@ -48,6 +48,7 @@ KINDS = {  # our kind -> what we ask Google Maps for (English and Arabic names b
     "hotel": "hotels",
     "attraction": "tourist attractions",
 }
+KINDS_AR = {"restaurant": "مطاعم", "cafe": "مقاهي", "hotel": "فنادق", "attraction": "معالم سياحية"}
 TEST_KINDS = ("restaurant", "cafe", "hotel")
 MATCH_KM = 1.5
 NEW_MIN_RATING, NEW_MIN_REVIEWS = 4.0, 50
@@ -92,7 +93,8 @@ def fetch(params: dict, cache: dict, used: list) -> dict:
 
 def search_params(city: dict, kind: str, page: int, lang: str = "en") -> dict:
     lat, lng = city["center"]
-    return {"engine": "google_maps", "type": "search", "q": f"{KINDS[kind]} in {city['name_en']}",
+    q = f"{KINDS_AR[kind]} في {city['name_ar']}" if lang == "ar" else f"{KINDS[kind]} in {city['name_en']}"
+    return {"engine": "google_maps", "type": "search", "q": q,
             "ll": f"@{lat},{lng},13z", "hl": lang, "gl": "sa", "start": page * 20}
 
 
@@ -178,22 +180,23 @@ def coverage(rows: list[dict]) -> dict:
     return {f: round(100 * sum(1 for r in rows if r.get(f)) / n) for f in ("rating", "hours", "thumbnail", "website")}
 
 
-def run(slug: str, kinds, pages: int) -> dict:
+def run(slug: str, kinds, pages: int, arabic_pages: int = 0) -> dict:
     load_env()
     city = next(c for c in json.loads((SEED / "cities.json").read_text(encoding="utf-8")) if c["slug"] == slug)
     cache, used, out = _cache(), [], {"city": slug, "kinds": {}}
     seen, by_kind = set(), {}
     for kind in kinds:
         by_kind[kind] = []
-        for page in range(pages):
-            data = fetch(search_params(city, kind, page), cache, used)
-            for r in data.get("local_results") or []:
-                g = norm(r, kind)
-                if g["place_id"] and g["place_id"] not in seen:
-                    seen.add(g["place_id"])
-                    by_kind[kind].append(g)
-            if len(data.get("local_results") or []) < 20:
-                break
+        for lang, n in (("en", pages), ("ar", arabic_pages)):
+            for page in range(n):
+                data = fetch(search_params(city, kind, page, lang), cache, used)
+                for r in data.get("local_results") or []:
+                    g = norm(r, kind)
+                    if g["place_id"] and g["place_id"] not in seen:
+                        seen.add(g["place_id"])
+                        by_kind[kind].append(g)
+                if len(data.get("local_results") or []) < 20:
+                    break
     every = [g for rows in by_kind.values() for g in rows]
     matched_ids: set = set()
     for kind in kinds:
@@ -223,6 +226,8 @@ if __name__ == "__main__":
     ap.add_argument("--city", required=True)
     ap.add_argument("--test", action="store_true", help="1 page of restaurants, cafes and hotels (3 searches)")
     ap.add_argument("--pages", type=int, default=1)
+    ap.add_argument("--arabic-pages", type=int, default=0, help="extra pages of the same searches in Arabic")
     ap.add_argument("--kinds", nargs="*", default=list(KINDS))
     a = ap.parse_args()
-    print(summary(run(a.city, TEST_KINDS if a.test else a.kinds, 1 if a.test else a.pages)))
+    print(summary(run(a.city, TEST_KINDS if a.test else a.kinds, 1 if a.test else a.pages,
+                      0 if a.test else a.arabic_pages)))
