@@ -26,6 +26,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import re
 import time
 import urllib.parse
 import urllib.request
@@ -124,28 +125,52 @@ def our_places(slug: str, kind: str) -> list[dict]:
     return [p for p in rows if p.get("kind") == kind]
 
 
-def compare(ours: list[dict], google: list[dict], city: dict) -> dict:
-    matched, used = [], set()
+NEAR_KM = 0.15
+GENERIC = re.compile(r"\b(restaurant|restaurants|cafe|caf\u00e9|coffee|kitchen|hotel|abha|taif)\b|مطعم|مقهى|كافيه|كافي|قهوة|فندق", re.I)
+
+
+def score(names: list, theirs: str) -> float:
+    """name_score without words every place shares ("restaurant", "coffee", the city), so
+    "Fog Coffee" and "8oz Coffee" are not taken for the same place."""
+    strip = lambda s: GENERIC.sub(" ", s or "")
+    return name_score([strip(n) for n in names if n], strip(theirs))
+
+
+def compare(ours: list[dict], google: list[dict], city: dict, used: set) -> dict:
+    """`google` is every result of the city (all kinds): Google may file a place of ours under another kind.
+    `used` collects the place_ids that matched, so they are not offered again as new places."""
+    matched, conflicts, near = [], [], []
     for p in ours:
         names = [p.get("name") or p.get("name_en"), p.get("name_ar")]
         best = None
-        for i, g in enumerate(google):
-            if not g["latlng"] or not g["latlng"][0] or i in used:
+        for g in google:
+            if not g["latlng"] or not g["latlng"][0] or g["place_id"] in used:
                 continue
-            s = name_score(names, g["name"] or "")
+            s = score(names, g["name"] or "")
             d = haversine_km(p["latlng"], g["latlng"]) if p.get("latlng") else None
             if s >= 0.6 and (d is None or d <= MATCH_KM) and (not best or s > best[0]):
-                best = (s, i, d)
+                best = (s, g, d)
+            elif s >= 0.8 and d is not None and d > MATCH_KM:
+                conflicts.append({"ours": p["id"], "ours_name": names[1] or names[0], "google_name": g["name"],
+                                  "km": round(d, 1), "ours_latlng": p["latlng"], "google_latlng": g["latlng"]})
+            elif d is not None and d <= NEAR_KM:
+                near.append({"ours": p["id"], "ours_name": names[1] or names[0], "google_name": g["name"],
+                             "m": round(d * 1000), "score": s})
         if best:
-            used.add(best[1])
+            used.add(best[1]["place_id"])
             matched.append({"ours": p["id"], "ours_name": names[1] or names[0], "score": best[0],
-                            "km": round(best[2], 2) if best[2] is not None else None, "google": google[best[1]]})
-    rest = [g for i, g in enumerate(google) if i not in used]
-    new = [g for g in rest if inside(g["latlng"], city) and not g["permanently_closed"]
+                            "km": round(best[2], 2) if best[2] is not None else None, "google": best[1]})
+    done = {m["ours"] for m in matched}
+    return {"matched": matched, "closed": [m for m in matched if m["google"]["permanently_closed"]],
+            "pin_conflicts": [c for c in conflicts if c["ours"] not in done],
+            "near_check": [n for n in near if n["ours"] not in done],
+            "unmatched_ours": [p["id"] for p in ours if p["id"] not in done]}
+
+
+def new_places(google: list[dict], city: dict, used: set) -> list[dict]:
+    new = [g for g in google if g["place_id"] not in used and inside(g["latlng"], city) and not g["permanently_closed"]
            and (g["rating"] or 0) >= NEW_MIN_RATING and (g["reviews"] or 0) >= NEW_MIN_REVIEWS]
-    return {"matched": matched, "new": sorted(new, key=lambda g: -(g["reviews"] or 0)),
-            "closed": [m for m in matched if m["google"]["permanently_closed"]],
-            "unmatched_ours": [p["id"] for p in ours if p["id"] not in {m["ours"] for m in matched}]}
+    return sorted(new, key=lambda g: -(g["reviews"] or 0))
 
 
 def coverage(rows: list[dict]) -> dict:
@@ -157,20 +182,26 @@ def run(slug: str, kinds, pages: int) -> dict:
     load_env()
     city = next(c for c in json.loads((SEED / "cities.json").read_text(encoding="utf-8")) if c["slug"] == slug)
     cache, used, out = _cache(), [], {"city": slug, "kinds": {}}
+    seen, by_kind = set(), {}
     for kind in kinds:
-        seen, google = set(), []
+        by_kind[kind] = []
         for page in range(pages):
             data = fetch(search_params(city, kind, page), cache, used)
             for r in data.get("local_results") or []:
                 g = norm(r, kind)
                 if g["place_id"] and g["place_id"] not in seen:
                     seen.add(g["place_id"])
-                    google.append(g)
+                    by_kind[kind].append(g)
             if len(data.get("local_results") or []) < 20:
                 break
+    every = [g for rows in by_kind.values() for g in rows]
+    matched_ids: set = set()
+    for kind in kinds:
         ours = our_places(slug, kind)
-        out["kinds"][kind] = {"ours": len(ours), "google": len(google), "coverage_pct": coverage(google),
-                              **compare(ours, google, city)}
+        out["kinds"][kind] = {"ours": len(ours), "google": len(by_kind[kind]),
+                              "coverage_pct": coverage(by_kind[kind]), **compare(ours, every, city, matched_ids)}
+    for kind in kinds:
+        out["kinds"][kind]["new"] = new_places(by_kind[kind], city, matched_ids)
     out["searches_used_now"] = len(used)
     path = RAW / f"google_maps_{slug}.json"
     path.write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -182,7 +213,8 @@ def summary(out: dict) -> str:
     for kind, k in out["kinds"].items():
         lines.append(f"  {kind:<10} ours {k['ours']:>3} | google {k['google']:>3} | matched {len(k['matched']):>3}"
                      f" | new (>= {NEW_MIN_RATING}, >= {NEW_MIN_REVIEWS} reviews) {len(k['new']):>3}"
-                     f" | closed {len(k['closed'])} | fields % {k['coverage_pct']}")
+                     f" | closed {len(k['closed'])} | pin conflicts {len(k['pin_conflicts'])}"
+                     f" | nearby to check {len(k['near_check'])} | fields % {k['coverage_pct']}")
     return "\n".join(lines)
 
 
