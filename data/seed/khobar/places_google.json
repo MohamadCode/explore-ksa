@@ -1,0 +1,955 @@
+{
+ "_source": "Google Maps via SerpApi, chosen by collect.google_maps_serp --export (rating >= 4.0, >= 50 reviews, still open, inside the city; person's decisions in data/seed/google_maps_review.json)",
+ "places": [
+  {
+   "id": "khobar-g5c05956d",
+   "kind": "restaurant",
+   "name": "مطعم شجرة الدر",
+   "name_ar": "مطعم شجرة الدر",
+   "latlng": [
+    26.293337,
+    50.217887
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "khobar-gc5075483",
+   "kind": "restaurant",
+   "name": "اوف.وايت",
+   "name_ar": "اوف.وايت",
+   "latlng": [
+    26.292969,
+    50.22287
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "khobar-gacba4e94",
+   "kind": "restaurant",
+   "name": "حارة ورد",
+   "name_ar": "حارة ورد",
+   "latlng": [
+    26.284697,
+    50.196128
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "lebanese"
+  },
+  {
+   "id": "khobar-gbf2b7090",
+   "kind": "restaurant",
+   "name": "Ninar restaurant",
+   "name_ar": "نينار",
+   "latlng": [
+    26.306569,
+    50.183028
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "khobar-g1fdb7709",
+   "kind": "restaurant",
+   "name": "Soldout Restaurant",
+   "name_ar": "مطعم سولد اوت",
+   "latlng": [
+    26.338647,
+    50.208756
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "fast_food"
+  },
+  {
+   "id": "khobar-gc8ae062e",
+   "kind": "restaurant",
+   "name": "Blue Garden Khobar",
+   "name_ar": "بلو جاردن",
+   "latlng": [
+    26.2551,
+    50.221004
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "lebanese"
+  },
+  {
+   "id": "khobar-gaeba70b7",
+   "kind": "restaurant",
+   "name": "Steak House",
+   "name_ar": null,
+   "latlng": [
+    26.29851,
+    50.222803
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "khobar-gab32bda1",
+   "kind": "restaurant",
+   "name": "The Peak",
+   "name_ar": null,
+   "latlng": [
+    26.307669,
+    50.180685
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "burger"
+  },
+  {
+   "id": "khobar-g8b73a41b",
+   "kind": "restaurant",
+   "name": "Piatto Restaurant",
+   "name_ar": null,
+   "latlng": [
+    26.298517,
+    50.2228
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "italian"
+  },
+  {
+   "id": "khobar-gb03d0c51",
+   "kind": "restaurant",
+   "name": "Brasa De Brazil Khobar",
+   "name_ar": null,
+   "latlng": [
+    26.27202,
+    50.220567
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "brazilian"
+  },
+  {
+   "id": "khobar-gf1d8baaf",
+   "kind": "restaurant",
+   "name": "Karam Beirut",
+   "name_ar": null,
+   "latlng": [
+    26.272352,
+    50.221196
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "lebanese"
+  },
+  {
+   "id": "khobar-gba86f27d",
+   "kind": "restaurant",
+   "name": "Oah Yamal Restaurant",
+   "name_ar": null,
+   "latlng": [
+    26.284007,
+    50.22034
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "khobar-g2b1799dc",
+   "kind": "restaurant",
+   "name": "Pattis",
+   "name_ar": "باتي",
+   "latlng": [
+    26.288379,
+    50.219406
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "mediterranean"
+  },
+  {
+   "id": "khobar-gb0b2ac65",
+   "kind": "restaurant",
+   "name": "Fatto",
+   "name_ar": null,
+   "latlng": [
+    26.307279,
+    50.225049
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "italian"
+  },
+  {
+   "id": "khobar-g03e47387",
+   "kind": "restaurant",
+   "name": "Takara Restaurant",
+   "name_ar": "مطعم تاكارا",
+   "latlng": [
+    26.321277,
+    50.220052
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "japanese"
+  },
+  {
+   "id": "khobar-g09d72e26",
+   "kind": "restaurant",
+   "name": "لومي",
+   "name_ar": "لومي",
+   "latlng": [
+    26.30706,
+    50.225012
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "khobar-g4e5dfd02",
+   "kind": "restaurant",
+   "name": "Sofret fayzah",
+   "name_ar": null,
+   "latlng": [
+    26.306717,
+    50.224788
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "lebanese"
+  },
+  {
+   "id": "khobar-ge2007c6c",
+   "kind": "restaurant",
+   "name": "The Butcher Shop & Grill",
+   "name_ar": null,
+   "latlng": [
+    26.319522,
+    50.22185
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "steak_house"
+  },
+  {
+   "id": "khobar-g8b9b301e",
+   "kind": "restaurant",
+   "name": "The Pantry Restaurant",
+   "name_ar": "ذا بانتري",
+   "latlng": [
+    26.309041,
+    50.214871
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "khobar-gcc92e732",
+   "kind": "restaurant",
+   "name": "مطعم خبريه ..الخبر",
+   "name_ar": "مطعم خبريه ..الخبر",
+   "latlng": [
+    26.311319,
+    50.223098
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "lebanese"
+  },
+  {
+   "id": "khobar-g0a1d955c",
+   "kind": "restaurant",
+   "name": "Golden Gate Restaurant Alkhobar Corniche",
+   "name_ar": "جولدن جيت",
+   "latlng": [
+    26.272214,
+    50.215547
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "khobar-g7c8c2c50",
+   "kind": "restaurant",
+   "name": "Taya Restaurant Khobar",
+   "name_ar": null,
+   "latlng": [
+    26.291945,
+    50.207115
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "seafood"
+  },
+  {
+   "id": "khobar-gd88bdae6",
+   "kind": "restaurant",
+   "name": "Mughal Restaurant",
+   "name_ar": "مطعم مغل",
+   "latlng": [
+    26.288116,
+    50.217778
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "pakistani"
+  },
+  {
+   "id": "khobar-g21997dcc",
+   "kind": "restaurant",
+   "name": "Swiss Butter",
+   "name_ar": null,
+   "latlng": [
+    26.307286,
+    50.224946
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "steak_house"
+  },
+  {
+   "id": "khobar-g62b59024",
+   "kind": "restaurant",
+   "name": "مطعم شيخدار - الخبر",
+   "name_ar": "مطعم شيخدار - الخبر",
+   "latlng": [
+    26.272492,
+    50.216186
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "grill"
+  },
+  {
+   "id": "khobar-g57ed100c",
+   "kind": "restaurant",
+   "name": "مطاعم غصن الزيتون",
+   "name_ar": "مطاعم غصن الزيتون",
+   "latlng": [
+    26.30577,
+    50.211331
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "khobar-gc570c198",
+   "kind": "restaurant",
+   "name": "SOUL KITCHEN",
+   "name_ar": null,
+   "latlng": [
+    26.30292,
+    50.208685
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "seafood"
+  },
+  {
+   "id": "khobar-g10064234",
+   "kind": "restaurant",
+   "name": "San Carlo Cicchetti Al Khobar",
+   "name_ar": null,
+   "latlng": [
+    26.317306,
+    50.203821
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "italian"
+  },
+  {
+   "id": "khobar-g64b27b22",
+   "kind": "restaurant",
+   "name": "ILFIGO",
+   "name_ar": null,
+   "latlng": [
+    26.305891,
+    50.183618
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "italian"
+  },
+  {
+   "id": "khobar-gdf7c705c",
+   "kind": "restaurant",
+   "name": "كيلو مشكل الخبر",
+   "name_ar": "كيلو مشكل الخبر",
+   "latlng": [
+    26.292572,
+    50.218411
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "khobar-g869af030",
+   "kind": "cafe",
+   "name": "Shrq Coffee Roasters",
+   "name_ar": "مقهى ومحمصة شرق",
+   "latlng": [
+    26.311608,
+    50.223003
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "khobar-g70c56a89",
+   "kind": "cafe",
+   "name": "Qaf Coffee Roasters",
+   "name_ar": "محمصة ومقهى قاف",
+   "latlng": [
+    26.302489,
+    50.177577
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "khobar-g53c006ac",
+   "kind": "cafe",
+   "name": "namq cafe",
+   "name_ar": "نمق",
+   "latlng": [
+    26.319412,
+    50.222857
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "khobar-gbc418d7b",
+   "kind": "cafe",
+   "name": "WOODS Cafe and Roastery",
+   "name_ar": "مقهى و محمصة وودز",
+   "latlng": [
+    26.313042,
+    50.223705
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "khobar-g9bd835f9",
+   "kind": "cafe",
+   "name": "The Usual",
+   "name_ar": null,
+   "latlng": [
+    26.305518,
+    50.183398
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "khobar-g2993844e",
+   "kind": "cafe",
+   "name": "Lily Cafe & Flowers",
+   "name_ar": null,
+   "latlng": [
+    26.305422,
+    50.183174
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "khobar-g2d0dbaa6",
+   "kind": "cafe",
+   "name": "Andes Coffee Roasters",
+   "name_ar": null,
+   "latlng": [
+    26.297772,
+    50.219015
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "khobar-g4858d1ce",
+   "kind": "cafe",
+   "name": "Balancd Coffee",
+   "name_ar": null,
+   "latlng": [
+    26.304992,
+    50.217014
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "khobar-g8a12345c",
+   "kind": "cafe",
+   "name": "COSMO",
+   "name_ar": null,
+   "latlng": [
+    26.310751,
+    50.223212
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "khobar-gbf20ab75",
+   "kind": "cafe",
+   "name": "Seven Seeds",
+   "name_ar": null,
+   "latlng": [
+    26.298664,
+    50.178137
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "khobar-g1cdcf4ec",
+   "kind": "cafe",
+   "name": "مقهى ومحمصة اودن",
+   "name_ar": "مقهى ومحمصة اودن",
+   "latlng": [
+    26.321261,
+    50.221699
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "khobar-g8c4b171f",
+   "kind": "cafe",
+   "name": "The 3rd Place",
+   "name_ar": null,
+   "latlng": [
+    26.299392,
+    50.21519
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "khobar-g4c3505f9",
+   "kind": "cafe",
+   "name": "Sensations Coffee",
+   "name_ar": "كوفي سنسيشنز",
+   "latlng": [
+    26.299846,
+    50.220214
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "khobar-g5ac49e39",
+   "kind": "cafe",
+   "name": "Opinion",
+   "name_ar": null,
+   "latlng": [
+    26.317822,
+    50.202544
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "khobar-gef7526ca",
+   "kind": "cafe",
+   "name": "SOIR CAFÉ",
+   "name_ar": null,
+   "latlng": [
+    26.282119,
+    50.222021
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "khobar-g763e4cec",
+   "kind": "cafe",
+   "name": "Olabs Café & Roastery",
+   "name_ar": "مقهى ومحمصة اولابز",
+   "latlng": [
+    26.303398,
+    50.206256
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "khobar-gf9ad878d",
+   "kind": "cafe",
+   "name": "Soil Roasters",
+   "name_ar": null,
+   "latlng": [
+    26.313364,
+    50.223734
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "khobar-g46028fba",
+   "kind": "cafe",
+   "name": "Mo Cafe",
+   "name_ar": "مو كوفي",
+   "latlng": [
+    26.30783,
+    50.224382
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "khobar-gce799ecd",
+   "kind": "cafe",
+   "name": "Cay",
+   "name_ar": null,
+   "latlng": [
+    26.282097,
+    50.222144
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "khobar-gdfead8bc",
+   "kind": "cafe",
+   "name": "مقهى فيال",
+   "name_ar": "مقهى فيال",
+   "latlng": [
+    26.300251,
+    50.216678
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "khobar-gf20630d8",
+   "kind": "cafe",
+   "name": "A PLUS",
+   "name_ar": null,
+   "latlng": [
+    26.299574,
+    50.173951
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "khobar-gb2212200",
+   "kind": "cafe",
+   "name": "Knock cafe Alrakkah",
+   "name_ar": "نـوك كافـيه الراكة",
+   "latlng": [
+    26.337342,
+    50.201459
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "khobar-g012281d5",
+   "kind": "cafe",
+   "name": "SAJE cafe",
+   "name_ar": "سيج",
+   "latlng": [
+    26.291944,
+    50.208599
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "khobar-gf134cfcf",
+   "kind": "cafe",
+   "name": "Unico Cafe",
+   "name_ar": "اونيكو كافية",
+   "latlng": [
+    26.299845,
+    50.216946
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "khobar-gc4e8804f",
+   "kind": "cafe",
+   "name": "مقهى ومحمصة كوفيكا",
+   "name_ar": "مقهى ومحمصة كوفيكا",
+   "latlng": [
+    26.283711,
+    50.220211
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "khobar-g1f2a8990",
+   "kind": "hotel",
+   "name": "Crowne Plaza al Khobar by IHG",
+   "name_ar": "كراون بلازا الخبر",
+   "latlng": [
+    26.286088,
+    50.187422
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "upscale"
+  },
+  {
+   "id": "khobar-g59f82f74",
+   "kind": "hotel",
+   "name": "InterContinental al Khobar by IHG",
+   "name_ar": null,
+   "latlng": [
+    26.303731,
+    50.211052
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "upscale"
+  },
+  {
+   "id": "khobar-g7d224930",
+   "kind": "hotel",
+   "name": "Centro Corniche by Rotana",
+   "name_ar": "فندق سنترو الكورنيش",
+   "latlng": [
+    26.305313,
+    50.223504
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "midscale"
+  },
+  {
+   "id": "khobar-g02003185",
+   "kind": "hotel",
+   "name": "Grand Hyatt Al Khobar Hotel and Residences",
+   "name_ar": "جراند حياة الخبر",
+   "latlng": [
+    26.290466,
+    50.178411
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "upscale"
+  },
+  {
+   "id": "khobar-g78cd4ed3",
+   "kind": "hotel",
+   "name": "DoubleTree by Hilton Dhahran",
+   "name_ar": null,
+   "latlng": [
+    26.304118,
+    50.174537
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "upscale"
+  },
+  {
+   "id": "khobar-g81e319dd",
+   "kind": "hotel",
+   "name": "Aloft by Marriott Dhahran",
+   "name_ar": null,
+   "latlng": [
+    26.304537,
+    50.174095
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "upscale"
+  },
+  {
+   "id": "khobar-g36adf820",
+   "kind": "hotel",
+   "name": "voco al Khobar by IHG",
+   "name_ar": null,
+   "latlng": [
+    26.286561,
+    50.186633
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "upscale"
+  },
+  {
+   "id": "khobar-gd730e6e8",
+   "kind": "hotel",
+   "name": "Ascott Corniche Al Khobar",
+   "name_ar": null,
+   "latlng": [
+    26.311762,
+    50.222857
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "midscale"
+  },
+  {
+   "id": "khobar-g5e7c0543",
+   "kind": "hotel",
+   "name": "Hilton Al Khobar King Fahd Causeway",
+   "name_ar": "فندق هيلتون الخبر جسر الملك فهد",
+   "latlng": [
+    26.221376,
+    50.21308
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "upscale"
+  },
+  {
+   "id": "khobar-g40ac0256",
+   "kind": "hotel",
+   "name": "Hilton Garden Inn Al Khobar",
+   "name_ar": "هيلتون جاردن إن الخُبر",
+   "latlng": [
+    26.306944,
+    50.175788
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "midscale"
+  },
+  {
+   "id": "khobar-g6d916fb9",
+   "kind": "hotel",
+   "name": "Somerset Downtown Al Khobar by The Ascott Limited",
+   "name_ar": null,
+   "latlng": [
+    26.302208,
+    50.213604
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "midscale"
+  },
+  {
+   "id": "khobar-g7fc38bdf",
+   "kind": "hotel",
+   "name": "Warwick Al Khobar",
+   "name_ar": null,
+   "latlng": [
+    26.29963,
+    50.2209
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "midscale"
+  },
+  {
+   "id": "khobar-g1822e50e",
+   "kind": "hotel",
+   "name": "منتجع بودل جاردينيا",
+   "name_ar": "منتجع بودل جاردينيا",
+   "latlng": [
+    26.298687,
+    50.199687
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "khobar-gf5994642",
+   "kind": "hotel",
+   "name": "نافيتي ورويك",
+   "name_ar": "نافيتي ورويك",
+   "latlng": [
+    26.272026,
+    50.216037
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "khobar-gbd95e3ba",
+   "kind": "hotel",
+   "name": "Radisson Hotel Al Khobar",
+   "name_ar": null,
+   "latlng": [
+    26.32922,
+    50.211004
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "khobar-gb2c96f41",
+   "kind": "hotel",
+   "name": "Normas Hotel",
+   "name_ar": null,
+   "latlng": [
+    26.270695,
+    50.214988
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "khobar-g699b390d",
+   "kind": "hotel",
+   "name": "The proud hotel",
+   "name_ar": "فندق براود",
+   "latlng": [
+    26.210813,
+    50.196318
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "khobar-g14ee5dff",
+   "kind": "hotel",
+   "name": "Holiday Inn & Suites Al Khobar by IHG",
+   "name_ar": null,
+   "latlng": [
+    26.294654,
+    50.170551
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "khobar-g073808f3",
+   "kind": "hotel",
+   "name": "Dar Rayhaan by Rotana",
+   "name_ar": null,
+   "latlng": [
+    26.283987,
+    50.199931
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "midscale"
+  },
+  {
+   "id": "khobar-g54822deb",
+   "kind": "hotel",
+   "name": "Enala Hotel Khobar",
+   "name_ar": null,
+   "latlng": [
+    26.177089,
+    50.187526
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  }
+ ]
+}

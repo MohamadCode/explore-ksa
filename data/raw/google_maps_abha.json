@@ -3864,7 +3864,7 @@
      "ours": "abh-art-street",
      "ours_name": "شارع الفن",
      "score": 1.0,
-     "km": 0.0,
+     "km": 0.27,
      "google": {
       "kind": "attraction",
       "name": "The Art Street",
@@ -3946,28 +3946,35 @@
      "ours": "abh-muftaha",
      "ours_name": "قرية المفتاحة",
      "google_name": "Jacaranda Season",
-     "m": 46,
+     "m": 17,
      "score": 0.26
     },
     {
      "ours": "abh-rashid-mall",
      "ours_name": "الراشد مول",
      "google_name": "La-Scene",
-     "m": 122,
+     "m": 18,
      "score": 0.21
     },
     {
      "ours": "abh-rashid-mall",
      "ours_name": "الراشد مول",
      "google_name": "PAUL Bakery & Restaurant",
-     "m": 23,
+     "m": 142,
      "score": 0.1
     },
     {
      "ours": "abh-rashid-mall",
      "ours_name": "الراشد مول",
+     "google_name": "8oz coffee",
+     "m": 64,
+     "score": 0.0
+    },
+    {
+     "ours": "abh-rashid-mall",
+     "ours_name": "الراشد مول",
      "google_name": "ماما بنز كافيه | Mamma Bunz Cafe‏",
-     "m": 66,
+     "m": 60,
      "score": 0.21
     }
    ],

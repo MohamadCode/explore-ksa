@@ -50,11 +50,11 @@ Optional keys — copy `.env.example` to `.env`:
 | City | Areas | Attractions | Restaurants & cafés | Hotels | Location source |
 |---|---|---|---|---|---|
 | Jeddah | 5 | 18 | 193 | 43 | OpenStreetMap |
-| Riyadh | 5 | 14 | 17 | 7 | OSM / Visit Saudi, checked |
-| Makkah | 5 | 11 | 17 | 7 | OSM / Visit Saudi, checked |
-| Madinah | 4 | 9 | 12 | 5 | OSM / Visit Saudi, checked |
-| Dammam | 3 | 6 | 7 | 6 | OSM / Visit Saudi, checked |
-| Al Khobar | 4 | 7 | 11 | 6 | OSM / Visit Saudi, checked |
+| Riyadh | 5 | 14 | 72 | 27 | OSM / Visit Saudi, checked + Google Maps |
+| Makkah | 5 | 11 | 72 | 27 | OSM / Visit Saudi, checked + Google Maps |
+| Madinah | 4 | 9 | 61 | 25 | OSM / Visit Saudi, checked + Google Maps |
+| Dammam | 3 | 6 | 59 | 26 | OSM / Visit Saudi, checked + Google Maps |
+| Al Khobar | 4 | 7 | 66 | 26 | OSM / Visit Saudi, checked + Google Maps |
 | Abha | 4 | 13 | 74 | 27 | Visit Saudi official pages + OSM + Google Maps |
 | Taif | 4 | 12 | 69 | 27 | Visit Saudi official pages + OSM + Google Maps |
 
@@ -65,8 +65,8 @@ Location checks: `docs/data_verification.md`.
 
 Google Maps data (fallback for the official Places API, which needs a Google Cloud account we could not get in
 time): `collect/google_maps_serp.py` runs Google Maps searches through SerpApi from a GitHub Actions workflow
-(`.github/workflows/google-maps.yml`, key in the repository secret `SERPAPI_API_KEY`). It adds 55 restaurants
-and cafés and 20 hotels to each of Abha and Taif (rated 4.0 or more with 50+ reviews, still open, inside the
+(`.github/workflows/google-maps.yml`, key in the repository secret `SERPAPI_API_KEY`). It adds up to 55 restaurants
+and cafés and 20 hotels to each city outside Jeddah (rated 4.0 or more with 50+ reviews, still open, inside the
 city), and gives matched places of ours a rating, opening hours and a photo. A person's decisions are in
 `data/seed/google_maps_review.json`. The site credits every such rating and photo to Google Maps.
 

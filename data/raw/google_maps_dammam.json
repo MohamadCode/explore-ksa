@@ -1,16 +1,3091 @@
 {
  "city": "dammam",
  "kinds": {
-  "attraction": {
-   "ours": 7,
-   "google": 20,
+  "restaurant": {
+   "ours": 8,
+   "google": 73,
    "coverage_pct": {
     "rating": 100,
-    "hours": 65,
-    "thumbnail": 95,
-    "website": 25
+    "hours": 100,
+    "thumbnail": 100,
+    "website": 63
+   },
+   "matched": [],
+   "closed": [],
+   "pin_conflicts": [
+    {
+     "ours": "dammam-r02",
+     "ours_name": "الرومانسية",
+     "google_name": "الرومانسية | الفيصلية",
+     "km": 7.6,
+     "ours_latlng": [
+      26.455672,
+      50.113677
+     ],
+     "google_latlng": [
+      26.405789199999997,
+      50.0616851
+     ]
+    },
+    {
+     "ours": "dammam-r05",
+     "ours_name": "مطعم القرية التراثية",
+     "google_name": "Heritage Village",
+     "km": 5.5,
+     "ours_latlng": [
+      26.4462,
+      50.0985
+     ],
+     "google_latlng": [
+      26.4919366,
+      50.1206131
+     ]
+    }
+   ],
+   "near_check": [],
+   "unmatched_ours": [
+    "dammam-r01",
+    "dammam-r02",
+    "dammam-r03",
+    "dammam-r04",
+    "dammam-r05",
+    "dammam-r06",
+    "dammam-r07",
+    "dammam-r08"
+   ],
+   "new": [
+    {
+     "kind": "restaurant",
+     "name": "Shajarat Al-durr Restaurant - Dammam Branch مطعم شجرة الدر - فرع الدمام",
+     "place_id": "ChIJR9g-gKL9ST4RnY7OtydViZA",
+     "data_id": "0x3e49fda2803ed847:0x90895527b7ce8e9d",
+     "latlng": [
+      26.4568327,
+      50.100971099999995
+     ],
+     "rating": 4.9,
+     "reviews": 23168,
+     "price": null,
+     "type": "Barbecue restaurant",
+     "address": "8634 Khaleej Rd, حي السلام, EMAA2441, 2441, Dammam 32416",
+     "hours": {
+      "thursday": "11 AM–2 AM",
+      "friday": "11 AM–2 AM",
+      "saturday": "11 AM–1 AM",
+      "sunday": "11 AM–1 AM",
+      "monday": "11 AM–1 AM",
+      "tuesday": "11 AM–1 AM",
+      "wednesday": "11 AM–1 AM"
+     },
+     "open_state": "Closed · Opens 11 AM",
+     "website": "https://shajarataldurr-ksa.onrender.com/",
+     "phone": "011 518 5202",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd6to1LHUzJmqq5HAX7842sF309ciUCiDhV5vkftIFsY6xyU-Wt3Bq_Nf8v93SEAE-G1uhGj71dCHE5wgORS7kSYisaFXHsA6nJQKU_lvZApISSQCS1Ie3w--MkgijG0Qczl8jxHA=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Sadd Ma'arib",
+     "place_id": "ChIJF58RzEb8ST4RuSU6DH9uhHs",
+     "data_id": "0x3e49fc46cc119f17:0x7b846e7f0c3a25b9",
+     "latlng": [
+      26.441524299999998,
+      50.0749182
+     ],
+     "rating": 4.4,
+     "reviews": 22084,
+     "price": null,
+     "type": "Yemeni restaurant",
+     "address": "King Saud St, Al Jalawiyah, حي, Dammam",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": "9200 03297",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdwirfO8kTVETlYlGs8u3R5L-C1PQbwlfLjMIB-RmJBlDP5ilmOrhDFSwA5ft1seQDNZmqoaOgV_Z10QJXzJpf9fykNO7RPib1PcJdLVvAShnJk8N-tRLbK2Do6BfiRxwIVZrbsgg=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "الرومانسية | الفيصلية",
+     "place_id": "ChIJZ40VJ-L8ST4R48LpXZGuH2c",
+     "data_id": "0x3e49fce227158d67:0x671fae915de9c2e3",
+     "latlng": [
+      26.405789199999997,
+      50.0616851
+     ],
+     "rating": 4.2,
+     "reviews": 19812,
+     "price": null,
+     "type": "مطعم مأكولات الشرق الأوسط",
+     "address": "شارع عمر بن الخطاب, الفيصلية, الدمام 32272",
+     "hours": {
+      "الخميس": "١٠:٣٠ص–٢:٠٠ص",
+      "الجمعة": "١٢:٠٠م–٢:٠٠ص",
+      "السبت": "١٠:٣٠ص–١:٠٠ص",
+      "الأحد": "١٠:٣٠ص–١:٠٠ص",
+      "الاثنين": "١٠:٣٠ص–١:٠٠ص",
+      "الثلاثاء": "١٠:٣٠ص–١:٠٠ص",
+      "الأربعاء": "١٠:٣٠ص–١:٠٠ص"
+     },
+     "open_state": "مغلق · يفتح عند الساعة ١٠:٣٠ ص",
+     "website": "http://www.alromansiah.com/",
+     "phone": "9200 00144",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdsw8N2TusuX8kM6KCcqmHORieFHEXUhMWb_C0zyonP6o0Dnw0K68B_Qb8kZuOk4kHnYP3nCbHkgvkCSRy5RfY9AhBG2b01GRr5ff-vkrYZZKW0nkXRqtolWwc-gVmcJsREmeYv3g=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "مطعم المذاق العثماني",
+     "place_id": "ChIJ12iGZMX7ST4RwkYM34B_R7o",
+     "data_id": "0x3e49fbc5648668d7:0xba477f80df0c46c2",
+     "latlng": [
+      26.471727599999998,
+      50.131481
+     ],
+     "rating": 4.6,
+     "reviews": 18061,
+     "price": null,
+     "type": "مطعم",
+     "address": "شارع المرجان, الشاطئ الشرقي, الدمام 32412",
+     "hours": {
+      "الخميس": "١١:٣٠ص–٢:٠٠ص",
+      "الجمعة": "١٢:٠٠م–٢:٠٠ص",
+      "السبت": "١١:٣٠ص–١:٠٠ص",
+      "الأحد": "١١:٣٠ص–١:٠٠ص",
+      "الاثنين": "١١:٣٠ص–١:٠٠ص",
+      "الثلاثاء": "١١:٣٠ص–١:٠٠ص",
+      "الأربعاء": "١١:٣٠ص–١:٠٠ص"
+     },
+     "open_state": "مغلق · يفتح عند الساعة ١١:٣٠ ص",
+     "website": "https://instagram.com/osmanli_lezzet",
+     "phone": "013 803 8000",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdUK9CAatOZOp4JlQqgECdrvc3AiNW_qY89gOpMXg_ODuHm4xlzBgM-AERHVVD57YAXNrl_2hRJXDS2Zv-amoQPjxciLcec7qvxCL1mRdKVcksxGXt5wHBJoBLXt3wSJpP0s0aJ=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Harat Ward",
+     "place_id": "ChIJMTX-exr9ST4RnL522wgKag0",
+     "data_id": "0x3e49fd1a7bfe3531:0xd6a0a08db76be9c",
+     "latlng": [
+      26.4575872,
+      50.0971148
+     ],
+     "rating": 4.8,
+     "reviews": 10262,
+     "price": null,
+     "type": "Lebanese restaurant",
+     "address": "الشارع الثامن عشر،, As Salam, Dammam 32416",
+     "hours": {
+      "thursday": "7 AM–12:30 AM",
+      "friday": "7 AM–12:30 AM",
+      "saturday": "7 AM–12:30 AM",
+      "sunday": "7 AM–12:30 AM",
+      "monday": "7 AM–12:30 AM",
+      "tuesday": "7 AM–12:30 AM",
+      "wednesday": "7 AM–12:30 AM"
+     },
+     "open_state": "Closed · Opens 7 AM",
+     "website": "https://linktr.ee/haratward",
+     "phone": "053 030 0965",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcp4SbZvuW16fRAErN9ViZZYfgi5mEKdxgFESp1VgqAfT3ZsD0jvTlhsxMqKQoPjlhNPIly3sZTcHkqY16ZKajx1EpY2MXIoKhi4kaEWOQoKAfDjBkV7ujUu4-N3RTn27Xo2TACvKFgNWZf=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "مطعم فتة وصنوبر الدمام",
+     "place_id": "ChIJrbOZhp39ST4R-GvqtoL-FfU",
+     "data_id": "0x3e49fd9d8699b3ad:0xf515fe82b6ea6bf8",
+     "latlng": [
+      26.4550359,
+      50.0970422
+     ],
+     "rating": 4.1,
+     "reviews": 10176,
+     "price": null,
+     "type": "مطعم مأكولات لبنانية",
+     "address": "الشارع الثامن عشر, السلام, الدمام 32253",
+     "hours": {
+      "الخميس": "١٢:٠٠م–٢:٠٠ص",
+      "الجمعة": "١٢:٠٠م–٢:٠٠ص",
+      "السبت": "١٢:٠٠م–٢:٠٠ص",
+      "الأحد": "١٢:٠٠م–١:٠٠ص",
+      "الاثنين": "١٢:٠٠م–١:٠٠ص",
+      "الثلاثاء": "١٢:٠٠م–١:٠٠ص",
+      "الأربعاء": "١٢:٠٠م–١:٠٠ص"
+     },
+     "open_state": "مغلق · يفتح عند الساعة ١٢ م",
+     "website": "https://fattewsnoubar.order.sa/emenu/4623c8ed-0ddf-4a15-af31-e6b8d6da3274",
+     "phone": "054 971 5673",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdelfySiw502Uh5XIMXt-c27hKrTElELoZbdtQnvxFLh0EC3sx6t_hQNh40GkCWwXjy6ASQIzjENjOmZx1WLW6mRIHLS7-ySsa4UJOrTlqBCTGAGsdiVJrzxMftdC5Od0ux_ymS=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Steak House",
+     "place_id": "ChIJixc_rer7ST4Rk6AkRkI7YR8",
+     "data_id": "0x3e49fbeaad3f178b:0x1f613b424624a093",
+     "latlng": [
+      26.460248099999998,
+      50.1209456
+     ],
+     "rating": 4.4,
+     "reviews": 8082,
+     "price": null,
+     "type": "American restaurant",
+     "address": "Prince Mohammed Bin Fahd Road, Ash Shati Al Gharbi, Dammam 32413",
+     "hours": {
+      "thursday": "11 AM–2 AM",
+      "friday": "1 PM–2 AM",
+      "saturday": "11 AM–1 AM",
+      "sunday": "11 AM–1 AM",
+      "monday": "11 AM–1 AM",
+      "tuesday": "11 AM–1 AM",
+      "wednesday": "11 AM–1 AM"
+     },
+     "open_state": "Closed · Opens 11 AM",
+     "website": null,
+     "phone": "053 840 8159",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeX8Pwc7CJrkuG4qqjY0GS-Y1ukc7Xoj-W1cove-CLKUtYPhsJ5vbV1YVsZOeZ2F4eDV8VY5taPWpe39yIp877doPWKIGvDutKDANmhIxVHb82Og90IooO-CCF1hgeLcoZNUh4i=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "مطعم بيت الروبيان",
+     "place_id": "ChIJBZubchr8ST4RBbum9tY2C68",
+     "data_id": "0x3e49fc1a729b9b05:0xaf0b36d6f6a6bb05",
+     "latlng": [
+      26.4593813,
+      50.086612599999995
+     ],
+     "rating": 4.2,
+     "reviews": 6815,
+     "price": null,
+     "type": "مطعم مأكولات بحرية",
+     "address": "الحمراء, طريق الخليج العربي،, الدمام",
+     "hours": {
+      "الخميس": "١٢:٠٠م–١:٤٥ص",
+      "الجمعة": "١٢:٢٠م–١:٤٥ص",
+      "السبت": "١٢:٠٠م–١٢:٤٥ص",
+      "الأحد": "١٢:٠٠م–١٢:٤٥ص",
+      "الاثنين": "١٢:٠٠م–١٢:٤٥ص",
+      "الثلاثاء": "١٢:٠٠م–١٢:٤٥ص",
+      "الأربعاء": "١٢:٠٠م–١٢:٤٥ص"
+     },
+     "open_state": "مغلق · يفتح عند الساعة ١٢ م",
+     "website": "https://linktr.ee/baitalrobyan",
+     "phone": "056 222 8666",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLet9z2ys2amsi_pme6UDYg-oSd44j9ucYm7qOcubK3mTPjhVWS5mCbdO-FSvLrwRruOF1GTp1p3KSmtFKRN15D8hUUiYB2T15oP6XDTR_sW-vK0tI9BX0lAIDVI8Jcjr466YYLdTQ=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "SOLACE, سولاس",
+     "place_id": "ChIJie_ikPX_ST4Roh3c-TlEBYE",
+     "data_id": "0x3e49fff590e2ef89:0x81054439f9dc1da2",
+     "latlng": [
+      26.465545799999997,
+      50.0604483
+     ],
+     "rating": 4.7,
+     "reviews": 6416,
+     "price": null,
+     "type": "Restaurant",
+     "address": "Khaleej Rd, Al Muhammadiyah, Dammam 32433",
+     "hours": {
+      "thursday": "7 AM–1 AM",
+      "friday": "7 AM–1 AM",
+      "saturday": "7 AM–12 AM",
+      "sunday": "7 AM–12 AM",
+      "monday": "7 AM–12 AM",
+      "tuesday": "7 AM–12 AM",
+      "wednesday": "7 AM–12 AM"
+     },
+     "open_state": "Closed · Opens 7 AM",
+     "website": "https://instagram.com/solace.ksa?utm_medium=copy_link",
+     "phone": "056 414 4526",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLetT1n3cfLYkC3zGll9D0A9fuzsvb-3K4c51drrlJ0Qsocyivs7AyS1oz9RQA-dJfOlI3zRK28lvzksRfLHAGIaqc0jBylJVRUnPA3fH-tW9Z7gbPQT8a7V7vfLXbJJ-tuRSqDP=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "مطعم تكية شام",
+     "place_id": "ChIJu8uxOwD7ST4Rr0XYqIbmeeY",
+     "data_id": "0x3e49fb003bb1cbbb:0xe679e686a8d845af",
+     "latlng": [
+      26.406543,
+      50.1076203
+     ],
+     "rating": 4.7,
+     "reviews": 5631,
+     "price": null,
+     "type": "مطعم",
+     "address": "2388 شارع علي بن أبي طالب, النزهة, EDMA8809، 8809, الدمام 32252",
+     "hours": {
+      "الخميس": "٥:٣٠ص–١:٣٠ص",
+      "الجمعة": "٥:٣٠–١١:٠٠ص, ١٢:٠٠م–١:٣٠ص",
+      "السبت": "٥:٣٠ص–١:٣٠ص",
+      "الأحد": "٥:٣٠ص–١:٣٠ص",
+      "الاثنين": "٥:٣٠ص–١:٣٠ص",
+      "الثلاثاء": "٥:٣٠ص–١:٣٠ص",
+      "الأربعاء": "٥:٣٠ص–١:٣٠ص"
+     },
+     "open_state": "مغلق · يفتح عند الساعة ٥:٣٠ ص",
+     "website": "https://www.instagram.com/takieh_sham",
+     "phone": "050 222 2086",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLea-QV1A6fHvF_aDJ0RsEEpVdiUTiaUWQPA2MTWB_Zl8yULRp7CDLuCvL4C_TRP96d_heqXZ23OJUWPh77YPZ1fmPU7GzjlSiiYsSfUTUH4xixCmVPrvPT_FESiQf0IT9Ep5AphJlvdPGc=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Roma Castle Restaurant",
+     "place_id": "ChIJaWUWAoX8ST4RMrdtnbKO5_s",
+     "data_id": "0x3e49fc8502166569:0xfbe78eb29d6db732",
+     "latlng": [
+      26.423437099999997,
+      50.0932932
+     ],
+     "rating": 4.2,
+     "reviews": 5606,
+     "price": null,
+     "type": "Turkish restaurant",
+     "address": "Al Badiyah, Dammam 32243",
+     "hours": {
+      "thursday": "12 PM–3:30 AM",
+      "friday": "12 PM–3:30 AM",
+      "saturday": "12 PM–3:30 AM",
+      "sunday": "12 PM–3:30 AM",
+      "monday": "12 PM–3:30 AM",
+      "tuesday": "12 PM–3:30 AM",
+      "wednesday": "12 PM–3:30 AM"
+     },
+     "open_state": "Closed · Opens 12 PM",
+     "website": null,
+     "phone": "055 333 1811",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdFVn95OrDjqh0Rl6DCj7esL8L4qzqn61jH-b8BmjJtb3qfbgP3xV1zhxYzp7w73fQ7nftMtxgiVlJWPGAmxuDhtZdA-NnpdNwHJKOaDQ49iX9k9f3ZBGIGxkgK2z-dDi9dANDp=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Holidays Restaurant , أفضل مطعم هندي في الدمام ,Best indian food In Dammam",
+     "place_id": "ChIJMzGJ0Hn8ST4RS7_X9-qkssI",
+     "data_id": "0x3e49fc79d0893133:0xc2b2a4eaf7d7bf4b",
+     "latlng": [
+      26.442264899999998,
+      50.0976717
+     ],
+     "rating": 4.5,
+     "reviews": 5400,
+     "price": null,
+     "type": "Indian restaurant",
+     "address": "17 Street, Al Souq, Dammam 32246",
+     "hours": {
+      "thursday": "8:30 AM–12:30 AM",
+      "friday": "8:30 AM–12:30 AM",
+      "saturday": "8:30 AM–12:30 AM",
+      "sunday": "8:30 AM–12:30 AM",
+      "monday": "8:30 AM–12:30 AM",
+      "tuesday": "8:30 AM–12:30 AM",
+      "wednesday": "8:30 AM–12:30 AM"
+     },
+     "open_state": "Closed · Opens 8:30 AM",
+     "website": "http://www.holidaysgroups.com/",
+     "phone": "053 207 9107",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLek3FRXnSMKfNhoeyuL52UVe0JUbVCNXLajv7DeONIVzl21VljkI-JjtjULmREDwbFj8tasm-Wwt4aDt2Zuvp6SqqsdALtsEvwmhMQIT77b2rbbuI-6ehGLLYvsKZM83-bAzMyn=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "مطعم بلاميدا",
+     "place_id": "ChIJW9wQH1_5ST4RJHd9tDg7YJQ",
+     "data_id": "0x3e49f95f1f10dc5b:0x94603b38b47d7724",
+     "latlng": [
+      26.4798375,
+      50.117628599999996
+     ],
+     "rating": 4.1,
+     "reviews": 4542,
+     "price": null,
+     "type": "مطعم وجبات انتقائية",
+     "address": "طريق الملك عبد الله بن عبد العزيز, الشاطئ الغربي, الدمام 32412",
+     "hours": {
+      "الخميس": "٦:٠٠ص–١:٠٠ص",
+      "الجمعة": "٦:٠٠ص–١:٠٠ص",
+      "السبت": "٦:٠٠ص–١:٠٠ص",
+      "الأحد": "٦:٠٠ص–١:٠٠م",
+      "الاثنين": "٦:٠٠ص–١:٠٠م",
+      "الثلاثاء": "٦:٠٠ص–١:٠٠م",
+      "الأربعاء": "٦:٠٠ص–١:٠٠م"
+     },
+     "open_state": "مغلق · يفتح عند الساعة ٦ ص",
+     "website": "https://mtr.bio/blameda",
+     "phone": "053 161 5404",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfOORpaSJ84uLjgRPoIn_mtUY4wZWtmBuZKKRZVfpzdmIBcRjCgehgQkbuOhuB3BUObKDUqVyf8BjohGYvuoHRSSRTj6OhnSzxUjIRBroNf4XzDz_7xkMcqH6Njki7C14NwwHyI=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Lumiere Restaurant",
+     "place_id": "ChIJ036kI8L7ST4RheotIOOwpL0",
+     "data_id": "0x3e49fbc223a47ed3:0xbda4b0e3202dea85",
+     "latlng": [
+      26.4661811,
+      50.1230659
+     ],
+     "rating": 4.3,
+     "reviews": 4326,
+     "price": null,
+     "type": "مطعم",
+     "address": "طريق الأمير محمد بن فهد بن عبدالعزيز, الشاطئ الشرقي, الدمام 32413",
+     "hours": {
+      "الخميس": "١٢:٠٠م–١:٠٠ص",
+      "الجمعة": "١٢:٣٠م–١:٠٠ص",
+      "السبت": "١٢:٠٠م–١٢:٣٠ص",
+      "الأحد": "١٢:٠٠م–١٢:٣٠ص",
+      "الاثنين": "١٢:٠٠م–١٢:٣٠ص",
+      "الثلاثاء": "١٢:٠٠م–١٢:٣٠ص",
+      "الأربعاء": "١١:٠٠ص–١:٠٠ص"
+     },
+     "open_state": "مغلق · يفتح عند الساعة ١٢ م",
+     "website": "https://linktr.ee/lumiereksa",
+     "phone": "013 833 0101",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcH5RTYFbFrbh4Scba4CYBOTrov5cOI-y0fFt37WDNdjQlF15QYLlvnw32UlkmBkVD54BdmzkbCbgESopPZuFtDYrcZETWLPnEk2gu8dR5wWmB9PfGMY6ktkbkUcNDnII_Seb8g=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "مطعم بيتش بارك الدمام",
+     "place_id": "ChIJS5adJML7ST4RzNi3udm9cFo",
+     "data_id": "0x3e49fbc2249d964b:0x5a70bdd9b9b7d8cc",
+     "latlng": [
+      26.4663911,
+      50.1228968
+     ],
+     "rating": 4.4,
+     "reviews": 4259,
+     "price": null,
+     "type": "Restaurant",
+     "address": "mohamed bin fahd, Ash Shati Ash Sharqi, Dammam 32413",
+     "hours": {
+      "thursday": "11 AM–3 AM",
+      "friday": "11 AM–3 AM",
+      "saturday": "11 AM–3 AM",
+      "sunday": "11 AM–3 AM",
+      "monday": "11 AM–3 AM",
+      "tuesday": "11 AM–3 AM",
+      "wednesday": "11 AM–3 AM"
+     },
+     "open_state": "Closed · Opens 11 AM",
+     "website": "http://www.beachparksa.com/",
+     "phone": "050 132 1166",
+     "thumbnail": "https://lh6.googleusercontent.com/Sn-g2dhXLTpbccPKAmzHO6RUO16ixUip8B3VMnvvpClQ38B7-iP_eEfP1CxRg_nrkQ=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Loop Restaurant & Cafe",
+     "place_id": "ChIJfSq1UzX5ST4RVcpygmLOCVk",
+     "data_id": "0x3e49f93553b52a7d:0x5909ce628272ca55",
+     "latlng": [
+      26.481351999999998,
+      50.1179511
+     ],
+     "rating": 4.1,
+     "reviews": 4105,
+     "price": null,
+     "type": "Syrian restaurant",
+     "address": "F4J9+H59, الواجهة البحريه, Ash Shati Al Gharbi, Dammam 32412",
+     "hours": {
+      "thursday": "5:30 AM–12 AM",
+      "friday": "5:30 AM–12 AM",
+      "saturday": "5:30 AM–12 AM",
+      "sunday": "5:30 AM–12 AM",
+      "monday": "5:30 AM–12 AM",
+      "tuesday": "5:30 AM–12 AM",
+      "wednesday": "5:30 AM–12 AM"
+     },
+     "open_state": "Closed · Opens 5:30 AM",
+     "website": "https://www.instagram.com/loop.restaurant_cafe/",
+     "phone": "056 536 6373",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd-9KpsIwT7rLC4tgMNrncJE34KoyfltfxNyEk5TwSm9Ypxb2uOvmlzErR2ZmbV4-pTP6W5z1_9V0USZ9N5550vN30ZBRghhnmvz2SeEXrGTi-cwl2b2jRVG91qVr80DBtTBAWV-z8s8Ts=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Al Tanour Restaurants Dammam Branch",
+     "place_id": "ChIJOeeSvmH_ST4ReX5OWCOh6bg",
+     "data_id": "0x3e49ff61be92e739:0xb8e9a123584e7e79",
+     "latlng": [
+      26.469736599999997,
+      50.059605399999995
+     ],
+     "rating": 4.6,
+     "reviews": 3902,
+     "price": null,
+     "type": "Arab restaurant",
+     "address": "Khaleej Rd, Al Buhayrah, Dammam 32431",
+     "hours": {
+      "thursday": "12 PM–1 AM",
+      "friday": "12 PM–1 AM",
+      "saturday": "12 PM–12 AM",
+      "sunday": "12 PM–12 AM",
+      "monday": "12 PM–12 AM",
+      "tuesday": "12 PM–12 AM",
+      "wednesday": "12 PM–12 AM"
+     },
+     "open_state": "Closed · Opens 12 PM",
+     "website": "https://instagram.com/altanourksa",
+     "phone": "053 870 7880",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLetJagY7A18d7tkJK9x5ZtoJiVYj02reB2n0M6XTZFZy7BMC0222DvSEgo0BBvwdDgkUFvAEdLSUuPRxAfDclOsL_ETugK7yok8TwLpojEWfVJDLjAmwRgMXun7jHTYRz2Jx0A=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Royal Malabar Restaurant مطعم رويال مالابار - Dammam‎",
+     "place_id": "ChIJ4UqalQv8ST4RVm3CxLl1AUI",
+     "data_id": "0x3e49fc0b959a4ae1:0x420175b9c4c26d56",
+     "latlng": [
+      26.455698299999998,
+      50.097042699999996
+     ],
+     "rating": 4,
+     "reviews": 3228,
+     "price": null,
+     "type": "Modern Indian restaurant",
+     "address": "Cornish Rd, 2055 الثامن عشر, Dammam 32416",
+     "hours": {
+      "thursday": "12 PM–12:30 AM",
+      "friday": "12 PM–12:30 AM",
+      "saturday": "12 PM–12 AM",
+      "sunday": "12 PM–12 AM",
+      "monday": "12 PM–12 AM",
+      "tuesday": "12 PM–12 AM",
+      "wednesday": "12 PM–12 AM"
+     },
+     "open_state": "Closed · Opens 12 PM",
+     "website": "http://www.royalmalabaronline.com/",
+     "phone": "050 332 8281",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcA8Lnp8WZqw4QdMEPmW3a6R804924q0PIgu6PhOHr9oLtZsgDWajQ1iBZfBV3bzSp1s1-gf4IcWW8nXr4ctTg5xUYuZsLkmhkZS1dBTlRVEo7m7-2RqMO7xZzCaO3AZ6fsae_b8w=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "مطعم طبلية زمان",
+     "place_id": "ChIJJ6N-BAD7ST4RrjDXv_BN6jM",
+     "data_id": "0x3e49fb00047ea327:0x33ea4df0bfd730ae",
+     "latlng": [
+      26.458907,
+      50.113265
+     ],
+     "rating": 4.8,
+     "reviews": 3155,
+     "price": null,
+     "type": "مطعم",
+     "address": "6387 2405 الملك عبد الله, الشاطئ الغربي, الدمام 32413",
+     "hours": {
+      "الخميس": "١٢:٠٠م–١:٠٠ص",
+      "الجمعة": "١٢:٠٠م–١:٠٠ص",
+      "السبت": "١٢:٠٠م–١:٠٠ص",
+      "الأحد": "١٢:٠٠م–١:٠٠ص",
+      "الاثنين": "١٢:٠٠م–١:٠٠ص",
+      "الثلاثاء": "١٢:٠٠م–١:٠٠ص",
+      "الأربعاء": "١٢:٠٠م–١:٠٠ص"
+     },
+     "open_state": "مغلق · يفتح عند الساعة ١٢ م",
+     "website": "https://tablytzaman.com/",
+     "phone": "056 175 5539",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeJ6eu8BHpYzDwAxha67nlOSjsOP7vZrywzZ5Bcl3YHIl3lf_cQF6ZIUI8xG8dE7mTkheKm4Y7DNd0xIbnrc1gJWAT-IJf9uIYoVJehYMmq431c90ef9U7kkcD-g1QN_LpMLrbFBo3bdkI=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "KILO KABAB",
+     "place_id": "ChIJx26aJyb7ST4Rb5uQ8sVuU1M",
+     "data_id": "0x3e49fb26279a6ec7:0x53536ec5f2909b6f",
+     "latlng": [
+      26.4641372,
+      50.1214765
+     ],
+     "rating": 4.2,
+     "reviews": 3080,
+     "price": null,
+     "type": "Arab restaurant",
+     "address": "Prince Mohammed Bin Fahd Road, تقاطع, شارع المحار, Dammam 36413",
+     "hours": {
+      "thursday": "11 AM–3 AM",
+      "friday": "12 PM–3 AM",
+      "saturday": "11 AM–2 AM",
+      "sunday": "11 AM–2 AM",
+      "monday": "11 AM–2 AM",
+      "tuesday": "11 AM–2 AM",
+      "wednesday": "11 AM–2 AM"
+     },
+     "open_state": "Closed · Opens 11 AM",
+     "website": "https://6lb.menu/Kilo_Kabab",
+     "phone": "055 760 9090",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdp7cDzH0Y1rv7WEDZ_fIBhhotIBIeuYCFwkk7EMRVeMhUrfEsUZuEnBPWc9UELIAuvZSjUFuoeuCiTTlkxX2JY0OEAJh2k97igz4iUV84tVhSXYnEmqh4_V6WlUH-yJ0HY6y8=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "مطعم ماكس Macs Eatery",
+     "place_id": "ChIJveRnJRf9ST4RAafhYr_3TZI",
+     "data_id": "0x3e49fd172567e4bd:0x924df7bf62e1a701",
+     "latlng": [
+      26.456973299999998,
+      50.096813999999995
+     ],
+     "rating": 4.7,
+     "reviews": 3069,
+     "price": null,
+     "type": "Tex-Mex restaurant",
+     "address": "18th Street, As Salam, Dammam 32416",
+     "hours": {
+      "thursday": "3:30 PM–12:30 AM",
+      "friday": "2 PM–12:30 AM",
+      "saturday": "2–11 PM",
+      "sunday": "Closed",
+      "monday": "3:30–11:30 PM",
+      "tuesday": "3:30–11:30 PM",
+      "wednesday": "3:30–11:30 PM"
+     },
+     "open_state": "Closed · Opens 3:30 PM",
+     "website": "https://heylink.me/MacsEatery",
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe9uJi7IHqvgyOHaHT7RoqTbh8jc_PZyVIAQ9hErkjffo48fJ_EAUzRslLAZ-CaXUY_pT_JgS1e2Y4AaZ79vmEtukaNSFKVS_fu9MLdQHwcTrGoSrq04y2s2pr5n3zqA0MOjRjT=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Mijana",
+     "place_id": "ChIJsf_T0Jn7ST4RgvfJcGDsKk0",
+     "data_id": "0x3e49fb99d0d3ffb1:0x4d2aec6070c9f782",
+     "latlng": [
+      26.450875699999997,
+      50.1186569
+     ],
+     "rating": 4.2,
+     "reviews": 3044,
+     "price": null,
+     "type": "Lebanese restaurant",
+     "address": "7990 Prince Mohammed Bin Fahd Road, Al Badi, Dammam 32415",
+     "hours": {
+      "thursday": "11 AM–3 AM",
+      "friday": "12 PM–3 AM",
+      "saturday": "11 AM–2 AM",
+      "sunday": "11 AM–2 AM",
+      "monday": "11 AM–2 AM",
+      "tuesday": "11 AM–2 AM",
+      "wednesday": "11 AM–2 AM"
+     },
+     "open_state": "Closed · Opens 11 AM",
+     "website": "https://easymenu.site/foodics-branch/restaurants/Mijanarest/a0ffa0a4-f82d-44b9-87b4-67f6e27c1d75",
+     "phone": "053 297 4000",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeOb4ZCzc9ce6VTXvTNKMwMhy6eJ9QFB9j1OieZ7dSbYD0mzCF_GWntbj9n3Rz4aS8MECdrN5UZBQiw5s0ye-4pIpxsKsjqLK0P-lE-S1kyvl5FJ_YhYqlv-f4SyscdJtMUN4Ap=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Syrian House Restaurant",
+     "place_id": "ChIJC8mEbUH8ST4RVq0C-A-1rfE",
+     "data_id": "0x3e49fc416d84c90b:0xf1adb50ff802ad56",
+     "latlng": [
+      26.441682999999998,
+      50.077144999999994
+     ],
+     "rating": 4.4,
+     "reviews": 2639,
+     "price": null,
+     "type": "Syrian restaurant",
+     "address": "C3RG+MVC, Al Jalawiyah, Dammam 32246",
+     "hours": {
+      "thursday": "6 AM–12 PM, 6–11 PM",
+      "friday": "6–11 AM",
+      "saturday": "6 AM–12 PM, 6–11 PM",
+      "sunday": "6 AM–12 PM, 6–11 PM",
+      "monday": "6 AM–12 PM, 6–11 PM",
+      "tuesday": "6 AM–12 PM, 6–11 PM",
+      "wednesday": "6 AM–12 PM, 6–11 PM"
+     },
+     "open_state": "Closed · Opens 6 AM",
+     "website": null,
+     "phone": "013 846 6799",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdte_tsx_kUgbHHPlVnz5m9WDJiLsVc7-c8Zw4lWUctx7aroxW3-zV04SHKO2tO68R1LRid8NVPsaMB35jeeZmWCLaMdLwy8TLJaNkIgZye5x1e-sipaWPfZbyDCACffOCEvZmTtYNP_Go7=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Indian Tanoor Restaurant",
+     "place_id": "ChIJEf4e-d_9ST4RAfT9zPuUyLQ",
+     "data_id": "0x3e49fddff91efe11:0xb4c894fbccfdf401",
+     "latlng": [
+      26.458603,
+      50.083742799999996
+     ],
+     "rating": 4.3,
+     "reviews": 2503,
+     "price": null,
+     "type": "Indian restaurant",
+     "address": "حي, طريق الخليج العربي, Az Zuhur, Dammam 32432",
+     "hours": {
+      "thursday": "12:30 PM–12:30 AM",
+      "friday": "12:30 PM–1 AM",
+      "saturday": "12:30 PM–12:30 AM",
+      "sunday": "12:30 PM–12:30 AM",
+      "monday": "12:30 PM–12:30 AM",
+      "tuesday": "12:30 PM–12:30 AM",
+      "wednesday": "12:30 PM–12:30 AM"
+     },
+     "open_state": "Closed · Opens 12:30 PM",
+     "website": "https://www.indiantanoor.com/",
+     "phone": "055 920 0666",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf3EG6qsJVaUGitz8mcgbfYuNCboi-_3fzMo8gLvKPdLWSP0fntdweXuJtucp7mPVXNyIac623PHF-iVZgiroylVGym8qS-BT0VSf6fbLVoZLdWB0eMEmjzdIvNvpbBcTPwpHfo=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "مطاعم ليالي زمان الدمام",
+     "place_id": "ChIJb3ggAd37ST4RWB4l7Tb9fI4",
+     "data_id": "0x3e49fbdd0120786f:0x8e7cfd36ed251e58",
+     "latlng": [
+      26.4408218,
+      50.1238852
+     ],
+     "rating": 4.5,
+     "reviews": 2345,
+     "price": null,
+     "type": "مطعم مأكولات مصرية",
+     "address": "شارع الملك سعود بن عبدالعزيز, المزروعية, الدمام 32414",
+     "hours": {
+      "الخميس": "١١:٠٠ص–١:٠٠ص",
+      "الجمعة": "١١:٠٠ص–١:٠٠ص",
+      "السبت": "١١:٠٠ص–١٢:٠٠ص",
+      "الأحد": "١١:٠٠ص–١٢:٠٠ص",
+      "الاثنين": "١١:٠٠ص–١٢:٠٠ص",
+      "الثلاثاء": "١١:٠٠ص–١٢:٠٠ص",
+      "الأربعاء": "١١:٠٠ص–١٢:٠٠ص"
+     },
+     "open_state": "مغلق · يفتح عند الساعة ١١ ص",
+     "website": null,
+     "phone": "013 330 5999",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeSlquA9ljPqkCXNuHJcnQUrpj2Z6gNRTP0jQ6daFQ4U-NrRh33dqzX99fLVwbzeMYUwqivUvYkxALEcVaMB_E0M8rOzYLWfWkrCT1QhwhUnSP3VCR1oonzcymNwaMxaMjGC4UF=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "All Day",
+     "place_id": "ChIJMzZ2OzP7ST4RcElzj7Cczrw",
+     "data_id": "0x3e49fb333b763633:0xbcce9cb08f734970",
+     "latlng": [
+      26.4048886,
+      50.1021526
+     ],
+     "rating": 4.4,
+     "reviews": 2167,
+     "price": null,
+     "type": "Restaurant",
+     "address": "Othman Ibn Affan Street, Ar Rayyan, Dammam 32256",
+     "hours": {
+      "thursday": "5 AM–10 PM",
+      "friday": "7 AM–11 PM",
+      "saturday": "7 AM–10 PM",
+      "sunday": "5 AM–10 PM",
+      "monday": "5 AM–10 PM",
+      "tuesday": "5 AM–10 PM",
+      "wednesday": "5 AM–10 PM"
+     },
+     "open_state": "Closed · Opens 5 AM",
+     "website": "https://www.instagram.com/allday_ksa/",
+     "phone": "050 872 7009",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc-KNQQ6TJE010BrFRs5Ix8SpPw1SoHy-JX74BSQzROcSnrGytUWn37ztsQQBvh6IDMEvpEeHn0vUh9lGKNUEN_7DA7iSf6yOH2LUwWBpWwCGCJaFzNXv2Zr9BxVvHB0RYPr6A=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Moma’s Urban Eatery",
+     "place_id": "ChIJCbQNVw_7ST4REhOh-rsuVmY",
+     "data_id": "0x3e49fb0f570db409:0x66562ebbfaa11312",
+     "latlng": [
+      26.453033299999998,
+      50.1168018
+     ],
+     "rating": 4.7,
+     "reviews": 1940,
+     "price": null,
+     "type": "Breakfast restaurant",
+     "address": "البدائع, Al-Hamra'a, 5A , hilal bin, Dammam",
+     "hours": {
+      "thursday": "7 AM–3 PM",
+      "friday": "7 AM–3 PM",
+      "saturday": "7 AM–3 PM",
+      "sunday": "7 AM–3 PM",
+      "monday": "Closed",
+      "tuesday": "7 AM–3 PM",
+      "wednesday": "7 AM–3 PM"
+     },
+     "open_state": "Closed · Opens 7 AM",
+     "website": "https://instagram.com/momas.sa?igshid=fxjeqh0hp6jo",
+     "phone": "055 726 6112",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd-zIo3BfJLbV8PY7T7EOJwE5UNNf6Usyvy9bQdi4JMRLmkWHih2RRTNLDFTRwmJ3E4UvSekOlMowCqtVYUz4jovSWa5vfNU8ffcRnc8bEvzAAoE3ggNZpBpcSl1zNQ8J_Zrhdv=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Rummaan Dammam Hyderabadi Restaurant",
+     "place_id": "ChIJ3YjIQJH9ST4RKrEEOGda0oc",
+     "data_id": "0x3e49fd9140c888dd:0x87d25a673804b12a",
+     "latlng": [
+      26.4437067,
+      50.0982966
+     ],
+     "rating": 4.1,
+     "reviews": 1917,
+     "price": null,
+     "type": "Indian restaurant",
+     "address": "حي, 2168 7218 Al Amir Saud Ibn Jalawi, Al Dawasir, Dammam 32416",
+     "hours": {
+      "thursday": "10:30 AM–11:30 PM",
+      "friday": "12–11:30 PM",
+      "saturday": "10:30 AM–11:30 PM",
+      "sunday": "10:30 AM–11:30 PM",
+      "monday": "10:30 AM–11:30 PM",
+      "tuesday": "10:30 AM–11:30 PM",
+      "wednesday": "10:30 AM–11:30 PM"
+     },
+     "open_state": "Closed · Opens 10:30 AM",
+     "website": null,
+     "phone": "055 762 7854",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcyHjcc8kXaG3-uUsu_Pc1O3zbqYQhsaW6ScEw1r6rKusf3G69hzxdtUave-S-p7U7IbkVAq-KnMXXAqgtZgSjDKbb74Wla7jEiD4KpWcr6lkqvCsJiH6S5ib-8aLhal2ZNGvX0-w=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Food Star Restaurant ️",
+     "place_id": "ChIJxadMqMP9ST4RgYcQI9vbjxo",
+     "data_id": "0x3e49fdc3a84ca7c5:0x1a8fdbdb23108781",
+     "latlng": [
+      26.447201999999997,
+      50.0904154
+     ],
+     "rating": 4.7,
+     "reviews": 1661,
+     "price": null,
+     "type": "Pakistani restaurant",
+     "address": "EMDA4886، 4886 الامام ابي حنيفه، 6693، حي الخليج،, Dammam 32425",
+     "hours": {
+      "thursday": "4 AM–2 AM",
+      "friday": "4 AM–2 AM",
+      "saturday": "4 AM–2 AM",
+      "sunday": "4 AM–2 AM",
+      "monday": "4 AM–2 AM",
+      "tuesday": "4 AM–2 AM",
+      "wednesday": "4 AM–2 AM"
+     },
+     "open_state": "Open · Closes 2 AM",
+     "website": "http://www.foodstar.restaurant/",
+     "phone": "058 123 0725",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcqEN5Z2Ced_Nq32Z1SsdZd_cL2P2_z1fwhuOPOxZC98V-dtKqmVhD1BkCSUYAjZzftTIIReeqtZYi9O2m65VfRYMq2M4mFuWVbtdb2q8lxFNcfs4TSb2V372FnI1e3z1WRB1Wp=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "مطعم سمك ورز للمأكولات البحرية (Fish & Rice Seafood Restaurant)",
+     "place_id": "ChIJc42gKQj9ST4RZVPUWVp0Hmg",
+     "data_id": "0x3e49fd0829a08d73:0x681e745a59d45365",
+     "latlng": [
+      26.4167295,
+      50.026851799999996
+     ],
+     "rating": 4.6,
+     "reviews": 1595,
+     "price": null,
+     "type": "Seafood restaurant",
+     "address": "Khwarizmi Road, Street, Dammam 32266",
+     "hours": {
+      "thursday": "11 AM–12 AM",
+      "friday": "11 AM–12:30 AM",
+      "saturday": "11 AM–12:30 AM",
+      "sunday": "11 AM–12 AM",
+      "monday": "11 AM–12 AM",
+      "tuesday": "11 AM–12 AM",
+      "wednesday": "11 AM–12 AM"
+     },
+     "open_state": "Closed · Opens 11 AM",
+     "website": null,
+     "phone": "050 742 2299",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc59oijC_6MEaZ6gkreDYmwKgmGxmyhlKsQUd9Vy3ABMXsXv9Kk3NP6ge4fYbwleCQdSkVez64ajs38Z0OD4IL3r0x8YVdsUoIFM3gXEnD9bZjWkJwPC-nqjloVSroDu769-gk=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Nehari House Restaurant",
+     "place_id": "ChIJd-KcJIL7ST4RTDyH2wxMcVw",
+     "data_id": "0x3e49fb82249ce277:0x5c714c0cdb873c4c",
+     "latlng": [
+      26.4372634,
+      50.106577599999994
+     ],
+     "rating": 4,
+     "reviews": 1541,
+     "price": null,
+     "type": "Restaurant",
+     "address": "8008 حذيفة بن اوس, Al-Adamah Prince Hothafia Bin Awes 10th Street, Dammam 32242",
+     "hours": {
+      "thursday": "11:55 AM–11:55 PM",
+      "friday": "11:55 AM–11:55 PM",
+      "saturday": "11:55 AM–11:55 PM",
+      "sunday": "11:55 AM–11:55 PM",
+      "monday": "11:55 AM–11:55 PM",
+      "tuesday": "11:55 AM–11:55 PM",
+      "wednesday": "11:55 AM–11:55 PM"
+     },
+     "open_state": "Closed · Opens 11:55 AM",
+     "website": "https://neharihouse.netlify.app/",
+     "phone": "054 315 9077",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdxL8vxiFIxJPBLzhEnGXWvlaQoFc5KeSwy3FbqfWZ4JtzuBNr1mr1tGeehDCdivooRkJWOhVrBsvM420XpcirwaDD3Sos4THQYtMbT9Y2heueh-G_bM2AqW-po3nJfc9OHc5o=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Aljara Alshabia restaurant Dammam",
+     "place_id": "ChIJGyNRCM79ST4RdXtzr7U7a4k",
+     "data_id": "0x3e49fdce0851231b:0x896b3bb5af737b75",
+     "latlng": [
+      26.454477999999998,
+      50.0583916
+     ],
+     "rating": 4.3,
+     "reviews": 1451,
+     "price": null,
+     "type": "Restaurant",
+     "address": "King Abdulaziz St, Al Muhammadiyah, Dammam 32433",
+     "hours": {
+      "thursday": "5:30 AM–2 PM, 5:30 PM–12 AM",
+      "friday": "5:30 AM–2 PM, 5:30 PM–12 AM",
+      "saturday": "5:30 AM–2 PM, 5:30 PM–12 AM",
+      "sunday": "5:30 AM–2 PM, 5:30 PM–12 AM",
+      "monday": "5:30 AM–2 PM, 5:30 PM–12 AM",
+      "tuesday": "5:30 AM–2 PM, 5:30 PM–12 AM",
+      "wednesday": "5:30 AM–2 PM, 5:30 PM–12 AM"
+     },
+     "open_state": "Closed · Opens 5:30 AM",
+     "website": "https://instagram.com/aljara_alshabia?igshid=YmMyMTA2M2Y=",
+     "phone": "013 883 3200",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfvj3wdK2AVn69HYJFb1fbQFAGrDo02ALQmhNA1onFElixq2s1rK3ZNJu6sXvpCjSjTD3jkwndm7-OFHFV77t-0D_KQoPE6kXpUrKI4HL_bU57Q7gODhtLQHlooPuwuG8KNKKjaHQ=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Abha Modern Restaurant",
+     "place_id": "ChIJ90QRC-38ST4RdKJ8ghSs4FM",
+     "data_id": "0x3e49fced0b1144f7:0x53e0ac14827ca274",
+     "latlng": [
+      26.4151436,
+      50.0781972
+     ],
+     "rating": 4,
+     "reviews": 1434,
+     "price": null,
+     "type": "Breakfast restaurant",
+     "address": "C38H+374, King Fahd Road, Al Itisalat, Dammam 32257",
+     "hours": {
+      "thursday": "4–11:30 AM, 5–10 PM",
+      "friday": "4–11:30 AM, 5–10 PM",
+      "saturday": "4–11:30 AM, 5–10 PM",
+      "sunday": "4–11:30 AM, 5–10 PM",
+      "monday": "4–11:30 AM, 5–10 PM",
+      "tuesday": "4–11:30 AM, 5–10 PM",
+      "wednesday": "4–11:30 AM, 5–10 PM"
+     },
+     "open_state": "Open · Closes 11:30 AM · Reopens 5 PM",
+     "website": null,
+     "phone": "013 841 3762",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdzz5AgfJ1_M-wP_HKH6NTcz3T5bM1okDxUFypGH_WQwIYYr5PlNK17i65oeFJSQMU5RnuYEIovc1FXiM_qfm6SIJytxJOTZoJjuXnbMg02N2r-idEQ3rbHeBeBGIliPPjdXllLdQ=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Paragon Restaurant Dammam",
+     "place_id": "ChIJLfPV7_z7ST4RzpPD6dXhEkw",
+     "data_id": "0x3e49fbfcefd5f32d:0x4c12e1d5e9c393ce",
+     "latlng": [
+      26.4483632,
+      50.0968442
+     ],
+     "rating": 4.5,
+     "reviews": 1044,
+     "price": null,
+     "type": "Kerala restaurant",
+     "address": "Al Dawasir, Dammam 32416",
+     "hours": {
+      "thursday": "6 AM–1 AM",
+      "friday": "6 AM–1 AM",
+      "saturday": "6 AM–1 AM",
+      "sunday": "6 AM–1 AM",
+      "monday": "6 AM–1 AM",
+      "tuesday": "6 AM–1 AM",
+      "wednesday": "6 AM–1 AM"
+     },
+     "open_state": "Closed · Opens 6 AM",
+     "website": null,
+     "phone": "053 807 7033",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcyPA0RxWkVbkdtObDU2zqSo3zdAgBrbJ-B6Bgd0CQI8Lf1q9HxAsLUP8jZ_BXSoKVJde6G77TYl7F1wiXAU_QLkQ1DHl1_bos06Vq-9132-T6BFWrQTpXpUcRtbeJxxxbMkcf24aBPJBCb=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "مطعم سمك ورز، الدمام طريق الملك فهـد (Fish & Rice Restaurant, King Fahad Road, Dammam)",
+     "place_id": "ChIJ7QDBqvr9ST4RciK3xKLoBgs",
+     "data_id": "0x3e49fdfaaac100ed:0xb06e8a2c4b72272",
+     "latlng": [
+      26.402081199999998,
+      50.05059
+     ],
+     "rating": 4.6,
+     "reviews": 930,
+     "price": null,
+     "type": "Seafood restaurant",
+     "address": "King Fahd Road, Uhud, Dammam 32263",
+     "hours": {
+      "thursday": "11:30 AM–1 AM",
+      "friday": "11:30 AM–1 AM",
+      "saturday": "11:30 AM–12:30 AM",
+      "sunday": "11:30 AM–12:30 AM",
+      "monday": "11:30 AM–12:30 AM",
+      "tuesday": "11:30 AM–12:30 AM",
+      "wednesday": "11:30 AM–12:30 AM"
+     },
+     "open_state": "Closed · Opens 11:30 AM",
+     "website": null,
+     "phone": "053 251 8555",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfIvEXMANxcVZyMh4VmcDVJ0TDd87VTNr7v4gT_vIcw0QW4t8V-7tMvMEJffmXbJROUIKqfVVYqEVDvDoWBgsG_gEIkACWYlVRFbGhu6IxvwlUSfIAb0SPO1cvTNuHNAMAOSKJ3=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "KOKORO (Dammam)",
+     "place_id": "ChIJI5HBRjP7ST4Re4gzqiPnDNw",
+     "data_id": "0x3e49fb3346c19123:0xdc0ce723aa33887b",
+     "latlng": [
+      26.4112361,
+      50.1091324
+     ],
+     "rating": 4.4,
+     "reviews": 914,
+     "price": null,
+     "type": "Japanese restaurant",
+     "address": "Plaza, Prince Mohammed Bin Fahd Road, Al Muraikabat, Dammam 32253",
+     "hours": {
+      "thursday": "12 PM–12 AM",
+      "friday": "1 PM–12 AM",
+      "saturday": "12–11 PM",
+      "sunday": "12–11 PM",
+      "monday": "12–11 PM",
+      "tuesday": "12–11 PM",
+      "wednesday": "12–11 PM"
+     },
+     "open_state": "Closed · Opens 12 PM",
+     "website": "https://kokoro.my.taker.io/",
+     "phone": "050 368 7411",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcYRLIv1wcjeTJ6nNCQLd7L1MwjzesnSuni5ZGjDB8i9wF187jDV4g6lfhy6cQcUSfpEAHGQ7yKH1bq-dNba4gisAuSudKqt0P6bZVQZ1dCDyx2umLg7ShOqMuV5Nxa4k4AwzjM=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Anjappar Indian Restaurant Dammam",
+     "place_id": "ChIJByyXiD37ST4RoLFPVE6Ueos",
+     "data_id": "0x3e49fb3d88972c07:0x8b7a944e544fb1a0",
+     "latlng": [
+      26.435593299999997,
+      50.1076786
+     ],
+     "rating": 4.1,
+     "reviews": 843,
+     "price": null,
+     "type": "Indian restaurant",
+     "address": "9th Street, Al Adamah, Dammam 32241",
+     "hours": {
+      "thursday": "7 AM–11:30 PM",
+      "friday": "7 AM–11:30 PM",
+      "saturday": "7 AM–11:30 PM",
+      "sunday": "7 AM–11:30 PM",
+      "monday": "7 AM–11:30 PM",
+      "tuesday": "7 AM–11:30 PM",
+      "wednesday": "7 AM–11:30 PM"
+     },
+     "open_state": "Closed · Opens 7 AM",
+     "website": null,
+     "phone": "013 816 6660",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeFLHlWGZahouNGWmTiZiRimeSThrZeFGK2O1xhZfS5EdYHJqHvk8ymAk0uPPFcQIzZeE7tmyMba8e4sJ5mhxDwZrUM9TIErB8ewj5a1gU6piXGDrvgSbOtHRzhxwvVRMdyUdXrOt9X_sxE=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "الكبسة الدمامية (الدمام) | Al-Kabsah Al-Dammamiah",
+     "place_id": "ChIJsR3OGnX9ST4R9KcI9Mkv4U4",
+     "data_id": "0x3e49fd751ace1db1:0x4ee12fc9f408a7f4",
+     "latlng": [
+      26.423979799999998,
+      50.0940097
+     ],
+     "rating": 4.1,
+     "reviews": 765,
+     "price": null,
+     "type": "مطعم عربي",
+     "address": "حي, 6548 العشرون، البادية، الدمام 32243 3223, الدمام 23455",
+     "hours": {
+      "الخميس": "١١:٠٠ص–٣:٠٠ص",
+      "الجمعة": "١١:٠٠ص–٣:٠٠ص",
+      "السبت": "١١:٠٠ص–٣:٠٠ص",
+      "الأحد": "١١:٠٠ص–٣:٠٠ص",
+      "الاثنين": "١١:٠٠ص–٣:٠٠ص",
+      "الثلاثاء": "١١:٠٠ص–٣:٠٠ص",
+      "الأربعاء": "١١:٠٠ص–٣:٠٠ص"
+     },
+     "open_state": "مغلق · يفتح عند الساعة ١١ ص",
+     "website": "https://www.instagram.com/alkabsa_damamiya",
+     "phone": "050 654 0943",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdy1YN9sw4fRn-6TdKeWf0TMq5yFdkZsiUl7Vzuq6rTpjy9hGcIEHdK4HNjC_hlRnKA7q3RJmE3PpF7S5qeemc9vgKqVzzDzXusPD_JPsgpA9i-SNECVOJ7nvvAuy-GMMspQ58=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "مطعم فخامه البحر",
+     "place_id": "ChIJ1ShjTz77ST4RmmXn_RJlHqw",
+     "data_id": "0x3e49fb3e4f6328d5:0xac1e6512fde7659a",
+     "latlng": [
+      26.4348371,
+      50.1077373
+     ],
+     "rating": 4.7,
+     "reviews": 720,
+     "price": null,
+     "type": "Seafood restaurant",
+     "address": "Prince Mansour St, Al Adamah, Dammam 32242",
+     "hours": {
+      "thursday": "10 AM–10 PM",
+      "friday": "10 AM–10 PM",
+      "saturday": "10 AM–10 PM",
+      "sunday": "10 AM–10 PM",
+      "monday": "10 AM–10 PM",
+      "tuesday": "10 AM–10 PM",
+      "wednesday": "10 AM–10 PM"
+     },
+     "open_state": "Closed · Opens 10 AM",
+     "website": null,
+     "phone": "055 272 1562",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeD-7c-YBywjnFBeOE5Zt_xleIR8TotShnK3Z23gugb8p5pwbkv0w_b_PZrQQ9i3WO20h-XLAlGsjmkug1MQjH31jDSr4lHVn68siuqn72VIP54VKvqbTP46uRAoqlQ2KY-if92=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Indian Paradise Restaurant Dammam",
+     "place_id": "ChIJ8Sbm11P9ST4RkaniSgqzm5w",
+     "data_id": "0x3e49fd53d7e626f1:0x9c9bb30a4ae2a991",
+     "latlng": [
+      26.452377199999997,
+      50.0680848
+     ],
+     "rating": 4,
+     "reviews": 651,
+     "price": null,
+     "type": "Biryani restaurant",
+     "address": "Near Haram plaza, King Abdulaziz St, Souc dawlia, opposite NAFT petrol station, Besides International SAPTCO, Dammam 32426",
+     "hours": {
+      "thursday": "12–4 PM, 5:30–11:30 PM",
+      "friday": "12:30–11:30 PM",
+      "saturday": "12–4 PM, 5:30–11:30 PM",
+      "sunday": "12–11:30 PM",
+      "monday": "12–4 PM, 5:30–11:30 PM",
+      "tuesday": "12–4 PM, 5:30–11:30 PM",
+      "wednesday": "12–4 PM, 5:30–11:30 PM"
+     },
+     "open_state": "Closed · Opens 12 PM",
+     "website": "https://indianparadise.co/",
+     "phone": "057 522 4411",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfz8uKMKpyjaKzqFdw522iNW9Lh2ZSRZl0tNuE29dTT2M-mMtwcSwPAqKZ30uwCO5eRUi4aeIOYdxv-Vk6lmlag1_cBdZ8oQRGcoVi6F4PBtUeYwvMey2ajxXIfjjpqdXpvQpqnwN3ysST2=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "جيميز كيلر الدمام Jimmy's Killer Prawns Dammam",
+     "place_id": "ChIJy1v3_Ov9ST4R8E1bUc9fXxQ",
+     "data_id": "0x3e49fdebfcf75bcb:0x145f5fcf515b4df0",
+     "latlng": [
+      26.454331099999997,
+      50.0807583
+     ],
+     "rating": 4.4,
+     "reviews": 634,
+     "price": null,
+     "type": "Restaurant",
+     "address": "28, DIST 7402, Dammam 32423",
+     "hours": {
+      "thursday": "11 AM–12 AM",
+      "friday": "12:30 PM–12 AM",
+      "saturday": "11 AM–12 AM",
+      "sunday": "11 AM–12 AM",
+      "monday": "11 AM–12 AM",
+      "tuesday": "11 AM–12 AM",
+      "wednesday": "11 AM–12 AM"
+     },
+     "open_state": "Closed · Opens 11 AM",
+     "website": "http://www.jimmyskillerprawns.com/",
+     "phone": "053 450 7774",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdMDRr2YoD2a0gSLalwdfqJSsvOmeVAT9RE9_qJdLhUd0FPlhWwBAJ0GtK93GczxlVUIjq8Uw71YbjwWEQhUtCtwKtLTD0c5-9stZPIUPMH-0AbGz7-Ofmlq9jEzPicEODQzAH4=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "RedPot multi Cuisine Family Restaurant",
+     "place_id": "ChIJwVl-p9_7ST4RWB1IeWMH_HU",
+     "data_id": "0x3e49fbdfa77e59c1:0x75fc076379481d58",
+     "latlng": [
+      26.4386765,
+      50.1129134
+     ],
+     "rating": 4.3,
+     "reviews": 623,
+     "price": null,
+     "type": "Restaurant",
+     "address": "5126 King Khaled St, Ar Rabi, Dammam 32241",
+     "hours": {
+      "thursday": "6 AM–12 AM",
+      "friday": "6 AM–12 AM",
+      "saturday": "6 AM–12 AM",
+      "sunday": "6 AM–12 AM",
+      "monday": "6 AM–12 AM",
+      "tuesday": "6 AM–12 AM",
+      "wednesday": "6 AM–12 AM"
+     },
+     "open_state": "Closed · Opens 6 AM",
+     "website": "https://redtablerestaurant.com/",
+     "phone": "053 225 0191",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe9-JMbINUafv5KSotTdKJlx4XCBRyYvX6XuXOZ_4jVhUhJ3GEZx9VG9Yhvay1_fSEP-NzvQxjR3E7eVNypwh86vNls_-C9nYxfwhxZiJBND-BgNadiBtP_GwGbZRjTZAcwnyED=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Tharavad Restaurant",
+     "place_id": "ChIJp-3VJQD7ST4RmUIxILzQ-L4",
+     "data_id": "0x3e49fb0025d5eda7:0xbef8d0bc20314299",
+     "latlng": [
+      26.4369086,
+      50.1064807
+     ],
+     "rating": 4.1,
+     "reviews": 582,
+     "price": null,
+     "type": "Indian restaurant",
+     "address": "C4P4+QH9, 10th St, Al 'Adamah, Dammam 32242",
+     "hours": {
+      "thursday": "6:30 AM–12 AM",
+      "friday": "6:30 AM–12 AM",
+      "saturday": "6:30 AM–12 AM",
+      "sunday": "6:30 AM–12 AM",
+      "monday": "6:30 AM–12 AM",
+      "tuesday": "6:30 AM–12 AM",
+      "wednesday": "6:30 AM–12 AM"
+     },
+     "open_state": "Closed · Opens 6:30 AM",
+     "website": "https://www.instagram.com/tharavad_restaurants/",
+     "phone": "054 429 5656",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLezz_ldpEXBywrPtq_ket5PRHuM1aFu7oBNr1azVsXGqu-ZKsgOx-cJMo9jMhSzkPC9K-PfMH7o3UDQy0n9XEeDxniLgNUkf_0NC-vQQr833-5Sx86jDaNP5jKaWuph9mEtz6bVWUjbzkli=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Siddique Dera Restaurant",
+     "place_id": "ChIJDaGoDC39ST4RIczh66lP4YQ",
+     "data_id": "0x3e49fd2d0ca8a10d:0x84e14fa9ebe1cc21",
+     "latlng": [
+      26.4453642,
+      50.0906874
+     ],
+     "rating": 4.2,
+     "reviews": 542,
+     "price": null,
+     "type": "Pakistani restaurant",
+     "address": "4908 Al Imam Al Shafi, Al Khalij, 6486, Dammam 32425",
+     "hours": {
+      "thursday": "3:30 AM–12:30 AM",
+      "friday": "3:30 AM–12:30 AM",
+      "saturday": "3:30 AM–12:30 AM",
+      "sunday": "3:30 AM–12:30 AM",
+      "monday": "3:30 AM–12:30 AM",
+      "tuesday": "3:30 AM–12:30 AM",
+      "wednesday": "3:30 AM–12:30 AM"
+     },
+     "open_state": "Open · Closes 12:30 AM",
+     "website": null,
+     "phone": "057 034 0034",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdQDLMlkqq0vSOYZ0VEvm_WllpNftcAXQH9-p57i0eYB58BvWS8haZOCxye2zuZNXlGmDgpvR3xaadc4LlM_Er362ZUQbGyGStVnN5uXSxHc5xhwagvypS4Ztcs_U0kVTzkKLRqXQ=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Malbriz Fusion",
+     "place_id": "ChIJZSQTOwD7ST4RlutflMLGGfk",
+     "data_id": "0x3e49fb003b132465:0xf919c6c2945feb96",
+     "latlng": [
+      26.4398569,
+      50.1255606
+     ],
+     "rating": 4.4,
+     "reviews": 521,
+     "price": null,
+     "type": "Indian restaurant",
+     "address": "6769 حي, Al Mazruiyah, EMAA4898، 4898 طريق الملك سعود, Dammam 32414",
+     "hours": {
+      "thursday": "11 AM–2 AM",
+      "friday": "11 AM–2 AM",
+      "saturday": "11 AM–2 AM",
+      "sunday": "11 AM–2 AM",
+      "monday": "11 AM–2 AM",
+      "tuesday": "11 AM–2 AM",
+      "wednesday": "11 AM–2 AM"
+     },
+     "open_state": "Closed · Opens 11 AM",
+     "website": null,
+     "phone": "054 381 1987",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeePCETiSL2RQa_y_jKYaF4r_b1xWX8CbMjrla-gGM4vtmBwmPxoh_88LmEx5THo0G2LB78VX9xPUgQ_tZLdv_0EEOMXgdrkLqdRmtnWecY8xSG5Z2sVdbYeTxoJvf7ERu2Fb5bW5L9RAY=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "MOMOs Restaurant 🏅",
+     "place_id": "ChIJcc_oZAD7ST4RL3IGr1l6K90",
+     "data_id": "0x3e49fb0064e8cf71:0xdd2b7a59af06722f",
+     "latlng": [
+      26.4367827,
+      50.106601399999995
+     ],
+     "rating": 4.6,
+     "reviews": 500,
+     "price": null,
+     "type": "Family restaurant",
+     "address": "4452 العاشر, حي العدامة, EDJA7970، 7970, Dammam 32242",
+     "hours": {
+      "thursday": "6 AM–12 AM",
+      "friday": "6 AM–12 AM",
+      "saturday": "6 AM–12 AM",
+      "sunday": "6 AM–12 AM",
+      "monday": "6 AM–12 AM",
+      "tuesday": "6 AM–12 AM",
+      "wednesday": "6 AM–12 AM"
+     },
+     "open_state": "Closed · Opens 6 AM",
+     "website": null,
+     "phone": "058 377 1163",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfl7d2sObDChdEPAcVqapz740yBm3la04IEhZDSKiThoTNpP8xeZPHUO6BpUm-y_elIiZmwpW8b00R7SufNzijZw5qLygI56G3Vv0MyWBcOUTT6YuKO7-ikkIB18Ch03CYHpiho=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Zaiqa Restaurant مطعم مذاقات شرقية",
+     "place_id": "ChIJXVtFfQD7ST4R3QjlQCaW1is",
+     "data_id": "0x3e49fb007d455b5d:0x2bd6962640e508dd",
+     "latlng": [
+      26.4378453,
+      50.106500399999994
+     ],
+     "rating": 4,
+     "reviews": 454,
+     "price": null,
+     "type": "Indian restaurant",
+     "address": "4467 10th St, Al Adamah, EDJA8076, 8076, Dammam 32242",
+     "hours": {
+      "thursday": "6:30 AM–12 AM",
+      "friday": "6:30 AM–12 AM",
+      "saturday": "6:30 AM–12 AM",
+      "sunday": "6:30 AM–12 AM",
+      "monday": "6:30 AM–12 AM",
+      "tuesday": "6:30 AM–12 AM",
+      "wednesday": "6:30 AM–12 AM"
+     },
+     "open_state": "Closed · Opens 6:30 AM",
+     "website": "http://www.zaiqaa.restaurant/",
+     "phone": "054 822 9815",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLddIMutTTGpmmH-QkNsvgcGyU1URhj2gyFj8N1Ay_Wa_I-yioImKywNtMUCqFTHbkGhwmtKS35hoS5WrmugZrucnNusvZyXYD4qzJfoFDst4oGnonCkaaiBzxTxkuTmOJTwWQTK920odAY=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Taj Restaurant Dammam (Taj ajmal Biryani)",
+     "place_id": "ChIJQesmfID7ST4RqW1LaXi1enM",
+     "data_id": "0x3e49fb807c26eb41:0x737ab578694b6da9",
+     "latlng": [
+      26.4361751,
+      50.1012887
+     ],
+     "rating": 4.1,
+     "reviews": 442,
+     "price": null,
+     "type": "South Indian restaurant",
+     "address": "7893 15, 3958, Dammam 32242",
+     "hours": {
+      "thursday": "5:30 AM–11:30 PM",
+      "friday": "5:30 AM–11:30 PM",
+      "saturday": "5:30 AM–11:30 PM",
+      "sunday": "5:30 AM–11:30 PM",
+      "monday": "5:30 AM–11:30 PM",
+      "tuesday": "5:30 AM–11:30 PM",
+      "wednesday": "5:30 AM–11:30 PM"
+     },
+     "open_state": "Closed · Opens 5:30 AM",
+     "website": null,
+     "phone": "053 795 6397",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdRNDwtGuO7ElFWURYON1EaiPZTNd8nNPDVQVG0zLZ-BrKChTvD36EYtxvwtbpK1dCgNE59sjgglCI3tV88VzDbYSacK5J9StQGiXIrhm_BIe_aIMChkP8NeQ-sfLAB07J8n6Yqxg=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Da Vinci Italian Restaurant",
+     "place_id": "ChIJC3vhS5b7ST4RzLC79TylTAs",
+     "data_id": "0x3e49fb964be17b0b:0xb4ca53cf5bbb0cc",
+     "latlng": [
+      26.4524147,
+      50.1203959
+     ],
+     "rating": 4.1,
+     "reviews": 407,
+     "price": null,
+     "type": "Italian restaurant",
+     "address": "sheraton dammam hotel, Al Mazruiyah, Dammam 32414",
+     "hours": {
+      "thursday": "2–11 PM",
+      "friday": "2–11 PM",
+      "saturday": "2–11 PM",
+      "sunday": "2–11 PM",
+      "monday": "2–11 PM",
+      "tuesday": "2–11 PM",
+      "wednesday": "2–11 PM"
+     },
+     "open_state": "Closed · Opens 2 PM",
+     "website": "https://www.marriott.com/hotels/travel/dmmsi-sheraton-dammam-hotel-and-convention-centre/",
+     "phone": "013 834 5555",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcnx38aDzS-KLTZ89hF2rdq0bqcPERo8MJuR-YCxBqAIMVW--ZTSL7WzyaBYj1fQMvr_TcJpE75BGwblc9pEJlk_OPrjhRnEOFryted10WVPBFqHKOhwy73RU3twn2GiJZo7ger=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Asim Restaurant Pakistani",
+     "place_id": "ChIJqeKCNQD9ST4RpyokhhXFkb8",
+     "data_id": "0x3e49fd003582e2a9:0xbf91c51586242aa7",
+     "latlng": [
+      26.4187747,
+      50.0297464
+     ],
+     "rating": 4.5,
+     "reviews": 377,
+     "price": null,
+     "type": "Pakistani restaurant",
+     "address": "Dist, Al, Khwarizmi Road, Uhud, 2378, Dammam",
+     "hours": {
+      "thursday": "4 AM–1 AM",
+      "friday": "4 AM–1 AM",
+      "saturday": "4 AM–1 AM",
+      "sunday": "4 AM–1 AM",
+      "monday": "4 AM–1 AM",
+      "tuesday": "4 AM–1 AM",
+      "wednesday": "4 AM–1 AM"
+     },
+     "open_state": "Open · Closes 1 AM",
+     "website": null,
+     "phone": "054 207 5719",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeaAc7vKg69wh4o58xWuTtrWcHJApfkjD10eriXnnEYLW-pdl-j7qzMFh_uQ_o6fEZDGhtKeakoi6Wr1QI8ypiY1wOypK-TMLUzEAEBAF8kHt0Pucx7X6_e4tv0zf98pPuPWAY-viu3BSis=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Ghazi Traditional Restaurant | مطعم غازي المذاق التقليدي للتقديم الوجبات",
+     "place_id": "ChIJ40YKVAD7ST4RWRwqcAGoL-E",
+     "data_id": "0x3e49fb00540a46e3:0xe12fa801702a1c59",
+     "latlng": [
+      26.436531499999997,
+      50.107008799999996
+     ],
+     "rating": 4.5,
+     "reviews": 376,
+     "price": null,
+     "type": "Pakistani restaurant",
+     "address": "4505-4531 Prince Nasser Bin Abdulaziz St, Al 'Adamah, Dammam 32242",
+     "hours": {
+      "thursday": "12 PM–12 AM",
+      "friday": "12 PM–12 AM",
+      "saturday": "12 PM–12 AM",
+      "sunday": "12 PM–12 AM",
+      "monday": "12 PM–12 AM",
+      "tuesday": "12 PM–12 AM",
+      "wednesday": "12 PM–12 AM"
+     },
+     "open_state": "Closed · Opens 12 PM",
+     "website": null,
+     "phone": "054 122 9928",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcihIRJiw2UUb6-nmvzJY9wYfz3zp2Hey4FzCnuXqLzdnrO6ncv9N6dhRu4NUKCAcAwGY7HrqJ5vouUxBPqJFKO9kI1Fz1uywQulm0OIryQqP27LopMhb-tOP6648WB-b4r9HB4ONyEIxVM=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Mughal Biryani Dammam-مغل برياني الدمام",
+     "place_id": "ChIJZU9FjB37ST4RrDjpTwz82NY",
+     "data_id": "0x3e49fb1d8c454f65:0xd6d8fc0c4fe938ac",
+     "latlng": [
+      26.429364,
+      50.106248799999996
+     ],
+     "rating": 4.4,
+     "reviews": 373,
+     "price": null,
+     "type": "Restaurant",
+     "address": "10th St, Al Adamah, Dammam 32242",
+     "hours": {
+      "thursday": "11:30 AM–11:30 PM",
+      "friday": "11:30 AM–11:30 PM",
+      "saturday": "11:30 AM–11:30 PM",
+      "sunday": "11:30 AM–11:30 PM",
+      "monday": "11:30 AM–11:30 PM",
+      "tuesday": "11:30 AM–11:30 PM",
+      "wednesday": "11:30 AM–11:30 PM"
+     },
+     "open_state": "Closed · Opens 11:30 AM",
+     "website": null,
+     "phone": "056 109 5255",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfPtMSTrMiNGwxMwrbBwz0_EHXW4kjZzIzMtlKbqMC5CAwl4IVNlUnkjH-GGv7Qn0jNu0lckOmHLIq1Ow9gb4KRQlB2gtXYXwN_TmEjMwXJJ54ZU49ZB7yB4fPo-eIftY88h7WX4w=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Shinwari House Dammam",
+     "place_id": "ChIJkTurdz39ST4R2HmnKUaCrmg",
+     "data_id": "0x3e49fd3d77ab3b91:0x68ae824629a779d8",
+     "latlng": [
+      26.436472199999997,
+      50.097953999999994
+     ],
+     "rating": 4.4,
+     "reviews": 225,
+     "price": null,
+     "type": "Pakistani restaurant",
+     "address": "3627-3653 Prince Nasser Bin Abdulaziz St, Al Adamah, Dammam 32242",
+     "hours": {
+      "thursday": "3:30 AM–12 AM",
+      "friday": "11 AM–12 AM",
+      "saturday": "3:30 AM–12 AM",
+      "sunday": "3:30 AM–12 AM",
+      "monday": "3:30 AM–11:30 PM",
+      "tuesday": "3:30 AM–11:30 PM",
+      "wednesday": "3:30 AM–11:30 PM"
+     },
+     "open_state": "Open · Closes 12 AM",
+     "website": "https://shinwarihouse.com/",
+     "phone": "054 505 2069",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcOKJz6AFbHx1dsGG5PQg61aLi1pyljM-jVZSi2y1oYZMD9I0xKl6QOFotEnwiHhvUsSocNysx9_mSiaSJDcSD7ttDlSRDVDf98j9tacG3PraxEAq9zgsG_yP-RYCF8-AGhGWVw_Q=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "SriLankan Taste of Serendib Restaurant",
+     "place_id": "ChIJFxjTJnv7ST4RDqZaIrWUCis",
+     "data_id": "0x3e49fb7b26d31817:0x2b0a94b5225aa60e",
+     "latlng": [
+      26.4386039,
+      50.111992
+     ],
+     "rating": 4.3,
+     "reviews": 197,
+     "price": null,
+     "type": "Sri Lankan restaurant",
+     "address": "4986 King Khaled St, Ar Rabi, Dammam 32241",
+     "hours": {
+      "thursday": "5:30 AM–11:30 PM",
+      "friday": "5:30 AM–11:30 PM",
+      "saturday": "5:30 AM–11:30 PM",
+      "sunday": "5:30 AM–11:30 PM",
+      "monday": "5:30 AM–11:30 PM",
+      "tuesday": "5:30 AM–11:30 PM",
+      "wednesday": "5:30 AM–11:30 PM"
+     },
+     "open_state": "Closed · Opens 5:30 AM",
+     "website": null,
+     "phone": "057 079 6608",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdS7auDuhZRdRjsntfIbbal_1DaQRn_u4QiuECWvhUALqh8tSLW644IpZxidJcwXmyFKYJUg3ijqCG7CoLl7LMmCh7XfPYmbPqEt1HWutdARepvKh8kARWt325XECbCZa5BSZ21hcvc8w7E=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "SALT & PEPPER RESTAURANT",
+     "place_id": "ChIJp7-3PwD7ST4R00Cr9JdWRAk",
+     "data_id": "0x3e49fb003fb7bfa7:0x9445697f4ab40d3",
+     "latlng": [
+      26.439775599999997,
+      50.125667199999995
+     ],
+     "rating": 4,
+     "reviews": 130,
+     "price": null,
+     "type": "Restaurant",
+     "address": "حي المزروعية, EMAA4914، 4914 طريق الملك سعود، 6745, Dammam 32414",
+     "hours": {
+      "thursday": "7 AM–11:30 PM",
+      "friday": "7 AM–11:30 PM",
+      "saturday": "7 AM–11:30 PM",
+      "sunday": "7 AM–11:30 PM",
+      "monday": "7 AM–11:30 PM",
+      "tuesday": "7 AM–11:30 PM",
+      "wednesday": "7 AM–11:30 PM"
+     },
+     "open_state": "Closed · Opens 7 AM",
+     "website": null,
+     "phone": "050 995 1720",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdGdoBK41PA_e2F2zFXZy1cexjENVBvlHd0PbmtRAHsdS_GtY0nMbugpM1B4dEudO8apfyYfdJjA1vyfVfMUjtcHHE4uwoizdHXM0eQpeF3KYK3pvRRlaELbuNmgsKnUCOuCfugQomtC0s=w1000-h1000-c-n",
+     "permanently_closed": false
+    }
+   ]
+  },
+  "cafe": {
+   "ours": 3,
+   "google": 59,
+   "coverage_pct": {
+    "rating": 100,
+    "hours": 93,
+    "thumbnail": 100,
+    "website": 64
+   },
+   "matched": [],
+   "closed": [],
+   "pin_conflicts": [],
+   "near_check": [
+    {
+     "ours": "dammam-r10",
+     "ours_name": "بارنز",
+     "google_name": "shrimpshack",
+     "m": 97,
+     "score": 0.12
+    }
+   ],
+   "unmatched_ours": [
+    "dammam-r09",
+    "dammam-r10",
+    "dammam-r11"
+   ],
+   "new": [
+    {
+     "kind": "cafe",
+     "name": "7 Grams - Dammam Cornish",
+     "place_id": "ChIJ8U1bzSH7ST4RNCeq-M9kbhA",
+     "data_id": "0x3e49fb21cd5b4df1:0x106e64cff8aa2734",
+     "latlng": [
+      26.4512255,
+      50.131008699999995
+     ],
+     "rating": 4.3,
+     "reviews": 3187,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "Al Ashriah Street, Al Mazruiyah, Dammam 32414",
+     "hours": {
+      "thursday": "6 AM–2 AM",
+      "friday": "6 AM–2 AM",
+      "saturday": "6 AM–2 AM",
+      "sunday": "6 AM–2 AM",
+      "monday": "6 AM–2 AM",
+      "tuesday": "6 AM–2 AM",
+      "wednesday": "6 AM–2 AM"
+     },
+     "open_state": "Closed · Opens 6 AM",
+     "website": "https://7gm.sa/",
+     "phone": "054 023 0376",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeyzM-HmXlZRiyVgWIgZPx5wPXSfyQfiyJ9oE5oTLVpii2Zw29klhnAhh5eNwtdVRegWj3vWH7HznZ529k3gRSJoE-h99MNcfa5-_VMcMGeO2A2UjqtndysnhuzRSrcLdweEjui=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Piccolo",
+     "place_id": "ChIJIRwgj8P8ST4RU4UjBqG-SjM",
+     "data_id": "0x3e49fcc38f201c21:0x334abea106238553",
+     "latlng": [
+      26.400392699999998,
+      50.0734563
+     ],
+     "rating": 4.3,
+     "reviews": 2655,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "Al Faisaliyah, Dammam 32272",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": "https://www.instagram.com/piccolo_ksa",
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLddsJppXKn06n0NWqawTW-bXIzUaE693ndkJWs1FlrXEhnwRRglabdhZj5kjg6UitrxXBtDB8RURDtc1gxVFjZeS3DqvD6U_3w4yvu3H-47coXAvpJF0WDQGA2GWIdi_ZOh5MA=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Pastel Cafe",
+     "place_id": "ChIJBbnIGb37ST4R_LnIXbNCKvc",
+     "data_id": "0x3e49fbbd19c8b905:0xf72a42b35dc8b9fc",
+     "latlng": [
+      26.4525661,
+      50.1235084
+     ],
+     "rating": 4.2,
+     "reviews": 2534,
+     "price": null,
+     "type": "Restaurant",
+     "address": "Al Mazruiyah, 32414, Dammam 32414, Dammam",
+     "hours": {
+      "thursday": "8 AM–12 AM",
+      "friday": "1 PM–12 AM",
+      "saturday": "8 AM–12 AM",
+      "sunday": "8 AM–12 AM",
+      "monday": "8 AM–12 AM",
+      "tuesday": "8 AM–12 AM",
+      "wednesday": "8 AM–12 AM"
+     },
+     "open_state": "Closed · Opens 8 AM",
+     "website": "https://www.pastel-sa.com/",
+     "phone": "054 184 3534",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdnd1UwdbEJxNyLTP8pStTWGFFfERi8w3Rb-30FFBr7vvCJX5AyvRtUm9QB59wNHW9r9Ge3NQ0v7J4WPG1QoKIraXcBq3wYfvo0Pjn0tkEYvQC9RJuUECrAPM_7VvK99GKvsKM=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "troy coffee lounge",
+     "place_id": "ChIJb5EvCrz7ST4Rv25vJpNfgaQ",
+     "data_id": "0x3e49fbbc0a2f916f:0xa4815f93266f6ebf",
+     "latlng": [
+      26.4524375,
+      50.1240625
+     ],
+     "rating": 4.3,
+     "reviews": 2422,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "F42F+XJV, Al Mazruiyah, Dammam 32414",
+     "hours": {
+      "thursday": "6 AM–4 AM",
+      "friday": "6 AM–4 AM",
+      "saturday": "6 AM–4 AM",
+      "sunday": "6 AM–4 AM",
+      "monday": "6 AM–4 AM",
+      "tuesday": "6 AM–4 AM",
+      "wednesday": "6 AM–4 AM"
+     },
+     "open_state": "Closed · Opens 6 AM",
+     "website": "https://instagram.com/troycafe_sa",
+     "phone": "050 926 0100",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfXz7NPLcQEP1jbq-Esr22NDVUut4fkmwiTDmkEBEDygkLk6g0cwMfV1XXOZZw8OomKaAtRcDLrime9H7a8BQ5Ekjs4SVRNN9gRKNNGMu89JX11nRsm2kJ0EKay7bRNLbOuZH5Q=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "GRAPH Cafe",
+     "place_id": "ChIJtVfHbm39ST4RhNkfwSwW0Mg",
+     "data_id": "0x3e49fd6d6ec757b5:0xc8d0162cc11fd984",
+     "latlng": [
+      26.4074796,
+      50.0666358
+     ],
+     "rating": 4.2,
+     "reviews": 2198,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "Dhahran Jubail Branch Rd, Al Faysaliyah, Dammam 32272",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": "https://instagram.com/graph_coffee",
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeMhCGJhT9J1yiP55pHvd8Im3DDdZlkom9fa7hpU8cvEgbGsxGg-DsotPFI_XNzaGGHvViXCusB-h9zW_CC6F_4cYPd99OTyga0sfWrBIWbroMZglMDVrQ3iVBbHwrpxZvIFA=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Levels Board Games Cafe | ليفلز",
+     "place_id": "ChIJt0n1E3__ST4RfIprzejkFsw",
+     "data_id": "0x3e49ff7f13f549b7:0xcc16e4e8cd6b8a7c",
+     "latlng": [
+      26.4678848,
+      50.0592592
+     ],
+     "rating": 4.7,
+     "reviews": 1409,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "Dist, Al Muhammadiyah, 4843 Alkhaleej road, Dammam 32433",
+     "hours": {
+      "thursday": "4 PM–1 AM",
+      "friday": "4 PM–1 AM",
+      "saturday": "4 PM–12 AM",
+      "sunday": "4 PM–12 AM",
+      "monday": "4 PM–12 AM",
+      "tuesday": "4 PM–12 AM",
+      "wednesday": "4 PM–12 AM"
+     },
+     "open_state": "Closed · Opens 4 PM",
+     "website": "https://www.instagram.com/levelscafe_ksa/",
+     "phone": "053 938 8398",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeuDGu6yYWw3IPvdMSjMk7QbnjpaaCufPojP6GBqsPBpvfqmiDSWrxAJW0ol9_YaOyobrkeyUb6lbOfQAPtY09UpAXXgvMHIBN_U79l-eoYQskYaNxZgb2R8EibqVr1QCjwMhy4=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Greek House Cafe",
+     "place_id": "ChIJwwm5dgD7ST4R1HdhjnGcBFc",
+     "data_id": "0x3e49fb0076b909c3:0x57049c718e6177d4",
+     "latlng": [
+      26.453850499999998,
+      50.120515399999995
+     ],
+     "rating": 4.9,
+     "reviews": 1274,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "F43C+H62, Prince Mohammed Bin Fahd Road, Ash Shati Ash Sharqi, Dammam 32414",
+     "hours": {
+      "thursday": "7 AM–3 AM",
+      "friday": "12 PM–3 AM",
+      "saturday": "7 AM–2 AM",
+      "sunday": "7 AM–2 AM",
+      "monday": "7 AM–2 AM",
+      "tuesday": "7 AM–2 AM",
+      "wednesday": "7 AM–2 AM"
+     },
+     "open_state": "Closed · Opens 7 AM",
+     "website": "https://www.instagram.com/greekhouse_cafe",
+     "phone": "054 899 2621",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc_qTIeI9BUHkBm0ii9ihZFQ0joMrvD6BOTAQQ1vKe0mT1JYYEaVW9d4p6IAew7rh3rq1JKnmya4UGPEcavUyJ1eM1-IUx8Felqi4Afk8Mi9k1kjXnKU3E5SY4Ah1AsCyrsbbY=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Avenue Café",
+     "place_id": "ChIJBdpJd2L7ST4RNxvmPdLGhE8",
+     "data_id": "0x3e49fb627749da05:0x4f84c6d23de61b37",
+     "latlng": [
+      26.420910799999998,
+      50.1013291
+     ],
+     "rating": 4,
+     "reviews": 1119,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "Prince Saad Street, 4 Line St., Ibn Khaldun, Dammam 32253",
+     "hours": {
+      "thursday": "8 AM–12 AM",
+      "friday": "4 PM–12 AM",
+      "saturday": "8 AM–12 AM",
+      "sunday": "8 AM–12 AM",
+      "monday": "8 AM–12 AM",
+      "tuesday": "8 AM–12 AM",
+      "wednesday": "8 AM–12 AM"
+     },
+     "open_state": "Closed · Opens 8 AM",
+     "website": "https://m.facebook.com/avenuecafe1/?locale2=ar_AR",
+     "phone": "013 832 3148",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcTVLaP9sE_L7ZZdrLEYmJFyF39aiVoFCvEjCcBSNp8lESYHkF7X8d4hDuqidfof6MutnVx--86C1DF7B2BJeNgVu_y1HmAuqtox1dAXNjCHFMJlzNG1GXQigx5JoI6XmlMc6Tr=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Meow Cafe",
+     "place_id": "ChIJ_RBiPQD9ST4Rqi1vY28dqms",
+     "data_id": "0x3e49fd003d6210fd:0x6baa1d6f636f2daa",
+     "latlng": [
+      26.459870499999997,
+      50.064584499999995
+     ],
+     "rating": 4.8,
+     "reviews": 1108,
+     "price": null,
+     "type": "Cat cafe",
+     "address": "Khaleej Rd, Al Aziziyah, Dammam 32424",
+     "hours": {
+      "thursday": "2–11 PM",
+      "friday": "2–11 PM",
+      "saturday": "2–11 PM",
+      "sunday": "2–11 PM",
+      "monday": "2–11 PM",
+      "tuesday": "2–11 PM",
+      "wednesday": "2–11 PM"
+     },
+     "open_state": "Closed · Opens 2 PM",
+     "website": "https://www.instagram.com/meowcafe23?igsh=MWo3cXNsdm8wa24y",
+     "phone": "054 134 2762",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdZ10ay34Z_BOwuaLJJ1mmO9Atta0K_cZpKtiZNGGTaKXW6k4TiUYeoloezdCYE90RbWsnKAROEBPs-lKpxzG4O5y7ttid-O6181xPn6CE2xqDp_7keKepzTsePvJ_5hp7VSdG-Kg=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Savor Bakery (Dammam)",
+     "place_id": "ChIJoTS87nH7ST4RVPvV_P_UgcY",
+     "data_id": "0x3e49fb71eebc34a1:0xc681d4fffcd5fb54",
+     "latlng": [
+      26.4111762,
+      50.1092918
+     ],
+     "rating": 4.5,
+     "reviews": 919,
+     "price": null,
+     "type": "Bakery",
+     "address": "6835 Prince Mohammed Bin Fahd Road, 4024, Dammam 32253",
+     "hours": {
+      "thursday": "6 AM–11 PM",
+      "friday": "6 AM–11 PM",
+      "saturday": "6 AM–11 PM",
+      "sunday": "6 AM–11 PM",
+      "monday": "6 AM–11 PM",
+      "tuesday": "6 AM–11 PM",
+      "wednesday": "6 AM–11 PM"
+     },
+     "open_state": "Closed · Opens 6 AM",
+     "website": "https://thechefz.co/en/riyadh/savor-bakery-%D8%B3%D9%8A%D9%81%D8%B1-2567637/",
+     "phone": "055 422 3232",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcgHcg8HrVTwgujE-NdKYBatDAvprUMD6-TSFasQSDP-yTWadWeyBKyF2BMuFiE4xUXto7vCEYc0A-kyCLTROG9BJjWDvLjQ-7t7U1GtDdWuDiGdfMznsvE0Pq6Ggw9zzzmM2CozA=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Ace Cafe & Lounge",
+     "place_id": "ChIJi2THLhL_ST4R-0IosEFyXKQ",
+     "data_id": "0x3e49ff122ec7648b:0xa45c7241b02842fb",
+     "latlng": [
+      26.467802799999998,
+      50.059519599999994
+     ],
+     "rating": 4.3,
+     "reviews": 842,
+     "price": null,
+     "type": "Cafe",
+     "address": "9294 طريق الخليج، المحمدية، الدمام 32433 4967،, Dammam 32433",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": "https://www.instagram.com/acecoffee.sa/",
+     "phone": "050 004 7360",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe_UMvzAZDlkbQ78Gbclp4THC-rFx5rQM0vuZNkW4y6y5Lz_SsC53H2n21_5vE-Sud_PmAhqV9_dHgbRMDmnznAkvoFCpBo7U_8Sk5frHTEkglogkpCk1sfJz46m6Tpc3bdUF5UqA=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "graph cafe",
+     "place_id": "ChIJC_88BgsDNj4Rx4Mo1ZM7HNI",
+     "data_id": "0x3e36030b063cff0b:0xd21c3b93d52883c7",
+     "latlng": [
+      26.412166199999998,
+      50.0138861
+     ],
+     "rating": 4.2,
+     "reviews": 792,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "طريق ابو حدرية, Badr, Dammam 32266",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeN0onZspkMI160yBazPTrjETOKKB5mUqOZuBKK6letjJGKtV1mX8N75z-xec4xoaBgENV7TewFVssnsrvX0gd9smM5aLTZz2vbDXggIqGB_mVVRNE2fTJ5f5T0Awbs5Ids3jc=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Eleven Three | 11 3",
+     "place_id": "ChIJ9RmaLUH9ST4Rq7NSMryCGFY",
+     "data_id": "0x3e49fd412d9a19f5:0x561882bc3252b3ab",
+     "latlng": [
+      26.453079499999998,
+      50.0807161
+     ],
+     "rating": 4.6,
+     "reviews": 723,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "28, Al Aziziyah, Dammam 32423",
+     "hours": {
+      "thursday": "7 AM–12 AM",
+      "friday": "12:30 PM–12 AM",
+      "saturday": "12:30 PM–12 AM",
+      "sunday": "7 AM–12 AM",
+      "monday": "7 AM–12 AM",
+      "tuesday": "7 AM–12 AM",
+      "wednesday": "7 AM–12 AM"
+     },
+     "open_state": "Closed · Opens 7 AM",
+     "website": "https://instagram.com/eleventhree.sa?igshid=YmMyMTA2M2Y=%20https://instagram.com/eleventhree.sa?igshid=YmMyMTA2M2Y=",
+     "phone": "054 257 0013",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcxyWnqPPtBCInbmbjqIEK50clTZVqf4NogTngBchgLdLQ2C-Io6e8jlol_xXjhjV5WEgRpP0sV0sLSJH6To3dvfhBIV5AbsSlF9pMqRjSYh5EWpUwEgt2vzudJZ-95Xxrn-L6s=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Cafficha Coffee",
+     "place_id": "ChIJ0-Ajyxf9ST4RdiNzx4oQenU",
+     "data_id": "0x3e49fd17cb23e0d3:0x757a108ac7732376",
+     "latlng": [
+      26.4625851,
+      50.0921878
+     ],
+     "rating": 4.4,
+     "reviews": 524,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "Abu Hurairah St, Al-Hamra'a, Dammam 31411",
+     "hours": {
+      "thursday": "5 AM–12 AM",
+      "friday": "3 PM–12 AM",
+      "saturday": "5 AM–12 AM",
+      "sunday": "5 AM–12 AM",
+      "monday": "5 AM–12 AM",
+      "tuesday": "5 AM–12 AM",
+      "wednesday": "5 AM–12 AM"
+     },
+     "open_state": "Closed · Opens 5 AM",
+     "website": "https://www.instagram.com/cafficha?igsh=ZnFwMnY1dXZqZ2Vv",
+     "phone": "056 440 5428",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfNNd23d1F4rTSIvCZz9vTmYFxGDL4JjdUPngb7wC2uHINdFNukq6ux7Vaa4TBKpL8N_XYBXWX2TwBDCIMdLBH4O3CceEVlJGKgjorbcWW1J_TlLUFkuUkEyv3pyEcCq80Xr3NKrw=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Mantorose Cafe",
+     "place_id": "ChIJTee3WFT7ST4RNB6cTAztS4s",
+     "data_id": "0x3e49fb5458b7e74d:0x8b4bed0c4c9c1e34",
+     "latlng": [
+      26.4623831,
+      50.1143971
+     ],
+     "rating": 4.4,
+     "reviews": 519,
+     "price": null,
+     "type": "Cafe",
+     "address": "Ash Shati Al Gharbi, Corniche , شارع الملك عبدالله - حي, Dammam",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": "http://mantorose.com.sa/",
+     "phone": "9200 24123",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe-0MOuUX-RKPCkOAI97HJsofl68PCHnK1wLUvhDxbAGHrrjN9C2q0H9M-UFlGBB9UUnqBhZcx3rF_Qz4uqy4eLZfVkVHnVqp_UqqYAAE4eNtuuafCTa1wMtmL4vOU5KZ8Kmbz5wA=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "CORE COFFEE & ROASTERY",
+     "place_id": "ChIJk3qqDkD9ST4RGSzibT52Jt0",
+     "data_id": "0x3e49fd400eaa7a93:0xdd26763e6de22c19",
+     "latlng": [
+      26.4587015,
+      50.092696499999995
+     ],
+     "rating": 4.3,
+     "reviews": 493,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "Jarir bookstore, Az Zuhur, Dammam 32423",
+     "hours": {
+      "thursday": "6 AM–12 AM",
+      "friday": "6 AM–12 AM",
+      "saturday": "6 AM–12 AM",
+      "sunday": "6 AM–12 AM",
+      "monday": "6 AM–12 AM",
+      "tuesday": "6 AM–12 AM",
+      "wednesday": "6 AM–12 AM"
+     },
+     "open_state": "Closed · Opens 6 AM",
+     "website": "http://corecoffee.co/",
+     "phone": "058 104 8392",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd_xSXrdLS4m1X38hGEhZTTLjphT-4J2J80I81FJw940-ln2B94ymfURLOkbSKoy5p5IqQ08tV4y6NsMrujcSwNPv9U-cm-4NFsWfChl_UA-9Yf8tjJLsQ4pDCQTWzsYLV8mgzYBQ=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "دوح وشاهي كورنيش الدمام Marsa Café مرسى كافيه",
+     "place_id": "ChIJ2ciIJa77ST4RCvg-8FHDQes",
+     "data_id": "0x3e49fbae2588c8d9:0xeb41c351f03ef80a",
+     "latlng": [
+      26.460126,
+      50.112622599999995
+     ],
+     "rating": 4.3,
+     "reviews": 365,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "King Abdullah Street, Ash Shati Al Gharbi, Dammam 32413",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": "https://instagram.com/marsa_cafe_ksa?utm_medium=copy_link",
+     "phone": "050 149 4446",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLera4vq8vnC7Afa3thxOvzl-VFWBUh_Vp4X_q47BlZp1zPDSA2PG5oKAJdD4lIpHIjmAJf626BfJ2OXKVnCv1LwJn6tzy37-JGxW5IOBoh-X_22yPNo7AqZV81yRmJ7tWT2asCg=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Le 42 Cafe",
+     "place_id": "ChIJOSVRmQr9ST4RbZHiPlIXXcc",
+     "data_id": "0x3e49fd0a99512539:0xc75d17523ee2916d",
+     "latlng": [
+      26.4237956,
+      50.0303177
+     ],
+     "rating": 4.6,
+     "reviews": 341,
+     "price": null,
+     "type": "Cafe",
+     "address": "King Saud St, An Nur, Dammam 32444",
+     "hours": {
+      "thursday": "5 AM–3 AM",
+      "friday": "5 AM–3 AM",
+      "saturday": "5 AM–3 AM",
+      "sunday": "5 AM–3 AM",
+      "monday": "5 AM–3 AM",
+      "tuesday": "5 AM–3 AM",
+      "wednesday": "5 AM–3 AM"
+     },
+     "open_state": "Closed · Opens 5 AM",
+     "website": "https://kiteqlik.com/le42cafe",
+     "phone": "058 203 0474",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLebBrKTx5qAt4GhSQ6rS2Rzf7MQ68xXy9gW9NHNXfABADNrMRBINJzHghKL_ualH5HDgzUTDzzzB5bF5mO-ZRNmiq6UaueATYZLHWBZPZY6i3iZjnjSQgN50MFW0kiN-MbQBsI=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Troy Coffee Lounge",
+     "place_id": "ChIJd2FQfgD_ST4RhBLJQnU9iSI",
+     "data_id": "0x3e49ff007e506177:0x22893d7542c91284",
+     "latlng": [
+      26.4645622,
+      50.0695832
+     ],
+     "rating": 4.8,
+     "reviews": 275,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "المدينة العالمية, Al Buhayrah, Dammam 32431",
+     "hours": {
+      "thursday": "4 PM–1 AM",
+      "friday": "4 PM–1 AM",
+      "saturday": "4 PM–1 AM",
+      "sunday": "4 PM–1 AM",
+      "monday": "4 PM–1 AM",
+      "tuesday": "4 PM–1 AM",
+      "wednesday": "4 PM–1 AM"
+     },
+     "open_state": "Closed · Opens 4 PM",
+     "website": null,
+     "phone": "054 317 6591",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLduANd4owq9wHp_ZF0Xg9srrVlWhXYVwEwDu9BVpUCkeIGinRoSl5sLdz8lv7J8N3WqIHkAM4SWlIrI7LlgvWGIVzd-P-mGFhENmodUugCuPPKO3xs4Y9wRuwxMNU3ldvP5-0-oJMue3V0=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Club 90 Resto Cafe",
+     "place_id": "ChIJr30HJQD7ST4RzZYXymqY_I4",
+     "data_id": "0x3e49fb0025077daf:0x8efc986aca1796cd",
+     "latlng": [
+      26.438615199999997,
+      50.1112712
+     ],
+     "rating": 4.4,
+     "reviews": 175,
+     "price": null,
+     "type": "Cafe",
+     "address": "Ar Rabi, Dammam 31422",
+     "hours": {
+      "thursday": "6:30 AM–1 PM, 3–11:30 PM",
+      "friday": "3 PM–1 AM",
+      "saturday": "3 PM–1 AM",
+      "sunday": "6:30 AM–1 PM, 3–11:30 PM",
+      "monday": "6:30 AM–1 PM, 3–11:30 PM",
+      "tuesday": "6:30 AM–1 PM, 3–11:30 PM",
+      "wednesday": "6:30 AM–1 PM, 3–11:30 PM"
+     },
+     "open_state": "Closed · Opens 6:30 AM",
+     "website": "https://www.instagram.com/club90restocafe?igsh=MXc5N3VvYzNwcnNhdA==",
+     "phone": "054 582 0901",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeDEQTIWveqCWWlGwujiMAb7bktgVWovkFQfCXFWkj8PL7Sjr_0cSCr-JmTCEQc3pd3pPW_V0rtd2TMExFAo55cWnSu2MWx2EO0hMQR4RoMUmgcaZhEq1LO2QvvZmUeNnUOfxnQ=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "قهوة بارك",
+     "place_id": "ChIJbU6arqT7ST4Rb6I_MVn0RoM",
+     "data_id": "0x3e49fba4ae9a4e6d:0x8346f459313fa26f",
+     "latlng": [
+      26.451953699999997,
+      50.1270807
+     ],
+     "rating": 4.3,
+     "reviews": 162,
+     "price": null,
+     "type": "مقهى",
+     "address": "شارع الأشرعة, حي الشاطئ, الدمام 32414",
+     "hours": {
+      "الخميس": "نعمل على مدار 24 ساعة",
+      "الجمعة": "نعمل على مدار 24 ساعة",
+      "السبت": "نعمل على مدار 24 ساعة",
+      "الأحد": "نعمل على مدار 24 ساعة",
+      "الاثنين": "نعمل على مدار 24 ساعة",
+      "الثلاثاء": "نعمل على مدار 24 ساعة",
+      "الأربعاء": "نعمل على مدار 24 ساعة"
+     },
+     "open_state": "مفتوح على مدار الساعة",
+     "website": null,
+     "phone": "055 154 2105",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfyAnIN0HnhqoPoIIaX7v_fAeLL2hy2npCteiJlBFGR4Gav0cBcDhhdP7cQwg29SzhXCuqw8RyYUI_WE0a95Q7fz6-7AT0EzxpcYskW4PzEuIpTSzmsK-XM5d6wayF4SHElZ1Pm=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Beside neighbors",
+     "place_id": "ChIJazV7E1L7ST4RgrKtO9hVIbk",
+     "data_id": "0x3e49fb52137b356b:0xb92155d83badb282",
+     "latlng": [
+      26.471493199999998,
+      50.131476299999996
+     ],
+     "rating": 4.7,
+     "reviews": 136,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "علاء الحضرمي, Ash Shati Ash Sharqi, Dammam 32413",
+     "hours": {
+      "thursday": "6 AM–11:30 PM",
+      "friday": "12:30–11:30 PM",
+      "saturday": "10 AM–11:30 PM",
+      "sunday": "6 AM–11:30 PM",
+      "monday": "6 AM–11:30 PM",
+      "tuesday": "6 AM–11:30 PM",
+      "wednesday": "6 AM–11:30 PM"
+     },
+     "open_state": "Closed · Opens 6 AM",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeA4X2DIcJ297cMcbYbOmG4tjSRcc8vql6mwJ5jcTkjKSXQXJ4QbufReNQTleeAUVtuYsxSOmAKc1AvXmOOToPWEu2O70p9IywtDmSdM6lSoOpjlDoFSNSwVJbhHidkLvxSQKBtXMxooI8E=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Wayz Breakfast, Brunch & Coffee",
+     "place_id": "ChIJAzfB8zn9ST4RcKJCWsNO89w",
+     "data_id": "0x3e49fd39f3c13703:0xdcf34ec35a42a270",
+     "latlng": [
+      26.461346499999998,
+      50.0734979
+     ],
+     "rating": 4.1,
+     "reviews": 102,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "بلال بن رباح, حي العزيزية, Dammam 32424",
+     "hours": {
+      "thursday": "6 AM–11:30 PM",
+      "friday": "4 PM–12 AM",
+      "saturday": "6 AM–11:30 PM",
+      "sunday": "6 AM–11:30 PM",
+      "monday": "6 AM–11:30 PM",
+      "tuesday": "6 AM–11:30 PM",
+      "wednesday": "6 AM–11:30 PM"
+     },
+     "open_state": "Closed · Opens 6 AM",
+     "website": "https://www.instagram.com/wayz.sa/?hl=en",
+     "phone": "050 511 9512",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcwSSnXmQpJdVTfTFYOTV6fPZ8WvfSFz_7q59Y0OgI5mBHJHN6lpgnsZmWjonVX4VLax3XzgGXrsez8Yfb__vZvUs9z5bNv8uyAMURMyBtULSIEgobO03kMfzBVE5chT_URIpad0hQDbELv=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Rosh Coffee & Sweet's",
+     "place_id": "ChIJBZybH7D9ST4Rh9f0fLESBc4",
+     "data_id": "0x3e49fdb01f9b9c05:0xce0512b17cf4d787",
+     "latlng": [
+      26.421858099999998,
+      50.0864374
+     ],
+     "rating": 4.9,
+     "reviews": 54,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "6376, muadh ibn, muslim - ghirnatahad- Dammam- Saudi Arabia (Map, Dammam 32243",
+     "hours": {
+      "thursday": "6 AM–12 AM",
+      "friday": "6–10 AM, 1 PM–12 AM",
+      "saturday": "6 AM–12 AM",
+      "sunday": "6 AM–12 AM",
+      "monday": "6 AM–12 AM",
+      "tuesday": "6 AM–12 AM",
+      "wednesday": "6 AM–12 AM"
+     },
+     "open_state": "Closed · Opens 6 AM",
+     "website": null,
+     "phone": "053 192 5884",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcfsOqxeTvKDzN_gNhqK73uX18Yp7wcdRlx_rd__V7YvayVU3_5NoJ6ni9Pzl1gqU9iQZz5upkBAR1Q6tWVABMKtGLACyrs0Z44EDjeGxjrYldvb8x-uP6HObT4P0sGicRRzWbxVdjxbpVC=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Stress Out Resto Cafe",
+     "place_id": "ChIJb0Mga877ST4Rl6fjsrSCPs8",
+     "data_id": "0x3e49fbce6b20436f:0xcf3e82b4b2e3a797",
+     "latlng": [
+      26.4229977,
+      50.1093839
+     ],
+     "rating": 4.6,
+     "reviews": 50,
+     "price": null,
+     "type": "Cafe",
+     "address": "Prince Talal Street, Madinat Al Umal, Dammam 32253",
+     "hours": {
+      "thursday": "12 PM–12 AM",
+      "friday": "12 PM–12 AM",
+      "saturday": "12 PM–12 AM",
+      "sunday": "12 PM–12 AM",
+      "monday": "12 PM–12 AM",
+      "tuesday": "12 PM–12 AM",
+      "wednesday": "12 PM–12 AM"
+     },
+     "open_state": "Closed · Opens 12 PM",
+     "website": "http://www.stressoutksa.com/",
+     "phone": "051 142 8090",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcZs3LyKa973oPJdRottu-n4jfE-E29eGVU27J9r29DSeg5yFE8_CIK1Op3WS9WXowRAvhJuNtIfbBgsQEPystLBFiRLI2AgXBYxY2KymV_m3dGf1_-UaV53v0JFJcctEieqpODguOX63WB=w1000-h1000-c-n",
+     "permanently_closed": false
+    }
+   ]
+  },
+  "hotel": {
+   "ours": 8,
+   "google": 59,
+   "coverage_pct": {
+    "rating": 98,
+    "hours": 0,
+    "thumbnail": 97,
+    "website": 61
    },
    "matched": [
+    {
+     "ours": "dammam-h01",
+     "ours_name": "شيراتون الدمام",
+     "score": 0.63,
+     "km": 0.1,
+     "google": {
+      "kind": "hotel",
+      "name": "Sheraton Dammam Hotel & Convention Centre",
+      "place_id": "ChIJdzsP7c37ST4R_G_7vukIEv4",
+      "data_id": "0x3e49fbcded0f3b77:0xfe1208e9befb6ffc",
+      "latlng": [
+       26.452619499999997,
+       50.1203836
+      ],
+      "rating": 4.2,
+      "reviews": 9437,
+      "price": "$101",
+      "type": "Hotel",
+      "address": "Al Ashriah Street, Al Mazruiyah, Dammam 32414",
+      "hours": null,
+      "open_state": null,
+      "website": "https://www.marriott.com/en-us/hotels/dmmsi-sheraton-dammam-hotel-and-convention-centre/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
+      "phone": "013 834 5555",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcutIIzkObZ0rQsRWW_dBpVWDaCJYPETXFDW_Qn0Av60KKyo1MQO5RkUpk8A615FBMFzenb4x--pS9uzyCJhLFsBUNFGnmCGVx4c5_kginy7H9LkHMKvl3sf8auDcY-Y1hZP8sNhISv6kLp=w1000-h1000-c-n",
+      "permanently_closed": false
+     }
+    },
+    {
+     "ours": "dammam-h02",
+     "ours_name": "بارك إن باي راديسون الدمام",
+     "score": null,
+     "by": "person",
+     "km": 0.0,
+     "google": {
+      "kind": "hotel",
+      "name": "Park Inn by Radisson Dammam",
+      "place_id": "ChIJ6fZ0SKX7ST4ReD8sNKG_IEo",
+      "data_id": "0x3e49fba54874f6e9:0x4a20bfa1342c3f78",
+      "latlng": [
+       26.4530212,
+       50.1308747
+      ],
+      "rating": 4.1,
+      "reviews": 4303,
+      "price": "$64",
+      "type": "Hotel",
+      "address": "King Abdullah Bin Abdulaziz Road, Corniche, Dammam 31952",
+      "hours": null,
+      "open_state": null,
+      "website": "https://www.radissonhotels.com/en-us/hotels/park-inn-dammam?cid=a:se+b:gmb+c:emea+i:local+e:pii+d:mea+h:SADAM1",
+      "phone": "013 809 3311",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdg7ZLalacECOHwiGODE3mP2gVru2Io_Hbt1bwORjSuD5qvVXa2VqCoMQfswXe3ruMYz0nMBo4BzouWS14nqvKTCrxTKCxjKHwnuxDAz9cMbNbuxrnaMVHJZH5lwcjm7w3nyhcca3Z0GdU=w1000-h1000-c-n",
+      "permanently_closed": false
+     }
+    },
+    {
+     "ours": "dammam-h03",
+     "ours_name": "نوفوتيل الدمام بزنس بارك",
+     "score": 1.0,
+     "km": 0.03,
+     "google": {
+      "kind": "hotel",
+      "name": "Novotel Dammam Business Park",
+      "place_id": "ChIJjQfdRiv7ST4R48xuhZgBsUc",
+      "data_id": "0x3e49fb2b46dd078d:0x47b10198856ecce3",
+      "latlng": [
+       26.407586199999997,
+       50.138354299999996
+      ],
+      "rating": 4.2,
+      "reviews": 8809,
+      "price": "$64",
+      "type": "Hotel",
+      "address": "طريق الملك فهد، حي الخالدية الشمالية،",
+      "hours": null,
+      "open_state": null,
+      "website": "https://all.accor.com/",
+      "phone": "013 845 8888",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdVyfl550O07GoMlmMhH7PtDzMDrYsvCDp1S6eJC0Cckpm9vntNUAoDWCLqF2HFocskz7Fz8GzUPVDrVbJqq7o28jd9HsD7OYhbjOM5izvCVvcLQuHtPhpUniQlTGKpNMdDnpST8Rg6aEJz=w1000-h1000-c-n",
+      "permanently_closed": false
+     }
+    },
+    {
+     "ours": "dammam-h04",
+     "ours_name": "بريرا الدمام",
+     "score": null,
+     "by": "person",
+     "km": 0.0,
+     "google": {
+      "kind": "hotel",
+      "name": "Braira Al Dammam Hotel",
+      "place_id": "ChIJAR54bs37ST4RDJYZsqqoNVA",
+      "data_id": "0x3e49fbcd6e781e01:0x5035a8aab219960c",
+      "latlng": [
+       26.4701129,
+       50.123838199999994
+      ],
+      "rating": 4.5,
+      "reviews": 5302,
+      "price": "$76",
+      "type": "Hotel",
+      "address": "F4CF+3R, EMAF7590, 7590 12هـ، Ash Shati Ash Sharqi, 3509, Dammam 32413",
+      "hours": null,
+      "open_state": null,
+      "website": "https://brairahotels.com/",
+      "phone": "013 834 8321",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdr5WvGwOiQRuoNuFH9DEBaJOSg-FXTXAxBnw2prUCH14Cf-qkQ-1CU7vRKENEPtJw4kNWyURWu3bpN8y6iR636uYYBiJsUMj0Zgzm9_BeoAtgCBlUyajDkvetasHCEdWygEUU1uZEqONE=w1000-h1000-c-n",
+      "permanently_closed": false
+     }
+    },
+    {
+     "ours": "dammam-h05",
+     "ours_name": "بودل الشاطئ",
+     "score": 0.92,
+     "km": 0.02,
+     "google": {
+      "kind": "hotel",
+      "name": "Boudl Al Shatea",
+      "place_id": "ChIJxYf3H5b7ST4Robl_U_YyyeI",
+      "data_id": "0x3e49fb961ff787c5:0xe2c932f6537fb9a1",
+      "latlng": [
+       26.453846,
+       50.121230999999995
+      ],
+      "rating": 4.1,
+      "reviews": 2203,
+      "price": "$50",
+      "type": "Serviced apartment",
+      "address": "4476 Al Ashriah Street, Ash Shati Ash Sharqi, Dammam 32414",
+      "hours": null,
+      "open_state": null,
+      "website": "http://www.boudl.com/",
+      "phone": "011 829 5900",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeMH0ovR2S3i9Qe0g9PzR8udQEH4fkd6FT2cuVjzpKtqIr4sWJSPK9N8aRrDYrIoKQSsORNmIjlNTesfM0m_YnznfGOyWpQp1mjL7xvOsI-W3TuqydYbgBB_erERm_ZU8oPPeo=w1000-h1000-c-n",
+      "permanently_closed": false
+     }
+    }
+   ],
+   "closed": [],
+   "pin_conflicts": [],
+   "near_check": [
+    {
+     "ours": "dammam-h06",
+     "ours_name": "وثير",
+     "google_name": "troy coffee lounge",
+     "m": 118,
+     "score": 0.22
+    },
+    {
+     "ours": "dammam-h06",
+     "ours_name": "وثير",
+     "google_name": "Honest",
+     "m": 97,
+     "score": 0.15
+    },
+    {
+     "ours": "dammam-h07",
+     "ours_name": "Ramada by Wyndham",
+     "google_name": "Eastyard Dammam Hotel",
+     "m": 39,
+     "score": 0.18
+    },
+    {
+     "ours": "dammam-h07",
+     "ours_name": "Ramada by Wyndham",
+     "google_name": "فندق إس ريزيدنس",
+     "m": 128,
+     "score": 0.08
+    },
+    {
+     "ours": "dammam-h08",
+     "ours_name": "Dana Rayhaan by Rotana",
+     "google_name": "Rotana Corniche",
+     "m": 49,
+     "score": 0.35
+    },
+    {
+     "ours": "dammam-h08",
+     "ours_name": "Dana Rayhaan by Rotana",
+     "google_name": "Sails Roundabout",
+     "m": 148,
+     "score": 0.29
+    }
+   ],
+   "unmatched_ours": [
+    "dammam-h06",
+    "dammam-h07",
+    "dammam-h08"
+   ],
+   "new": [
+    {
+     "kind": "hotel",
+     "name": "Wyndham Garden Dammam",
+     "place_id": "ChIJc_lfWIH8ST4R4SHv7ndifsY",
+     "data_id": "0x3e49fc81585ff973:0xc67e6277eeef21e1",
+     "latlng": [
+      26.4277776,
+      50.097568599999995
+     ],
+     "rating": 4.4,
+     "reviews": 7510,
+     "price": "$59",
+     "type": "Hotel",
+     "address": "Behind LuLu Mall, 21 St, Al Adamah, Dammam 32242",
+     "hours": null,
+     "open_state": null,
+     "website": "http://wyndhamgardendammam.com/",
+     "phone": "013 839 8700",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdsVE8m2Wudzkq_CIc3RRuji3nH104S53NshVtxJ2Cjm-VU5G9Jx1KOLPAeCrpO1F1affkjDREaZHLPfbQ9AsG3yvaCYIpsAG21E21jRmR2omV5xMkJ9rwyg5MCXMDKrQ1vAWPM=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Dammam Palace Hotel",
+     "place_id": "ChIJhZrwNHz7ST4RvPoHQuDtyUE",
+     "data_id": "0x3e49fb7c34f09a85:0x41c9ede04207fabc",
+     "latlng": [
+      26.428804,
+      50.1036593
+     ],
+     "rating": 4,
+     "reviews": 4942,
+     "price": "$48",
+     "type": "Hotel",
+     "address": "King Fahd Road, Al 'Adamah, Dammam 32242",
+     "hours": null,
+     "open_state": null,
+     "website": "http://www.dammampalacehotel.com/",
+     "phone": "013 805 6060",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcQk1xqLosyHEKJZ5EWcxXK0sScLqVGCqsOBRAxdZeAdQZISyDFg77I-BtngxYw3GS3HiW0CgjNFicDYl7nXGJS_lErqdBFAaFv7fNA2EADQeMzaf1dXoAZYnQdNG49weHql5eU=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Rotana Corniche",
+     "place_id": "ChIJtWeJY5L7ST4RbEboLPPZIno",
+     "data_id": "0x3e49fb92638967b5:0x7a22d9f32ce8466c",
+     "latlng": [
+      26.4541726,
+      50.112647499999994
+     ],
+     "rating": 4.7,
+     "reviews": 4184,
+     "price": "$86",
+     "type": "Hotel",
+     "address": "Al Ashriah Street, Al Badi, Dammam 32415",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.rotana.com/rotanahotelandresorts/kingdomofsaudiarabia/dammam/rotanacornichehotel",
+     "phone": "013 333 9444",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfDJ-Bx7nj8txYyIewhOgl5qhdclNFTv5pfQXWBDzkr--_YoKRn-5sQSFNyZqXy8cIMSpAXhOBjpi19mU1TruWYy33Wk_ZsoXcma0PJ0_6gJYSykx3OLtJPDGNz__a5A4Z7YRSbziitWTQ2=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Golden Tulip Corniche Dammam",
+     "place_id": "ChIJxffUTwn8ST4R-Ce62csgges",
+     "data_id": "0x3e49fc094fd4f7c5:0xeb8120cbd9ba27f8",
+     "latlng": [
+      26.4576471,
+      50.096284399999995
+     ],
+     "rating": 4,
+     "reviews": 4024,
+     "price": "$65",
+     "type": "Hotel",
+     "address": "Golden Tulip Corniche Hotel, 7832 18th Street, Az Zuhur, Dammam 32423",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.louvrehotels.com/en-us/hotels/golden-tulip-corniche-dammam?cid=a%3Ase+b%3Agmb+c%3Aemea+i%3Agbp+e%3Agtu+g%3Aho+h%3ASADAMLAAA&facilitatorId=GOOGLE",
+     "phone": "9200 04954",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeBVnbOgUYUNtfoLY66vjg48wN32cTFRFRmvkN0U3-W0JZD3xt7rO9UtlZpnec-U7dMwV6VRKk_hGaDZ9_gcEFALcBZerI1GTrS-A41faS4G5xlju8uzKWDd_6mJsrO6_GDOeUn=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Naviti Warwick Dammam",
+     "place_id": "ChIJg_JFDyf9ST4Rbz4K1WOzGFA",
+     "data_id": "0x3e49fd270f45f283:0x5018b363d50a3e6f",
+     "latlng": [
+      26.459473499999998,
+      50.0937979
+     ],
+     "rating": 4.2,
+     "reviews": 1986,
+     "price": "$42",
+     "type": "Hotel",
+     "address": "Khaleej Rd, Al-Hamra'a, Dammam 32422",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.warwickhotels.com/naviti-by-warwick-dammam/?utm_source=google&utm_medium=local&utm_campaign=seo",
+     "phone": "013 513 3840",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd-gJ4g2rr5y0KT5gW2kj8RtPOcHrlTc1W-N57JHm5JgjCcx7NXPR3GrRtecEv59182b_q4j1k2NG-_Bepw8Pmw5lEoH97Vet6nObj5-Zp7RppYqBel9ym6_mlbINgoIy13O8-M=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Residence Inn by Marriott Dammam",
+     "place_id": "ChIJE9_mXKH7ST4RTVCMiqXM3OU",
+     "data_id": "0x3e49fba15ce6df13:0xe5dccca58a8c504d",
+     "latlng": [
+      26.451661599999998,
+      50.118908399999995
+     ],
+     "rating": 4.6,
+     "reviews": 1192,
+     "price": "$93",
+     "type": "Hotel",
+     "address": "Al Amir Muhammad Bin Fahd Rd, Al Badi, Dammam 32415",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.marriott.com/en-us/hotels/dmmri-residence-inn-dammam/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
+     "phone": "013 331 4100",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfZCHt6GdcftcRUvCIGAdJRz2qjIfdsjOY1rgq0mcoQdj4Y1SKw08VG2dIbVlxSHaVJ3DcN8_76pywsLrPFB_QwyX0E_4jFYyuebKQ-N5KgrsscrXpTwyAXCCM-SsXIJP1RnAZCgmHPVqfw=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "فندق إس ريزيدنس",
+     "place_id": "ChIJxRBFFUj9ST4RnIJf4LMDLI8",
+     "data_id": "0x3e49fd48154510c5:0x8f2c03b3e05f829c",
+     "latlng": [
+      26.458566299999998,
+      50.089953
+     ],
+     "rating": 4.1,
+     "reviews": 1179,
+     "price": "$32",
+     "type": "Hotel",
+     "address": "7934 حي, EMDD4894، 4894 ابن ابي ربيعه, Dammam 32423",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.booking.com/Share-k8PLDx",
+     "phone": "055 570 6722",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe6bqzitpll7QkNCXFEODQgy6mBUCs3VgiodJKH4hSCubPQkDEjYkYFvZR20RbCWzgavacAC7OxA2DwIHBQm1Bis68QzMdNmTuICFKi_AkFrGmTp8SNbt6uTJ8w61jun3L1cuLedg=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Beach View Hotel",
+     "place_id": "ChIJ4ZvqqHD7ST4RM53yEaIfIZA",
+     "data_id": "0x3e49fb70a8ea9be1:0x90211fa211f29d33",
+     "latlng": [
+      26.4769911,
+      50.117794499999995
+     ],
+     "rating": 4.6,
+     "reviews": 932,
+     "price": "$44",
+     "type": "Hotel",
+     "address": "King Abdullah Bin Abdulaziz Road, Ash Shati Al Gharbi, Dammam 32412",
+     "hours": null,
+     "open_state": null,
+     "website": "https://beachview.baab.com/",
+     "phone": "053 888 8150",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeuwfzlks1ud5uyOJ9ScABKzkNkbNtAV3lKZkEjmk4tyJWvgu_UCerFqvsCFbfPKDi6WCGtiERKJqF81vk1HVJXG4g4_92pWNwwTCy577UG5rIZwTBkvAr3oZZc8JgNdsCqAEzf=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "First Grand Hotel",
+     "place_id": "ChIJv8OCs8T7ST4R7n7dK6wjqq4",
+     "data_id": "0x3e49fbc4b382c3bf:0xaeaa23ac2bdd7eee",
+     "latlng": [
+      26.452853299999997,
+      50.122120599999995
+     ],
+     "rating": 4.2,
+     "reviews": 855,
+     "price": "$70",
+     "type": "Hotel",
+     "address": "Al Ashriah Street, Al Mazruiyah, Dammam 32414",
+     "hours": null,
+     "open_state": null,
+     "website": "http://www.firstgrand-hotel.com/",
+     "phone": "013 832 9000",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLedk2elhrcpg052ASh42nh9LNuv00RniQGkl1xtftVtEBOTZ70oQ_9EEvZWDYPN6jzZDejrnebxf7XsTS4VGRpE3INVLewtw5GBHwTsst-70BMGOHzf-eFMIzadoRo-T2mq9T9plY6YtB-m=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Villa Misk Dammam",
+     "place_id": "ChIJKWWmRbz7ST4Rmh-xAePBM1c",
+     "data_id": "0x3e49fbbc45a66529:0x5733c1e301b11f9a",
+     "latlng": [
+      26.454942799999998,
+      50.1249593
+     ],
+     "rating": 4.3,
+     "reviews": 839,
+     "price": null,
+     "type": "Furnished apartment building",
+     "address": "Ash Shati Ash Sharqi, Dammam 32414",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": "013 830 6236",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcoSZ7oi6y0wlw8zU5CcSjSgbhJoCsfjYvijMF2ewEkg1i2bpN-tDq0L1FzjozKfWzhoIlm6g6OYvpxnkFhpjdUNP-oh5iUnoBEhjV5-V8F_5KOmdGH3OqdjmCkOkpuwYwYSNj2=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Time Dammam Residence",
+     "place_id": "ChIJT9lypVz7ST4RRWrDfLgCgn0",
+     "data_id": "0x3e49fb5ca572d94f:0x7d8202b87cc36a45",
+     "latlng": [
+      26.4529584,
+      50.116639899999996
+     ],
+     "rating": 4,
+     "reviews": 793,
+     "price": null,
+     "type": "Hotel",
+     "address": "TIME Dammam Residences, Al Badi, Dammam 31411",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.timehotels.com/time-dammam-residence",
+     "phone": "013 803 8960",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeT2YkU4fcXBalG_hO1CtABQC1l-78anDB4qwC8luk7k5AU-mlV7VvFejkmEkO8n8Amxt27GrpS6qQ8hSfb0IA7IiMkEJ9pck9QENgIr214W8V7qBCBRMcYR8sDD9mPv3b25rJkQA=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Boudl Corniche",
+     "place_id": "ChIJnePmRqX7ST4Ra7rsd5D_2Zg",
+     "data_id": "0x3e49fba546e6e39d:0x98d9ff9077ecba6b",
+     "latlng": [
+      26.453916,
+      50.1308673
+     ],
+     "rating": 4.4,
+     "reviews": 784,
+     "price": "R$461",
+     "type": "Serviced apartment",
+     "address": "Al Ashriah Street, Ash Shati Ash Sharqi, Dammam 32414",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.boudl.com/",
+     "phone": "011 829 5900",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLci4bKrZChX6bTeIM4uTS43DFaG9wnkbpVNg6qTF27tXreqD28K7X3CznJyEHQ5MEpzmBhJJtM0V1AIK-amfXJsjBMiTnNg7xY3YufAs8nmRcXw0wG_ZQ41QLj58AV9r_Bxip0=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "تريبر إن للشقق الفندقيه",
+     "place_id": "ChIJJ8f0VxP5ST4RGOjdxQ3glj0",
+     "data_id": "0x3e49f91357f4c727:0x3d96e00dc5dde818",
+     "latlng": [
+      26.485287699999997,
+      50.1283586
+     ],
+     "rating": 4.3,
+     "reviews": 617,
+     "price": "R$346",
+     "type": "Hotel",
+     "address": "Yaqoot St, Ash Shati Ash Sharqi, Dammam 32412",
+     "hours": null,
+     "open_state": null,
+     "website": "http://www.tripperinn.com/",
+     "phone": "050 130 1444",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc9eNi1DKQ_FWxxvYzjzAnW1NNLWwDJ0f9IfizYM5IwJ23LRm9-QbFv4XaWAnMBVediCV4ct0smJ7lbX5hhfadf7lT3Z3v0Tmxcm4uWt3_c65EXgcXnHbtYXwdTJ1F2-5UN2ZKj0HJsWYA=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "فندق كارم الدمام KARIM DAMMAM",
+     "place_id": "ChIJIVzoKwD9ST4RmhhaBH85Y0I",
+     "data_id": "0x3e49fd002be85c21:0x4263397f045a189a",
+     "latlng": [
+      26.461294499999997,
+      50.074045399999996
+     ],
+     "rating": 4.4,
+     "reviews": 195,
+     "price": "R$261",
+     "type": "Hotel",
+     "address": "8251 Khaleej Rd, Al Jawharah, EMDB3237, 3237, Dammam 32424",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": "057 942 7389",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLddNwFfQDpZ9SpPhNHHxfkDfWYRwSyHtGz4M5YuJGLMKG07lAQfUhu9CLazbiPMRH79FkAOsSmBDn5-Xgdi1tdxwDhgZkfniy8QP9lVlqpAgPbNUh9kPMl2VaLtalo6jPKhQFlH_8qOLC-l=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Wow",
+     "place_id": "ChIJgeEuoEr7ST4R0oE8QhF3L_U",
+     "data_id": "0x3e49fb4aa02ee181:0xf52f7711423c81d2",
+     "latlng": [
+      26.466966499999998,
+      50.1224341
+     ],
+     "rating": 4.3,
+     "reviews": 191,
+     "price": "R$196",
+     "type": "Extended stay hotel",
+     "address": "Prince Mohammed Bin Fahd Road, Ash Shati Al Gharbi, Dammam 32413",
+     "hours": null,
+     "open_state": null,
+     "website": "https://onsen2.in/",
+     "phone": "054 441 7553",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdV2S0OWMskFJJdysJsl5Gc_tIZgkFTINjqhC3qep_3rwwhDlJ411thOC__5Kn4wRJbbOaK9Cc8FBEVQd2_djJblsPB9e__oT7rbpf79cbHqp39t8QLz7qWO9JeBR115s2pgTALMsbFxL8=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "أونيسن للشقق المخدومة",
+     "place_id": "ChIJV1RZDQD9ST4RbmnQCPszRJE",
+     "data_id": "0x3e49fd000d595457:0x914433fb08d0696e",
+     "latlng": [
+      26.4576508,
+      50.0975463
+     ],
+     "rating": 4,
+     "reviews": 178,
+     "price": "R$193",
+     "type": "Extended stay hotel",
+     "address": "2129 Sufian Ibn Wahb St, 8723, Dammam 32416",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.instagram.com/wahat_al_salam_hotel_apartment?igsh=MXNleTEya2F4ZjdkdQ==",
+     "phone": "054 196 3111",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLca40H7BbehMSgcA-3eo3u6iVSbIiLz_XXZU4MAjb6HUNYnHHSEFlIc6JWgzsluNqe7za9_VlqXvoMLjx9PHjr79_D2np5SGCGiRK11nvRTmJAvt_J-WIG4AJgq74OQvvwztJqzVQQoqZ4=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Honest",
+     "place_id": "ChIJL_61GAD7ST4Rk3Un3WBssVQ",
+     "data_id": "0x3e49fb0018b5fe2f:0x54b16c60dd277593",
+     "latlng": [
+      26.4541535,
+      50.124854
+     ],
+     "rating": 4.1,
+     "reviews": 170,
+     "price": "$41",
+     "type": "Extended stay hotel",
+     "address": "EMAB8318, 4812, Dammam 32414",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.onsenhotels.com/al-shati",
+     "phone": "054 837 7760",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfTZAdlC4lHoXPGS4MK7lwr2JKfrtV4CREZUtLq1NOB3M-rU2BX7pxSU2EvqsWvu7NXpTAOh5wsTxwEbMAn_GeDKzf-PkjMYGTzRNRFqp3-92HfzD1vKG1_oxHjfAy9HRZHOSdspXICd7vf=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "ريف الشرقية للشقق المخدومة Reef Alsharqia Serviced Apartments",
+     "place_id": "ChIJgS3ExHX9ST4RPmJCrH08px0",
+     "data_id": "0x3e49fd75c4c42d81:0x1da73c7dac42623e",
+     "latlng": [
+      26.4594058,
+      50.0945718
+     ],
+     "rating": 4.4,
+     "reviews": 112,
+     "price": "R$189",
+     "type": "Extended stay hotel",
+     "address": "4056 Khaleej Rd, Al-Hamra'a, Dammam 32422",
+     "hours": null,
+     "open_state": null,
+     "website": "https://reef-elsharqia.in/",
+     "phone": "056 977 3381",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcn_NNetCxB7ZfIveRj1h0qrfto9v2L20WdDBdWbydj1ffPkbviH8rOhBpVanRe4ZQfy3Lv11JgXWeqDHPqxKLiPaE7oSIQ_EpHhesezq0pd8xc3zGiHClAb7KVNty11mKhYawCOCqnz9Q=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "OYO 560 Al Eairy Apartment Dammam 4",
+     "place_id": "ChIJuQYoJtL9ST4RuGI8m1sNwrk",
+     "data_id": "0x3e49fdd2262806b9:0xb9c20d5b9b3c62b8",
+     "latlng": [
+      26.4278905,
+      50.0692496
+     ],
+     "rating": 4.1,
+     "reviews": 88,
+     "price": null,
+     "type": "Hotel",
+     "address": "Mchkhol Restaurant, Near Mchkhol Restaurant, Dammam Near, Dammam",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.oyorooms.com/h/106859?utm_source=Google_gmb_SA&utm_medium=Organic&utm_campaign=SA_DMM023&latitude=26.42789&longitude=50.06925&locale=en",
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdusYQ-9tCK_Bbk2ChcUcl3UQrU3OMZHza6gKoBL19gBV8aleS4OHPOtAzAxzLCQ5VBo4txSQ8OA9W3gGd6LjHC6Q0YbuVWTAAlkgBQSKh6mp_-_f26BrGLS7UiGhKDXlU0h-5y=w1000-h1000-c-n",
+     "permanently_closed": false
+    }
+   ]
+  },
+  "attraction": {
+   "ours": 7,
+   "google": 19,
+   "coverage_pct": {
+    "rating": 100,
+    "hours": 63,
+    "thumbnail": 95,
+    "website": 21
+   },
+   "matched": [
+    {
+     "ours": "dmm-corniche",
+     "ours_name": "كورنيش الدمام",
+     "score": 1.0,
+     "km": 1.27,
+     "google": {
+      "kind": "attraction",
+      "name": "Dammam Corniche",
+      "place_id": "ChIJMXb-7PX7ST4Rs4d7kMqS-bc",
+      "data_id": "0x3e49fbf5ecfe7631:0xb7f992ca907b87b3",
+      "latlng": [
+       26.457588899999998,
+       50.1017626
+      ],
+      "rating": 4.4,
+      "reviews": 23920,
+      "price": null,
+      "type": "Tourist attraction",
+      "address": "F452+2PJ, As Salam, Dammam 32416",
+      "hours": {
+       "thursday": "Open 24 hours",
+       "friday": "Open 24 hours",
+       "saturday": "Open 24 hours",
+       "sunday": "Open 24 hours",
+       "monday": "Open 24 hours",
+       "tuesday": "Open 24 hours",
+       "wednesday": "Open 24 hours"
+      },
+      "open_state": "Open 24 hours",
+      "website": "https://www.eamana.gov.sa/",
+      "phone": null,
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf9EETxLD9Q5y8AktWi1LrKwjjlddd1RlZuq9oyj3iH7oxT-AMOWn4NDYFEabUlj1vZyr2cziWvxpBfDFljrzUqDjwtuyD-Dn74dMU31napkhZN43rd53lx4LKlBh4vtzvpr1mG=w1000-h1000-c-n",
+      "permanently_closed": false
+     }
+    },
+    {
+     "ours": "dmm-heritage-village",
+     "ours_name": "القرية التراثية",
+     "score": 1.0,
+     "km": 0.01,
+     "google": {
+      "kind": "restaurant",
+      "name": "Heritage Village",
+      "place_id": "ChIJ5XedP5X7ST4Ruh7LAYx2BSw",
+      "data_id": "0x3e49fb953f9d77e5:0x2c05768c01cb1eba",
+      "latlng": [
+       26.4919366,
+       50.1206131
+      ],
+      "rating": 4.3,
+      "reviews": 15434,
+      "price": null,
+      "type": "Restaurant",
+      "address": "Corniche Walk Way, Ash Shati Al Gharbi, Dammam 32411",
+      "hours": {
+       "thursday": "12 PM–12 AM",
+       "friday": "12 PM–12 AM",
+       "saturday": "12 PM–12 AM",
+       "sunday": "12 PM–12 AM",
+       "monday": "12 PM–12 AM",
+       "tuesday": "12 PM–12 AM",
+       "wednesday": "12 PM–12 AM"
+      },
+      "open_state": "Closed · Opens 12 PM",
+      "website": "https://easymenu.site/restaurants/Heritage_village?fbclid=PAdGRleAOOrDIBpuA5dDwsVgy7qj3oBW1wncPLRFdRHF8WKWoUy9E39eNoO-MYBXmBg6YTsg_aem_AUja0lS7a8tpAdEZoYUmYqTh4GHzhoXEHDYpwAmi-QSn8In6iQmmlzRHypbblMJ60iQ",
+      "phone": "055 843 2232",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeW9nTHARrvXFANDy-j0WfaSHt6oAXvNbUQchH6LZT_Riu0tVtJen2J7l52UhqRyDvTnD2YVBFK3S0AS93jU1Asfmb-nJYB4ljVxPyTaKhKog4_ZDSCJFhoU0SaRQGrNHvO5ABQ=w1000-h1000-c-n",
+      "permanently_closed": false
+     }
+    },
     {
      "ours": "dmm-felwah-museum",
      "ours_name": "متحف الفلوة والجوهرة للتراث",
@@ -48,118 +3123,15 @@
     }
    ],
    "closed": [],
-   "pin_conflicts": [
-    {
-     "ours": "dmm-corniche",
-     "ours_name": "كورنيش الدمام",
-     "google_name": "Dammam Corniche",
-     "km": 2.0,
-     "ours_latlng": [
-      26.442,
-      50.112
-     ],
-     "google_latlng": [
-      26.457588899999998,
-      50.1017626
-     ]
-    },
-    {
-     "ours": "dmm-corniche",
-     "ours_name": "كورنيش الدمام",
-     "google_name": "Dammam South Corniche",
-     "km": 12.5,
-     "ours_latlng": [
-      26.442,
-      50.112
-     ],
-     "google_latlng": [
-      26.4005486,
-      50.2289313
-     ]
-    },
-    {
-     "ours": "dmm-heritage-village",
-     "ours_name": "القرية التراثية",
-     "google_name": "Heritage Village",
-     "km": 5.5,
-     "ours_latlng": [
-      26.446,
-      50.099
-     ],
-     "google_latlng": [
-      26.4919366,
-      50.1206131
-     ]
-    }
-   ],
+   "pin_conflicts": [],
    "near_check": [],
    "unmatched_ours": [
-    "dmm-corniche",
     "dmm-marjan",
-    "dmm-heritage-village",
     "dmm-tarut-castle",
     "dmm-darin",
     "dmm-qatif-market"
    ],
    "new": [
-    {
-     "kind": "attraction",
-     "name": "Dammam Corniche",
-     "place_id": "ChIJMXb-7PX7ST4Rs4d7kMqS-bc",
-     "data_id": "0x3e49fbf5ecfe7631:0xb7f992ca907b87b3",
-     "latlng": [
-      26.457588899999998,
-      50.1017626
-     ],
-     "rating": 4.4,
-     "reviews": 23920,
-     "price": null,
-     "type": "Tourist attraction",
-     "address": "F452+2PJ, As Salam, Dammam 32416",
-     "hours": {
-      "thursday": "Open 24 hours",
-      "friday": "Open 24 hours",
-      "saturday": "Open 24 hours",
-      "sunday": "Open 24 hours",
-      "monday": "Open 24 hours",
-      "tuesday": "Open 24 hours",
-      "wednesday": "Open 24 hours"
-     },
-     "open_state": "Open 24 hours",
-     "website": "https://www.eamana.gov.sa/",
-     "phone": null,
-     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf9EETxLD9Q5y8AktWi1LrKwjjlddd1RlZuq9oyj3iH7oxT-AMOWn4NDYFEabUlj1vZyr2cziWvxpBfDFljrzUqDjwtuyD-Dn74dMU31napkhZN43rd53lx4LKlBh4vtzvpr1mG=w1000-h1000-c-n",
-     "permanently_closed": false
-    },
-    {
-     "kind": "attraction",
-     "name": "Heritage Village",
-     "place_id": "ChIJ5XedP5X7ST4Ruh7LAYx2BSw",
-     "data_id": "0x3e49fb953f9d77e5:0x2c05768c01cb1eba",
-     "latlng": [
-      26.4919366,
-      50.1206131
-     ],
-     "rating": 4.3,
-     "reviews": 15434,
-     "price": null,
-     "type": "Tourist attraction",
-     "address": "Corniche Walk Way, Ash Shati Al Gharbi, Dammam 32411",
-     "hours": {
-      "thursday": "12 PM–12 AM",
-      "friday": "12 PM–12 AM",
-      "saturday": "12 PM–12 AM",
-      "sunday": "12 PM–12 AM",
-      "monday": "12 PM–12 AM",
-      "tuesday": "12 PM–12 AM",
-      "wednesday": "12 PM–12 AM"
-     },
-     "open_state": "Closed · Opens 12 PM",
-     "website": "https://easymenu.site/restaurants/Heritage_village?fbclid=PAdGRleAOOrDIBpuA5dDwsVgy7qj3oBW1wncPLRFdRHF8WKWoUy9E39eNoO-MYBXmBg6YTsg_aem_AUja0lS7a8tpAdEZoYUmYqTh4GHzhoXEHDYpwAmi-QSn8In6iQmmlzRHypbblMJ60iQ",
-     "phone": "055 843 2232",
-     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfdlaDzyVDu49hTzdpb4YAyEA8FxWswzB3SAw58Zer6h5wMXlOU7_a3ZpFhIQ-GzNG-FLW7HH8MVC6981HFKgQhw2SdaPLimz6ZIZF82ZJ0V48Tn5R85_6GFR4kdNZRl8Wrwr8=w1000-h1000-c-n",
-     "permanently_closed": false
-    },
     {
      "kind": "attraction",
      "name": "King Abdullah Park",
@@ -371,5 +3343,5 @@
    ]
   }
  },
- "searches_used_now": 1
+ "searches_used_now": 0
 }

@@ -6,7 +6,7 @@
 - **Visit Saudi (الهيئة السعودية للسياحة)**: الصفحة الرسمية لكل معلم لها صفحة في الموقع، ومنها أماكن أبها والطائف ومواقعها على الخريطة. كل رابط في الموقع فُتح وتأكدنا أنه يعمل بالعربية والإنجليزية (`data/raw/visitsaudi_pages.json`).
 - **OpenStreetMap (رخصة ODbL)**: الخرائط ومواقع المطاعم والمقاهي والفنادق، والتحقق من مواقع الأماكن. © OpenStreetMap contributors.
 - **Wikimedia Commons**: صور المعالم برخص حرة، ويظهر اسم المصوّر والرخصة تحت كل صورة.
-- **خرائط Google (عبر SerpApi)**: بديل مؤقت لواجهة Google Places الرسمية التي تحتاج حساب Google Cloud لم نحصل عليه في الوقت. أضفنا منها 55 مطعمًا ومقهى و20 فندقًا في كل من أبها والطائف (تقييم 4.0 فأعلى، و50 مراجعة على الأقل، وما زالت تعمل، وداخل المدينة)، وأعطينا الأماكن المطابقة عندنا تقييمها وساعات عملها وصورتها. يظهر "خرائط Google" بجانب كل تقييم وتحت كل صورة. جُمعت في نوفمبر 2026 (`data/raw/google_maps_cache.json`).
+- **خرائط Google (عبر SerpApi)**: بديل مؤقت لواجهة Google Places الرسمية التي تحتاج حساب Google Cloud لم نحصل عليه في الوقت. أضفنا منها حتى 55 مطعمًا ومقهى و20 فندقًا في كل مدينة غير جدة (تقييم 4.0 فأعلى، و50 مراجعة على الأقل، وما زالت تعمل، وداخل المدينة)، وأعطينا الأماكن المطابقة عندنا تقييمها وساعات عملها وصورتها. يظهر "خرائط Google" بجانب كل تقييم وتحت كل صورة. جُمعت في نوفمبر 2026 (`data/raw/google_maps_cache.json`).
 - **مواعيد الفعاليات**: من الجهة المنظمة أو من خبر ينقل إعلانها، والرابط محفوظ مع كل موعد (`dates_source_url`). التذاكر: webook أو الموقع الرسمي للفعالية.
 
 ## English
@@ -15,7 +15,7 @@
 - **Visit Saudi (Saudi Tourism Authority)**: the official page of every attraction that has one, and the places and map pins for Abha and Taif. Every link was opened and checked in Arabic and English (`data/raw/visitsaudi_pages.json`).
 - **OpenStreetMap (ODbL)**: map tiles, restaurant, café and hotel locations, and the location checks. © OpenStreetMap contributors.
 - **Wikimedia Commons**: freely licensed photos, with photographer and licence under each one.
-- **Google Maps (via SerpApi)**: a stand-in for the official Google Places API, which needs a Google Cloud account we could not get in time. It adds 55 restaurants and cafés and 20 hotels to each of Abha and Taif (rated 4.0 or more, at least 50 reviews, still open, inside the city), and gives matched places of ours their rating, opening hours and photo. Every rating and photo is credited to Google Maps on the site. Collected in November 2026 (`data/raw/google_maps_cache.json`).
+- **Google Maps (via SerpApi)**: a stand-in for the official Google Places API, which needs a Google Cloud account we could not get in time. It adds up to 55 restaurants and cafés and 20 hotels to each city outside Jeddah (rated 4.0 or more, at least 50 reviews, still open, inside the city), and gives matched places of ours their rating, opening hours and photo. Every rating and photo is credited to Google Maps on the site. Collected in November 2026 (`data/raw/google_maps_cache.json`).
 - **Event dates**: from the organiser or a news report of its announcement; the link is stored with each date (`dates_source_url`). Tickets: webook or the event's official site.
 
 ## Attractions still without an official page

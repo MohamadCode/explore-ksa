@@ -503,12 +503,18 @@
   "reason": "OSM amenity:cafe 'Barns' (node/14065965893): nearest confirmed branch inside the city, 7.54 km from our old (approximate) pin"
  },
  "dammam-h02": {
-  "remove": true,
-  "reason": "Only a different branch/property was found (OSM 'Park Inn AlKhobar', 15.68 km away, or outside the city); not the same place"
+  "latlng": [
+   26.453021,
+   50.130875
+  ],
+  "reason": "Google Maps (via SerpApi, Nov 2026) lists 'Park Inn by Radisson Dammam' under the same name inside the city (King Abdullah Bin Abdulaziz Road, Corniche, Dammam 31952); restored with Google's pin (it had been removed because OSM had no match)"
  },
  "dammam-h04": {
-  "remove": true,
-  "reason": "Not found in OSM under its English or Arabic name (or common spellings) inside the city; the old pin was approximate"
+  "latlng": [
+   26.470113,
+   50.123838
+  ],
+  "reason": "Google Maps (via SerpApi, Nov 2026) lists 'Braira Al Dammam Hotel' under the same name inside the city (F4CF+3R, EMAF7590, 7590 12هـ، Ash Shati Ash Sharqi, 3509, Dammam 32413); restored with Google's pin (it had been removed because OSM had no match)"
  },
  "khobar-r01": {
   "remove": true,

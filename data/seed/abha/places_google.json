@@ -172,19 +172,6 @@
    "cuisine": "burger"
   },
   {
-   "id": "abha-g7ab7a90d",
-   "kind": "restaurant",
-   "name": "La-Scene",
-   "name_ar": null,
-   "latlng": [
-    18.237187,
-    42.579812
-   ],
-   "latlng_source": "google maps",
-   "source_name": "Google Maps",
-   "cuisine": null
-  },
-  {
    "id": "abha-gb7af35f4",
    "kind": "restaurant",
    "name": "مطعم روستيكانا ابها",
@@ -391,6 +378,19 @@
    "latlng_source": "google maps",
    "source_name": "Google Maps",
    "cuisine": "indian"
+  },
+  {
+   "id": "abha-gee4e0e80",
+   "kind": "restaurant",
+   "name": "Shrimp shack",
+   "name_ar": "شرمبشاك",
+   "latlng": [
+    18.236758,
+    42.642298
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "seafood"
   },
   {
    "id": "abha-g7faf65f8",
@@ -885,7 +885,7 @@
    ],
    "latlng_source": "google maps",
    "source_name": "Google Maps",
-   "tier": "economy"
+   "tier": "upscale"
   },
   {
    "id": "abha-g7b49a1b4",

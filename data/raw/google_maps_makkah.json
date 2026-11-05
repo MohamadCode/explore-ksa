@@ -1,6 +1,5007 @@
 {
  "city": "makkah",
  "kinds": {
+  "restaurant": {
+   "ours": 19,
+   "google": 72,
+   "coverage_pct": {
+    "rating": 100,
+    "hours": 97,
+    "thumbnail": 99,
+    "website": 47
+   },
+   "matched": [],
+   "closed": [],
+   "pin_conflicts": [
+    {
+     "ours": "makkah-r04",
+     "ours_name": "الرومانسية",
+     "google_name": "Al Romansiah - الرومانسية",
+     "km": 6.7,
+     "ours_latlng": [
+      21.425,
+      39.821
+     ],
+     "google_latlng": [
+      21.400914,
+      39.880772
+     ]
+    },
+    {
+     "ours": "makkah-r06",
+     "ours_name": "الرومانسية",
+     "google_name": "الرومانسية أبراج جبل عُمر Al romansiah",
+     "km": 5.2,
+     "ours_latlng": [
+      21.4065,
+      39.871
+     ],
+     "google_latlng": [
+      21.419404699999998,
+      39.8225129
+     ]
+    },
+    {
+     "ours": "makkah-r11",
+     "ours_name": "الرومانسية",
+     "google_name": "Al Romansiah - الرومانسية",
+     "km": 11.1,
+     "ours_latlng": [
+      21.447,
+      39.786
+     ],
+     "google_latlng": [
+      21.400914,
+      39.880772
+     ]
+    },
+    {
+     "ours": "makkah-r11",
+     "ours_name": "الرومانسية",
+     "google_name": "الرومانسية أبراج جبل عُمر Al romansiah",
+     "km": 4.9,
+     "ours_latlng": [
+      21.447,
+      39.786
+     ],
+     "google_latlng": [
+      21.419404699999998,
+      39.8225129
+     ]
+    }
+   ],
+   "near_check": [
+    {
+     "ours": "makkah-r15",
+     "ours_name": "مطاعم ومطابخ بن علي",
+     "google_name": "Suleiman's historic Palace",
+     "m": 138,
+     "score": 0.26
+    },
+    {
+     "ours": "makkah-r16",
+     "ours_name": "مطعم أفندم",
+     "google_name": "مطاعم هرمان",
+     "m": 104,
+     "score": 0.25
+    },
+    {
+     "ours": "makkah-r16",
+     "ours_name": "مطعم أفندم",
+     "google_name": "nootropic cafe and roastery مقهى ومحمصة نوتروبك",
+     "m": 124,
+     "score": 0.05
+    },
+    {
+     "ours": "makkah-r18",
+     "ours_name": "مطبق السندي",
+     "google_name": "Makkah habib",
+     "m": 73,
+     "score": 0.27
+    },
+    {
+     "ours": "makkah-r18",
+     "ours_name": "مطبق السندي",
+     "google_name": "فندق صفوه الجميز",
+     "m": 103,
+     "score": 0.36
+    },
+    {
+     "ours": "makkah-r20",
+     "ours_name": "مطابخ ومطاعم ريدان",
+     "google_name": "Zouk al Khayal Hotel",
+     "m": 136,
+     "score": 0.35
+    },
+    {
+     "ours": "makkah-r22",
+     "ours_name": "المذاق التركي",
+     "google_name": "Zaiqa Punjab Restaurant | Makkah",
+     "m": 87,
+     "score": 0.31
+    }
+   ],
+   "unmatched_ours": [
+    "makkah-r01",
+    "makkah-r02",
+    "makkah-r03",
+    "makkah-r04",
+    "makkah-r05",
+    "makkah-r06",
+    "makkah-r07",
+    "makkah-r08",
+    "makkah-r09",
+    "makkah-r10",
+    "makkah-r11",
+    "makkah-r15",
+    "makkah-r16",
+    "makkah-r17",
+    "makkah-r18",
+    "makkah-r19",
+    "makkah-r20",
+    "makkah-r21",
+    "makkah-r22"
+   ],
+   "new": [
+    {
+     "kind": "restaurant",
+     "name": "مطعم أبو أسيد",
+     "place_id": "ChIJydWdNXwFwhURzpVuXLrlqmc",
+     "data_id": "0x15c2057c359dd5c9:0x67aae5ba5c6e95ce",
+     "latlng": [
+      21.375986299999997,
+      39.8742892
+     ],
+     "rating": 4.7,
+     "reviews": 18010,
+     "price": null,
+     "type": "مطعم",
+     "address": "3424 شارع فاطمة الزهراء, 8042, MENA8042, مكة 24245",
+     "hours": {
+      "الخميس": "٥:٠٠ص–١:٠٠ص",
+      "الجمعة": "٥:٠٠–١٠:٣٠ص, ١:٠٠م–١:٠٠ص",
+      "السبت": "٥:٠٠ص–١:٠٠ص",
+      "الأحد": "٥:٠٠ص–١:٠٠ص",
+      "الاثنين": "٥:٠٠ص–١:٠٠ص",
+      "الثلاثاء": "٥:٠٠ص–١:٠٠ص",
+      "الأربعاء": "٥:٠٠ص–١:٠٠ص"
+     },
+     "open_state": "مغلق · يفتح عند الساعة ٥ ص",
+     "website": "https://abuosaid.com/",
+     "phone": "055 801 0205",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLddB5CdU8QzYi0zklOWOFVJp96BYlWIP4YVv614cb48qcTlBcv4Vn34MDKIyi6n4YLGfhyreAb_KMOnRZYqYTv4hmxmQd9pZacMJnROsq7u5WHi6WZxiGJhcxzq9Ir2zoWw_FPZ=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Al Romansiah - الرومانسية",
+     "place_id": "ChIJeaZB2BwFwhURNSTkssmA2TY",
+     "data_id": "0x15c2051cd841a679:0x36d980c9b2e42435",
+     "latlng": [
+      21.400914,
+      39.880772
+     ],
+     "rating": 4.3,
+     "reviews": 14642,
+     "price": null,
+     "type": "Restaurant",
+     "address": "Al Masjid Al Haram Rd, Al Mursalat, Makkah 24247",
+     "hours": {
+      "thursday": "10:30 AM–2 AM",
+      "friday": "12 PM–2 AM",
+      "saturday": "10:30 AM–1 AM",
+      "sunday": "10:30 AM–1 AM",
+      "monday": "10:30 AM–1 AM",
+      "tuesday": "10:30 AM–1 AM",
+      "wednesday": "10:30 AM–1 AM"
+     },
+     "open_state": "Closed · Opens 10:30 AM",
+     "website": "http://www.alromansiah.com/",
+     "phone": "9200 00144",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfwVefUYgSaflrFaWJ1q54Aa_ZQ97FcipysYTg6KHLI-XwpNeniDVfpCP2lOLsH9Dze3wSOVWkpgkM_N44_ki1SNO2KDR5kFwQgcoGsSc0GKEiOmkTVgqVbCV2ug5lgubEODkHLBw=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "قصة مصرية",
+     "place_id": "ChIJIRBJ-VQbwhURmZJtlnlqhoY",
+     "data_id": "0x15c21b54f9491021:0x86866a79966d9299",
+     "latlng": [
+      21.3746759,
+      39.7795798
+     ],
+     "rating": 4.5,
+     "reviews": 11407,
+     "price": null,
+     "type": "مطعم مأكولات مصرية",
+     "address": "الشوقية, مكة 24353",
+     "hours": {
+      "الخميس": "١:٠٠م–٢:٠٠ص",
+      "الجمعة": "١:٠٠م–٢:٠٠ص",
+      "السبت": "١:٠٠م–١:٣٠ص",
+      "الأحد": "١:٠٠م–١:٠٠ص",
+      "الاثنين": "١:٠٠م–١:٠٠ص",
+      "الثلاثاء": "١:٠٠م–١:٠٠ص",
+      "الأربعاء": "١:٠٠م–١:٠٠ص"
+     },
+     "open_state": "مغلق · يفتح عند الساعة ١ م",
+     "website": "https://instagram.com/egyptian_story1?igshid=14qsj7j4vrwkc",
+     "phone": "012 554 4447",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdOWMLbF0OOCv-ihHdhE_ld2TZhmq0ji970ZsoaCAARSlvoTHhhvL2hIAE_6oA5tOFFnmJhiGi-6uO8KVWh-V3CkQbRy28dKTaUEdATc_96bDOxWSgW9qtJ0ptTJVLhnO7zzEvu=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Century Burger | سنشري برجر",
+     "place_id": "ChIJcTH2f4cHwhURK5iX8JF9nGY",
+     "data_id": "0x15c207877ff63171:0x669c7d91f097982b",
+     "latlng": [
+      21.359675199999998,
+      39.9056013
+     ],
+     "rating": 4.7,
+     "reviews": 9255,
+     "price": null,
+     "type": "Hamburger restaurant",
+     "address": "Alwali, Makkah 24225",
+     "hours": {
+      "thursday": "11 AM–4 AM",
+      "friday": "1 PM–4 AM",
+      "saturday": "11 AM–4 AM",
+      "sunday": "11 AM–4 AM",
+      "monday": "11 AM–4 AM",
+      "tuesday": "11 AM–4 AM",
+      "wednesday": "11 AM–4 AM"
+     },
+     "open_state": "Closed · Opens 11 AM",
+     "website": "http://centuryburger.com/",
+     "phone": "9200 33900",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe611Gos70EzSdUT7qFuQaAsZZhrJr_VpNndr-7NEeg8C4T_rOdIbzlmc3QhDPtEMs9lyyUcZO5u8ae-A-lrusbYkafWc-O38BCvg89zDSjrJiRaFzCG6DOE06C-yzCcxgRKhHZ2w=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Relish JOY OF TASTE",
+     "place_id": "ChIJQxRDzlkRwhURL0jZrLMSH2I",
+     "data_id": "0x15c21159ce431443:0x621f12b3acd9482f",
+     "latlng": [
+      21.359007,
+      39.793264799999996
+     ],
+     "rating": 4.4,
+     "reviews": 9113,
+     "price": null,
+     "type": "Lebanese restaurant",
+     "address": "Al Kakiyyah, Makkah 24354",
+     "hours": {
+      "thursday": "12 PM–3 AM",
+      "friday": "1 PM–3 AM",
+      "saturday": "12 PM–2 AM",
+      "sunday": "12 PM–2 AM",
+      "monday": "12 PM–2 AM",
+      "tuesday": "12 PM–2 AM",
+      "wednesday": "12 PM–2 AM"
+     },
+     "open_state": "Closed · Opens 12 PM",
+     "website": "https://relish.com.sa/",
+     "phone": "053 020 9000",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdTN_v74lztndfa_244Nmx4biGyX0yS5Uy_RqA8JSDSo3oAUe6pa139pMBfa52drHr8HGizo5-2guoS5H-51CB5UvjlJsJ8qrcKlJdF29Ygcuf6nFVl-5RxR4Ft135bYhqEe865=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "مطعم مشراق",
+     "place_id": "ChIJvfyr1XoFwhURcVbo9MCOTF4",
+     "data_id": "0x15c2057ad5abfcbd:0x5e4c8ec0f4e85671",
+     "latlng": [
+      21.3617933,
+      39.8877102
+     ],
+     "rating": 4.3,
+     "reviews": 7291,
+     "price": null,
+     "type": "مطعم للإفطار",
+     "address": "النسيم, مكة 24372",
+     "hours": {
+      "الخميس": "٥:٣٠ص–١:٠٠ص",
+      "الجمعة": "٥:٣٠ص–١:٠٠ص",
+      "السبت": "٥:٣٠ص–١:٠٠ص",
+      "الأحد": "٥:٣٠ص–١:٠٠ص",
+      "الاثنين": "٥:٣٠ص–١:٠٠ص",
+      "الثلاثاء": "٥:٣٠ص–١:٠٠ص",
+      "الأربعاء": "٥:٣٠ص–١:٠٠ص"
+     },
+     "open_state": "مغلق · يفتح عند الساعة ٥:٣٠ ص",
+     "website": "https://www.meshraq.com.sa/",
+     "phone": "056 579 2420",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf4NcolMOOUe5HKMumPBiAuqFGpvGfaPmCYbLcKS_1gdXzu_qQDSMZlCsX6zwNG1zlVub96Ly_3dZWz-vHWfXvPjUeWEvYSPjS8m6DNZTEtSFwXiuh6uW_csDwxWiFurQ=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Gurkan Şef Steakhouse",
+     "place_id": "ChIJiSwN6uMFwhUR_xj6LjHA8WI",
+     "data_id": "0x15c205e3ea0d2c89:0x62f1c0312efa18ff",
+     "latlng": [
+      21.3527956,
+      39.8952248
+     ],
+     "rating": 4.5,
+     "reviews": 7214,
+     "price": null,
+     "type": "Steak house",
+     "address": "Ibrahim Al Joufaili, Makkah 24372",
+     "hours": {
+      "thursday": "1 PM–12:30 AM",
+      "friday": "1 PM–12:30 AM",
+      "saturday": "1 PM–12:30 AM",
+      "sunday": "1 PM–12:30 AM",
+      "monday": "1 PM–12:30 AM",
+      "tuesday": "1 PM–12:30 AM",
+      "wednesday": "1 PM–12:30 AM"
+     },
+     "open_state": "Closed · Opens 1 PM",
+     "website": "https://www.instagram.com/gurkansef.sa/",
+     "phone": "055 928 8684",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcCbHvRX6066iK_rGpI0cdC2OnMurL9rjO6A2yXjJVCCfVdDaaBPUahyAOD0lyYFXg06fOWSW4_T6aRM4KhToIc1wsuBOICvikr_tkh29RVHEaQeZertnqeS2sMqHH3cUGcJUnaOQ=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "الرومانسية أبراج جبل عُمر Al romansiah",
+     "place_id": "ChIJz_8HdUUFwhURKd-qLPQbIpQ",
+     "data_id": "0x15c205457507ffcf:0x94221bf42caadf29",
+     "latlng": [
+      21.419404699999998,
+      39.8225129
+     ],
+     "rating": 4.3,
+     "reviews": 5342,
+     "price": null,
+     "type": "Restaurant",
+     "address": "Ibrahim Al Khalil, Ash Shubaikah, Makkah 24231",
+     "hours": {
+      "thursday": "10:30 AM–2 AM",
+      "friday": "12 PM–2 AM",
+      "saturday": "10:30 AM–1 AM",
+      "sunday": "10:30 AM–1 AM",
+      "monday": "10:30 AM–1 AM",
+      "tuesday": "10:30 AM–1 AM",
+      "wednesday": "10:30 AM–1 AM"
+     },
+     "open_state": "Closed · Opens 10:30 AM",
+     "website": "http://www.alromansiah.com/",
+     "phone": "9200 00144",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcD_BVIbEJ6-vWZvF-puAbAulV47zCs44Yci5tiFuepx1aJHpXdAa2lMqv8fkurc-qXzI9_nsPP2FDC-TxKisD8dnCV52MGDR9xcFNsSevvnf6CXgplFC4USH2762W5BTqaCJ8=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Uncle Qassem",
+     "place_id": "ChIJ_9ArRTEbwhURI342Jj1InWc",
+     "data_id": "0x15c21b31452bd0ff:0x679d483d26367e23",
+     "latlng": [
+      21.406077999999997,
+      39.788294199999996
+     ],
+     "rating": 4.3,
+     "reviews": 5309,
+     "price": null,
+     "type": "Restaurant",
+     "address": "7253 Al Rasaifah, جرهم, Makkah 24232",
+     "hours": {
+      "thursday": "5:30–11 AM, 6:30 PM–1:30 AM",
+      "friday": "5:30–11 AM, 6:30 PM–1:30 AM",
+      "saturday": "5:30–11 AM, 6:30 PM–1:30 AM",
+      "sunday": "5:30–11 AM, 6:30 PM–1:30 AM",
+      "monday": "5:30–11 AM, 6:30 PM–1:30 AM",
+      "tuesday": "5:30–11 AM, 6:30 PM–1:30 AM",
+      "wednesday": "5:30–11 AM, 6:30 PM–1:30 AM"
+     },
+     "open_state": "Closed · Opens 5:30 AM",
+     "website": "https://youtube.com/c/%D9%85%D8%B7%D8%B9%D9%85%D8%B9%D8%B1%D9%8A%D9%83%D8%A9%D8%B9%D9%85%D9%82%D8%A7%D8%B3%D9%85%D9%85%D9%83%D8%A9%D8%A7%D9%84%D9%85%D9%83%D8%B1%D9%85%D8%A9%D8%B4%D8%A7%D8%B1%D8%B9%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1",
+     "phone": "050 114 8831",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfgDdZQMVlJEjVNPBeNrcwdz6xycHmxb3H520fiYHUSkZ1Z9rkEHIDNdF4sLCLroiy_toHp095WF6PaQDzxrORgUtcpTyhygx7X4e5bwBwM50CmlcznDjCbCJdHhQqceJ-_bpvMiw=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "تكوة لاونج Takwah Lounge",
+     "place_id": "ChIJvX3nemMbwhUREvx3r1uLp6k",
+     "data_id": "0x15c21b637ae77dbd:0xa9a78b5baf77fc12",
+     "latlng": [
+      21.386928299999997,
+      39.7871404
+     ],
+     "rating": 4.7,
+     "reviews": 4845,
+     "price": null,
+     "type": "مطعم",
+     "address": "7795، الشوقية، مكة 24351 2377،",
+     "hours": {
+      "الخميس": "٦:٠٠ص–٢:٠٠ص",
+      "الجمعة": "٤:٠٠م–٢:٠٠ص",
+      "السبت": "٦:٠٠ص–٢:٠٠ص",
+      "الأحد": "٦:٠٠ص–٢:٠٠ص",
+      "الاثنين": "٦:٠٠ص–٢:٠٠ص",
+      "الثلاثاء": "٦:٠٠ص–٢:٠٠ص",
+      "الأربعاء": "٦:٠٠ص–٢:٠٠ص"
+     },
+     "open_state": "مغلق · يفتح عند الساعة ٦ ص",
+     "website": null,
+     "phone": "055 557 8078",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdzHbk3cuAA44R2sNOSexlr-lelaRHfbNX43h4yi9OK-XGH23O4jDUKpMFAVdkPbuNyH1QyKEqbcejKlDOZmEF9wIaINGsB1xevD4sjJjhlXtZNs9y15rXi6nKC8rzFK_dDONpu6zNZOs5c=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "مطاعم المضياف العربي",
+     "place_id": "ChIJq8c7LTobwhURVwcQMSCAsjU",
+     "data_id": "0x15c21b3a2d3bc7ab:0x35b2802031100757",
+     "latlng": [
+      21.3759713,
+      39.7975254
+     ],
+     "rating": 4.4,
+     "reviews": 4607,
+     "price": null,
+     "type": "مطعم",
+     "address": "الشوقية, مكة 24351",
+     "hours": {
+      "الخميس": "١٠:٠٠ص–٢:٠٠ص",
+      "الجمعة": "١٠:٠٠ص–٢:٠٠ص",
+      "السبت": "١٠:٠٠ص–٢:٠٠ص",
+      "الأحد": "١٠:٠٠ص–٢:٠٠ص",
+      "الاثنين": "١٠:٠٠ص–٢:٠٠ص",
+      "الثلاثاء": "١٠:٠٠ص–٢:٠٠ص",
+      "الأربعاء": "١٠:٠٠ص–٢:٠٠ص"
+     },
+     "open_state": "مغلق · يفتح عند الساعة ١٠ ص",
+     "website": "https://almedheaf.com/",
+     "phone": "9200 11618",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdvigBehdX5LYnzzCaif4HAOQT17OMEFnf_oDzgE6oFv8lQipnHfzSdvY_ejSqzrHWIj0_pTKcS96jiLxLm452kxUnPT5P-ltOfDKNYb77-OLvAdgGIu1nLdzDKCFXygzdB5dMNJX59lRsj=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Indian Zone",
+     "place_id": "ChIJnYoA7kcFwhURQ5rNiDkZpm4",
+     "data_id": "0x15c20547ee008a9d:0x6ea6193988cd9a43",
+     "latlng": [
+      21.3529976,
+      39.8947283
+     ],
+     "rating": 4.5,
+     "reviews": 4475,
+     "price": null,
+     "type": "Indian restaurant",
+     "address": "Ibrahim Al Joufaili, Makkah 24372",
+     "hours": {
+      "thursday": "12:30 PM–12:30 AM",
+      "friday": "1 PM–12:30 AM",
+      "saturday": "12:30 PM–12:30 AM",
+      "sunday": "12:30 PM–12:30 AM",
+      "monday": "12:30 PM–12:30 AM",
+      "tuesday": "12:30 PM–12:30 AM",
+      "wednesday": "12:30 PM–12:30 AM"
+     },
+     "open_state": "Closed · Opens 12:30 PM",
+     "website": "https://linktr.ee/indianzone",
+     "phone": "055 776 9703",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLed1FI0OryeaUauQh5N56geH4cDiakwM50UZvXrqjtPKaLpSg30cTXBe4w7TtXXD01NRsQpOkB9iH9NcHjHR3KeSBnSr1ySD35xQCVJBMvkGZ2bbw_SNvpA1dKIEeoKNAx1fEDRYA=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "وليمتي",
+     "place_id": "ChIJq32Mp0IbwhUR1bMvDBURL88",
+     "data_id": "0x15c21b42a78c7dab:0xcf2f11150c2fb3d5",
+     "latlng": [
+      21.439807,
+      39.793914699999995
+     ],
+     "rating": 4.1,
+     "reviews": 4395,
+     "price": null,
+     "type": "مطعم",
+     "address": "شارع الحجون, 2434 الإحرام مكة, 7891الضيافة 24221",
+     "hours": {
+      "الخميس": "٨:٠٠ص–٢:٠٠ص",
+      "الجمعة": "٨:٠٠ص–٢:٠٠ص",
+      "السبت": "٨:٠٠ص–٢:٠٠ص",
+      "الأحد": "٨:٠٠ص–٢:٠٠ص",
+      "الاثنين": "٨:٠٠ص–٢:٠٠ص",
+      "الثلاثاء": "٨:٠٠ص–٢:٠٠ص",
+      "الأربعاء": "٨:٠٠ص–٢:٠٠ص"
+     },
+     "open_state": "مغلق · يفتح عند الساعة ٨ ص",
+     "website": null,
+     "phone": "050 364 0000",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfqH2nxmhZch5sXS9vbYGybYkoANgglMpnwpF5Y_84PNTGomFdx6jvDF9vRWKMMwpM3cKQOE9YjghUitMg3Auohqq_OQrKHeo3fo22Tib0sUSeL7NPEYc_3J5d-lNvxQYPpkD4=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Seeneez Restaurant",
+     "place_id": "ChIJYYvZCeIFwhURHZARWZrQ9Ks",
+     "data_id": "0x15c205e209d98b61:0xabf4d09a5911901d",
+     "latlng": [
+      21.3568884,
+      39.8753607
+     ],
+     "rating": 4,
+     "reviews": 4197,
+     "price": null,
+     "type": "Family restaurant",
+     "address": "Ibrahim Al Joufaili, Makkah 24372",
+     "hours": {
+      "thursday": "12:30 PM–2:30 AM",
+      "friday": "12:30 PM–2:30 AM",
+      "saturday": "12:30 PM–1 AM",
+      "sunday": "12:30 PM–1 AM",
+      "monday": "12:30 PM–1 AM",
+      "tuesday": "12:30 PM–1 AM",
+      "wednesday": "12:30 PM–1 AM"
+     },
+     "open_state": "Closed · Opens 12:30 PM",
+     "website": "https://ellmenus.com/menu-seeneez-barbeque",
+     "phone": "053 605 5855",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdYTROlmzsBjZmNL4q01jzWsgZYKLAy40UzomyT1Q34ptInD7gYeXL-LjxYy3AdIInVJdsFyFpX66DVy9nBmztBLqT0GgdNmfMwg_JAa6j3yyRUmJXfP6FNiml7itxs4tm3KkU=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "مطعم ليلى اللبناني leila Lebanese restaurant",
+     "place_id": "ChIJ7TAKM_4HwhURpcL_EPy0aBM",
+     "data_id": "0x15c207fe330a30ed:0x1368b4fc10ffc2a5",
+     "latlng": [
+      21.3600589,
+      39.9056026
+     ],
+     "rating": 4.3,
+     "reviews": 3974,
+     "price": null,
+     "type": "مطعم مأكولات لبنانية",
+     "address": "8478 شارع الأمير سلطان بن عبدالعزيز، مكة 24372 5348،, مكة 24372",
+     "hours": {
+      "الخميس": "٨:٠٠ص–٣:٠٠ص",
+      "الجمعة": "١:٠٠م–٣:٠٠ص",
+      "السبت": "٨:٠٠ص–٣:٠٠ص",
+      "الأحد": "٨:٠٠ص–٣:٠٠ص",
+      "الاثنين": "٨:٠٠ص–٣:٠٠ص",
+      "الثلاثاء": "٨:٠٠ص–٣:٠٠ص",
+      "الأربعاء": "٨:٠٠ص–٣:٠٠ص"
+     },
+     "open_state": "مغلق · يفتح عند الساعة ٨ ص",
+     "website": "https://www.leila.sa/",
+     "phone": "9200 07826",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdj7LVw5pM8HpVJ5exmU3rWI2vnT0WMMXBtRYxM1TGKAlrWogY9nhTD4Iw1W5s4PtD7Uqlh4ZIBRwV2Zw6Ze-aSorzirUZXm_RLgOrC7BXMu7fT298YB6TvmoB6IX_mTkE3SwSpJCCC6Ks=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Kinara Indian Restaurant",
+     "place_id": "ChIJr-QqTmAbwhUR6lN1FQ92BcA",
+     "data_id": "0x15c21b604e2ae4af:0xc005760f157553ea",
+     "latlng": [
+      21.3976479,
+      39.790503699999995
+     ],
+     "rating": 4.6,
+     "reviews": 3282,
+     "price": null,
+     "type": "Indian restaurant",
+     "address": "حي الخالدية, MCKA3112، 3112 عثمان ابن عفان، 6335, Makkah 24232",
+     "hours": {
+      "thursday": "12 PM–2 AM",
+      "friday": "1 PM–2 AM",
+      "saturday": "12 PM–1 AM",
+      "sunday": "12 PM–1 AM",
+      "monday": "12 PM–1 AM",
+      "tuesday": "12 PM–1 AM",
+      "wednesday": "12 PM–1 AM"
+     },
+     "open_state": "Closed · Opens 12 PM",
+     "website": null,
+     "phone": "050 608 8010",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfFy2nBVe6FYhrSOo9vY0UnHUZ6jxv8iB1cXoJfFketaV2d0lVBbCw3iVnfxMM2-j-tE8vnQC9-YIzomo82kMcD3C7O4OiXS7QnEo3UDHHQISY6IpswDNVly4u37dliUctolfF9hA=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Zaitoon Restaurant",
+     "place_id": "ChIJg2ou47wFwhURQdI7ALsKjKA",
+     "data_id": "0x15c205bce32e6a83:0xa08c0abb003bd241",
+     "latlng": [
+      21.422602599999998,
+      39.820148599999996
+     ],
+     "rating": 4.9,
+     "reviews": 2024,
+     "price": null,
+     "type": "Restaurant",
+     "address": "Hilton Convention - Jabal Omar Hotel, 7123 Prince Mohammed Bin Salman Road, Ash Shubaikah, Makkah 24231",
+     "hours": {
+      "thursday": "12:30 PM–12:30 AM",
+      "friday": "12:30 PM–12:30 AM",
+      "saturday": "12:30 PM–12:30 AM",
+      "sunday": "12:30 PM–12:30 AM",
+      "monday": "12:30 PM–12:30 AM",
+      "tuesday": "12:30 PM–12:30 AM",
+      "wednesday": "12:30 PM–12:30 AM"
+     },
+     "open_state": "Closed · Opens 12:30 PM",
+     "website": null,
+     "phone": "053 326 8888",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdEFkaSNI1Orz8IxWG0mLcWw0bHSK0nmV6Sw9E7rQJCNo9450UOr_5-zc-vTUrwM8wd2TLzw4VdMg5MXtsHwTbPwy5YP7bIstSYK-lwolGaIsnFCWTEb9PvwLi7s89-aR43P_SqzfNk45I=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Dar Kurkum | دار كركم",
+     "place_id": "ChIJgUhg7t4bwhUR4In18kffWEg",
+     "data_id": "0x15c21bdeee604881:0x4858df47f2f589e0",
+     "latlng": [
+      21.4319071,
+      39.791877899999996
+     ],
+     "rating": 4.3,
+     "reviews": 1749,
+     "price": null,
+     "type": "Indian restaurant",
+     "address": "7088 Al Radwa, An Nuzhah, Makkah 24221",
+     "hours": {
+      "thursday": "1 PM–1 AM",
+      "friday": "1 PM–1 AM",
+      "saturday": "1 PM–1 AM",
+      "sunday": "1 PM–1 AM",
+      "monday": "1 PM–1 AM",
+      "tuesday": "1 PM–1 AM",
+      "wednesday": "1 PM–1 AM"
+     },
+     "open_state": "Closed · Opens 1 PM",
+     "website": "http://darkurkum.com/",
+     "phone": "012 548 1400",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdsDUKu2HBQK0ZV4jMFhoEdC7XY9SFDtElMFWPfsI1wD1KMm33T-LpWedG8tmJHprWMhhpr9v5vRyNfTBiK0H6_S4IQ6Zxy4LpaAa6azZMgDCSr73O08vJO6qrMygAz8BiuEpvZ=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "مطعم فخر البحار",
+     "place_id": "ChIJG4sWVO0bwhURNdQMbsKqC2M",
+     "data_id": "0x15c21bed54168b1b:0x630baac26e0cd435",
+     "latlng": [
+      21.3713151,
+      39.8051299
+     ],
+     "rating": 4.5,
+     "reviews": 1726,
+     "price": null,
+     "type": "مطعم",
+     "address": "حي, ابراهيم الخليل, الكعكية, مكة 24352",
+     "hours": {
+      "الخميس": "١٠:٠٠ص–٢:٠٠ص",
+      "الجمعة": "٩:٠٠ص–٢:٠٠ص",
+      "السبت": "١٠:٠٠ص–٢:٠٠ص",
+      "الأحد": "١٠:٠٠ص–٢:٠٠ص",
+      "الاثنين": "١٠:٠٠ص–٢:٠٠ص",
+      "الثلاثاء": "١٠:٠٠ص–٢:٠٠ص",
+      "الأربعاء": "١٠:٠٠ص–٢:٠٠ص"
+     },
+     "open_state": "مغلق · يفتح عند الساعة ١٠ ص",
+     "website": null,
+     "phone": "055 458 8134",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf3OTQ9YDf4eo3llOVhvHqtFIgZROFja-_t5oIVwtNpOqLXEiI-OIzFfz1i_i7QYBWjpDiJ59ecCvLp-jjI-xp9KIGvm_i6B1zyzBfmNmuba3_NoefyUx746N99Yv58RmQtb8Gc=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Shouq Al Sham Restaurant",
+     "place_id": "ChIJEXsUpswbwhURnAahyYhGGeA",
+     "data_id": "0x15c21bcca6147b11:0xe0194688c9a1069c",
+     "latlng": [
+      21.4012952,
+      39.7767431
+     ],
+     "rating": 4.4,
+     "reviews": 1719,
+     "price": null,
+     "type": "Restaurant",
+     "address": "Muhammad Salih Jamal, King Fahd, Makkah 24341",
+     "hours": {
+      "thursday": "6 AM–1 AM",
+      "friday": "6 AM–1 AM",
+      "saturday": "6 AM–1 AM",
+      "sunday": "6 AM–1 AM",
+      "monday": "6 AM–1 AM",
+      "tuesday": "6 AM–1 AM",
+      "wednesday": "6 AM–1 AM"
+     },
+     "open_state": "Closed · Opens 6 AM",
+     "website": null,
+     "phone": "054 220 9173",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLepgmbuDp3f6pneScaz_g9jJC6vsRDld_1yQIbFbmvDnsXrxEc9OQ5m5bqU4aiTuulXs_yUUERdQIBJSTDWRIKzNzUXK4ZigRHDBuo5551XyR3gl2Qh2B9DrsiF32f_CVl6yGc=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "مطاعم هرمان",
+     "place_id": "ChIJQQXv1Z4bwhURrJNqRctVjfg",
+     "data_id": "0x15c21b9ed5ef0541:0xf88d55cb456a93ac",
+     "latlng": [
+      21.4400625,
+      39.8004375
+     ],
+     "rating": 4.7,
+     "reviews": 1712,
+     "price": null,
+     "type": "مطعم",
+     "address": "الضيافة, مكة 24221",
+     "hours": {
+      "الخميس": "١١:٠٠ص–١٢:٠٠ص",
+      "الجمعة": "١:٠٠م–١٢:٠٠ص",
+      "السبت": "١١:٠٠ص–١٢:٠٠ص",
+      "الأحد": "١١:٠٠ص–١٢:٠٠ص",
+      "الاثنين": "١١:٠٠ص–١٢:٠٠ص",
+      "الثلاثاء": "١١:٠٠ص–١٢:٠٠ص",
+      "الأربعاء": "١١:٠٠ص–١٢:٠٠ص"
+     },
+     "open_state": "مغلق · يفتح عند الساعة ١١ ص",
+     "website": "https://linktr.ee/harmman",
+     "phone": "053 600 1973",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLexVFY9XqDg3COdfFPo8_yIMvrB4Ts3y4tDCkWUZRwkABlnyW1i7tG25t6Zmsp93F7wtsQD0lxS3DdXRcu1tpyYYqpAnAQ3o0kunFZAutWWPEkUtaTqloSefjSegwDLPm4GdpUkjn282Qs=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "شركة مطاعم بيت المذاق",
+     "place_id": "ChIJ3RNMgUYEwhURs8ECB4Xs6k0",
+     "data_id": "0x15c20446814c13dd:0x4deaec850702c1b3",
+     "latlng": [
+      21.3971189,
+      39.873595
+     ],
+     "rating": 4.1,
+     "reviews": 1207,
+     "price": null,
+     "type": "مطعم",
+     "address": "شارع الشيخ عبدالله خياط, الجامعة, مكة 24242",
+     "hours": {
+      "الخميس": "١١:٠٠ص–١:٠٠ص",
+      "الجمعة": "١٢:٣٠م–١:٠٠ص",
+      "السبت": "١١:٠٠ص–١:٠٠ص",
+      "الأحد": "١١:٠٠ص–١:٠٠ص",
+      "الاثنين": "١١:٠٠ص–١:٠٠ص",
+      "الثلاثاء": "١١:٠٠ص–١:٠٠ص",
+      "الأربعاء": "١١:٠٠ص–١:٠٠ص"
+     },
+     "open_state": "مغلق · يفتح عند الساعة ١١ ص",
+     "website": null,
+     "phone": "056 272 2446",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcE5_LUomNiENiXz87beccl8SrCLtMab93ayxxvsaf6_eKTXUztw-yAPo2LDbvsXFTnbUVbXR55hq1DP8Mtc-aCTSggcmFPgq_ICU44opX-JUeneSgrRYDWg53V91vjrZwUGjXmeQ=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Tandoori Restaurant Makkah مطعم تندوري باكستاني",
+     "place_id": "ChIJlw8zHwAFwhURn_88kCwwglM",
+     "data_id": "0x15c205001f330f97:0x5382302c903cff9f",
+     "latlng": [
+      21.389669599999998,
+      39.873640099999996
+     ],
+     "rating": 4.7,
+     "reviews": 1200,
+     "price": null,
+     "type": "Pakistani restaurant",
+     "address": "MEJA6771 3596 Al Shiekh Abdallah Ibn Danash, Al Jamiah, Makkah 24242",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": "059 516 1993",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdlKo6lzDkxJ57cncL_LCPrt_mInVz-elQVT0DOceTfBKcDukf1ZWgnbYtP9M2yxnq3gDCxjh5yCXIVQAI02q1si6vFHxVDUW07e5FGz6uv78JfcHexlxppqMPt4Ty6s-2hDVatLsZwd_M=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "مطعم شاوبر / SHAWBR RESTAURANT",
+     "place_id": "ChIJV3XLKYgbwhURUklQNW0ajGE",
+     "data_id": "0x15c21b8829cb7557:0x618c1a6d35504952",
+     "latlng": [
+      21.3768065,
+      39.793091
+     ],
+     "rating": 4.5,
+     "reviews": 1083,
+     "price": null,
+     "type": "Takeout restaurant",
+     "address": "شارع الدكتور عبدالقادر كوشك, Al Shoqiyah, Makkah 24351",
+     "hours": {
+      "thursday": "4 PM–3 AM",
+      "friday": "4 PM–3 AM",
+      "saturday": "4 PM–3 AM",
+      "sunday": "4 PM–3 AM",
+      "monday": "4 PM–3 AM",
+      "tuesday": "4 PM–3 AM",
+      "wednesday": "4 PM–3 AM"
+     },
+     "open_state": "Closed · Opens 4 PM",
+     "website": "https://solo.to/shawbr.sa",
+     "phone": "050 301 2020",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdsTqFPuasbqT-wsuwhQyT9F8V2J5Y-yothgoL-SF8efRc6CsMCxjEL4qDfpiGx_IJYAfL0ZL9jJPJycEjG0FL9i89WEKNUhO7wZTVx1esYeNtT0-0ynbg6Wuji0N3Xopg-bQ53WQ=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Butt Karahi Restaurant",
+     "place_id": "ChIJy-TXmiwbwhURBJc9W_IXaho",
+     "data_id": "0x15c21b2c9ad7e4cb:0x1a6a17f25b3d9704",
+     "latlng": [
+      21.3765286,
+      39.809771
+     ],
+     "rating": 4.6,
+     "reviews": 834,
+     "price": null,
+     "type": "Restaurant",
+     "address": "شارع أم المؤمنين أم سلمة, Al Kakiyyah, امام محطۃ الدریس, Makkah 24352",
+     "hours": {
+      "thursday": "4 AM–3 AM",
+      "friday": "4 AM–3 AM",
+      "saturday": "4 AM–3 AM",
+      "sunday": "4 AM–3 AM",
+      "monday": "4 AM–3 AM",
+      "tuesday": "4 AM–3 AM",
+      "wednesday": "4 AM–3 AM"
+     },
+     "open_state": "Open · Closes 3 AM",
+     "website": null,
+     "phone": "054 262 1831",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfr5MeQBvW078x9QOj8kBV2G1zdCFgonES_ASGs1h3sIELP39xr3FaUshD2DUAPkj04cXDay-WDSLnsajR-0a-PAd-sgCUudDbQXE8QXXhF65rNTBO6StpqrQ3pIhZkbmRAsRALNIFeHcv4=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Zaiqa Punjab Restaurant | Makkah",
+     "place_id": "ChIJc0v3Rz4FwhUR0agg8av8Llc",
+     "data_id": "0x15c2053e47f74b73:0x572efcabf120a8d1",
+     "latlng": [
+      21.4274103,
+      39.8558655
+     ],
+     "rating": 4.6,
+     "reviews": 787,
+     "price": null,
+     "type": "Restaurant",
+     "address": "Opposit Bin Dawood, Road, Makkah 23333",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": "056 911 0800",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcZKhE_uyxRRO7axTjQKH_-Rdwl4uxPoSf9o22rscOUY9jsrM0VUY6hAkfdbhrD6IGMiVV-XzyhM0LHVkfLffXVlY1TlfgxwiM__wPDYUe_Vo8SVuenV1Ujuq89Y3sB8PFWQkfOn1Po4Lt_=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Ziafat Restaurant Makkah ضيافت ريسٹورنٹ",
+     "place_id": "ChIJFx7EDw4FwhUR93RdmeaOrV0",
+     "data_id": "0x15c2050e0fc41e17:0x5dad8ee6995d74f7",
+     "latlng": [
+      21.3936155,
+      39.880378199999996
+     ],
+     "rating": 4.3,
+     "reviews": 744,
+     "price": null,
+     "type": "Restaurant",
+     "address": "Al Shaikh Abdullah khayat, Al Azizeyyah, Makkah 24242",
+     "hours": {
+      "thursday": "5:30 AM–2 AM",
+      "friday": "5:30 AM–2 AM",
+      "saturday": "5:30 AM–2 AM",
+      "sunday": "5:30 AM–2 AM",
+      "monday": "5:30 AM–2 AM",
+      "tuesday": "5:30 AM–2 AM",
+      "wednesday": "5:30 AM–2 AM"
+     },
+     "open_state": "Closed · Opens 5:30 AM",
+     "website": "http://www.ziafatrestaurant.com/",
+     "phone": "059 269 0336",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdrj2cieECnXjpxuxUxhSmsHktdUtYzAi7IaxFS2sK38OV5q0pl15QP5VhDjC8WW4SqXgTXezHkwETW3vQZib43JWintVD7tvWuTHFWqfpqI80ULWXoTLlSmlIgH56jcLv7XuItB-KXWyA=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "ROSSO Restaurant",
+     "place_id": "ChIJaRMDqR4FwhURfre6UwMTyEI",
+     "data_id": "0x15c2051ea9031369:0x42c8130353bab77e",
+     "latlng": [
+      21.4192221,
+      39.8253627
+     ],
+     "rating": 4,
+     "reviews": 661,
+     "price": null,
+     "type": "Restaurant",
+     "address": "Royal clock Tour P4, King Abdul Aziz - 38 Rd, Al Haram, Makkah 24231",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": "053 563 7571",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLca0GH3CTfs0aS3lMwOOKsLPapRfwJcmAYelRu0RsbCzgIN5hO9CgvrBeR1Y7CObH7Qo4KMOILDtHEhkAMSqReK8E4jaF1mnPZaFXlEFpJVOapYRxjbss6E7DLameFn6qIkM7lI6uQ4dK8j=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Spice Bowl",
+     "place_id": "ChIJV_3CxdAFwhUR18Rx4ViHKbc",
+     "data_id": "0x15c205d0c5c2fd57:0xb7298758e171c4d7",
+     "latlng": [
+      21.4192325,
+      39.825568
+     ],
+     "rating": 4.1,
+     "reviews": 650,
+     "price": null,
+     "type": "Restaurant",
+     "address": "Clock Towers, P4, Makkah 24243",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": "053 968 4480",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcN7hIclmdRB7JMcLXEY5dNHlsWPwwv5KfRh6lOUJdpnt_GJWTXydUoeyTpIFOv7Y940fTGux71Y-AAtCkHE6CI7sYpvki_pHbIqUiAW8VgFT4z-HiF8KyiIOs6YBGkCyhpTY9DFA=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Damba Resto & GraPARI Makkah",
+     "place_id": "ChIJnysDBwAFwhURaM6VWWiZ77M",
+     "data_id": "0x15c2050007032b9f:0xb3ef99685995ce68",
+     "latlng": [
+      21.419330199999997,
+      39.825626
+     ],
+     "rating": 4.4,
+     "reviews": 596,
+     "price": null,
+     "type": "Indonesian restaurant",
+     "address": "Diamond Tower, Al Haram, Clock Towers, P4, Makkah 24243, Makkah 24231",
+     "hours": {
+      "thursday": "6 AM–11:40 PM",
+      "friday": "6 AM–11:40 PM",
+      "saturday": "6 AM–11:40 PM",
+      "sunday": "6 AM–11:40 PM",
+      "monday": "6 AM–11:40 PM",
+      "tuesday": "6 AM–11:40 PM",
+      "wednesday": "6 AM–11:40 PM"
+     },
+     "open_state": "Closed · Opens 6 AM",
+     "website": null,
+     "phone": "050 922 4209",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf0BXEyOzk2oZ5AjTOtJUwjsC_gUbLzHbMMI6oJWio9zfSL-GHxzM6GQy4MHTNVUZN3Oy5P9BNQUlMVofvXYywCc7lWEHFus3bOF1qrkxHihQS_2QTaS4-2nfyPYj18TXj7jj-zDvIOi3va=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Al Bayt Restaurant",
+     "place_id": "ChIJ5aHAu7cEwhURVwM0IxYq7B4",
+     "data_id": "0x15c204b7bbc0a1e5:0x1eec2a1623340357",
+     "latlng": [
+      21.419495299999998,
+      39.8262119
+     ],
+     "rating": 4,
+     "reviews": 466,
+     "price": null,
+     "type": "Restaurant",
+     "address": "Ajyad Street, Abraj Al Bait, Makkah",
+     "hours": {
+      "thursday": "6–10 AM, 7–11 PM",
+      "friday": "6 AM–11 PM",
+      "saturday": "6–10 AM, 7–11 PM",
+      "sunday": "6–10 AM, 7–11 PM",
+      "monday": "6–10 AM, 7–11 PM",
+      "tuesday": "6–10 AM, 7–11 PM",
+      "wednesday": "6–10 AM, 7–11 PM"
+     },
+     "open_state": "Closed · Opens 6 AM",
+     "website": "https://www.rotana.com/rayhaanhotelandresorts/kingdomofsaudiarabia/makkah/almarwarayhaanbyrotana/diningout/albayt?utm_source=google&utm_medium=local&utm_campaign=al-bayt",
+     "phone": "012 571 4444",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfqIc_ue25l-3B3dT1Q-NQ1Xay6P5i2g-Ewbg0LA2eQbDGCPlvzU0ZuCt1XVCXlMnREq0kfbGi-cYJ-0cZDEWwW3xa1_E4AS0NvupBbxNHdXILctXC0Hp0oqwtna0RIsxNOXCF14A=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "AL RAWAQ PAKISTANI RESTAURANT",
+     "place_id": "ChIJXz0K-swbwhURxLJUOTsMNHE",
+     "data_id": "0x15c21bccfa0a3d5f:0x71340c3b3954b2c4",
+     "latlng": [
+      21.427780199999997,
+      39.8095424
+     ],
+     "rating": 4,
+     "reviews": 435,
+     "price": null,
+     "type": "Pakistani restaurant",
+     "address": "Al Mansur, At Taysir, Makkah 24231",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": "https://www.alrawaqresturant.com/",
+     "phone": "057 457 3405",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf98hHx31BUcK0k28r2uUD5B518yuxpTH5wsWgAgq_z1DGc4zs9q-lEIttqRkIizEDRdQHdpfIYhneNuvu_8-6_2C1vtPNlus2r2_cDhSpXylT90iU5U-6zVgVVhwU8VidBBVn7-NifQUpC=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Taj masala restaurant Batha Quraish Makkah",
+     "place_id": "ChIJi2oRXaoFwhUR8cKb2mDyZUE",
+     "data_id": "0x15c205aa5d116a8b:0x4165f260da9bc2f1",
+     "latlng": [
+      21.365906199999998,
+      39.825536
+     ],
+     "rating": 4.5,
+     "reviews": 435,
+     "price": null,
+     "type": "Restaurant",
+     "address": "بجوار سليق الديرة, Batha Quraish, Makkah 24361",
+     "hours": {
+      "thursday": "5 AM–1 AM",
+      "friday": "5 AM–1 AM",
+      "saturday": "5 AM–1 AM",
+      "sunday": "5 AM–1 AM",
+      "monday": "5 AM–1 AM",
+      "tuesday": "5 AM–1 AM",
+      "wednesday": "5 AM–1 AM"
+     },
+     "open_state": "Closed · Opens 5 AM",
+     "website": null,
+     "phone": "056 558 1927",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfYmj0zdCaccxg_PqgpZXFixR_1k0owF0a0Q9zv0Gn2excn2xZhsny7W3d5rI5EFbozJSd-N7jBdHT6OQpe35PoetLGiobNHUy3Xg19KVfB7s8ErS3McVWRFjlCwyVE0uOaNyJF2g=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Baytoti | بيتوتي",
+     "place_id": "ChIJN-H81RQFwhURybcmt9GqhtU",
+     "data_id": "0x15c20514d5fce137:0xd586aad1b726b7c9",
+     "latlng": [
+      21.419294,
+      39.825852
+     ],
+     "rating": 4.5,
+     "reviews": 377,
+     "price": null,
+     "type": "Chinese restaurant",
+     "address": "P4, Food Court, Makkah Tower, Al Haram, Makkah 24231",
+     "hours": {
+      "thursday": "10 AM–4 AM",
+      "friday": "10 AM–4 AM",
+      "saturday": "10 AM–4 AM",
+      "sunday": "10 AM–4 AM",
+      "monday": "10 AM–4 AM",
+      "tuesday": "10 AM–4 AM",
+      "wednesday": "10 AM–4 AM"
+     },
+     "open_state": "Closed · Opens 10 AM",
+     "website": "https://baytoti.com/",
+     "phone": "9200 07741",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe_O6Q48LUUl1DVSmHofLfVTIpjb_6W_bcNhz22Reyf1blLna7pA-QOZ1GyqcjGLNu_1ib9JhcxpiJBblj6uDLyGcLRU-3lMxKCgmrrawsjV0b4AIOe9tmRwzOV4VFsPcoQkvfEx4aJKfX6=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Al Baraka Restaurant",
+     "place_id": "ChIJha7nJAAFwhUR6QTE6YApbzI",
+     "data_id": "0x15c2050024e7ae85:0x326f2980e9c404e9",
+     "latlng": [
+      21.4189601,
+      39.8251183
+     ],
+     "rating": 4.2,
+     "reviews": 337,
+     "price": null,
+     "type": "Uyghur cuisine restaurant",
+     "address": "Al Haram, Makkah 24231",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd5sF2a9v8wD65UFZCaP9tMruah1PPING_8-TBJBfRyZJSUZGZ3PMSkspSjo5F9ZAl_JrUCBP6_JH2P5pr-ZYksdF4pd0c_ujdBphE69tvLwPcqnogzs4nWxXECWworWWtryn1hyRnCVsg=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Jubilee Restaurant Makkah",
+     "place_id": "ChIJf522BC0bwhURanq0fMepd3A",
+     "data_id": "0x15c21b2d04b69d7f:0x7077a9c77cb47a6a",
+     "latlng": [
+      21.370012,
+      39.8046078
+     ],
+     "rating": 4.6,
+     "reviews": 270,
+     "price": null,
+     "type": "Restaurant",
+     "address": "Near market masjid, Al Kakiyyah, Makkah 24352",
+     "hours": {
+      "thursday": "5 AM–2 AM",
+      "friday": "5 AM–2 AM",
+      "saturday": "5 AM–1 AM",
+      "sunday": "5 AM–1 AM",
+      "monday": "5 AM–1 AM",
+      "tuesday": "5 AM–1 AM",
+      "wednesday": "5 AM–1 AM"
+     },
+     "open_state": "Closed · Opens 5 AM",
+     "website": null,
+     "phone": "050 978 6999",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLddm8zWf6feDIUBZpN-1wxfRLVuaIzAlr1dkHRUWAU-NiDGJFFNMurRemQ1f7u9eqJzK7wzBwoj9o8oSJJhTquN5bhwTCD0jKKqU0LpmteUwNep22zItodBx4ltbWWSTtWRwC92Pi5Z7D0=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "UZBEK Foods",
+     "place_id": "ChIJre7iCAAFwhURZ39exlsFsA0",
+     "data_id": "0x15c2050008e2eead:0xdb0055bc65e7f67",
+     "latlng": [
+      21.418889,
+      39.826389
+     ],
+     "rating": 4.3,
+     "reviews": 231,
+     "price": null,
+     "type": "Asian restaurant",
+     "address": "Diamond Tower, The Clock Towers (Burj Al Sa’a), P3, Foodcourt, Makkah 24231",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": "055 025 1616",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeVaeoxqfnazMwDPVUKrfhumW_GcwAOJR993H4sRF6gnp2bT9f8Oi3r0TxADm_lEows3cxjagPBQXbjR9hYnbBOiEZ4nlxNRr3nLpVhL_tJxxnlb6t5eGlVDPa2_7OCuERWvuA4=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "ALRAWAQ MAKKAH RESTAURANT مطعم الرواق مكة",
+     "place_id": "ChIJwW7JBgAbwhURyhH5hGBF-Sc",
+     "data_id": "0x15c21b0006c96ec1:0x27f9456084f911ca",
+     "latlng": [
+      21.4246716,
+      39.7961868
+     ],
+     "rating": 4.7,
+     "reviews": 222,
+     "price": null,
+     "type": "Restaurant",
+     "address": "6263 شارع 309, Az Zahra, MCNA2752، 2752, Makkah 24221",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": "https://linktr.ee/alrawaqmakkah",
+     "phone": "053 999 5181",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdXHpn0iG563I5oHW7ObFlEUFJQXq26yXn0kiEmyHqSkSScUNNIAtff2BNCabPl3otx5RVrW8pqk3ze_NMprcOkeZ_BZNjHkfTllEAiST5KNb_2-wcCqEUKJxA2SAYI8wc4pZHNnDzdeaTB=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Saddiq restaurant",
+     "place_id": "ChIJG3zhbAAbwhURsP2-ybT8pf4",
+     "data_id": "0x15c21b006ce17c1b:0xfea5fcb4c9befdb0",
+     "latlng": [
+      21.3797622,
+      39.8058334
+     ],
+     "rating": 4.3,
+     "reviews": 209,
+     "price": null,
+     "type": "Restaurant",
+     "address": "Ibrahim Al Khalil, Al Shoqiyah, Makkah 24223",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": "054 803 7352",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeOP7rL6_811ozWfsfMfrBMV5puWVTIdDhO0Yn3EkGYzxJEq8Lrs0zoR8QivrUrkt3OGwVEBTt2uJftg9PY2n1dITJNooYaeV9SluTDQn8HSvrke59MjJiC1XUXWLOQCQfPdDt9LZ8J8BeB=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "AlForno Restaurant",
+     "place_id": "ChIJUQm1CXIbwhURqGCJPJYsAnM",
+     "data_id": "0x15c21b7209b50951:0x73022c963c8960a8",
+     "latlng": [
+      21.4206045,
+      39.8219336
+     ],
+     "rating": 4.5,
+     "reviews": 187,
+     "price": null,
+     "type": "Restaurant",
+     "address": "Ibrahim Al Khalil Rd, Street, Jabal Omar, Makkah 21955",
+     "hours": {
+      "thursday": "1–3:30 PM, 7–11 PM",
+      "friday": "1–3:30 PM, 7–11 PM",
+      "saturday": "1–3:30 PM, 7–11 PM",
+      "sunday": "1–3:30 PM, 7–11 PM",
+      "monday": "1–3:30 PM, 7–11 PM",
+      "tuesday": "1–3:30 PM, 7–11 PM",
+      "wednesday": "1–3:30 PM, 7–11 PM"
+     },
+     "open_state": "Closed · Opens 1 PM",
+     "website": "https://www.hyattrestaurants.com/en/makkah/restaurant/alforno",
+     "phone": "012 577 1234",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdm3YG2Wky_is0612cg93ZOt_Cr3z5s7iZCEkdmo5fBMOszIU-oEUrOPqALLi16zXL93kOgyjCjDG7VeLCopIAn0agjswPZ1BxMzzbM2UOZ8XD75zcjXfXH9B2m-0HpB-dLpY5wUA=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Bangladesh Restaurant makkah",
+     "place_id": "ChIJacPAEHAFwhUR7IrQ3It2cP0",
+     "data_id": "0x15c2057010c0c369:0xfd70768bdcd08aec",
+     "latlng": [
+      21.4146599,
+      39.8229604
+     ],
+     "rating": 4.1,
+     "reviews": 162,
+     "price": null,
+     "type": "Restaurant",
+     "address": "Al Hajlah, Makkah 24231",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": "057 649 6001",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdHB4vVvkERJmdvqHnP1btGQ1psmAdR31YbV5tmKWZzx9juwoxM_x_g7MppTIpF4LTWh_kncRf22sNHe4Yd9i9XH2xSS_p84dGPHFNMpyeh54t6XSwXXR_K8I0wpoPn0h5ezIRvDA=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Al Ruwad",
+     "place_id": "ChIJ-fEAIbgEwhURQz2f5YhFyzk",
+     "data_id": "0x15c204b82100f1f9:0x39cb4588e59f3d43",
+     "latlng": [
+      21.420939999999998,
+      39.83184
+     ],
+     "rating": 4.3,
+     "reviews": 151,
+     "price": null,
+     "type": "Restaurant",
+     "address": "Ajyad St, Endowment, King Abdul Aziz, Makkah",
+     "hours": {
+      "thursday": "1–4 PM, 7–11 PM",
+      "friday": "1–4 PM, 7–11 PM",
+      "saturday": "1–4 PM, 7–11 PM",
+      "sunday": "1–4 PM, 7–11 PM",
+      "monday": "1–4 PM, 7–11 PM",
+      "tuesday": "1–4 PM, 7–11 PM",
+      "wednesday": "1–4 PM, 7–11 PM"
+     },
+     "open_state": "Closed · Opens 1 PM",
+     "website": "https://all.accor.com/hotel/A5B9/index.ar.shtml",
+     "phone": "012 571 8000",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcBzScsLGlEAvnZb1Oz1NElrxtgblduo9RlWaG2kxdg7NQiyA2Zz7Qc9AV3pUTCHX7ceZsMTLHm94JrZz-WAkR6ULSOL6VjfHp0cIDWwDKhoynhA0dPNBkZyoueF8S7MUN04FZWPg=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "KARACHI TASTE RESTAURANT (Makkah",
+     "place_id": "ChIJB5vb7sQFwhUR7E5Z1G2Q3v4",
+     "data_id": "0x15c205c4eedb9b07:0xfede906dd4594eec",
+     "latlng": [
+      21.3920162,
+      39.8781629
+     ],
+     "rating": 4.4,
+     "reviews": 148,
+     "price": null,
+     "type": "Pakistani restaurant",
+     "address": "NEAR AL HIDAYA TOWER, Building no.1142, IBN ALSAQEEM ST, Al Jamiah, Makkah 24242",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": "https://wa.me/966549745282",
+     "phone": "054 974 5282",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcRqaqaaRi3neJlbPK0mxLBKCXd2hV5XTxCuSOLwrYV9V1PVJGFaGvObA4GhHApH3G471ZaQ22RNGHdFaiUFDsz8lhq9LgsK39LbYZKUsujmJBAQeizW2GMSObenUFJeDCUkMOEglhhmARn=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Lagenda Restaurant",
+     "place_id": "ChIJKZMFI7YEwhUR-W5ATeRqnwg",
+     "data_id": "0x15c204b623059329:0x89f6ae44d406ef9",
+     "latlng": [
+      21.4185619,
+      39.823409999999996
+     ],
+     "rating": 4.3,
+     "reviews": 137,
+     "price": null,
+     "type": "Restaurant",
+     "address": "CR9F+C9F, Al Hajlah, Makkah 24231",
+     "hours": {
+      "thursday": "6:30 AM–12 AM",
+      "friday": "6:30 AM–12 AM",
+      "saturday": "6:30 AM–12 AM",
+      "sunday": "6:30 AM–12 AM",
+      "monday": "6:30 AM–12 AM",
+      "tuesday": "6:30 AM–12 AM",
+      "wednesday": "6:30 AM–12 AM"
+     },
+     "open_state": "Closed · Opens 6:30 AM",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeggQ_540BnKEp_14l8NWYCj-oaKsIVClSntwqXv6K575AB5BMpRRGXV2I3unMaxoh3WleXS3fPx9-_ndbdhy4TWorvZL1NOQxKtGEKFzRLybrxmXo52LaKQuSDA13cQQOyHREq2g=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Zamzam Restaurant",
+     "place_id": "ChIJxXXMcp0FwhURyR2RcT2-vY4",
+     "data_id": "0x15c2059d72cc75c5:0x8ebdbe3d71911dc9",
+     "latlng": [
+      21.413002499999997,
+      39.8240287
+     ],
+     "rating": 4.2,
+     "reviews": 123,
+     "price": null,
+     "type": "Restaurant",
+     "address": "4061 حي, Al Hajlah, MALA6198، 6198 شارع 21, Makkah 24231",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLffk_kD23i0EspHtvAzAjLC0UnDY8E4BGjHfiW6SIFbBqwj6cQvn2Q5-wrMAcPHYitQ5svVPeXTM1elTvZo53fC2SsiI7ok1BDYVNUdOLj188_AHpJJC3geIGpIlWCbc9Zekbg=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Al Meraaj Restaurant",
+     "place_id": "ChIJo03nDrYEwhURCbCqxSRCvFE",
+     "data_id": "0x15c204b60ee74da3:0x51bc4224c5aab009",
+     "latlng": [
+      21.4197682,
+      39.822275
+     ],
+     "rating": 4.4,
+     "reviews": 111,
+     "price": null,
+     "type": "Restaurant",
+     "address": "حي, Ibrahim Al Khalil, Misfalah, Makkah 24231",
+     "hours": {
+      "thursday": "6–10 AM, 1–4 PM, 7–11 PM",
+      "friday": "6–10 AM, 1–4 PM, 7–11 PM",
+      "saturday": "6–10 AM, 1–4 PM, 7–11 PM",
+      "sunday": "6–10 AM, 1–4 PM, 7–11 PM",
+      "monday": "6–10 AM, 1–4 PM, 7–11 PM",
+      "tuesday": "6–10 AM, 1–4 PM, 7–11 PM",
+      "wednesday": "6–10 AM, 1–4 PM, 7–11 PM"
+     },
+     "open_state": "Closed · Opens 6 AM",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeEcbNvkQ75IaoMxlmHu1XIOe-spPRVm9FqOs27XjCU_pdHDnpSvXpyR4GODWc-wKZuImt5c-XfNdYC6mAVro7s6JmBmLqfIWKhP3FmDNDWlez6wy2LBryxchtV5rJ0xCkFsXar=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "AL DIRA",
+     "place_id": "ChIJGwBZgHIFwhURQU9-QA60Ln4",
+     "data_id": "0x15c205728059001b:0x7e2eb40e407e4f41",
+     "latlng": [
+      21.4181021,
+      39.8255544
+     ],
+     "rating": 4.5,
+     "reviews": 100,
+     "price": null,
+     "type": "Restaurant",
+     "address": "King Abdul Aziz - 38 Rd, Endowment, Makkah 24231",
+     "hours": {
+      "thursday": "6–10:30 AM, 7–11 PM",
+      "friday": "6–10:30 AM, 7–11 PM",
+      "saturday": "6–10:30 AM, 7–11 PM",
+      "sunday": "6–10:30 AM, 7–11 PM",
+      "monday": "6–10:30 AM, 7–11 PM",
+      "tuesday": "6–10:30 AM, 7–11 PM",
+      "wednesday": "6–10:30 AM, 7–11 PM"
+     },
+     "open_state": "Closed · Opens 6 AM",
+     "website": "https://all.accor.com/hotel/A5F2/index.en.shtml",
+     "phone": "012 571 7777",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd3EkYfihM_02oq5ZMclGzF1ULYUQlM_JOgL0PbXiV4S8exqG6p1tAd-UjbpbGPfcfaFMvQs363Wzr8op3F-XH8dBQ4wCSIbHnZvnlnuWqfuACAgzDDuubJ-eh6iAiAGYs7U0u1=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "ATYAF",
+     "place_id": "ChIJTZCNQNMFwhURNGFpQpUUkzw",
+     "data_id": "0x15c205d3408d904d:0x3c93149542696134",
+     "latlng": [
+      21.418123599999998,
+      39.825562
+     ],
+     "rating": 4.8,
+     "reviews": 98,
+     "price": null,
+     "type": "Restaurant",
+     "address": "King Abdul Aziz - 38 Rd, Endowment, Makkah 24231",
+     "hours": {
+      "thursday": "1–4 PM, 7–11 PM",
+      "friday": "1–4 PM, 7–11 PM",
+      "saturday": "1–4 PM, 7–11 PM",
+      "sunday": "1–4 PM, 7–11 PM",
+      "monday": "1–4 PM, 7–11 PM",
+      "tuesday": "1–4 PM, 7–11 PM",
+      "wednesday": "1–4 PM, 7–11 PM"
+     },
+     "open_state": "Closed · Opens 1 PM",
+     "website": "https://all.accor.com/hotel/A5F2/index.ar.shtml",
+     "phone": "012 571 7777",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcluqvLPeMRjvxnq2PSg6jWL255K4yMYJ-w2b84slweEMJQyxju7DcenceTv6cNQsl2Wit78a1DX458ThWuCMuyjxdOgktsVCszZSt8qwLqXRZRNzEcEgitlqz5Uqe9WZXv-4eDIg=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Hajar Restaurant",
+     "place_id": "ChIJb9uPyLUFwhURSjpLroSNs_c",
+     "data_id": "0x15c205b5c88fdb6f:0xf7b38d84ae4b3a4a",
+     "latlng": [
+      21.4191762,
+      39.824540999999996
+     ],
+     "rating": 4.4,
+     "reviews": 95,
+     "price": null,
+     "type": "Restaurant",
+     "address": "Diamond Tower, Mövenpick Hotel & Residences Hajar Tower, Makkah 21995",
+     "hours": {
+      "thursday": "6 AM–10:30 PM",
+      "friday": "6 AM–10:30 PM",
+      "saturday": "6 AM–10:30 PM",
+      "sunday": "6 AM–10:30 PM",
+      "monday": "6 AM–10:30 PM",
+      "tuesday": "6 AM–10:30 PM",
+      "wednesday": "6 AM–10:30 PM"
+     },
+     "open_state": "Closed · Opens 6 AM",
+     "website": "https://movenpick.accor.com/en/middle-east/saudi-arabia/makkah/hotel-makkah.html?utm_source=google&utm_medium=local&utm_campaign=glocal-hajar-restaurant",
+     "phone": "012 571 7171",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfRipPBTLoyGdPW9CFut_c_ZlNpA_d0RUlXjXB-NU4vJU59GbTgD_VdoSTd4KchV3Bkuu7FHXssy7DF9d8qqZLTNOOWpHVx0VyQdYAwr-yOlSbrh6cThx-5Kpb7FA1dtus71ukK=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Matam Mumtaz",
+     "place_id": "ChIJ-SCTDlYFwhURN88d7qz53mM",
+     "data_id": "0x15c205560e9320f9:0x63def9acee1dcf37",
+     "latlng": [
+      21.409733499999998,
+      39.819778
+     ],
+     "rating": 4,
+     "reviews": 92,
+     "price": null,
+     "type": "Pakistani restaurant",
+     "address": "Ibrahim Al Khalil Rd, Misfalah, Makkah 24233",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": "050 926 9394",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcG7V_9bNdqTR_WTYBQsNDbQdg2tVFfRUq8YEtFfvbiIcrOxsy_Qsbvgcou8MGPY9OduI0HGrN7OXrMLc6zHEe0yzpR8qFcSPT3wiaJEnFhRPMbUoD-CQhnXVuM4j3GF9d9sidJzA=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Al Rehab Restaurant",
+     "place_id": "ChIJPX0EdwAFwhURVsfv1ftDRCA",
+     "data_id": "0x15c2050077047d3d:0x204443fbd5efc756",
+     "latlng": [
+      21.4211627,
+      39.822679099999995
+     ],
+     "rating": 4.2,
+     "reviews": 89,
+     "price": null,
+     "type": "Restaurant",
+     "address": "7089 Ibrahim Al Khalil Rd, Al Hajlah, Makkah 24231",
+     "hours": {
+      "thursday": "12:30–3:30 PM, 7–10:30 PM",
+      "friday": "12:30–3:30 PM, 7–10:30 PM",
+      "saturday": "12:30–3:30 PM, 7–10:30 PM",
+      "sunday": "12:30–3:30 PM, 7–10:30 PM",
+      "monday": "12:30–3:30 PM, 7–10:30 PM",
+      "tuesday": "12:30–3:30 PM, 7–10:30 PM",
+      "wednesday": "12:30–3:30 PM, 7–10:30 PM"
+     },
+     "open_state": "Closed · Opens 12:30 PM",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLelN-eMxWGBA5G1bRF50YldnIJregrYqY40d-mDQqYtpz4N3R-7Xpk8UFDgudeXh0FjuhB51f5n5rWLIif93uH7iq2niY8ymY_EFs504Cwnvl3A5E2kbprx1DY5yCBxyY-oeWgiQUpyfi7w=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Shaheer Lahori Restaurant",
+     "place_id": "ChIJJdhLUF4FwhURqK48VvD6JfU",
+     "data_id": "0x15c2055e504bd825:0xf525faf0563caea8",
+     "latlng": [
+      21.410759499999998,
+      39.820420999999996
+     ],
+     "rating": 4.4,
+     "reviews": 86,
+     "price": null,
+     "type": "Restaurant",
+     "address": "3267 Ibrahim Al Khalil, حي جرهم, MCIC8800, 8800, Makkah 24233",
+     "hours": {
+      "thursday": "5 AM–1 AM",
+      "friday": "5 AM–1 AM",
+      "saturday": "5 AM–1 AM",
+      "sunday": "5 AM–1 AM",
+      "monday": "5 AM–1 AM",
+      "tuesday": "5 AM–1 AM",
+      "wednesday": "5 AM–1 AM"
+     },
+     "open_state": "Closed · Opens 5 AM",
+     "website": null,
+     "phone": "059 558 7752",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdqE3_3SZRn33JQV2OvkvK4wTpwaY8nqvRG8Ul7OkI9tuQR6WozNctfQZ8szIKsGTz7BWRSIJcM0K5hkYUjXBS5zwcz3EJ0yN3lGE39nEziHLdB_FGYwkA-vgrj-86JysMJRiBswTJSnDfJ=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "AL MAJLIS",
+     "place_id": "ChIJjUd-l7cEwhURZn3xINcHqGE",
+     "data_id": "0x15c204b7977e478d:0x61a807d720f17d66",
+     "latlng": [
+      21.420720199999998,
+      39.8296004
+     ],
+     "rating": 4.3,
+     "reviews": 80,
+     "price": null,
+     "type": "Restaurant",
+     "address": "King Abdul Aziz - 38 Rd, Endowment, Makkah 24231",
+     "hours": {
+      "thursday": "12 AM–4 PM",
+      "friday": "12 AM–4 PM",
+      "saturday": "12 AM–4 PM",
+      "sunday": "12 AM–4 PM",
+      "monday": "12 AM–4 PM",
+      "tuesday": "12 AM–4 PM",
+      "wednesday": "12 AM–4 PM"
+     },
+     "open_state": "Open · Closes 4 PM",
+     "website": "https://all.accor.com/hotel/A5E4/index.ar.shtml",
+     "phone": "012 571 7888",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdMMHj00IHrMQ8EfKIGotWw2sCGhfYmY1upGUZVuXkzeuLXpdNr0qSZKoKHb9AsnAMT-6qBqH_yICnDq4Okk979wHsGgszYD-4mj8mp_Qv4m_lORSsPRuvnoVUhxIuxBK_tVU8n=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Alqandeel Restaurant",
+     "place_id": "ChIJj0FB1LUEwhURR8GtU-cUY1E",
+     "data_id": "0x15c204b5d441418f:0x516314e753adc147",
+     "latlng": [
+      21.4213609,
+      39.8216696
+     ],
+     "rating": 4.4,
+     "reviews": 55,
+     "price": null,
+     "type": "Restaurant",
+     "address": "7089 Ibrahim Al Khalil, Ash Shubaikah, Makkah 24231",
+     "hours": {
+      "thursday": "6 AM–11:30 PM",
+      "friday": "6 AM–11:30 PM",
+      "saturday": "6 AM–11:30 PM",
+      "sunday": "6 AM–11:30 PM",
+      "monday": "6 AM–11:30 PM",
+      "tuesday": "6 AM–11:30 PM",
+      "wednesday": "6 AM–11:30 PM"
+     },
+     "open_state": "Closed · Opens 6 AM",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfnjietx9S0R9ZvGSgvaFLED7mhGqpzGP-09HHNLO0vLsmUz_7Ny_yZy8c0VbFWV8w7-BpY8qMIpLL35AL-aYC4UAwODACDogfeDDtDnHgBwewvRlvHvnFKmhiHuTNYDgnOvG9tCg=w1000-h1000-c-n",
+     "permanently_closed": false
+    }
+   ]
+  },
+  "cafe": {
+   "ours": 7,
+   "google": 69,
+   "coverage_pct": {
+    "rating": 100,
+    "hours": 91,
+    "thumbnail": 99,
+    "website": 57
+   },
+   "matched": [],
+   "closed": [],
+   "pin_conflicts": [
+    {
+     "ours": "makkah-r13",
+     "ours_name": "بارنز",
+     "google_name": "Barn's | بارنز",
+     "km": 16.5,
+     "ours_latlng": [
+      21.41,
+      39.865
+     ],
+     "google_latlng": [
+      21.3915295,
+      39.7070021
+     ]
+    },
+    {
+     "ours": "makkah-r14",
+     "ours_name": "بارنز",
+     "google_name": "Barn's | بارنز",
+     "km": 16.6,
+     "ours_latlng": [
+      21.453,
+      39.8535
+     ],
+     "google_latlng": [
+      21.3915295,
+      39.7070021
+     ]
+    },
+    {
+     "ours": "makkah-r25",
+     "ours_name": "بارنز",
+     "google_name": "Barn's | بارنز",
+     "km": 16.1,
+     "ours_latlng": [
+      21.417671,
+      39.859646
+     ],
+     "google_latlng": [
+      21.3915295,
+      39.7070021
+     ]
+    }
+   ],
+   "near_check": [
+    {
+     "ours": "makkah-r12",
+     "ours_name": "د. كيف",
+     "google_name": "Spice Bowl",
+     "m": 85,
+     "score": 0.13
+    },
+    {
+     "ours": "makkah-r12",
+     "ours_name": "د. كيف",
+     "google_name": "Al Baraka Restaurant",
+     "m": 68,
+     "score": 0.25
+    },
+    {
+     "ours": "makkah-r12",
+     "ours_name": "د. كيف",
+     "google_name": "ROSSO Restaurant",
+     "m": 66,
+     "score": 0.29
+    },
+    {
+     "ours": "makkah-r12",
+     "ours_name": "د. كيف",
+     "google_name": "Makkah",
+     "m": 85,
+     "score": 0.0
+    },
+    {
+     "ours": "makkah-r12",
+     "ours_name": "د. كيف",
+     "google_name": "Al Firdaous Restaurant",
+     "m": 44,
+     "score": 0.2
+    },
+    {
+     "ours": "makkah-r12",
+     "ours_name": "د. كيف",
+     "google_name": "Damba Resto & GraPARI Makkah",
+     "m": 88,
+     "score": 0.19
+    },
+    {
+     "ours": "makkah-r12",
+     "ours_name": "د. كيف",
+     "google_name": "Lounge 99",
+     "m": 101,
+     "score": 0.14
+    },
+    {
+     "ours": "makkah-r12",
+     "ours_name": "د. كيف",
+     "google_name": "Al Bayt Restaurant",
+     "m": 146,
+     "score": 0.0
+    },
+    {
+     "ours": "makkah-r12",
+     "ours_name": "د. كيف",
+     "google_name": "Laundry Service and Restaurants",
+     "m": 53,
+     "score": 0.24
+    },
+    {
+     "ours": "makkah-r12",
+     "ours_name": "د. كيف",
+     "google_name": "Baytoti | بيتوتي",
+     "m": 111,
+     "score": 0.21
+    },
+    {
+     "ours": "makkah-r12",
+     "ours_name": "د. كيف",
+     "google_name": "Hajar Restaurant",
+     "m": 45,
+     "score": 0.29
+    },
+    {
+     "ours": "makkah-r12",
+     "ours_name": "د. كيف",
+     "google_name": "Cafe Moment",
+     "m": 109,
+     "score": 0.0
+    },
+    {
+     "ours": "makkah-r12",
+     "ours_name": "د. كيف",
+     "google_name": "BREW92",
+     "m": 58,
+     "score": 0.25
+    },
+    {
+     "ours": "makkah-r12",
+     "ours_name": "د. كيف",
+     "google_name": "95 Celsius Makkah",
+     "m": 116,
+     "score": 0.13
+    },
+    {
+     "ours": "makkah-r12",
+     "ours_name": "د. كيف",
+     "google_name": "Archi Makkah Tower | ارتشي",
+     "m": 116,
+     "score": 0.18
+    },
+    {
+     "ours": "makkah-r12",
+     "ours_name": "د. كيف",
+     "google_name": "1/2 M Cafe",
+     "m": 104,
+     "score": 0.2
+    },
+    {
+     "ours": "makkah-r12",
+     "ours_name": "د. كيف",
+     "google_name": "Tim Hortons - Abraj Albait GF",
+     "m": 123,
+     "score": 0.07
+    },
+    {
+     "ours": "makkah-r12",
+     "ours_name": "د. كيف",
+     "google_name": "Coffee Counter",
+     "m": 110,
+     "score": 0.22
+    },
+    {
+     "ours": "makkah-r12",
+     "ours_name": "د. كيف",
+     "google_name": "Half Million",
+     "m": 114,
+     "score": 0.12
+    },
+    {
+     "ours": "makkah-r12",
+     "ours_name": "د. كيف",
+     "google_name": "First cup",
+     "m": 122,
+     "score": 0.18
+    },
+    {
+     "ours": "makkah-r12",
+     "ours_name": "د. كيف",
+     "google_name": "Coffee Time",
+     "m": 43,
+     "score": 0.0
+    },
+    {
+     "ours": "makkah-r12",
+     "ours_name": "د. كيف",
+     "google_name": "Star Cup Coffee shop",
+     "m": 149,
+     "score": 0.13
+    },
+    {
+     "ours": "makkah-r12",
+     "ours_name": "د. كيف",
+     "google_name": "Pullman ZamZam Makkah",
+     "m": 111,
+     "score": 0.11
+    },
+    {
+     "ours": "makkah-r12",
+     "ours_name": "د. كيف",
+     "google_name": "Makkah Towers",
+     "m": 118,
+     "score": 0.25
+    },
+    {
+     "ours": "makkah-r12",
+     "ours_name": "د. كيف",
+     "google_name": "Swissôtel Al Maqam Makkah",
+     "m": 64,
+     "score": 0.1
+    },
+    {
+     "ours": "makkah-r12",
+     "ours_name": "د. كيف",
+     "google_name": "The Clock Towers",
+     "m": 85,
+     "score": 0.14
+    },
+    {
+     "ours": "makkah-r12",
+     "ours_name": "د. كيف",
+     "google_name": "Clock Tower Museum",
+     "m": 148,
+     "score": 0.1
+    },
+    {
+     "ours": "makkah-r23",
+     "ours_name": "Narjes Tea Lounge",
+     "google_name": "Spice Bowl",
+     "m": 54,
+     "score": 0.22
+    },
+    {
+     "ours": "makkah-r23",
+     "ours_name": "Narjes Tea Lounge",
+     "google_name": "Al Baraka Restaurant",
+     "m": 25,
+     "score": 0.26
+    },
+    {
+     "ours": "makkah-r23",
+     "ours_name": "Narjes Tea Lounge",
+     "google_name": "ATYAF",
+     "m": 128,
+     "score": 0.27
+    },
+    {
+     "ours": "makkah-r23",
+     "ours_name": "Narjes Tea Lounge",
+     "google_name": "ROSSO Restaurant",
+     "m": 33,
+     "score": 0.27
+    },
+    {
+     "ours": "makkah-r23",
+     "ours_name": "Narjes Tea Lounge",
+     "google_name": "Makkah",
+     "m": 48,
+     "score": 0.0
+    },
+    {
+     "ours": "makkah-r23",
+     "ours_name": "Narjes Tea Lounge",
+     "google_name": "UZBEK Foods",
+     "m": 142,
+     "score": 0.14
+    },
+    {
+     "ours": "makkah-r23",
+     "ours_name": "Narjes Tea Lounge",
+     "google_name": "AL DIRA",
+     "m": 130,
+     "score": 0.1
+    },
+    {
+     "ours": "makkah-r23",
+     "ours_name": "Narjes Tea Lounge",
+     "google_name": "Tuheed Pakistani Restaurant",
+     "m": 142,
+     "score": 0.06
+    },
+    {
+     "ours": "makkah-r23",
+     "ours_name": "Narjes Tea Lounge",
+     "google_name": "Al Firdaous Restaurant",
+     "m": 53,
+     "score": 0.24
+    },
+    {
+     "ours": "makkah-r23",
+     "ours_name": "Narjes Tea Lounge",
+     "google_name": "Damba Resto & GraPARI Makkah",
+     "m": 62,
+     "score": 0.11
+    },
+    {
+     "ours": "makkah-r23",
+     "ours_name": "Narjes Tea Lounge",
+     "google_name": "Lounge 99",
+     "m": 57,
+     "score": 0.46
+    },
+    {
+     "ours": "makkah-r23",
+     "ours_name": "Narjes Tea Lounge",
+     "google_name": "Al Bayt Restaurant",
+     "m": 125,
+     "score": 0.19
+    },
+    {
+     "ours": "makkah-r23",
+     "ours_name": "Narjes Tea Lounge",
+     "google_name": "Laundry Service and Restaurants",
+     "m": 30,
+     "score": 0.25
+    },
+    {
+     "ours": "makkah-r23",
+     "ours_name": "Narjes Tea Lounge",
+     "google_name": "Baytoti | بيتوتي",
+     "m": 84,
+     "score": 0.13
+    },
+    {
+     "ours": "makkah-r23",
+     "ours_name": "Narjes Tea Lounge",
+     "google_name": "Hajar Restaurant",
+     "m": 53,
+     "score": 0.18
+    },
+    {
+     "ours": "makkah-r23",
+     "ours_name": "Narjes Tea Lounge",
+     "google_name": "Cafe Moment",
+     "m": 104,
+     "score": 0.17
+    },
+    {
+     "ours": "makkah-r23",
+     "ours_name": "Narjes Tea Lounge",
+     "google_name": "BREW92",
+     "m": 74,
+     "score": 0.17
+    },
+    {
+     "ours": "makkah-r23",
+     "ours_name": "Narjes Tea Lounge",
+     "google_name": "95 Celsius Makkah",
+     "m": 73,
+     "score": 0.22
+    },
+    {
+     "ours": "makkah-r23",
+     "ours_name": "Narjes Tea Lounge",
+     "google_name": "1/2 M Cafe",
+     "m": 147,
+     "score": 0.18
+    },
+    {
+     "ours": "makkah-r23",
+     "ours_name": "Narjes Tea Lounge",
+     "google_name": "Tim Hortons - Abraj Albait GF",
+     "m": 86,
+     "score": 0.27
+    },
+    {
+     "ours": "makkah-r23",
+     "ours_name": "Narjes Tea Lounge",
+     "google_name": "Dunkin Abraj -1",
+     "m": 145,
+     "score": 0.13
+    },
+    {
+     "ours": "makkah-r23",
+     "ours_name": "Narjes Tea Lounge",
+     "google_name": "Coffee Counter",
+     "m": 111,
+     "score": 0.33
+    },
+    {
+     "ours": "makkah-r23",
+     "ours_name": "Narjes Tea Lounge",
+     "google_name": "Costa Coffee",
+     "m": 146,
+     "score": 0.09
+    },
+    {
+     "ours": "makkah-r23",
+     "ours_name": "Narjes Tea Lounge",
+     "google_name": "First cup",
+     "m": 80,
+     "score": 0.31
+    },
+    {
+     "ours": "makkah-r23",
+     "ours_name": "Narjes Tea Lounge",
+     "google_name": "Coffee Time",
+     "m": 12,
+     "score": 0.1
+    },
+    {
+     "ours": "makkah-r23",
+     "ours_name": "Narjes Tea Lounge",
+     "google_name": "Star Cup Coffee shop",
+     "m": 129,
+     "score": 0.27
+    },
+    {
+     "ours": "makkah-r23",
+     "ours_name": "Narjes Tea Lounge",
+     "google_name": "Pullman ZamZam Makkah",
+     "m": 145,
+     "score": 0.19
+    },
+    {
+     "ours": "makkah-r23",
+     "ours_name": "Narjes Tea Lounge",
+     "google_name": "Makkah Clock Royal Tower - A Fairmont Hotel",
+     "m": 136,
+     "score": 0.36
+    },
+    {
+     "ours": "makkah-r23",
+     "ours_name": "Narjes Tea Lounge",
+     "google_name": "Makkah Towers",
+     "m": 138,
+     "score": 0.17
+    },
+    {
+     "ours": "makkah-r23",
+     "ours_name": "Narjes Tea Lounge",
+     "google_name": "Swissôtel Al Maqam Makkah",
+     "m": 89,
+     "score": 0.25
+    },
+    {
+     "ours": "makkah-r23",
+     "ours_name": "Narjes Tea Lounge",
+     "google_name": "The Clock Towers",
+     "m": 48,
+     "score": 0.21
+    },
+    {
+     "ours": "makkah-r23",
+     "ours_name": "Narjes Tea Lounge",
+     "google_name": "Clock Tower Museum",
+     "m": 104,
+     "score": 0.34
+    },
+    {
+     "ours": "makkah-r24",
+     "ours_name": "Ashoor Cafe - 4th Floor",
+     "google_name": "Ojeen Restaurant",
+     "m": 8,
+     "score": 0.1
+    },
+    {
+     "ours": "makkah-r24",
+     "ours_name": "Ashoor Cafe - 4th Floor",
+     "google_name": "Al Meraaj Restaurant",
+     "m": 143,
+     "score": 0.09
+    },
+    {
+     "ours": "makkah-r24",
+     "ours_name": "Ashoor Cafe - 4th Floor",
+     "google_name": "AlForno Restaurant",
+     "m": 43,
+     "score": 0.35
+    },
+    {
+     "ours": "makkah-r24",
+     "ours_name": "Ashoor Cafe - 4th Floor",
+     "google_name": "Al Rehab Restaurant",
+     "m": 98,
+     "score": 0.1
+    },
+    {
+     "ours": "makkah-r24",
+     "ours_name": "Ashoor Cafe - 4th Floor",
+     "google_name": "Alqandeel Restaurant",
+     "m": 45,
+     "score": 0.16
+    },
+    {
+     "ours": "makkah-r24",
+     "ours_name": "Ashoor Cafe - 4th Floor",
+     "google_name": "Camel Step",
+     "m": 27,
+     "score": 0.23
+    },
+    {
+     "ours": "makkah-r24",
+     "ours_name": "Ashoor Cafe - 4th Floor",
+     "google_name": "RATIO Speciality Coffee",
+     "m": 122,
+     "score": 0.19
+    },
+    {
+     "ours": "makkah-r24",
+     "ours_name": "Ashoor Cafe - 4th Floor",
+     "google_name": "Hilton Suites Jabal Omar Makkah",
+     "m": 26,
+     "score": 0.15
+    },
+    {
+     "ours": "makkah-r24",
+     "ours_name": "Ashoor Cafe - 4th Floor",
+     "google_name": "InterContinental Dar al Tawhid Makkah",
+     "m": 102,
+     "score": 0.23
+    },
+    {
+     "ours": "makkah-r24",
+     "ours_name": "Ashoor Cafe - 4th Floor",
+     "google_name": "Jabal Omar Hyatt Regency Makkah",
+     "m": 38,
+     "score": 0.35
+    },
+    {
+     "ours": "makkah-r25",
+     "ours_name": "بارنز",
+     "google_name": "Montana Al Azizia Hotel",
+     "m": 131,
+     "score": 0.3
+    }
+   ],
+   "unmatched_ours": [
+    "makkah-r12",
+    "makkah-r13",
+    "makkah-r14",
+    "makkah-r23",
+    "makkah-r24",
+    "makkah-r25",
+    "makkah-r26"
+   ],
+   "new": [
+    {
+     "kind": "cafe",
+     "name": "Cafe Moment",
+     "place_id": "ChIJ29bgPgAFwhUR9it7c-ZVPEo",
+     "data_id": "0x15c205003ee0d6db:0x4a3c55e6737b2bf6",
+     "latlng": [
+      21.41979,
+      39.8258083
+     ],
+     "rating": 4.8,
+     "reviews": 26422,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "الدور الأول أبراج الساعة, Al Haram, Makkah 24231",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": "https://www.momo-cafe.com/",
+     "phone": "055 000 2160",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcW2CyvwOoQpb7Wrap8qlLG9X-XVHqyju198F5uxRq6nsQFIiK24Bi8X5Dsbinx2wXSueuhmqqWni25HDVc4XnYanGqWRCIjdZv669ZYjGwl36rZ7UPz2Vv8EI9uZIAcveQxIgVx706qUE=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "JOINT | جوينت",
+     "place_id": "ChIJJTPSVyUbwhURYkv8Mute_gg",
+     "data_id": "0x15c21b2557d23325:0x8fe5eeb32fc4b62",
+     "latlng": [
+      21.37286,
+      39.788202999999996
+     ],
+     "rating": 4.5,
+     "reviews": 10437,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "شارع الشيخ محمد بن جبير, Walyal Ahd Dist., Makkah 24353",
+     "hours": {
+      "thursday": "6 AM–3 AM",
+      "friday": "1 PM–3 AM",
+      "saturday": "6 AM–3 AM",
+      "sunday": "6 AM–3 AM",
+      "monday": "6 AM–3 AM",
+      "tuesday": "6 AM–3 AM",
+      "wednesday": "6 AM–3 AM"
+     },
+     "open_state": "Closed · Opens 6 AM",
+     "website": "https://linktr.ee/joint.ksa",
+     "phone": "053 757 3241",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcgY4JHBrcH0wo7A4Xly2_prBdedeLHBqN_N-7LWyHcwIRGHS9kas4-fmAtuW90gVlHF6V-voPkkY1hItVaZToE3C3xbfXUDwXZk_oPG7qOtElFueW84TyjuWzKaMGcEJmIL2Rx=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Asante Roastery | محمصة اسانتي",
+     "place_id": "ChIJtUKUhQUFwhUR3boTeN1vBUA",
+     "data_id": "0x15c20505859442b5:0x40056fdd7813badd",
+     "latlng": [
+      21.352867,
+      39.8950259
+     ],
+     "rating": 4.2,
+     "reviews": 3917,
+     "price": null,
+     "type": "Cafe",
+     "address": "Ibrahim Al Joufaili, Makkah 24372",
+     "hours": {
+      "thursday": "6:30 AM–2 AM",
+      "friday": "2 PM–2 AM",
+      "saturday": "6:30 AM–2 AM",
+      "sunday": "6:30 AM–2 AM",
+      "monday": "6:30 AM–2 AM",
+      "tuesday": "6:30 AM–2 AM",
+      "wednesday": "6:30 AM–2 AM"
+     },
+     "open_state": "Closed · Opens 6:30 AM",
+     "website": "https://www.instagram.com/asanteroaster?igsh=aXVmbXI2M2VmbjFm",
+     "phone": "058 278 3210",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf5mvI4Z5iuEZPTi-1dD2d_zCI0vBVnOKYfhJJFrBaJ0zpqiGI6MdhF6ALquTQgndx1czGNi6qGb61ugtRACzbLQLu9Y0od4JaagJSXo0DbDjc5HNgTIeuXJKp9H7bhmmvSS4Y=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "زيكا كافيه ZEEKA CAFE‏",
+     "place_id": "ChIJqVg5N5EbwhURdS_kE71NnTk",
+     "data_id": "0x15c21b91373958a9:0x399d4dbd13e42f75",
+     "latlng": [
+      21.375395899999997,
+      39.782979
+     ],
+     "rating": 4.2,
+     "reviews": 3521,
+     "price": null,
+     "type": "مقهى",
+     "address": "شارع الدكتور عبدالقادر كوشك, الشوقية, مكة 24353",
+     "hours": {
+      "الخميس": "نعمل على مدار 24 ساعة",
+      "الجمعة": "نعمل على مدار 24 ساعة",
+      "السبت": "نعمل على مدار 24 ساعة",
+      "الأحد": "نعمل على مدار 24 ساعة",
+      "الاثنين": "نعمل على مدار 24 ساعة",
+      "الثلاثاء": "نعمل على مدار 24 ساعة",
+      "الأربعاء": "نعمل على مدار 24 ساعة"
+     },
+     "open_state": "مفتوح على مدار الساعة",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdT0l8MNfLzhHhg5XPgCxTiYBv8inloV8wjKkwRrU5htey8h6cg8TbcJ9yuYToO3VQQOJiJs9MKv4FMKnbksbpCTfFLTdxJH7wSMKDxrWYVbNDI39Goo-0ePc_yRUvD7VOyzRI0=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "RATIO Speciality Coffee",
+     "place_id": "ChIJnVLYQzYFwhURP5O1agj4TdM",
+     "data_id": "0x15c2053643d8529d:0xd34df8086ab5933f",
+     "latlng": [
+      21.4199806,
+      39.8222944
+     ],
+     "rating": 4.5,
+     "reviews": 3330,
+     "price": null,
+     "type": "Cafe",
+     "address": "Ibrahim Al Khalil, Ash Shubaikah, Makkah 24211",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": "https://social.ratio.sa/",
+     "phone": "055 590 7608",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfMF33ZYmcw3GawNUmKYbIzDuDB4pSODwWef_YPyQhFiMn8XDJMIMCe37m3IrEVUD_1JTi2qRzt7hlmbm5eIWBh2I7Wra5pbBz5yFJHe0xuJz2nR7JWQZewMSICI97XPxuLXmAahJWSed0=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "زيكا كافيه ZEEKA CAFE",
+     "place_id": "ChIJFSclWV0HwhURSD7uKjxsAiw",
+     "data_id": "0x15c2075d59252715:0x2c026c3c2aee3e48",
+     "latlng": [
+      21.3527442,
+      39.9085306
+     ],
+     "rating": 4.3,
+     "reviews": 2934,
+     "price": null,
+     "type": "Cafe",
+     "address": "Ibrahim Al Joufaili, Makkah 24372",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfVJlZwFNFrQTm0Od9lz375DFxd7ISJp3Nb8PEO0ptDuxJs0XOV0jnT0Y5LOyc4rQsUyRGtfugdkUdH6JXiXjkuZZJCKYQH20QGxNUQs3mDfsTNL7AVca9PcneC2Gc_Fxww6ZA0yA=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "سكيلتون (النسيم)",
+     "place_id": "ChIJeaRW2fcFwhURXYJcxEv3p-E",
+     "data_id": "0x15c205f7d956a479:0xe1a7f74bc45c825d",
+     "latlng": [
+      21.363074299999997,
+      39.8740713
+     ],
+     "rating": 4.1,
+     "reviews": 2479,
+     "price": null,
+     "type": "Cafe",
+     "address": "3419 Fatimah Az Zahra, حي النسيم, MENA6619, 6619, Makkah 24245",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": "056 732 0687",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd9FF7lQMGVWtazBSfFaN30pH4RtSdrMuedISi6ESFoNHYzhpZaiSOa3ZZ_9Zdyis0pHE0wvyJPccAZpc10U6fa7Fq59FWMFMprbAQBJzuSX8tzVM8fDeIWlg0d0fVCQ5egpswG=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Tim Hortons - Abraj Albait GF",
+     "place_id": "ChIJI0hGlLEFwhUR2NcLuCGZmZk",
+     "data_id": "0x15c205b194464823:0x99999921b80bd7d8",
+     "latlng": [
+      21.4189839,
+      39.8258526
+     ],
+     "rating": 4.9,
+     "reviews": 2395,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "Gate 9601, King Abdul Aziz - 38 Rd, GF, 1st floor, Abraj Albait, Makkah 24231",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": "https://timhortonsgcc.com/",
+     "phone": "050 900 7538",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLegkraegMOz3vvbD2skAh0Xl6BQCxVyYl0sfq5nqgamKlgs7r2wGFSm6LI1J2R31WrOq7L0Lk3SdaZxAi_dEThX92Mk8gaSnXfX6Bsosli-aTUlX3N3STZx17xG8au18NJsgS0KRIsWqJr3=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Camel Step",
+     "place_id": "ChIJDfHHebkFwhURoV1-hL97FDI",
+     "data_id": "0x15c205b979c7f10d:0x32147bbf847e5da1",
+     "latlng": [
+      21.4210369,
+      39.822008
+     ],
+     "rating": 4.5,
+     "reviews": 2316,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "C2 Jabal Omar, Jarham Dist, Umm Al Qura Rd, Makkah 24231",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": "https://camelstep.com/en-sa/pages/113708",
+     "phone": "9200 00689",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdXKRuIjyLZiobPZk70Xz3Tz1CJuuGbB_FjXT9XhwaOs1LHG3_t0qLVAA8kvAyfDKhmd-C5TDQorUs_z6U7e5Kj9B3vUJu24FDY-6Uj7hrCJ0mTURfH5xmGercGT3sfx5pIXZg=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Stay Cafe",
+     "place_id": "ChIJt4agkfsRwhURVgAXpFMYWno",
+     "data_id": "0x15c211fb91a086b7:0x7a5a1853a4170056",
+     "latlng": [
+      21.3692751,
+      39.7885444
+     ],
+     "rating": 4.1,
+     "reviews": 2283,
+     "price": null,
+     "type": "Cafe",
+     "address": "،, شارع الشيخ محمد بن جبير الشوقية, Makkah 24353",
+     "hours": {
+      "thursday": "6:30 AM–2 AM",
+      "friday": "1 PM–2 AM",
+      "saturday": "6:30 AM–2 AM",
+      "sunday": "6:30 AM–2 AM",
+      "monday": "6:30 AM–2 AM",
+      "tuesday": "6:30 AM–2:30 AM",
+      "wednesday": "6:30 AM–2 AM"
+     },
+     "open_state": "Closed · Opens 6:30 AM",
+     "website": null,
+     "phone": "050 360 0466",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeGqWyB5d5nWtQyTL8EVZOR9qfvfeUxw6JI3HPDaYWgdbafdIDCxnyPOQ0y0AXyJY5BqKsA4tI3T7dzQuXJw2vLlL_Jz1XJbGXXXoGNA-s3B9N_dk6Z9tySVaaBjQOJew3rpWQ_=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "لاستوريا الشوقية",
+     "place_id": "ChIJu78G7MkbwhURdExLDYrExKo",
+     "data_id": "0x15c21bc9ec06bfbb:0xaac4c48a0d4b4c74",
+     "latlng": [
+      21.376009699999997,
+      39.7924453
+     ],
+     "rating": 4.4,
+     "reviews": 2162,
+     "price": null,
+     "type": "مقهى",
+     "address": "شارع الدكتور عبدالقادر كوشك, الشوقية, مكة 24353",
+     "hours": {
+      "الخميس": "٧:٠٠ص–٢:٠٠ص",
+      "الجمعة": "٤:٠٠م–٢:٠٠ص",
+      "السبت": "٧:٠٠ص–٢:٠٠ص",
+      "الأحد": "٧:٠٠ص–٢:٠٠ص",
+      "الاثنين": "٧:٠٠ص–٢:٠٠ص",
+      "الثلاثاء": "٧:٠٠ص–٢:٠٠ص",
+      "الأربعاء": "٧:٠٠ص–٢:٠٠ص"
+     },
+     "open_state": "مغلق · يفتح عند الساعة ٧ ص",
+     "website": "https://www.instagram.com/lastoriacafe/",
+     "phone": "056 550 0529",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLftZID9dibf-R8P1l-rSoumSw7ib0tEiNVRlgiueA589wIGpBNI1s6q9t75wM2WdjB_2Tn0B9Bpm_1YU3EQOa5mOL6RmupvLqNJaDXUP1mKrCkXr7NaBZwkN40t7n4wQ7vGkbbh=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "BREW92",
+     "place_id": "ChIJI-fAEwAFwhURATxUl-GnVNA",
+     "data_id": "0x15c2050013c0e723:0xd054a7e197543c01",
+     "latlng": [
+      21.4198173,
+      39.825243
+     ],
+     "rating": 4.6,
+     "reviews": 2091,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "CR9G+W3H, The Clock Towers, Al Haram, Makkah 24231",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": "http://brew92.com/",
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLff0wkr_PUoSI_5NUOAEQz4rlfdF2QsCZP3jPzX-HmaZR65v072ErM10pcY_Tw4F7h9z_rwrhSf1pPo2zkOD4ILXHidluDHlAO8kt-YI9DqS_f-qfsswvQ-rtQIMkGOSnO1f-zHxQYTqhUQ=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "كافية رو فرع مكة",
+     "place_id": "ChIJuV3rviwFwhUR6VBRBcdtYzg",
+     "data_id": "0x15c2052cbeeb5db9:0x38636dc7055150e9",
+     "latlng": [
+      21.3539302,
+      39.892688199999995
+     ],
+     "rating": 4.1,
+     "reviews": 1581,
+     "price": null,
+     "type": "مقهى",
+     "address": "مكة 24211",
+     "hours": {
+      "الخميس": "نعمل على مدار 24 ساعة",
+      "الجمعة": "نعمل على مدار 24 ساعة",
+      "السبت": "نعمل على مدار 24 ساعة",
+      "الأحد": "نعمل على مدار 24 ساعة",
+      "الاثنين": "نعمل على مدار 24 ساعة",
+      "الثلاثاء": "نعمل على مدار 24 ساعة",
+      "الأربعاء": "نعمل على مدار 24 ساعة"
+     },
+     "open_state": "مفتوح على مدار الساعة",
+     "website": "https://row.sa/ar",
+     "phone": "9200 16083",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcI1eRe-TZ4Ep4SPepmukx8nzppCweN7MfCm88sHXAbYxm48Xw14lQFrJZTAIcfFjQ74njeV9lHRLljSUvvwZ4K9i9RWwRvVrvOq06Oz94HLkFTWrQ_7iMbfy1filfaFlahgm4n=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "HARLOW CAFE هارلو كافيه",
+     "place_id": "ChIJAwHchQwbwhURS5k3CAQ6iTw",
+     "data_id": "0x15c21b0c85dc0103:0x3c893a040837994b",
+     "latlng": [
+      21.4133668,
+      39.7851346
+     ],
+     "rating": 4.5,
+     "reviews": 1290,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "الرصيفة،, الشفاعة،, Makkah",
+     "hours": {
+      "thursday": "7:30 AM–12 AM",
+      "friday": "3:30 PM–12 AM",
+      "saturday": "7:30 AM–12 AM",
+      "sunday": "7:30 AM–12 AM",
+      "monday": "7:30 AM–12 AM",
+      "tuesday": "7:30 AM–12 AM",
+      "wednesday": "7:30 AM–12 AM"
+     },
+     "open_state": "Closed · Opens 7:30 AM",
+     "website": "https://linktr.ee/harlowcafe",
+     "phone": "054 780 0385",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe5vBk1mu2Wn30zi8Gk5UF_ZiF-TnFjSY81UslGmAf1FGqI4rk55n1wUKYgl-3wUNFvNtptXFvO_ruHb4aPDAouZ-uSMFaCg81LYDDOsomt0A-KUra4GEBpR9vLjfQ-jBr47w=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "إنك كافيه INK CAFE",
+     "place_id": "ChIJs5rGItMbwhURZN0-uktEik4",
+     "data_id": "0x15c21bd322c69ab3:0x4e8a444bba3edd64",
+     "latlng": [
+      21.404591699999997,
+      39.7841476
+     ],
+     "rating": 4,
+     "reviews": 1272,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "2452 Third Ring Rd, Ar Rusayfah, 7091, Makkah 24232",
+     "hours": {
+      "thursday": "4 PM–1 AM",
+      "friday": "4 PM–1 AM",
+      "saturday": "4 PM–1 AM",
+      "sunday": "4 PM–1 AM",
+      "monday": "4 PM–1 AM",
+      "tuesday": "4 PM–1 AM",
+      "wednesday": "4 PM–1 AM"
+     },
+     "open_state": "Closed · Opens 4 PM",
+     "website": "https://ink.start.page/?fbclid=PAAaYBvDhgLdi-Brua0Aj1fRYtnNHSk6AtY5S4lYiz6jItwVTCo4d_FdmQUYM_aem_Aadwn1P8Ls-K4qMwE3SdrsSDdZc3QgU5BdMolU1TGnft4HyFpUwsS6xHOehSCx-5MTw",
+     "phone": "050 053 5302",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc6rj_dFeErtusAO8l0MaMSI9pAZML3MeVO17yuYQfckjmBkJgx7y9A7BaM-mU0pwCj4Y-CR5FOLJxaUaeAYFYSxSKKPLG3kiM0gWzVqiQNkrJCnU_A2nlfkQxq1zrmnHuHfwJy=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "nootropic cafe and roastery مقهى ومحمصة نوتروبك",
+     "place_id": "ChIJiYYpeTQbwhURfsP7QG-cdo0",
+     "data_id": "0x15c21b3479298689:0x8d769c6f40fbc37e",
+     "latlng": [
+      21.440652699999998,
+      39.8003554
+     ],
+     "rating": 4.3,
+     "reviews": 1095,
+     "price": null,
+     "type": "Cafe",
+     "address": "3878 شارع الحجون، حي الزاهر، مكة 24222 6149،, Makkah",
+     "hours": {
+      "thursday": "7 AM–12 AM",
+      "friday": "4 PM–12 AM",
+      "saturday": "7 AM–12 AM",
+      "sunday": "7 AM–12 AM",
+      "monday": "7 AM–12 AM",
+      "tuesday": "7 AM–12 AM",
+      "wednesday": "7 AM–12 AM"
+     },
+     "open_state": "Closed · Opens 7 AM",
+     "website": null,
+     "phone": "056 812 1101",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeOYlA5tRBn8A0JPfEoBXqsePMOV6L9KYGsEYZlBKjLrB21jhpxdsr31n-PYcSBqiMcO-_4ZB_ym8w6Mx0ATXfhaAGW4ISvTrh7Rj2vkBdk-zChJG0bY8fTG7DsJWwsDCFgTTSV=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "اپ مكة | Up coffee",
+     "place_id": "ChIJj6mXP0QFwhUROFrD09JD4kQ",
+     "data_id": "0x15c205443f97a98f:0x44e243d2d3c35a38",
+     "latlng": [
+      21.3636463,
+      39.874116099999995
+     ],
+     "rating": 4.4,
+     "reviews": 1083,
+     "price": null,
+     "type": "كافيه",
+     "address": "ممشى, النسيم, مكة 24245",
+     "hours": {
+      "الخميس": "نعمل على مدار 24 ساعة",
+      "الجمعة": "١٢:٠٠–٦:٠٠ص, ١:٠٠م–١٢:٠٠ص",
+      "السبت": "نعمل على مدار 24 ساعة",
+      "الأحد": "نعمل على مدار 24 ساعة",
+      "الاثنين": "نعمل على مدار 24 ساعة",
+      "الثلاثاء": "نعمل على مدار 24 ساعة",
+      "الأربعاء": "نعمل على مدار 24 ساعة"
+     },
+     "open_state": "مفتوح على مدار الساعة",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcWfKIm2EjHC906lOEs3mXeGFk3Zm4m-IGipXcBmbZVLnPUQV7xjOfmIsKW8wvhuYwi9RJ9-S92jf44DitgS-sC3lgGfWDc6fqIF-PQFZ-JsGpibydtkfbRRuzbRnQUkRzg_ZIWVJSrXnFo=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Medd Café & Roastery مقهى ومحمصة مد",
+     "place_id": "ChIJz-ajm0YHwhURfRFBUR_WWIA",
+     "data_id": "0x15c207469ba3e6cf:0x8058d61f5141117d",
+     "latlng": [
+      21.3594795,
+      39.9053726
+     ],
+     "rating": 4.2,
+     "reviews": 1053,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "8478 Omar Alsepel, 5348, Makkah 24372",
+     "hours": {
+      "thursday": "7 AM–3 AM",
+      "friday": "7 AM–3 AM",
+      "saturday": "7 AM–1 AM",
+      "sunday": "7 AM–1 AM",
+      "monday": "7 AM–1 AM",
+      "tuesday": "7 AM–1 AM",
+      "wednesday": "7 AM–1 AM"
+     },
+     "open_state": "Closed · Opens 7 AM",
+     "website": "http://www.meddcoffee.com/",
+     "phone": "053 979 7231",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdVWGV0rS72Av3OqGsv0U9KR4EwL-Z6Tf_s15BU5tNzDIDUSMgEkdMYvojLEJFaKZV3MxgJHbF7tl9aPCZ1u0YhEMlR1Cot_7QcCYKWSCXR5iXTu3hwj-mTY1lKQz4rVyPeGpI=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Brooklyn Cafe",
+     "place_id": "ChIJDewaxzIFwhURvUz6oUlxcZg",
+     "data_id": "0x15c20532c71aec0d:0x98717149a1fa4cbd",
+     "latlng": [
+      21.4195849,
+      39.8223668
+     ],
+     "rating": 4.2,
+     "reviews": 990,
+     "price": null,
+     "type": "Espresso bar",
+     "address": "6945 ابراهيم الخليل، الهجلة، مكة 24231 3941،, Makkah 21955",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": "056 145 1450",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc78MUTnA20ObKBWcwXR6NX5xLzyxkajQqRfDX0HCbhYBvqX5ZrD-XyrmIuZcnHRXh8O7MW5mTcwuQe3HB82dtAPjQttqKLf_nKcJTNL16M31RxlvcL2OgHGU0ncQY7QgtYTmK16g=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Rose Star Cafe",
+     "place_id": "ChIJg55I6tkBwhUR9_jMmUvqVdc",
+     "data_id": "0x15c201d9ea489e83:0xd755ea4b99ccf8f7",
+     "latlng": [
+      21.4583417,
+      39.956797099999996
+     ],
+     "rating": 4,
+     "reviews": 889,
+     "price": null,
+     "type": "Cafe",
+     "address": "FX54+8P3, Ar Rashidiyyah, Makkah 24268",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "12–4:30 AM, 2–11:30 PM",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open · Closes 4:30 AM Fri",
+     "website": null,
+     "phone": "056 585 4504",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf-gtRvxwrn-FYFlMU55bE0Zje6DSkcmlc5IYwPSSMS9xXMGPXl2cNyvtBvKPCrlqaqTdHy6TM3ujRucGlo-rCogKc1jMOKoV2uWR0FtD98t1HWEFmRxwnJTAB9DpiM48au-8qhqbwWo7v2=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "ADAM neighbourhood cafe | مقهى ادم نايبورهود",
+     "place_id": "ChIJCaQKvCwFwhURf1TBOh5t4ro",
+     "data_id": "0x15c2052cbc0aa409:0xbae26d1e3ac1547f",
+     "latlng": [
+      21.3986517,
+      39.8710577
+     ],
+     "rating": 4.5,
+     "reviews": 861,
+     "price": null,
+     "type": "Cafe",
+     "address": "King Khalid rd, Al Jamiah, Makkah 24242",
+     "hours": {
+      "thursday": "7 AM–12 AM",
+      "friday": "4 PM–12 AM",
+      "saturday": "7 AM–12 AM",
+      "sunday": "7 AM–12 AM",
+      "monday": "7 AM–12 AM",
+      "tuesday": "7 AM–12 AM",
+      "wednesday": "7 AM–12 AM"
+     },
+     "open_state": "Closed · Opens 7 AM",
+     "website": null,
+     "phone": "053 924 9001",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcJ4O3cbpF7SdWQwhofg1dTBw8Hm7ybKF0VfyvxygsqeE_3lIVuYbmlPecxj9kFP7_jo36T8gE2v-7NGig03IF0-PUBbYEu8shh24AdkyYAtCq_rA4_Bnt2SinqWZCsfPMk9h4=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Tahnah Cafe",
+     "place_id": "ChIJF0MoQjYFwhURHK8uXGXAtXI",
+     "data_id": "0x15c2053642284317:0x72b5c0655c2eaf1c",
+     "latlng": [
+      21.3622885,
+      39.88504
+     ],
+     "rating": 4.6,
+     "reviews": 859,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "بلازا, An Naseem, Makkah 24372",
+     "hours": {
+      "thursday": "7 AM–3:30 AM",
+      "friday": "1 PM–3:30 AM",
+      "saturday": "7 AM–3:30 AM",
+      "sunday": "7 AM–3:30 AM",
+      "monday": "7 AM–3:30 AM",
+      "tuesday": "7 AM–3:30 AM",
+      "wednesday": "7 AM–3:30 AM"
+     },
+     "open_state": "Closed · Opens 7 AM",
+     "website": "https://instagram.com/tahnah_cafe?igshid=NzZlODBkYWE4Ng==",
+     "phone": "059 289 4029",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd7rPCbXPD5a7ii_lQzZyQSZaMQcwqQUMWIvGOoXsLj8SAn5uAN3lGtmwRG_q-ikRHl0i7MBvXJtewy8ZcJ5fSCpQ7BL06S0ogbUmCH9uyr-pPfLLcULEFN53AIwmp-yqCagP8=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "قهوة زينة Zeina coffee",
+     "place_id": "ChIJicYGHiwRwhURvBfTb5rHyDQ",
+     "data_id": "0x15c2112c1e06c689:0x34c8c79a6fd317bc",
+     "latlng": [
+      21.366580499999998,
+      39.7907888
+     ],
+     "rating": 4.4,
+     "reviews": 788,
+     "price": null,
+     "type": "Cafe",
+     "address": "شارع الشيخ محمد بن جبير, Walyal Ahd Dist., Makkah 24353",
+     "hours": {
+      "thursday": "7 AM–2 AM",
+      "friday": "8 AM–2 AM",
+      "saturday": "7 AM–2 AM",
+      "sunday": "7 AM–2 AM",
+      "monday": "7 AM–2 AM",
+      "tuesday": "7 AM–2 AM",
+      "wednesday": "7 AM–2 AM"
+     },
+     "open_state": "Closed · Opens 7 AM",
+     "website": "https://instagram.com/zeinacoffee?utm_medium=copy_link",
+     "phone": "055 552 2981",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdBq2v9-rJjIH3lghk-fJjhvdaB9CnMlFuceUDH94GsH5Nqbm-LSICRhYlPyM3QS6ojlmpUI9NlnISR6E7n5Hw1wkHSJqC1xZAjsXMzGbhBpKZVSXgOWyUZf9oUSJnqJuEk-wL5=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Rozta Cafe and Roastery",
+     "place_id": "ChIJ_Zf65RUbwhURrSyZJNrDl9Y",
+     "data_id": "0x15c21b15e5fa97fd:0xd697c3da24992cad",
+     "latlng": [
+      21.398059,
+      39.7745915
+     ],
+     "rating": 4.1,
+     "reviews": 771,
+     "price": null,
+     "type": "Cafe",
+     "address": "King Fahd, Makkah 24341",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": "http://www.instagram.com/roztacafe",
+     "phone": "050 183 5728",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeYJ3AseFUouecSHK_eRQhTeCgd03q2Ntp-anm6wWjqXDMSX2KCa-jJgb1un0MZpym7Wu7GPSljoo1dhjTiSdiWgyhvN279N6AIC9uRnlKN-ln5v07qq8abM6pAryVBTdXi_79i=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "EDEN",
+     "place_id": "ChIJyaPvmiobwhUR7Aj5BKrDTIw",
+     "data_id": "0x15c21b2a9aefa3c9:0x8c4cc3aa04f908ec",
+     "latlng": [
+      21.4141434,
+      39.7747348
+     ],
+     "rating": 4.5,
+     "reviews": 764,
+     "price": null,
+     "type": "Cafe",
+     "address": "MDFA4299, 4299 Ameen Aqeel Attas, King Fahd, 8010, Makkah 24341",
+     "hours": {
+      "thursday": "6 AM–2 AM",
+      "friday": "10 AM–2 AM",
+      "saturday": "6 AM–12 AM",
+      "sunday": "6 AM–12 AM",
+      "monday": "6 AM–12 AM",
+      "tuesday": "6 AM–12 AM",
+      "wednesday": "6 AM–12 AM"
+     },
+     "open_state": "Closed · Opens 6 AM",
+     "website": "https://edenmakkah.com/",
+     "phone": "054 700 1960",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfcdfNeNUm5tRlEOYJ697rnlCO8d5x3XBWUrwVo3jc3zyST00xX0w3MLbLeW9EEHfJXr21ez0dREJySzf42mY-88Rz0qrohvuXJdw1wgjIxALFA_rHdwORCw-G-luA3-KBBfj41=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Archi Makkah Tower | ارتشي",
+     "place_id": "ChIJL6f3GkIFwhURK3aTLvX8UNk",
+     "data_id": "0x15c205421af7a72f:0xd950fcf52e93762b",
+     "latlng": [
+      21.4199934,
+      39.8238128
+     ],
+     "rating": 4.6,
+     "reviews": 724,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "CR9F+XG4, Al Haram, Makkah 24231",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": "9200 26440",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfASzZTxEguCKXSWYCXvrPfNBujPB44cYfoHz15F9hMHokUuCpqZVASq6JECLnJCS6VaIXWgxLYMbwCXmHHBMMlr-5Tyuvvvcw_V6BsKeKHDd_nlW87J4fI3GapyYwGPsZbXlGObm-e5B3H=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Half Million",
+     "place_id": "ChIJM95HVQAFwhURMqulnaxGGeM",
+     "data_id": "0x15c205005547de33:0xe31946ac9da5ab32",
+     "latlng": [
+      21.4201277,
+      39.8239337
+     ],
+     "rating": 4.4,
+     "reviews": 598,
+     "price": null,
+     "type": "Cafe",
+     "address": "Dist, Al Haram, 4256 ,7250, Makkah 24231",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": "https://halfm.sa/",
+     "phone": "9200 14022",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd12rrOQaIS9QY1OzR9zjWjiznIpGissYBRJ_8PHeNbAzwuKDDjL7Ynbze-2CqQbLgUzZmbP8Grbw8M7zoxx8HWz-yHkEgCcxLkdTe5Aymu5KKae95rxu81bkaK9QBQDlfjR5Si6kf_oKg=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Costa Coffee",
+     "place_id": "ChIJGbQlrpMFwhURf-hTc_u-yLw",
+     "data_id": "0x15c20593ae25b419:0xbcc8befb7353e87f",
+     "latlng": [
+      21.418124,
+      39.825900999999995
+     ],
+     "rating": 4.3,
+     "reviews": 502,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "Clock Tower, Al Haram, Makkah 24231",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": "https://costaksa.com/en",
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd4ZF7DtJjE7cmMqnKHpiL0wRAxXNUG7ScisDHnWW2ykSa6GxsZ0lk2YyTWtDbtydEMj-6mrShajugz7cS3TOFHLXTo93gmHyP3DcxW5ZJ4xwAzTi9NjubSFLg0K0rmqWL70Ok=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "MT Cafe",
+     "place_id": "ChIJif54ZAAFwhUR1Mgcs0nMBHs",
+     "data_id": "0x15c205006478fe89:0x7b04cc49b31cc8d4",
+     "latlng": [
+      21.3560825,
+      39.8804363
+     ],
+     "rating": 4.3,
+     "reviews": 481,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "Makkah 24372",
+     "hours": {
+      "thursday": "4:30 PM–1:30 AM",
+      "friday": "4:30 PM–1:30 AM",
+      "saturday": "4:30 PM–1 AM",
+      "sunday": "4:30 PM–1 AM",
+      "monday": "4:30 PM–1 AM",
+      "tuesday": "4:30 PM–1 AM",
+      "wednesday": "4:30 PM–1 AM"
+     },
+     "open_state": "Closed · Opens 4:30 PM",
+     "website": "https://linktr.ee/MTCafe1?utm_source=qr_code",
+     "phone": "055 563 2273",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdOK0RBzThojL-CR70ddZetk8qrqI7AqyV00Fv1QH73v-Zau1Y402k2yptajdINGk_kU00YJTH8TW0QjCRBuDiqM8hBMsIflj7No3Bymd0bxPpHe4WEd3Ya0_s5AZs0JhVsSOqGGnQ-NHwj=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "UCOFFEE",
+     "place_id": "ChIJ3UvIMtEFwhURFhIu-XPLAxA",
+     "data_id": "0x15c205d132c84bdd:0x1003cb73f92e1216",
+     "latlng": [
+      21.3893709,
+      39.846993
+     ],
+     "rating": 4.4,
+     "reviews": 453,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "Al Hijrah, 4087 كدي، 9693, Saudi Arabia, Makkah 24241",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": "055 206 8414",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcC_4xPEj01rX2b9E8z24Dsj80XnFwXsFocfzBbftFGshYhjQ2kEEh2g0mnFQjaDmPLr1XqsJVOg0mk5OvxeN2UnglE6SWrohR7GsD5Rs4YcynbSOMis_i6r4X3QrC6YH9VS3Ki4gyMl7Y=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Costa Coffee",
+     "place_id": "ChIJObmAPgADwhURhFn2_vrryOg",
+     "data_id": "0x15c203003e80b939:0xe8c8ebfafef65984",
+     "latlng": [
+      21.4557927,
+      39.8689028
+     ],
+     "rating": 4.7,
+     "reviews": 452,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "Jabal Noor, Makkah 24239",
+     "hours": {
+      "thursday": "7 AM–1 AM",
+      "friday": "1 PM–1 AM",
+      "saturday": "7 AM–12 AM",
+      "sunday": "7 AM–12 AM",
+      "monday": "7 AM–1 AM",
+      "tuesday": "7 AM–1 AM",
+      "wednesday": "7 AM–1 AM"
+     },
+     "open_state": "Closed · Opens 7 AM",
+     "website": "https://costaksa.com/en",
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdW9DjyBqy7E-UH0OPEKwjB0Wwq3AVHZzxa44yh9m6U8ICwsEXzaZ5kyr44_BJl4vW0ffk7R5R_p_69KqHsmpQcTq0iNGWu_W-agTgSvfidBsHQkJDjSh1zVxTvi3xyTQuukMyQ6LBj7q0=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Dark cup coffee",
+     "place_id": "ChIJ5VAhs8obwhURwAw3YQoBIbE",
+     "data_id": "0x15c21bcab32150e5:0xb121010a61370cc0",
+     "latlng": [
+      21.3897476,
+      39.8777654
+     ],
+     "rating": 4.3,
+     "reviews": 354,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "alhidyah st, Alazizyah, Makkah",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": "056 087 5855",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdwg5PS5RBR6Lk7ToFz6dPf8SOQQpI2sMXyCGNFgicPi3K11Gx5nwaLpSgc8EJ2ZfvjhZVYt1sjtUpdSKfnLW4VrJMeksJuPiJX72twQVADZSLKa5HIesIb7-z66d4e7MekcLSm=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Tim Hortons - Naseem Makkah DT",
+     "place_id": "ChIJhTdRN3sFwhURObVl0Hnsquc",
+     "data_id": "0x15c2057b37513785:0xe7aaec79d065b539",
+     "latlng": [
+      21.369995799999998,
+      39.8739797
+     ],
+     "rating": 4.8,
+     "reviews": 353,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "MENA7381, 7381 Fatimah Az Zahra, 3399, Al-Naseem District, Makkah",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": "https://timhortonsgcc.com/",
+     "phone": "053 400 4067",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcsE-Dl1Yhyq-GgruScC2Tsm2NTjbFJx8H4ShBFI3PgJvzkZjudSYJ40_as7VUX27q0F_SDAn2CzegT_SrUaS2T6Y8Ek_gHrp7NMijD_NH8EJ-RiwOYWkOh_7Uj8elcPqDiAaGLg_fFPI4X=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Mantorose Cafe",
+     "place_id": "ChIJ91OhRHgFwhURnqVYxN9pqh0",
+     "data_id": "0x15c2057844a153f7:0x1daa69dfc458a59e",
+     "latlng": [
+      21.3693429,
+      39.8744916
+     ],
+     "rating": 4.8,
+     "reviews": 306,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "7314, Makkah 24245",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": "https://mkan.me/mantorose#0",
+     "phone": "055 555 2964",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeqCYDoYcXgIMDwFbEqMTMEOaaaAd4ZqMunZrvSO9mnhTE2CBT0SQBGirJRZYoSA7O2y_d9Ep3H9IaTP9GaBxN1yxI02lIPQJguzutB4ZGhnoj4DPzW0jVC-xurm3LSrH5es0ohLg=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Dunkin Abraj -1",
+     "place_id": "ChIJK2sE9dYFwhURvKZDZwblrqw",
+     "data_id": "0x15c205d6f5046b2b:0xacaee5066743a6bc",
+     "latlng": [
+      21.4180215,
+      39.8257024
+     ],
+     "rating": 4.6,
+     "reviews": 304,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "Diamond Tower, Ajyad St, King Abdul Aziz Rd, Al Hajlah, Gate 9601, Abraj Al Bait Ajyad Street Makkah 242 طريق الملك عبدالعزيز، الهجلة، Gate 9601, Makkah 24231",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": "https://www.dunkinksa.com/",
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLffnrZvMD63P9jd6_wYQ-_xCBbMYgMdEWOVQ_Be4Q8MUWEugFqquDwiESWCitFTC-qITA_AYQqGU52-NE9AAZp-w1cPhIA-WUS_V2FQ9GNrCRY3IHSSvPyKnbc7xI7Io769gUZTNsEh0RaT=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "95 Celsius Makkah",
+     "place_id": "ChIJSWzEdpIFwhURpHGdFdIzNaE",
+     "data_id": "0x15c2059276c46c49:0xa13533d2159d71a4",
+     "latlng": [
+      21.418739499999997,
+      39.825573899999995
+     ],
+     "rating": 4.6,
+     "reviews": 303,
+     "price": null,
+     "type": "Cafe",
+     "address": "Ajyad, endowment, Makkah 23326",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": "https://www.instagram.com/95celsiuscafe?igsh=MTRuamlxbjJhZnVrMg==&utm_source=qr",
+     "phone": "056 181 7361",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcbAD-6-sCTzDPNrv80EuIqza5MFm3gvHrOvSuP53uWzlrKwyrV4fp40BAumqJGI2BmDQgziICWXRU8uKfTZRgDW7Ov2lqfsmcJrAiEPWOQl06OADwJjH7PU2WRc-2mu8Dpd9I74o7XhRSf=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "مقهى ومحمصة كود مود",
+     "place_id": "ChIJh1XHOyYDwhURXZ_Bws2AzAU",
+     "data_id": "0x15c203263bc75587:0x5cc80cdc2c19f5d",
+     "latlng": [
+      21.4561517,
+      39.879548
+     ],
+     "rating": 4.6,
+     "reviews": 243,
+     "price": null,
+     "type": "مقهى",
+     "address": "طريق الملك فيصل, العدل, mayeesum, مكة 24238",
+     "hours": {
+      "الخميس": "نعمل على مدار 24 ساعة",
+      "الجمعة": "نعمل على مدار 24 ساعة",
+      "السبت": "نعمل على مدار 24 ساعة",
+      "الأحد": "نعمل على مدار 24 ساعة",
+      "الاثنين": "نعمل على مدار 24 ساعة",
+      "الثلاثاء": "نعمل على مدار 24 ساعة",
+      "الأربعاء": "نعمل على مدار 24 ساعة"
+     },
+     "open_state": "مفتوح على مدار الساعة",
+     "website": "http://codemood.net/",
+     "phone": "055 943 5022",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLci5netmDhAe5iiny-609gNF3DIktt8lJR6vTfi0AHMkiUKWXVVlKRszv0xbZIsbMc2uKrCNoEDc5MbkZJYS7kTLW0Jz9K96kFm4nRjAKxnyidzNrvkopHE56oV45EYWNJY6_cO8rerJJ0A=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "1/2 M Cafe",
+     "place_id": "ChIJUZDXEgAFwhURVv3fOQy2jbw",
+     "data_id": "0x15c2050012d79051:0xbc8db60c39dffd56",
+     "latlng": [
+      21.4200241,
+      39.8239656
+     ],
+     "rating": 4.4,
+     "reviews": 211,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "Al Haram, 4031, Makkah 24231",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdsglCcWsQXva5RxwWo3m4Cjihl7K8oO6Anqrm4RV4drmjWb0JzAbmfXGL0W9W7CT_RYKMrXC-UtRRPAkyC--jujt6i9VKZP4MI4dGiEB2Lg3Bwdai298_awECQVN4j7BXvY_7LydYaPLU=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "بيت كوبا",
+     "place_id": "ChIJOTDEf44FwhURO0kl1QcPbgU",
+     "data_id": "0x15c2058e7fc43039:0x56e0f07d525493b",
+     "latlng": [
+      21.371102099999998,
+      39.8820561
+     ],
+     "rating": 5,
+     "reviews": 171,
+     "price": null,
+     "type": "Cigar shop",
+     "address": "Al Taef, An Naseem, Makkah 24245",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "2 PM–12 AM",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open · Closes 12 AM",
+     "website": null,
+     "phone": "057 539 7577",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc4nv7hAch-xrQdX0CDK7njo0A0Clp8ZRTXcUZFHxEVsfPczYlXqw-7R1RJn6UPZKusyQqMkunOu6quWbXA6VkDKmWwVlKYUIFs5ESoFOte3MHmsZy3q8cwvkzHxs0qBkoHbUGgVCCUYGQ=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "يو كافي uCOFFEE",
+     "place_id": "ChIJi_pkC6MDwhUR0nW4DdkAJI8",
+     "data_id": "0x15c203a30b64fa8b:0x8f2400d90db875d2",
+     "latlng": [
+      21.454851299999998,
+      39.874254
+     ],
+     "rating": 4.6,
+     "reviews": 145,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "6249 King Faisal Rd, Jabal An Nur, Makkah 24239",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": "http://www.ucoffee.co/",
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeIeiE1ZJh3zBtiJs4-n2k_ZFUhdMqVZnxByYpZSRboxVTEtNAR2lYE_KUOkS_CbalUMsGjDZuv0VFhXBvYmJpLPZ4HxDPd7HiBVuxHhd12WWrEQFbZHRVG17Fq3eTyiyiUlGNq=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Six Dots Coffee - قهوة النقاط الستة",
+     "place_id": "ChIJwdHnQyIbwhURpyrXRgayK14",
+     "data_id": "0x15c21b2243e7d1c1:0x5e2bb20646d72aa7",
+     "latlng": [
+      21.3676694,
+      39.7948759
+     ],
+     "rating": 4.6,
+     "reviews": 126,
+     "price": null,
+     "type": "Cafe",
+     "address": "Alangari Street, Walyal Ahd Dist., Mecca 23451",
+     "hours": null,
+     "open_state": null,
+     "website": "https://instagram.com/sixdotscoffee?igshid=i4a73rpwzxk4",
+     "phone": "054 900 1020",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcGFZvUctE3ktzFpGhL-4DUGja9fqtIn6uWYPJVfKXxOMua2VCVM-7dy0ccBOK-roL94Q4xQCAI6jGpzRR5rpt0TSjjvMJ9UjzJIt9-m4j4Z8FUrf8kITjITXueuARrbY77PBze=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "U COFFEE",
+     "place_id": "ChIJV9Ngg9sFwhURhDL8XmB7CA8",
+     "data_id": "0x15c205db8360d357:0xf087b605efc3284",
+     "latlng": [
+      21.353433799999998,
+      39.8943186
+     ],
+     "rating": 4.3,
+     "reviews": 126,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "9V3V+7J3, 9V3V+9QM, Makkah 24372",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcP6J06V8-yvkAPY-NE4D9P49myzYEOyYnrVGdNYZtvCPPTC8iI8ZT4s8z2Jc4ifetOVlu300FZWKhAvE2Anr6yvAgVRwNkx43aRMjQaUq9fVW4VYnIXMf0WRSjv84yGlw43PUjMQ=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Rio coffee ريو كافيه",
+     "place_id": "ChIJP7gFvxoDwhURLnDmtxBvedw",
+     "data_id": "0x15c2031abf05b83f:0xdc796f10b7e6702e",
+     "latlng": [
+      21.4560623,
+      39.8789346
+     ],
+     "rating": 4.7,
+     "reviews": 119,
+     "price": null,
+     "type": "كافيه",
+     "address": "محطة الدريس, خط السيل, العدل, مكة 24249",
+     "hours": {
+      "الخميس": "نعمل على مدار 24 ساعة",
+      "الجمعة": "نعمل على مدار 24 ساعة",
+      "السبت": "نعمل على مدار 24 ساعة",
+      "الأحد": "نعمل على مدار 24 ساعة",
+      "الاثنين": "نعمل على مدار 24 ساعة",
+      "الثلاثاء": "نعمل على مدار 24 ساعة",
+      "الأربعاء": "نعمل على مدار 24 ساعة"
+     },
+     "open_state": "مفتوح على مدار الساعة",
+     "website": null,
+     "phone": "055 020 9198",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfftlbw-yWvcUAczKCaHtF2FeiWyboN9pVfSNhi96KGV2jhkgo24mXiGqK79M0dRdnq8oin4gDpU8wWxz3o9zOohATCF5LQCZ52KzcKFfMOQZPw7kMqzaGLiX69HepwZayEcvubTiYc3sJx=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "BON Cafe بون كافيه",
+     "place_id": "ChIJ_3Qxsn0FwhURkrSLptspwkU",
+     "data_id": "0x15c2057db23174ff:0x45c229dba68bb492",
+     "latlng": [
+      21.381306799999997,
+      39.880468
+     ],
+     "rating": 4.5,
+     "reviews": 103,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "9VJJ+G5G, Unnamed Road, المشاعر،, Makkah 24246",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdooiwS2qQayO5n-qiMF7D_9Cg-JybMVaFI-Z45LnPTSJT-F_WlgA8x0Dn1JoHGJSu14lBG8P1XauLyG2O4Nu9YdGhjdLQfhvYppyHc-i5isQAssNsr9QRlLwmT53zBLbN99sk=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Sense of coffee",
+     "place_id": "ChIJRTzDtKEDwhURKv9dzDaF7qE",
+     "data_id": "0x15c203a1b4c33c45:0xa1ee8536cc5dff2a",
+     "latlng": [
+      21.4489998,
+      39.860552899999995
+     ],
+     "rating": 4.3,
+     "reviews": 98,
+     "price": null,
+     "type": "Espresso bar",
+     "address": "Hussein Serhan, Jabal An Nur, Makkah 24238",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "4 PM–12 AM",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open · Closes 12 AM",
+     "website": null,
+     "phone": "057 060 0966",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeET6MfrWNunO1XcPz1IjqYSzlEZVfGdV1GNEffAI-h_kXmh8AsmLJ6_cVMtvgb1_PnRi_gs0mr457OEUb9VYbBpoGEk9Vf8_ejoHyD76yAXZ_rOR9y9ctUYxgQKTPqnEs80iLq-oZlknar=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Coffee Counter",
+     "place_id": "ChIJWwzZJyYFwhURs3sAFu91WX8",
+     "data_id": "0x15c2052627d90c5b:0x7f5975ef16007bb3",
+     "latlng": [
+      21.4187793,
+      39.8240675
+     ],
+     "rating": 4,
+     "reviews": 97,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "P3 ( Food Court opposite Abraj Avenue, Clock tower, Al Haram, Makkah 24243",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": "053 563 7571",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfDsswF18ppklxSh7jXCm0cGGNMuLwff_jPsXH4YrAPgHbBj2cP3eoGeXGhIgNuJkw5CASOnWnVYv9Ko9Df2B4dZc9hHt9QN_8E8U4PbebqgfKJDZ-3q20esq04ze-B1uTKU7tF=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "النسيم سكوير Alnaseem Square",
+     "place_id": "ChIJDZB8AY4FwhURcE1jH8l5mK0",
+     "data_id": "0x15c2058e017c900d:0xad9879c91f634d70",
+     "latlng": [
+      21.3632506,
+      39.874285
+     ],
+     "rating": 4.5,
+     "reviews": 97,
+     "price": null,
+     "type": "Food court",
+     "address": "MENA6619, 6619 Fatimah Az Zahra, An Naseem, 3419, Makkah 24245",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": "054 462 3205",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfL044lf1rAY9QaIe7NkbLbqs2MAY5PGHQMt7QGjpCwydxKJ1dQGQ0vqd_kj3WD5a0pgidzCn5AI7p34K-kcJf7m231AyQzA_SUKVIGbUGzPAYl8ioHZ96dz3kIfHqbIqZWdDtz=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "First cup",
+     "place_id": "ChIJOTqQWOwFwhURheM87rf1Cj8",
+     "data_id": "0x15c205ec58903a39:0x3f0af5b7ee3ce385",
+     "latlng": [
+      21.4184697,
+      39.8252058
+     ],
+     "rating": 4,
+     "reviews": 79,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "clock Tower, Al Mukarama, Makkah 24231",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfEfYwejo8QFJxFMW3wKk0kdGMDCEXKI6aAlgKdItrh7LDSZvyh433ElHyPFNcFGIRniRGheiVaPMHk2DxMk079K0tO64aaj0hcLUjxlCbUxWolLAs8UzZSFP9d9rZDTr4LDAw=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "مقهى رو",
+     "place_id": "ChIJydXaSmwFwhURs6_D1KJYqB0",
+     "data_id": "0x15c2056c4adad5c9:0x1da858a2d4c3afb3",
+     "latlng": [
+      21.4221875,
+      39.8196875
+     ],
+     "rating": 4.2,
+     "reviews": 77,
+     "price": null,
+     "type": "مقهى",
+     "address": "CRC9+VVC, الشبيكة, مكة 24231",
+     "hours": {
+      "الخميس": "نعمل على مدار 24 ساعة",
+      "الجمعة": "نعمل على مدار 24 ساعة",
+      "السبت": "نعمل على مدار 24 ساعة",
+      "الأحد": "نعمل على مدار 24 ساعة",
+      "الاثنين": "نعمل على مدار 24 ساعة",
+      "الثلاثاء": "نعمل على مدار 24 ساعة",
+      "الأربعاء": "نعمل على مدار 24 ساعة"
+     },
+     "open_state": "مفتوح على مدار الساعة",
+     "website": "https://row.sa/",
+     "phone": "9200 16083",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLddRyQEBzMdyUE5BlJyYsBSML_dBO5bm8oqKuFmIoa2jPZ1JYPffNr1-5EGqHI2Og8YgeaRnVRg7le-u44McK0yULC0zZN8W59IgCwdNCPqGQYac7z_quwf_gPwuhqbD2HWuw7k4drsF896=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "مجمع كافيهات العوالي",
+     "place_id": "ChIJM2x0V7kFwhURxyjBhmPQ1gY",
+     "data_id": "0x15c205b957746c33:0x6d6d06386c128c7",
+     "latlng": [
+      21.360810999999998,
+      39.886581299999996
+     ],
+     "rating": 4.2,
+     "reviews": 65,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "3285 جبل ثور، العوالي، مكة 24372 8656،،, 24372،",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLczyoB7pwZCpfOnZ0tDX7ISw61IQaaxp6wyntlOU1lhGx6VD75R6gjsjlg78K0qIragFQ2w-hKs1dWn0Wxp7htdTvJTD2fo-fEBKWoZSGmdbHh7MWthODxLTZrztRdwtIpKAMw=w1000-h1000-c-n",
+     "permanently_closed": false
+    }
+   ]
+  },
+  "hotel": {
+   "ours": 9,
+   "google": 57,
+   "coverage_pct": {
+    "rating": 100,
+    "hours": 0,
+    "thumbnail": 100,
+    "website": 74
+   },
+   "matched": [
+    {
+     "ours": "makkah-h01",
+     "ours_name": "فيرمونت مكة برج الساعة",
+     "score": 0.95,
+     "km": 0.03,
+     "google": {
+      "kind": "hotel",
+      "name": "Makkah Clock Royal Tower - A Fairmont Hotel",
+      "place_id": "ChIJN1Hy6rcEwhURanDxKxvnCIM",
+      "data_id": "0x15c204b7eaf25137:0x8308e71b2bf1706a",
+      "latlng": [
+       21.4180499,
+       39.825567
+      ],
+      "rating": 4.7,
+      "reviews": 122490,
+      "price": "$272",
+      "type": "Hotel",
+      "address": "King Abdul Aziz - 38 Rd, Endowment, Ajyad Street, Makkah 24231",
+      "hours": null,
+      "open_state": null,
+      "website": "https://www.fairmont.com/makkah/?goto=fiche_hotel&code_hotel=A5F2&merchantid=seo-maps-SA-A5F2&sourceid=aw-cen&utm_medium=seo%20maps&utm_source=google%20Maps&utm_campaign=seo%20maps",
+      "phone": "012 571 7777",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfrLgZaS-i7fRjR17aoO_bW-F_M339vc5y0G_Pm3b4aoBjnkJEgLQ0m4EQa1XkemI7A89n7yRpOztQ3rEkqluLtfUITkm7Cev-TOHdWzSKH3KrH3rD9aD0mqniwL5vGCAMEolaG=w1000-h1000-c-n",
+      "permanently_closed": false
+     }
+    },
+    {
+     "ours": "makkah-h03",
+     "ours_name": "سويس أوتيل مكة",
+     "score": 1.0,
+     "km": 0.05,
+     "google": {
+      "kind": "hotel",
+      "name": "Swissôtel Makkah",
+      "place_id": "ChIJy4q2rckEwhURMJdeQqyBgW8",
+      "data_id": "0x15c204c9adb68acb:0x6f8181ac425e9730",
+      "latlng": [
+       21.4188257,
+       39.8268872
+      ],
+      "rating": 4.7,
+      "reviews": 32201,
+      "price": "$220",
+      "type": "Hotel",
+      "address": "King Abdul Aziz - 38 Rd, Endowment, Ajyad Street, Makkah",
+      "hours": null,
+      "open_state": null,
+      "website": "https://www.swissotel.com/hotels/makkah/?goto=fiche_hotel&code_hotel=A5B9&merchantid=seo-maps-SA-A5B9&sourceid=aw-cen&utm_medium=seo%20maps&utm_source=google%20Maps&utm_campaign=seo%20maps",
+      "phone": "012 571 8222",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdVfsFEYoeGioUCl9mLvdrzMhGe0-8Oas88KvuRWPRBOL5yH5KpPlI_KdRoxFlPC5g1Um4PRDtwWtyht4_nK7rvWf0EnHhRYMVmySdCZXeZ88IUV-KzPX-nTZfyhn7KYz7N8AKQyxo-5RRS=w1000-h1000-c-n",
+      "permanently_closed": false
+     }
+    },
+    {
+     "ours": "makkah-h05",
+     "ours_name": "هيلتون سويتس مكة",
+     "score": 0.95,
+     "km": 0.03,
+     "google": {
+      "kind": "hotel",
+      "name": "Hilton Suites Jabal Omar Makkah",
+      "place_id": "ChIJBX80ebYEwhUR5pf4TTD09VA",
+      "data_id": "0x15c204b679347f05:0x50f5f4304df897e6",
+      "latlng": [
+       21.421183499999998,
+       39.8216839
+      ],
+      "rating": 4.7,
+      "reviews": 18664,
+      "price": "$148",
+      "type": "Hotel",
+      "address": "Ibrahim Al Khalil Rd, Jabal Omar, Makkah 21955",
+      "hours": null,
+      "open_state": null,
+      "website": "https://www.hilton.com/en/hotels/maksuhi-hilton-suites-jabal-omar-makkah/?SEO_id=GMB-EMEA-HI-MAKSUHI",
+      "phone": "012 556 7000",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf49TJO4-9kWaLkI-UjNlFbgbg2p5MiNWYInt91IgwGNvNSAvXeSYsiWbQUJdr8ZUXrzREybnjhVpTibF2wOTv17eh3Sluanw6lIpx-yxJDbBWDMxo8Q-sqvuXHSPsPx182pL-Psg=w1000-h1000-c-n",
+      "permanently_closed": false
+     }
+    },
+    {
+     "ours": "makkah-h08",
+     "ours_name": "إيبيس ستايلز مكة",
+     "score": 1.0,
+     "km": 0.01,
+     "google": {
+      "kind": "hotel",
+      "name": "ibis Styles Hotel Makkah",
+      "place_id": "ChIJYebvKXwDwhURYwGGmH_-g9U",
+      "data_id": "0x15c2037c29efe661:0xd583fe7f98860163",
+      "latlng": [
+       21.432786699999998,
+       39.8527509
+      ],
+      "rating": 4.3,
+      "reviews": 7703,
+      "price": "$22",
+      "type": "Hotel",
+      "address": "4490 King Fahad Rd, Al Maabdah, Makkah 24236",
+      "hours": null,
+      "open_state": null,
+      "website": "https://all.accor.com/lien_externe.svlt?goto=fiche_hotel&code_hotel=A0A4&merchantid=seo-maps-SA-A0A4&sourceid=aw-cen&utm_medium=seo%20maps&utm_source=google%20Maps&utm_campaign=seo%20maps",
+      "phone": "012 233 7911",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcV2cZf70ZXq8D7wP_koXJpiMd0mGM1J6_0o4jST2mcpjVLTrxsvU79dN82qAcreyVTLWTIkJVHnBk4KY_Oj7LEEffOpp5AzWDKVLFQPg8STOpcsszgZV8Bv4QLSELWgpVlTPMs4swFLkYM=w1000-h1000-c-n",
+      "permanently_closed": false
+     }
+    },
+    {
+     "ours": "makkah-h09",
+     "ours_name": "فندق أبراج الكسوة",
+     "score": 1.0,
+     "km": 0.05,
+     "google": {
+      "kind": "hotel",
+      "name": "Al Kiswah Towers Hotel",
+      "place_id": "ChIJ-U0iBSobwhURGw7SLOHju5g",
+      "data_id": "0x15c21b2a05224df9:0x98bbe3e12cd20e1b",
+      "latlng": [
+       21.4291537,
+       39.8133742
+      ],
+      "rating": 3.9,
+      "reviews": 19656,
+      "price": "$22",
+      "type": "Hotel",
+      "address": "Tayseer Distrit, At Taysir, Makkah 24231",
+      "hours": null,
+      "open_state": null,
+      "website": "https://alkiswah-towers.com/",
+      "phone": "012 578 2800",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeB9AQKJz-qX5pba_KvsepSo8er9r-lG7v3VW_lpmpZVRtheaoK0YmsZ8B5bajZ7s-hxF4auAizYGZA7PQSWFILeInBtHZMOh5qO71hIkO80vpCAwbJFtjbk0txRV0nWnWvvs_XYQ=w1000-h1000-c-n",
+      "permanently_closed": false
+     }
+    }
+   ],
+   "closed": [],
+   "pin_conflicts": [],
+   "near_check": [
+    {
+     "ours": "makkah-h02",
+     "ours_name": "رافلز قصر مكة",
+     "google_name": "Spice Bowl",
+     "m": 61,
+     "score": 0.33
+    },
+    {
+     "ours": "makkah-h02",
+     "ours_name": "رافلز قصر مكة",
+     "google_name": "Al Baraka Restaurant",
+     "m": 33,
+     "score": 0.3
+    },
+    {
+     "ours": "makkah-h02",
+     "ours_name": "رافلز قصر مكة",
+     "google_name": "ATYAF",
+     "m": 136,
+     "score": 0.21
+    },
+    {
+     "ours": "makkah-h02",
+     "ours_name": "رافلز قصر مكة",
+     "google_name": "ROSSO Restaurant",
+     "m": 40,
+     "score": 0.21
+    },
+    {
+     "ours": "makkah-h02",
+     "ours_name": "رافلز قصر مكة",
+     "google_name": "Makkah",
+     "m": 57,
+     "score": 0.0
+    },
+    {
+     "ours": "makkah-h02",
+     "ours_name": "رافلز قصر مكة",
+     "google_name": "AL DIRA",
+     "m": 138,
+     "score": 0.22
+    },
+    {
+     "ours": "makkah-h02",
+     "ours_name": "رافلز قصر مكة",
+     "google_name": "Al Firdaous Restaurant",
+     "m": 46,
+     "score": 0.27
+    },
+    {
+     "ours": "makkah-h02",
+     "ours_name": "رافلز قصر مكة",
+     "google_name": "Damba Resto & GraPARI Makkah",
+     "m": 68,
+     "score": 0.24
+    },
+    {
+     "ours": "makkah-h02",
+     "ours_name": "رافلز قصر مكة",
+     "google_name": "Lounge 99",
+     "m": 66,
+     "score": 0.26
+    },
+    {
+     "ours": "makkah-h02",
+     "ours_name": "رافلز قصر مكة",
+     "google_name": "Al Bayt Restaurant",
+     "m": 131,
+     "score": 0.11
+    },
+    {
+     "ours": "makkah-h02",
+     "ours_name": "رافلز قصر مكة",
+     "google_name": "Laundry Service and Restaurants",
+     "m": 34,
+     "score": 0.28
+    },
+    {
+     "ours": "makkah-h02",
+     "ours_name": "رافلز قصر مكة",
+     "google_name": "Baytoti | بيتوتي",
+     "m": 91,
+     "score": 0.14
+    },
+    {
+     "ours": "makkah-h02",
+     "ours_name": "رافلز قصر مكة",
+     "google_name": "Hajar Restaurant",
+     "m": 46,
+     "score": 0.11
+    },
+    {
+     "ours": "makkah-h02",
+     "ours_name": "رافلز قصر مكة",
+     "google_name": "Cafe Moment",
+     "m": 106,
+     "score": 0.1
+    },
+    {
+     "ours": "makkah-h02",
+     "ours_name": "رافلز قصر مكة",
+     "google_name": "BREW92",
+     "m": 71,
+     "score": 0.2
+    },
+    {
+     "ours": "makkah-h02",
+     "ours_name": "رافلز قصر مكة",
+     "google_name": "95 Celsius Makkah",
+     "m": 82,
+     "score": 0.25
+    },
+    {
+     "ours": "makkah-h02",
+     "ours_name": "رافلز قصر مكة",
+     "google_name": "Archi Makkah Tower | ارتشي",
+     "m": 148,
+     "score": 0.19
+    },
+    {
+     "ours": "makkah-h02",
+     "ours_name": "رافلز قصر مكة",
+     "google_name": "1/2 M Cafe",
+     "m": 138,
+     "score": 0.14
+    },
+    {
+     "ours": "makkah-h02",
+     "ours_name": "رافلز قصر مكة",
+     "google_name": "Tim Hortons - Abraj Albait GF",
+     "m": 94,
+     "score": 0.29
+    },
+    {
+     "ours": "makkah-h02",
+     "ours_name": "رافلز قصر مكة",
+     "google_name": "Coffee Counter",
+     "m": 107,
+     "score": 0.1
+    },
+    {
+     "ours": "makkah-h02",
+     "ours_name": "رافلز قصر مكة",
+     "google_name": "Half Million",
+     "m": 148,
+     "score": 0.15
+    },
+    {
+     "ours": "makkah-h02",
+     "ours_name": "رافلز قصر مكة",
+     "google_name": "First cup",
+     "m": 87,
+     "score": 0.35
+    },
+    {
+     "ours": "makkah-h02",
+     "ours_name": "رافلز قصر مكة",
+     "google_name": "Coffee Time",
+     "m": 15,
+     "score": 0.11
+    },
+    {
+     "ours": "makkah-h02",
+     "ours_name": "رافلز قصر مكة",
+     "google_name": "Star Cup Coffee shop",
+     "m": 135,
+     "score": 0.22
+    },
+    {
+     "ours": "makkah-h02",
+     "ours_name": "رافلز قصر مكة",
+     "google_name": "Pullman ZamZam Makkah",
+     "m": 136,
+     "score": 0.29
+    },
+    {
+     "ours": "makkah-h02",
+     "ours_name": "رافلز قصر مكة",
+     "google_name": "Makkah Towers",
+     "m": 131,
+     "score": 0.2
+    },
+    {
+     "ours": "makkah-h02",
+     "ours_name": "رافلز قصر مكة",
+     "google_name": "Swissôtel Al Maqam Makkah",
+     "m": 80,
+     "score": 0.14
+    },
+    {
+     "ours": "makkah-h02",
+     "ours_name": "رافلز قصر مكة",
+     "google_name": "The Clock Towers",
+     "m": 57,
+     "score": 0.15
+    },
+    {
+     "ours": "makkah-h02",
+     "ours_name": "رافلز قصر مكة",
+     "google_name": "Clock Tower Museum",
+     "m": 112,
+     "score": 0.12
+    },
+    {
+     "ours": "makkah-h04",
+     "ours_name": "بولمان زمزم مكة",
+     "google_name": "Al Baraka Restaurant",
+     "m": 112,
+     "score": 0.3
+    },
+    {
+     "ours": "makkah-h04",
+     "ours_name": "بولمان زمزم مكة",
+     "google_name": "ATYAF",
+     "m": 132,
+     "score": 0.21
+    },
+    {
+     "ours": "makkah-h04",
+     "ours_name": "بولمان زمزم مكة",
+     "google_name": "AL DIRA",
+     "m": 132,
+     "score": 0.11
+    },
+    {
+     "ours": "makkah-h04",
+     "ours_name": "بولمان زمزم مكة",
+     "google_name": "Al Firdaous Restaurant",
+     "m": 101,
+     "score": 0.09
+    },
+    {
+     "ours": "makkah-h04",
+     "ours_name": "بولمان زمزم مكة",
+     "google_name": "Lounge 99",
+     "m": 131,
+     "score": 0.26
+    },
+    {
+     "ours": "makkah-h04",
+     "ours_name": "بولمان زمزم مكة",
+     "google_name": "Hajar Restaurant",
+     "m": 101,
+     "score": 0.21
+    },
+    {
+     "ours": "makkah-h04",
+     "ours_name": "بولمان زمزم مكة",
+     "google_name": "Lagenda Restaurant",
+     "m": 97,
+     "score": 0.38
+    },
+    {
+     "ours": "makkah-h04",
+     "ours_name": "بولمان زمزم مكة",
+     "google_name": "95 Celsius Makkah",
+     "m": 141,
+     "score": 0.1
+    },
+    {
+     "ours": "makkah-h04",
+     "ours_name": "بولمان زمزم مكة",
+     "google_name": "Dunkin Abraj -1",
+     "m": 148,
+     "score": 0.36
+    },
+    {
+     "ours": "makkah-h04",
+     "ours_name": "بولمان زمزم مكة",
+     "google_name": "Coffee Counter",
+     "m": 58,
+     "score": 0.19
+    },
+    {
+     "ours": "makkah-h04",
+     "ours_name": "بولمان زمزم مكة",
+     "google_name": "First cup",
+     "m": 96,
+     "score": 0.1
+    },
+    {
+     "ours": "makkah-h04",
+     "ours_name": "بولمان زمزم مكة",
+     "google_name": "Coffee Time",
+     "m": 136,
+     "score": 0.11
+    },
+    {
+     "ours": "makkah-h04",
+     "ours_name": "بولمان زمزم مكة",
+     "google_name": "Makkah Towers",
+     "m": 114,
+     "score": 0.0
+    },
+    {
+     "ours": "makkah-h04",
+     "ours_name": "بولمان زمزم مكة",
+     "google_name": "Swissôtel Al Maqam Makkah",
+     "m": 114,
+     "score": 0.34
+    },
+    {
+     "ours": "makkah-h04",
+     "ours_name": "بولمان زمزم مكة",
+     "google_name": "Clock Tower Museum",
+     "m": 118,
+     "score": 0.12
+    },
+    {
+     "ours": "makkah-h07",
+     "ours_name": "لو ميريديان مكة",
+     "google_name": "AL MAJLIS",
+     "m": 68,
+     "score": 0.24
+    }
+   ],
+   "unmatched_ours": [
+    "makkah-h02",
+    "makkah-h04",
+    "makkah-h06",
+    "makkah-h07"
+   ],
+   "new": [
+    {
+     "kind": "hotel",
+     "name": "Makkah Towers",
+     "place_id": "ChIJ9wbNSN8FwhUR48GbQ8G9pa8",
+     "data_id": "0x15c205df48cd06f7:0xafa5bdc1439bc1e3",
+     "latlng": [
+      21.4191701,
+      39.8237186
+     ],
+     "rating": 4.8,
+     "reviews": 65585,
+     "price": "$165",
+     "type": "Religious lodging",
+     "address": "First Ring Rd, Al Haram, Makkah 24231",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.makkah-hnt.com/makkah-towers",
+     "phone": "012 534 0000",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLciWGWfPYjBMf6liVC7PVuICEc7fOs678m1G9SHNjXqXfxOseXbDXFT6O2_z-tR3zcThMj4B2Gw3oZYVN8DHNnuHJgrJbQfjaG-JmtEb2uTHnUhmzFAIrOS8uCRBEXUQzyyKpDp=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Pullman ZamZam Makkah",
+     "place_id": "ChIJE9Vi7bcEwhUR-NvYt4A2Ncc",
+     "data_id": "0x15c204b7ed62d513:0xc7353680b7d8dbf8",
+     "latlng": [
+      21.4196355,
+      39.8237376
+     ],
+     "rating": 4.6,
+     "reviews": 63419,
+     "price": "$185",
+     "type": "Hotel",
+     "address": "Abraj Al Bait Complex, King Abdul Aziz - 38 Rd, Endowment, Makkah 21955",
+     "hours": null,
+     "open_state": null,
+     "website": "https://all.accor.com/lien_externe.svlt?goto=fiche_hotel&code_hotel=6036&merchantid=seo-maps-SA-6036&sourceid=aw-cen&utm_medium=seo%20maps&utm_source=google%20Maps&utm_campaign=seo%20maps",
+     "phone": "012 571 5555",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfb9nbT-szvwOMdyPIiaANr1wJQ3RbHHdD9jnPYmxU7EO2B1ybOp3GJLE_OKaC4I4E_WTmUUvZNfoaKrumiG5dPpuKzOkCUN5dpeyBq_qiP6f1kuXT3-_uMbW5nSkR5Li__V881_w=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Swissôtel Al Maqam Makkah",
+     "place_id": "ChIJTfRykMcawhURvQlLFlmhIII",
+     "data_id": "0x15c21ac79072f44d:0x8220a159164b09bd",
+     "latlng": [
+      21.419319899999998,
+      39.82421
+     ],
+     "rating": 4.8,
+     "reviews": 60709,
+     "price": "$224",
+     "type": "Hotel",
+     "address": "Swissôtel Al Maqam, Ibrahim Al Khalil Rd, Endowment, The Clock Towers Complex, King Abdulaziz, Makkah 21955",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.swissotel.com/hotels/makkah-al-maqam/?goto=fiche_hotel&code_hotel=A7X4&merchantid=seo-maps-SA-A7X4&sourceid=aw-cen&utm_medium=seo%20maps&utm_source=google%20Maps&utm_campaign=seo%20maps",
+     "phone": "012 577 5888",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeeNHaGWnl5PfbqZnDKIPEvkkIG9noN1s9A0dToxWHOkHVgk5SB_FARXaWVKcoWUz0HnrehJ8_RRvhLYOko0qN-CImZVrkmYiZOsPSaiV4mRqYqjt0xE4d7pCi3Wws0wd83nUX30y8VqYUL=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "InterContinental Dar al Tawhid Makkah",
+     "place_id": "ChIJ72DcY7YEwhURN9wYABPzYF8",
+     "data_id": "0x15c204b663dc60ef:0x5f60f3130018dc37",
+     "latlng": [
+      21.4210048,
+      39.822747299999996
+     ],
+     "rating": 4.8,
+     "reviews": 37156,
+     "price": "$309",
+     "type": "Hotel",
+     "address": "Ibrahim Al Khalil Rd, Al Haram, Makkah 21955",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.ihg.com/intercontinental/hotels/us/en/makkah/qcahd/hoteldetail",
+     "phone": "012 529 5000",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfmff-kmM7GXmPphHPB9Ta4p7H_OdB45JvHc3X3ETJUG2BZdn9gha9J-ZXFh41uHjdmnStXaidasKkXEylyTcNy5qXDxTjMBXOmESKHzpd1fr-uDA9eMcyuqA_bG5TXYQJPmUIUxo-IYBey=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Makarem Ajyad Makkah Hotel",
+     "place_id": "ChIJTUk0drgEwhURQ7trtfdXbzc",
+     "data_id": "0x15c204b87634494d:0x376f57f7b56bbb43",
+     "latlng": [
+      21.417085099999998,
+      39.8283825
+     ],
+     "rating": 4.7,
+     "reviews": 31340,
+     "price": "$150",
+     "type": "Hotel",
+     "address": "Dist, 6699 Hamzah Bin Abdulmuttaleb, Ajyad, Makkah 24231",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.makaremhotels.com/makarem/makarem-ajyad-makkah",
+     "phone": "012 572 0500",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfM8njVFXyMtNSYS4OEodcTehiFMuLkwrHnoaW8N78TrgfYGa_aTgg1O3kgfAp7lJrYoAyBi71wshXDbbqFbUCiKlS2bjID8_7C6XBZoNBTjzaZYvpolwuaexftT5Xsja8d7JPI=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "voco Makkah by IHG",
+     "place_id": "ChIJcVKWnPAFwhURBwVoudjiIZc",
+     "data_id": "0x15c205f09c965271:0x9721e2d8b9680507",
+     "latlng": [
+      21.4089015,
+      39.8172612
+     ],
+     "rating": 4.4,
+     "reviews": 24310,
+     "price": "$39",
+     "type": "Hotel",
+     "address": "Street, Ibrahim Al Khalil, Misfalah, Makkah 24233",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.ihg.com/voco/hotels/us/en/makkah/qcaks/hoteldetail?cm_mmc=GoogleMaps-_-VX-_-SA-_-QCAKS",
+     "phone": "012 526 2555",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf75viMgKz6yDlkmubsJeYOmRtNeY4fjBeyyi9g9WlllzYkHgPmCCTM4z4-A5mB7eT1Tr_kPppPFr2rhNh99Iap_UNpUr9hflWctmH6LruY6nGnXRScEnj7sAPfwzQ44N_Th6PDPDrQxShb=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Hilton Hotel & Convention Jabal Omar Makkah",
+     "place_id": "ChIJIa5SVrQEwhURmiYmPIIrIis",
+     "data_id": "0x15c204b45652ae21:0x2b222b823c26269a",
+     "latlng": [
+      21.4229064,
+      39.819554
+     ],
+     "rating": 4.6,
+     "reviews": 21578,
+     "price": "$126",
+     "type": "Hotel",
+     "address": "Ibrahim Al Khalil Rd, Jabal Omar, Makkah 21955",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.hilton.com/en/hotels/makchhi-hilton-hotel-and-convention-jabal-omar-makkah/?SEO_id=GMB-EMEA-HI-MAKCHHI",
+     "phone": "012 526 0000",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf2vnuUztQNI47H4Zx75SSv9C67zLZ3-OpKlCxRvpwOHqsmLvQvRVu_rO8oxRfu00uxbA0BaYfxX_lsT6iwN9Ts3m4fpFQTJlbYJ8-Aejk9AfBDAGaa56oP5BLU2uD7HMJl9VIMGumsfG0=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Address Jabal Omar Makkah Hotel (فندق العنوان جبل عمر مكة)",
+     "place_id": "ChIJ-VVoC_gFwhURXU6HCe3w2_c",
+     "data_id": "0x15c205f80b6855f9:0xf7dbf0ed09874e5d",
+     "latlng": [
+      21.4215625,
+      39.8188125
+     ],
+     "rating": 4.6,
+     "reviews": 20557,
+     "price": "$157",
+     "type": "Hotel",
+     "address": "Dist, Jabal Omar, Ash Shubaikah, 7123 Prince Mohammed Bin Salman Road, 3472, Makkah 24231",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.addresshotels.com/en/hotels/address-jabal-omar-makkah/",
+     "phone": "012 553 1444",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe_6fKluRD1O8g0198qCJXvHL0zH7bnNqthj1MYigkbas_Vj-ORd1RR_Amjtlj2ZEThZmeaeHT0bO54ikLEVVuzljSRdHFrs0wWDRJYMKTOYr1oa7gy-RYmDKEMLdyETDjCr_Ib=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Jabal Omar Hyatt Regency Makkah",
+     "place_id": "ChIJTa3n2LUEwhURJzD_2jDSIg4",
+     "data_id": "0x15c204b5d8e7ad4d:0xe22d230daff3027",
+     "latlng": [
+      21.4208406,
+      39.8221037
+     ],
+     "rating": 4.5,
+     "reviews": 20508,
+     "price": "$164",
+     "type": "Hotel",
+     "address": "Ibrahim Al Khalil Rd, Ash Shubaikah, Makkah 21955",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.hyatt.com/hyatt-regency/en-US/jedhr-jabal-omar-hyatt-regency-makkah?src=corp_lclb_google_seo_jedhr&utm_source=google&utm_medium=organic&utm_campaign=lmr",
+     "phone": "012 577 1234",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdxWJ1FD53P8Q_QCv7idJYxh0qcewO9dLHkcqlh9i8GMwHHKo3vyabFBaHh420L742i8nSybXvtGhuzDFtt0yGmDGkaGZNBbUhBYL5AnrJEU6EN1pTKTqIWPGhXVcHLT_D590PPFX6Dcydg=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Conrad Jabal Omar Makkah",
+     "place_id": "ChIJ1cFxC7YEwhURO9y-MCmeZcM",
+     "data_id": "0x15c204b60b71c1d5:0xc3659e2930bedc3b",
+     "latlng": [
+      21.4193856,
+      39.8223985
+     ],
+     "rating": 4.7,
+     "reviews": 16675,
+     "price": "$170",
+     "type": "Hotel",
+     "address": "Jabal Omar, Ibrahim Al Khalil, Makkah 21955",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.hilton.com/en/hotels/makcici-conrad-jabal-omar-makkah/?SEO_id=GMB-EMEA-CI-MAKCICI",
+     "phone": "012 526 7700",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfEPv6H8z6RMt_jTQLt4jn4VYEEORRpzbHBl4zdAeGKGSDITIpDoR9TYc3EQvxJg8HtDde3PcbKLPlUkxOA06hKAtzxeDGhtKlssTyw--upfdkVlAni_e4gUpKKvNlyW0eElkU3=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "M Hotel Makkah by Millennium",
+     "place_id": "ChIJ26bzX9UawhURQM2XtJs6E_I",
+     "data_id": "0x15c21ad55ff3a6db:0xf2133a9bb497cd40",
+     "latlng": [
+      21.4006602,
+      39.8143823
+     ],
+     "rating": 4.2,
+     "reviews": 16095,
+     "price": "$31",
+     "type": "Hotel",
+     "address": "Building, 2771 Ibrahim Al Khalil, St, Makkah 24233",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.millenniumhotels.com/en/makkah/m-hotel-makkah-by-millennium/?cid=gplaces-m-hotel-makkah-by-millennium",
+     "phone": "012 526 9555",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfV2nO15qt8HVHaKgls-YX2qB1bVvpwMTgjL6I_7jmUu4zHmyH9xcvNTdDXeIyWfd3QvvPlL4iHEmEOEsUDRNBZHVdJZ9FQtZ_VgWqZw-go-p92RTsbj9w3K5IpQ5zwKmF7tUepkZybp7L4=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "فندق فيوليت",
+     "place_id": "ChIJo5yixIgEwhURKaSBhLAGsI8",
+     "data_id": "0x15c20488c4a29ca3:0x8fb006b08481a429",
+     "latlng": [
+      21.4181556,
+      39.8535654
+     ],
+     "rating": 4.3,
+     "reviews": 14435,
+     "price": "‏٢٧ US$",
+     "type": "فندق",
+     "address": "العزيزية الجنوبيه امام, اشارة المحيسني, مكة 26461",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.violetalazizia.com/",
+     "phone": "054 505 0062",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeQm0U7FivPsvVOfKxmaovV--Ifa-JeicA2SHydNSIGJMs5sYHvRS4lK-mWBnuODt8yu9KEACNU9BXVlZ1Ar5HpNxTfaAOX9S-mKEhS9yX8V87ge59MmusFjhqWzLXLGBH6TvbBov_bJ_Gv=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Makarem Um Al Qura Hotel",
+     "place_id": "ChIJ2YbQwdsEwhUR5-0GbryMdg4",
+     "data_id": "0x15c204dbc1d086d9:0xe768cbc6e06ede7",
+     "latlng": [
+      21.4023114,
+      39.8307328
+     ],
+     "rating": 4.4,
+     "reviews": 12063,
+     "price": "$35",
+     "type": "Hotel",
+     "address": "Ajyad St, Ar Rawabi, Makkah 24234",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.makaremhotels.com/makarem/makarem-umm-al-qura-makkah",
+     "phone": "012 535 6100",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe8WJqb3RAHCJis7qlpQXJwBhumKK5NzoBYNngdrqJlnpGa1p7hPsDrPOx9oBLvXxowGdhGHfR-9pmpnzYFFzmCDxDYvQ_7Vw-sUmIPiJ6UlsTDVhqPngCSEk27TqtSQnu1fjHRGptgtdk=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Almassa Grand Hotel",
+     "place_id": "ChIJKbmOgMYFwhUR0_g-ysKcXoY",
+     "data_id": "0x15c205c6808eb929:0x865e9cc2ca3ef8d3",
+     "latlng": [
+      21.4143702,
+      39.8276264
+     ],
+     "rating": 4.7,
+     "reviews": 11448,
+     "price": "$77",
+     "type": "Hotel",
+     "address": "6729 4804 Ajyad St, Al Hajlah, Makkah 24231",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.almassagroup.com/",
+     "phone": "9200 13573",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfmXSoUiZb8wUf5D6k2PH2mCDIhynJjEa2H82To-S925AxWTwnzcxfWrtPXm0dUq1Z7unEMa-R1jZ2aFFFKjOy0l1tYVLcmoZFAKSrjsLwm1i9smfrDcuchnJKj-MGu7wWxC81y3NIgltnd=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Emaar Grand Hotel Mecca",
+     "place_id": "ChIJY9pl0MkEwhURKa-7crLxfSQ",
+     "data_id": "0x15c204c9d065da63:0x247df1b272bbaf29",
+     "latlng": [
+      21.4131301,
+      39.8219821
+     ],
+     "rating": 4.2,
+     "reviews": 11317,
+     "price": "$77",
+     "type": "Hotel",
+     "address": "Ibrahim Al Khalil, Al Hajlah, Makkah 24231",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcjo7-KgQbzNipMceQ1WEq15qiDOqN-bT9DgI5jfMNktz5F2gSKrIVx7D21Hi1ReweLOr2Z2YAu66gXl7-L5R9zaRXLkcbvHuexKZBFhxifAEzigZC2h2F5Y6fEB8Gx_zr-xcl5=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Grand Makkah hotel Araek group",
+     "place_id": "ChIJ0z4816UEwhURKNwiGtxMTKQ",
+     "data_id": "0x15c204a5d73c3ed3:0xa44c4cdc1a22dc28",
+     "latlng": [
+      21.4321251,
+      39.8291171
+     ],
+     "rating": 4.3,
+     "reviews": 10984,
+     "price": "$79",
+     "type": "Hotel",
+     "address": "7054 الطريق الدائري الثاني, As Sulaymaniyyah, 2044, Makkah 24236",
+     "hours": null,
+     "open_state": null,
+     "website": "https://grand-makkah-hotel.web.app/",
+     "phone": "057 013 7322",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLewMQ4p5mifZTmw035Tqhvu-BQ0AlHBAzTr4nEz8Q1G1gxnes_pqG7HrXL6hDwyU0eXLBkCfn64OQ6f1oZwit-n5o7RShKprKv1vpR6WxLgwys5coGDeS9qObgEXuM4YJ9bVGMjgA=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Jabal Omar Marriott Hotel, Makkah",
+     "place_id": "ChIJ_U0U5zgbwhURb-BR1v3KLqY",
+     "data_id": "0x15c21b38e7144dfd:0xa62ecafdd651e06f",
+     "latlng": [
+      21.4232245,
+      39.819054099999995
+     ],
+     "rating": 4.4,
+     "reviews": 10795,
+     "price": "$127",
+     "type": "Hotel",
+     "address": "Umm Al Qura, Ash Shubaikah, Makkah 21955",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.marriott.com/en-us/hotels/qcamc-jabal-omar-marriott-hotel-makkah/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
+     "phone": "012 529 6666",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdhLkmXy3eSa4gVKj6Yjowa_2zqXoUga30uyLS3nMZmR1jKmhfl9gNal1NIxoDgCQK1tDah3d-n0vge12YdntteFihwzRTpLIW19qYNUEpRwDrvISYj6E4AhOX5Up1J2JfYEUhb0AIAuD8=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "DoubleTree by Hilton Jabal Omar Makkah",
+     "place_id": "ChIJj0ZZgh3fvxURPf_GZObZxjk",
+     "data_id": "0x15bfdf1d8259468f:0x39c6d9e664c6ff3d",
+     "latlng": [
+      21.4235229,
+      39.8177041
+     ],
+     "rating": 4.5,
+     "reviews": 9757,
+     "price": "$104",
+     "type": "Hotel",
+     "address": "Jabal Omar, Ash Shubaikah, Makkah 24231",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.hilton.com/en/hotels/makdmdi-doubletree-jabal-omar-makkah/?SEO_id=GMB-EMEA-DI-MAKDMDI",
+     "phone": "012 556 0700",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfaNZZxcSLgaE8q0sdvi_NI_kpl2ovCE0qcEQ-eno_P0iRgUdFldV78ZNSFrNKb48CkNfpCILMnt0KOgWa2Tm1EOvGnc2sLCEoAPUg6Ow4G0Ru6ynEwj0HollmpeLJ1KddZHeg5=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "شيراتون مكة جبل الكعبة",
+     "place_id": "ChIJUTq1obMEwhUReRXd6y0jpzM",
+     "data_id": "0x15c204b3a1b53a51:0x33a7232debdd1579",
+     "latlng": [
+      21.425969,
+      39.819486
+     ],
+     "rating": 4.3,
+     "reviews": 8575,
+     "price": "‏١٠٥ US$",
+     "type": "فندق",
+     "address": "Jabal Al Kaaba, مكة 24231",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.marriott.com/en-us/hotels/jedsm-sheraton-makkah-jabal-al-kaaba-hotel/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
+     "phone": "012 551 8900",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe9k2rS45x4wavK1R4kKot3E0F0Kgl-VbghzawjJthUrZbOBoryZv2kMXzJY2epO16Zc7YErrTIFCKfUF_Zwtb730v3Qwp4TttHNaL_jU6IM4SHk75CFtK1407PBjN6EMK8xNZX42jz7371=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Al Safwah Royale Orchid",
+     "place_id": "ChIJ5zwyg7cEwhURUTAVUu4Ho9U",
+     "data_id": "0x15c204b783323ce7:0xd5a307ee52153051",
+     "latlng": [
+      21.4196875,
+      39.8265625
+     ],
+     "rating": 4.2,
+     "reviews": 8330,
+     "price": "$46",
+     "type": "Hotel",
+     "address": "Ajyad St, Al Haram, Makkah 24211",
+     "hours": null,
+     "open_state": null,
+     "website": "http://www.alsafwahorchid.com.sa/",
+     "phone": "012 576 8888",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfqmaYVmznV1qa6Ptl0YM5XpQyR9YsSNhXaYLm9l-jz4eAzMSH2trLnTosrtFZEQ_utjYvemcy-grTRAStFP02W_IJG3js5DDB-QTwLyBaHMuJ_pZ580NidGbbkON8ySxsIIJeHkw=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Tilal Jabal Al Kabah Hotel فندق تلال جبل الكعبة",
+     "place_id": "ChIJP2kkkbMEwhURhK0yo8x3i0U",
+     "data_id": "0x15c204b39124693f:0x458b77cca332ad84",
+     "latlng": [
+      21.4254383,
+      39.819535099999996
+     ],
+     "rating": 4.3,
+     "reviews": 7123,
+     "price": "$91",
+     "type": "Hotel",
+     "address": "7569 Jabal Al Kaabah, Haratal Bab And Ash Shamiyyah, Makkah 24231",
+     "hours": null,
+     "open_state": null,
+     "website": "https://tilalhotels.com/tilal-jabal-al-kabah/",
+     "phone": "012 550 9500",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf-2J5LQn-5cqgHg8g9q7gk7m3h7-akSy-KdTImNPQvUPjzUa_4LjHmi4VmJbGnt1hQiAv07lkWSwoOMNBFUaoC5cuEe8XI5VLR3BbUvdN42OwPBCRhJs2D_p_7Z5yjUe2BQ2niKg9RM02r=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Violet Alshisha Hotel",
+     "place_id": "ChIJAz5eW2UDwhURum_iTkrg-KE",
+     "data_id": "0x15c203655b5e3e03:0xa1f8e04a4ee26fba",
+     "latlng": [
+      21.434818699999997,
+      39.8499244
+     ],
+     "rating": 4,
+     "reviews": 4749,
+     "price": "$19",
+     "type": "Hotel",
+     "address": "4196 Prince Majed Ibn Abd Al Aziz, Al Maabdah, 7434, Makkah 24236",
+     "hours": null,
+     "open_state": null,
+     "website": "http://violetshisha3.com/",
+     "phone": "050 920 0064",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfQEknPDYOwIgglTRF6PLFR16fiYETPwFsbeRCxRgQIwhz2sAUW3vv2-HOXjt6EHqdtxCvR1Q2i3C2IFY_WFs5jLuJ2CwnsFxDl7YEX7uWUXuY_KDjZ3n5wThJtcFpCVP7x33AQiA=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "DoubleTree by Hilton Makkah Aziziyah",
+     "place_id": "ChIJm2P1aAoFwhURgdY7TLLdx1I",
+     "data_id": "0x15c2050a68f5639b:0x52c7ddb24c3bd681",
+     "latlng": [
+      21.4010098,
+      39.872546199999995
+     ],
+     "rating": 4.4,
+     "reviews": 4371,
+     "price": "$33",
+     "type": "Hotel",
+     "address": "3522 King Khalid Rd, Al Jamiah, 8113, Makkah 24242",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.hilton.com/en/hotels/makdtdi-doubletree-makkah-aziziyah/?SEO_id=GMB-EMEA-DI-MAKDTDI",
+     "phone": "012 553 5666",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcD6-N1yZsQDndThL18zLbaumBea12KDEdepqBLEliZvSxOdaFUoGQRnxefFoAzyfIfia2jTvquhmN7rjXxfXgWGFVQel0ZVjHm9w6l2AWdqUWMM4gL0oeqcjuEH-8Q6PeCb5oVjzg4T0Fc=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "فندق قصر رزق",
+     "place_id": "ChIJ8czV2uEFwhURHGEH0o9XYqY",
+     "data_id": "0x15c205e1dad5ccf1:0xa662578fd207611c",
+     "latlng": [
+      21.4037659,
+      39.817133999999996
+     ],
+     "rating": 4.7,
+     "reviews": 3276,
+     "price": "$19",
+     "type": "Hotel",
+     "address": "Ibrahim Al Khalil, Misfalah, Makkah 24233",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": "055 506 3369",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeMF4r2ZKmq5qbx-quAxoWczNz3-lp6gsyZMDkI31zZS-w8zf9wz6GjbKC_uhPmecaqJQbhCMDHBxlefT9NzL5jY1f3KcjZBZ2H2BsSNoKYPGgjMJIVYgJHdKB82Cq49A-J5O8b8A=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "ُEmaar Al Khalil Hotel",
+     "place_id": "ChIJJZowhqYFwhURM_7k9nezYMI",
+     "data_id": "0x15c205a686309a25:0xc260b377f6e4fe33",
+     "latlng": [
+      21.4139408,
+      39.822314299999995
+     ],
+     "rating": 4.3,
+     "reviews": 2369,
+     "price": "$76",
+     "type": "Hotel",
+     "address": "3934 حي, Al Hajlah, MALA6397، 6397 شارع 24, Makkah 24231",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.emaaralkhalil.top/",
+     "phone": "054 126 2433",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe6_VSLwijRhEoO8XFKiRRfkBJUXFaAUL8HPMSysKqlHBJsqrA8_uuS6BEb9brqLycjtQu8Sf-_txnhypDpxIwhtAmpKCCmPBsRX5Q5oIJc5-yffKwvnm3uLII533A6N01u20YG=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Elaf Qinwan Hotel I فندق إيلاف قنوان",
+     "place_id": "ChIJEw1T0w8bwhURZL8wR5tqxQs",
+     "data_id": "0x15c21b0fd3530d13:0xbc56a9b4730bf64",
+     "latlng": [
+      21.415976999999998,
+      39.8065384
+     ],
+     "rating": 4.3,
+     "reviews": 1784,
+     "price": "$23",
+     "type": "Hotel",
+     "address": "MCHA8368, 8368 شارع الأمير منصور بن عبد العزيز, 4763, Makkah 24232",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.elafhotels.com/elaf-qinwan",
+     "phone": "012 526 9000",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf8QBAYgxBhnf7Pen2uIDebHA6AgZDkFhVLiWIgI77GtpJc1P3kwCHfJBH40-gfTQ1h8A5CctPK5coYfyrGzTRKYGW2hPUsCB-u04xtD1hKFVlY2pJ-F3Toe_ajUKbnlriRgxVn=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "ROOTS HOTEL فندق روتس مكة",
+     "place_id": "ChIJi9-mI6IFwhURtVPIi7vQ6w4",
+     "data_id": "0x15c205a223a6df8b:0xeebd0bb8bc853b5",
+     "latlng": [
+      21.3701197,
+      39.8373729
+     ],
+     "rating": 4.2,
+     "reviews": 1695,
+     "price": "$30",
+     "type": "Hotel",
+     "address": "شارع ثوبان النبوي, Batha Quraish, Makkah 24352",
+     "hours": null,
+     "open_state": null,
+     "website": "https://rootshotel.net/",
+     "phone": "055 509 0715",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLetU1vuXT7EqkDSA2Vg2eLti3RH-KWapiiAk53rjlUInxo0f139iehjrt9opT5Y3rUV1qPheX0lZAi-7-33COG6ntbQZu1loDY-VmtFaY67xurNzD6o8xV2_rsKvN0Hoq52WnYQ=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Diouf Al Maqam Hotel",
+     "place_id": "ChIJ_yg9XgADwhUR2s_RKmNWnvg",
+     "data_id": "0x15c203005e3d28ff:0xf89e56632ad1cfda",
+     "latlng": [
+      21.4472098,
+      39.837433
+     ],
+     "rating": 4.2,
+     "reviews": 1446,
+     "price": "$14",
+     "type": "Hotel",
+     "address": "CRWP+VXM, Ray'zakhir, Makkah 24237",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": "053 501 4187",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW3w_JDNbEUZfNgx11pcE1NgcesOL3AKSvhGJ3YVXqyA_lWUlmEu15cPZYW4AniDCEXWWZ3yF7MbpnCZucVLPd2v2NkB2h01VFKj2XOQ43XbpZvUQ3mtKxS3snnv3Zq7hAgbcvOX32GSgZE3fYVvnweU5DQNpONLM8cqn820e5PyBcl25JLrUmUb=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Three pearls musalli",
+     "place_id": "ChIJkZvt3QIbwhURdXGkxOJxmU8",
+     "data_id": "0x15c21b02dded9b91:0x4f9971e2c4a47175",
+     "latlng": [
+      21.423771,
+      39.809525199999996
+     ],
+     "rating": 4.2,
+     "reviews": 1416,
+     "price": "$25",
+     "type": "Hotel",
+     "address": "طريق الأمير محمد بن سلمان بن عبد العزيز, At Taysir, Makkah 24231",
+     "hours": null,
+     "open_state": null,
+     "website": "http://www.3pmusalli.com/",
+     "phone": "012 512 2555",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLegCy5gx4Ib-bp8L-sUAXxctHWIYRVJz9ndxhDzxeIQCegKPNr_mPVSyfJSwBGd0QHwd-moqjJyFqWconrbkgEiIjxqHtkRRNBjyuntLtPZQmp4kt6TVK51aAt_E2VPWyLvAUMYGmMgfv9H=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "فندق لؤلؤة العنود مكة توصيل مجاني للحرم - Loulouat Al Anood Hotel Makkah Free Haram Shuttle",
+     "place_id": "ChIJ90B-iEUDwhURBXMqvzOfuk8",
+     "data_id": "0x15c20345887e40f7:0x4fba9f33bf2a7305",
+     "latlng": [
+      21.4478819,
+      39.8379198
+     ],
+     "rating": 4.6,
+     "reviews": 1236,
+     "price": "$13",
+     "type": "Hotel",
+     "address": "MBFB7454, 7454 Ray Zakhir، 5015, حي, Makkah 24236",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.booking.com/Share-Ujt9Yo",
+     "phone": "053 236 7504",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcr05bgbfFbX9byAS5jtM-KnjK8JEhkS1UFwoTsB1q4lp_gOwvTENw2cq7FwVvE0tNBnqpYKtS8G1obQZYaJj_XV8LSOfZuC66qUJ4_dxZxptAQQZpnyzNmdT_AbW4Hpe0NRRzL_Apc_zHn=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Al Bayraq Hotel",
+     "place_id": "ChIJcxm9ifwawhURyJU31AUTNkM",
+     "data_id": "0x15c21afc89bd1973:0x43361305d43795c8",
+     "latlng": [
+      21.3866037,
+      39.8241008
+     ],
+     "rating": 4,
+     "reviews": 1008,
+     "price": "$22",
+     "type": "Hotel",
+     "address": "بجانب المحكمة الكبرى،, الطريق الدائري الثالث، مقابل الطريق الدائري الثالث, Makkah",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.albayraqhotel.com/",
+     "phone": "056 546 0004",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeeN0lk3VYLJ7GBqwwE0b4tCnTHVIpKoDKXSQlbxzk8l_7i0dfRqUNiRn4x-hYl-XK-fOpC5hS4d7wWgQ5D7ADM7DFbfx03_c4OyOR0hGucglQhz0xjIrsJWvJ92HWSIBfhEFrM=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Landmark Darkm Makkah Hotel",
+     "place_id": "ChIJV2XI5GYbwhURgbNOzMcdrOE",
+     "data_id": "0x15c21b66e4c86557:0xe1ac1dc7cc4eb381",
+     "latlng": [
+      21.410469199999998,
+      39.7896822
+     ],
+     "rating": 4.4,
+     "reviews": 479,
+     "price": "‏٣٨ US$",
+     "type": "فندق",
+     "address": "MCCA7747, 3016 شارع المنصورية, 7747, مكة 24232",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": "012 520 1000",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeOMIndGZlJi90bNsgt5IOKqLX4X5J6wUJIdGJgX6prXAjhuvRw1o7Mw9eGITg1Ia5H3X8qxZ1l_FM2Pnh5l5g31N32eH9K5dFkgeQvdbxRaIInmt1gg7q3SRu9xNGMGB0pyRs=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Rowaa Azizia Hotel",
+     "place_id": "ChIJmcg0JBIFwhURQmG8D5uIeQo",
+     "data_id": "0x15c205122434c899:0xa79889b0fbc6142",
+     "latlng": [
+      21.396166599999997,
+      39.869736499999995
+     ],
+     "rating": 4.3,
+     "reviews": 356,
+     "price": "$10",
+     "type": "Hotel",
+     "address": "Al Jamiah, Makkah 24242",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": "057 005 3007",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc_lVqoCYms8OL6920QLLegdI4JZD_KBMez56qejQ6jCyDPbTdaKnnwOSOAcUPwUZcard5g3RdkN9i_z9JfR4QGoy903a5aVmX9pSoWitEOYUKce-gu9WU9i2BtCmB5bAhp51p1=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Elaf Al Saqriyah I ايلاف الصقريه",
+     "place_id": "ChIJ9Vo6MwADwhURVbEWx8cUA7M",
+     "data_id": "0x15c20300333a5af5:0xb30314c7c716b155",
+     "latlng": [
+      21.4375349,
+      39.8476411
+     ],
+     "rating": 4.3,
+     "reviews": 209,
+     "price": "$16",
+     "type": "Hotel",
+     "address": "Prince Majed Ibn Abd Al Aziz, Al Maabdah, Makkah 24236",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.elafhotels.com/elaf-al-sagryah",
+     "phone": "050 320 1713",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcPMxRUndUw1WhUVKEFJAqIg8gc4hMUUkeH57J9Gb2XVAjQQg-lOCgD7jC4KPY_edIGnCsM0g5iMZH1EE5cNis0maRKia6mvFKTtpzFTcLu_o6kKSkC5H9VDT3P6hYq7zUDKhvm6dQdKATx=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Hotel Ghazala Beautiful",
+     "place_id": "ChIJazb3QQADwhURskIZ74Djdc8",
+     "data_id": "0x15c2030041f7366b:0xcf75e380ef1942b2",
+     "latlng": [
+      21.447647,
+      39.8380526
+     ],
+     "rating": 4.3,
+     "reviews": 204,
+     "price": "$14",
+     "type": "Hotel",
+     "address": "Ray'zakhir, Makkah 24238",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": "054 945 7879",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeLfLEF77kImoLksGwIwtcW8F61IZxg_gobUI6QhxmZAgQ4LhoLAGpQqMKvRflfObvoTeUZijl2EHRaOsIQae5MzEwpgoEHjNS5f8dFlCfxXTpHnfI1--peIou7HfKiUrPpNf8vg-PgvsQ=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Jasmine Garden Hotel Makkah",
+     "place_id": "ChIJsyCLbAAFwhURXJ_MAX_wQJw",
+     "data_id": "0x15c205006c8b20b3:0x9c40f07f01cc9f5c",
+     "latlng": [
+      21.37625,
+      39.8360402
+     ],
+     "rating": 4.5,
+     "reviews": 196,
+     "price": "$14",
+     "type": "Hotel",
+     "address": "Al Hijrah, شارع ام كلثوم بنت علي رضي الله عنها, Makkah 24241",
+     "hours": null,
+     "open_state": null,
+     "website": "https://jasminegardenhotel.seebooking.com/#/home?hid=683319",
+     "phone": "012 553 4231",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfx6khg9NiheWW1YVq8B1tLg_sNLu7B-N8O4UaxENbkOakQ4RruIv7kqlydvUDY92enge-3Le7_03hMYC6fZXRPbnT1MkEoaOMUi3Zaoo0q5c5tXCSa7EQjXy4XsklOBTPLXG7xJlL_FJSp=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "New Level Hotel | فندق نيوليفل",
+     "place_id": "ChIJ11fHqCQFwhURItLw0zfZYhg",
+     "data_id": "0x15c20524a8c757d7:0x1862d937d3f0d222",
+     "latlng": [
+      21.3743831,
+      39.8359522
+     ],
+     "rating": 4.3,
+     "reviews": 177,
+     "price": "$11",
+     "type": "Hotel",
+     "address": "Jabal Thawr Branch Rd, Al Hijrah, Makkah 24241",
+     "hours": null,
+     "open_state": null,
+     "website": "https://newlevelhotels.com/",
+     "phone": "055 508 6810",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLejN_7sYRyoAF9z02sCM5tPwZiJ6-s7bNZXFw8rfUEDU7d3pDBTuAtJtxCHjOu3kQY9CiPtgSwov-pYUYShCQIn5XHdlvYjfb8NMTzxczeQZblP1WV4rlDm-bSLGnFfPzgq2Llw51beuutO=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "فندق برادايس لاند- الزهراء",
+     "place_id": "ChIJWU2JVwAbwhURpsD6JfZLvWk",
+     "data_id": "0x15c21b0057894d59:0x69bd4bf625fac0a6",
+     "latlng": [
+      21.428912699999998,
+      39.7994166
+     ],
+     "rating": 4.6,
+     "reviews": 108,
+     "price": "$11",
+     "type": "Hotel",
+     "address": "6728 مسجد بن حسن، 3061, Az Zahra, حي MCNC6728, Makkah 24221",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": "054 372 6336",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLea7XGBoyHDd0w1pJZ-NCP7lILwYs6rWYg90_WS2l0ecr6Ht2LfaWhDaw9CF__D_0WWl88ppVLU0H_1t8S87Mi_J87Y8iA7Wf9WVxRDi-9z1PcKRaJ7scBDMTsKFFFzriHilaU2r7jPHXk=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "SARAYA ABEER HOTEL فندق سرايا عبير",
+     "place_id": "ChIJ11mPVpIDwhURQ3EVELpyEQc",
+     "data_id": "0x15c20392568f59d7:0x71172ba10157143",
+     "latlng": [
+      21.434356599999997,
+      39.848744599999996
+     ],
+     "rating": 4.1,
+     "reviews": 80,
+     "price": "$13",
+     "type": "Hotel",
+     "address": "Al Maabdah, Makkah 24236",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.sarayaabeer.com/",
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLckOgCHBbnrkZpasI1iycgmIs5qXuiC5n8ONwddyQTCHwykHaG7m05ElUrLFTqS-sbsekMR2DpT-Vxj7qoaim4wrkxC7u4VaLfMxIXf23RgrKx8Xv1vdgrZ9ngb6QZAMrVhVPuj=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "فندق جراند سوفتيل 1",
+     "place_id": "ChIJudzmSiADwhURZ6CDrEwFUi8",
+     "data_id": "0x15c203204ae6dcb9:0x2f52054cac83a067",
+     "latlng": [
+      21.4533766,
+      39.838944999999995
+     ],
+     "rating": 4.4,
+     "reviews": 67,
+     "price": "$14",
+     "type": "Hotel",
+     "address": "شارع ريع ذاخر, Ray'zakhir, Makkah 24237",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": "054 957 5081",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfuZjIoRjpqtvcbyTAKUFK8Fdw_B3Wog3xCbrlUvkpYvC3pDVUPHF2jJGi8iFpNs8splARvC7BLQSqyLG-KZDja84_1-tGbNn1aQSt9aDu5qqJkJS4rNYqWwAyfl3DGo2t6uQDLNAe4UN-K=w1000-h1000-c-n",
+     "permanently_closed": false
+    }
+   ]
+  },
   "attraction": {
    "ours": 11,
    "google": 13,
@@ -15,7 +5016,7 @@
      "ours": "mak-haram",
      "ours_name": "المسجد الحرام",
      "score": 1.0,
-     "km": 0.16,
+     "km": 0.11,
      "google": {
       "kind": "attraction",
       "name": "Masjid al-Haram",
@@ -49,8 +5050,8 @@
     {
      "ours": "mak-clock-museum",
      "ours_name": "متحف ساعة مكة",
-     "score": 0.84,
-     "km": 0.07,
+     "score": 1.0,
+     "km": 0.04,
      "google": {
       "kind": "attraction",
       "name": "Clock Tower Museum",
@@ -85,7 +5086,7 @@
      "ours": "mak-hira-district",
      "ours_name": "حي حراء الثقافي",
      "score": 1.0,
-     "km": 0.71,
+     "km": 0.1,
      "google": {
       "kind": "attraction",
       "name": "Hira Cultural District",
@@ -115,26 +5116,61 @@
       "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeUSJHeytoW-tixLwtkA80VrVuDvdFNKG5z2zp3JDsjM57xF4ahMx6njmS-bxg7lZjtXAMFDKNsUpXRiOHkaMfEvnK-Tq3XoSY-at_QjQ6oXSplvTxhGCi4I7Bt7Crf_d7yVeE7nA=w1000-h1000-c-n",
       "permanently_closed": false
      }
-    }
-   ],
-   "closed": [],
-   "pin_conflicts": [
+    },
     {
      "ours": "mak-architecture",
      "ours_name": "معرض عمارة الحرمين الشريفين",
-     "google_name": "Exhibition of the Two Holy Mosques Architecture",
-     "km": 3.3,
-     "ours_latlng": [
-      21.4505,
-      39.7808
-     ],
-     "google_latlng": [
-      21.433782,
-      39.754360999999996
-     ]
+     "score": 1.0,
+     "km": 0.01,
+     "google": {
+      "kind": "attraction",
+      "name": "Exhibition of the Two Holy Mosques Architecture",
+      "place_id": "ChIJHXldu8AbwhURLiacbGgOg78",
+      "data_id": "0x15c21bc0bb5d791d:0xbf830e686c9c262e",
+      "latlng": [
+       21.433782,
+       39.754360999999996
+      ],
+      "rating": 4.7,
+      "reviews": 4571,
+      "price": null,
+      "type": "Tourist attraction",
+      "address": "CQM3+GP9, Old Makkah Jeddah Rd, Al Hamra Umm Al Jud, Makkah 24321",
+      "hours": {
+       "thursday": "8 AM–8 PM",
+       "friday": "Closed",
+       "saturday": "Closed",
+       "sunday": "8 AM–8 PM",
+       "monday": "8 AM–8 PM",
+       "tuesday": "8 AM–8 PM",
+       "wednesday": "8 AM–8 PM"
+      },
+      "open_state": "Closed · Opens 8 AM",
+      "website": null,
+      "phone": null,
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdMmWN-GmfUW9uhvE1oiuAl9u2PwnrPkq0yXz4lWyirQLNCas7uRAwPXyskHgrQx0_KdLepb2zE0riF2QSMRgoWIyIv3Onfr63P6S0zmQgQ9AzA-4I9Obfd8RpvEY5wQsJ4LNPm=w1000-h1000-c-n",
+      "permanently_closed": false
+     }
     }
    ],
-   "near_check": [],
+   "closed": [],
+   "pin_conflicts": [],
+   "near_check": [
+    {
+     "ours": "mak-jinn",
+     "ours_name": "مسجد الجن",
+     "google_name": "Anwar Al Diyafah Hotel Mecca",
+     "m": 54,
+     "score": 0.17
+    },
+    {
+     "ours": "mak-jinn",
+     "ours_name": "مسجد الجن",
+     "google_name": "Grand Makkah hotel Araek group",
+     "m": 149,
+     "score": 0.21
+    }
+   ],
    "unmatched_ours": [
     "mak-jinn",
     "mak-hira",
@@ -142,8 +5178,7 @@
     "mak-arafat",
     "mak-mina",
     "mak-muzdalifah",
-    "mak-kiswa",
-    "mak-architecture"
+    "mak-kiswa"
    ],
    "new": [
     {
@@ -336,5 +5371,5 @@
    ]
   }
  },
- "searches_used_now": 1
+ "searches_used_now": 0
 }

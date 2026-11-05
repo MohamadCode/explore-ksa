@@ -1,0 +1,955 @@
+{
+ "_source": "Google Maps via SerpApi, chosen by collect.google_maps_serp --export (rating >= 4.0, >= 50 reviews, still open, inside the city; person's decisions in data/seed/google_maps_review.json)",
+ "places": [
+  {
+   "id": "makkah-ge7d4d83e",
+   "kind": "restaurant",
+   "name": "مطعم أبو أسيد",
+   "name_ar": "مطعم أبو أسيد",
+   "latlng": [
+    21.375986,
+    39.874289
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "makkah-g0375242a",
+   "kind": "restaurant",
+   "name": "قصة مصرية",
+   "name_ar": "قصة مصرية",
+   "latlng": [
+    21.374676,
+    39.77958
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "makkah-gfc6a92d9",
+   "kind": "restaurant",
+   "name": "Century Burger",
+   "name_ar": "سنشري برجر",
+   "latlng": [
+    21.359675,
+    39.905601
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "burger"
+  },
+  {
+   "id": "makkah-gfac42971",
+   "kind": "restaurant",
+   "name": "Relish JOY OF TASTE",
+   "name_ar": "ريليش متعة الطعم",
+   "latlng": [
+    21.359007,
+    39.793265
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "lebanese"
+  },
+  {
+   "id": "makkah-gdb73fffb",
+   "kind": "restaurant",
+   "name": "مطعم مشراق",
+   "name_ar": "مطعم مشراق",
+   "latlng": [
+    21.361793,
+    39.88771
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "breakfast"
+  },
+  {
+   "id": "makkah-g38e60f84",
+   "kind": "restaurant",
+   "name": "Gurkan Şef Steakhouse",
+   "name_ar": "مطعم قوركان شيف ستيك هاوس",
+   "latlng": [
+    21.352796,
+    39.895225
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "steak_house"
+  },
+  {
+   "id": "makkah-g945bd3ed",
+   "kind": "restaurant",
+   "name": "Uncle Qassem",
+   "name_ar": null,
+   "latlng": [
+    21.406078,
+    39.788294
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "makkah-g248c1156",
+   "kind": "restaurant",
+   "name": "Takwah Lounge",
+   "name_ar": "تكوة لاونج",
+   "latlng": [
+    21.386928,
+    39.78714
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "makkah-gb7f00bb4",
+   "kind": "restaurant",
+   "name": "مطاعم المضياف العربي",
+   "name_ar": "مطاعم المضياف العربي",
+   "latlng": [
+    21.375971,
+    39.797525
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "makkah-ge394009a",
+   "kind": "restaurant",
+   "name": "Indian Zone",
+   "name_ar": null,
+   "latlng": [
+    21.352998,
+    39.894728
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "indian"
+  },
+  {
+   "id": "makkah-g2a43a2d1",
+   "kind": "restaurant",
+   "name": "وليمتي",
+   "name_ar": "وليمتي",
+   "latlng": [
+    21.439807,
+    39.793915
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "makkah-g8442d347",
+   "kind": "restaurant",
+   "name": "Seeneez Restaurant",
+   "name_ar": "مطعم سينيز",
+   "latlng": [
+    21.356888,
+    39.875361
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "makkah-g55b96034",
+   "kind": "restaurant",
+   "name": "leila Lebanese restaurant",
+   "name_ar": "مطعم ليلى اللبناني",
+   "latlng": [
+    21.360059,
+    39.905603
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "lebanese"
+  },
+  {
+   "id": "makkah-g88d4e364",
+   "kind": "restaurant",
+   "name": "Kinara Indian Restaurant",
+   "name_ar": null,
+   "latlng": [
+    21.397648,
+    39.790504
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "indian"
+  },
+  {
+   "id": "makkah-gf0b4ee28",
+   "kind": "restaurant",
+   "name": "Zaitoon Restaurant",
+   "name_ar": null,
+   "latlng": [
+    21.422603,
+    39.820149
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "makkah-gbb984657",
+   "kind": "restaurant",
+   "name": "Dar Kurkum",
+   "name_ar": "دار كركم",
+   "latlng": [
+    21.431907,
+    39.791878
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "indian"
+  },
+  {
+   "id": "makkah-g7f19eb3f",
+   "kind": "restaurant",
+   "name": "مطعم فخر البحار",
+   "name_ar": "مطعم فخر البحار",
+   "latlng": [
+    21.371315,
+    39.80513
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "makkah-ga8fffe2e",
+   "kind": "restaurant",
+   "name": "Shouq Al Sham Restaurant",
+   "name_ar": "مطعم شوق الشام",
+   "latlng": [
+    21.401295,
+    39.776743
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "makkah-g9e7a08f2",
+   "kind": "restaurant",
+   "name": "مطاعم هرمان",
+   "name_ar": "مطاعم هرمان",
+   "latlng": [
+    21.440062,
+    39.800438
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "makkah-g218116c1",
+   "kind": "restaurant",
+   "name": "شركة مطاعم بيت المذاق",
+   "name_ar": "شركة مطاعم بيت المذاق",
+   "latlng": [
+    21.397119,
+    39.873595
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "makkah-g39ccac4d",
+   "kind": "restaurant",
+   "name": "Tandoori Restaurant Makkah",
+   "name_ar": "مطعم تندوري باكستاني",
+   "latlng": [
+    21.38967,
+    39.87364
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "pakistani"
+  },
+  {
+   "id": "makkah-g02c82e48",
+   "kind": "restaurant",
+   "name": "SHAWBR RESTAURANT",
+   "name_ar": "مطعم شاوبر",
+   "latlng": [
+    21.376807,
+    39.793091
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "takeout"
+  },
+  {
+   "id": "makkah-gb63a3f8b",
+   "kind": "restaurant",
+   "name": "Butt Karahi Restaurant",
+   "name_ar": null,
+   "latlng": [
+    21.376529,
+    39.809771
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "makkah-gbfaeec40",
+   "kind": "restaurant",
+   "name": "Zaiqa Punjab Restaurant",
+   "name_ar": null,
+   "latlng": [
+    21.42741,
+    39.855866
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "makkah-g405f28b0",
+   "kind": "restaurant",
+   "name": "Ziafat Restaurant Makkah",
+   "name_ar": null,
+   "latlng": [
+    21.393615,
+    39.880378
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "makkah-g034a83cb",
+   "kind": "restaurant",
+   "name": "ROSSO Restaurant",
+   "name_ar": null,
+   "latlng": [
+    21.419222,
+    39.825363
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "makkah-ge8911641",
+   "kind": "restaurant",
+   "name": "Spice Bowl",
+   "name_ar": null,
+   "latlng": [
+    21.419232,
+    39.825568
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "makkah-g19c94c51",
+   "kind": "restaurant",
+   "name": "Damba Resto & GraPARI Makkah",
+   "name_ar": null,
+   "latlng": [
+    21.41933,
+    39.825626
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "indonesian"
+  },
+  {
+   "id": "makkah-gf7f48a23",
+   "kind": "restaurant",
+   "name": "Al Bayt Restaurant",
+   "name_ar": "مطعم البيت",
+   "latlng": [
+    21.419495,
+    39.826212
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "makkah-ge8a972e6",
+   "kind": "restaurant",
+   "name": "AL RAWAQ PAKISTANI RESTAURANT",
+   "name_ar": null,
+   "latlng": [
+    21.42778,
+    39.809542
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "pakistani"
+  },
+  {
+   "id": "makkah-gd8306876",
+   "kind": "cafe",
+   "name": "Cafe Moment",
+   "name_ar": "لحظة كيف",
+   "latlng": [
+    21.41979,
+    39.825808
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "makkah-gb1d7c20b",
+   "kind": "cafe",
+   "name": "JOINT",
+   "name_ar": "جوينت",
+   "latlng": [
+    21.37286,
+    39.788203
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "makkah-gd202d39d",
+   "kind": "cafe",
+   "name": "Asante Roastery",
+   "name_ar": "أسانتي كافيه",
+   "latlng": [
+    21.352867,
+    39.895026
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "makkah-g4172c28b",
+   "kind": "cafe",
+   "name": "ZEEKA CAFE",
+   "name_ar": "زيكا كافيه",
+   "latlng": [
+    21.375396,
+    39.782979
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "makkah-g684c30a6",
+   "kind": "cafe",
+   "name": "RATIO Speciality Coffee",
+   "name_ar": null,
+   "latlng": [
+    21.419981,
+    39.822294
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "makkah-g124289a4",
+   "kind": "cafe",
+   "name": "سكيلتون - النسيم",
+   "name_ar": "سكيلتون - النسيم",
+   "latlng": [
+    21.363074,
+    39.874071
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "makkah-gadff7ad7",
+   "kind": "cafe",
+   "name": "Camel Step",
+   "name_ar": "خطوة جمل",
+   "latlng": [
+    21.421037,
+    39.822008
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "makkah-g7360100f",
+   "kind": "cafe",
+   "name": "Stay Cafe",
+   "name_ar": "ستاي كافيه الشوقية",
+   "latlng": [
+    21.369275,
+    39.788544
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "makkah-gcbaad8ef",
+   "kind": "cafe",
+   "name": "لاستوريا الشوقية",
+   "name_ar": "لاستوريا الشوقية",
+   "latlng": [
+    21.37601,
+    39.792445
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "makkah-g196f3524",
+   "kind": "cafe",
+   "name": "BREW92",
+   "name_ar": null,
+   "latlng": [
+    21.419817,
+    39.825243
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "makkah-gc204c232",
+   "kind": "cafe",
+   "name": "كافية رو فرع مكة",
+   "name_ar": "كافية رو فرع مكة",
+   "latlng": [
+    21.35393,
+    39.892688
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "makkah-g4430fa58",
+   "kind": "cafe",
+   "name": "HARLOW CAFE",
+   "name_ar": "هارلو كافيه",
+   "latlng": [
+    21.413367,
+    39.785135
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "makkah-g67db9b1d",
+   "kind": "cafe",
+   "name": "INK CAFE",
+   "name_ar": "إنك كافيه",
+   "latlng": [
+    21.404592,
+    39.784148
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "makkah-gdccdaf50",
+   "kind": "cafe",
+   "name": "nootropic cafe and roastery",
+   "name_ar": "كوفي نوتروبك",
+   "latlng": [
+    21.440653,
+    39.800355
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "makkah-gdb20a7e1",
+   "kind": "cafe",
+   "name": "Up coffee",
+   "name_ar": "اپ مكة",
+   "latlng": [
+    21.363646,
+    39.874116
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "makkah-g47884b70",
+   "kind": "cafe",
+   "name": "Medd Café & Roastery",
+   "name_ar": "مقهى ومحمصة مد",
+   "latlng": [
+    21.359479,
+    39.905373
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "makkah-gfcaa538b",
+   "kind": "cafe",
+   "name": "Brooklyn Cafe",
+   "name_ar": "بروكلين كوفي",
+   "latlng": [
+    21.419585,
+    39.822367
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "makkah-gea341851",
+   "kind": "cafe",
+   "name": "Rose Star Cafe",
+   "name_ar": null,
+   "latlng": [
+    21.458342,
+    39.956797
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "makkah-ge913ef90",
+   "kind": "cafe",
+   "name": "ADAM neighbourhood cafe",
+   "name_ar": "مقهى ادم نايبورهود",
+   "latlng": [
+    21.398652,
+    39.871058
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "makkah-g8d0422b1",
+   "kind": "cafe",
+   "name": "Tahnah Cafe",
+   "name_ar": null,
+   "latlng": [
+    21.362288,
+    39.88504
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "makkah-g7a861ad0",
+   "kind": "cafe",
+   "name": "Zeina coffee",
+   "name_ar": "قهوة زينة",
+   "latlng": [
+    21.36658,
+    39.790789
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "makkah-g370e1853",
+   "kind": "cafe",
+   "name": "Rozta Cafe and Roastery",
+   "name_ar": "مقهى ومحمصة روزيتا",
+   "latlng": [
+    21.398059,
+    39.774591
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "makkah-g120bdc09",
+   "kind": "cafe",
+   "name": "EDEN",
+   "name_ar": null,
+   "latlng": [
+    21.414143,
+    39.774735
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "makkah-gfe276eb8",
+   "kind": "cafe",
+   "name": "Archi Makkah Tower",
+   "name_ar": "ارتشي",
+   "latlng": [
+    21.419993,
+    39.823813
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "makkah-gf44dfe4f",
+   "kind": "cafe",
+   "name": "Half Million",
+   "name_ar": null,
+   "latlng": [
+    21.420128,
+    39.823934
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "makkah-gd83c9ea1",
+   "kind": "hotel",
+   "name": "Swissôtel Al Maqam Makkah",
+   "name_ar": null,
+   "latlng": [
+    21.41932,
+    39.82421
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "upscale"
+  },
+  {
+   "id": "makkah-g10470c72",
+   "kind": "hotel",
+   "name": "InterContinental Dar al Tawhid Makkah",
+   "name_ar": "فندق دار التوحيد إنتركونتيننتال",
+   "latlng": [
+    21.421005,
+    39.822747
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "upscale"
+  },
+  {
+   "id": "makkah-gb28733c0",
+   "kind": "hotel",
+   "name": "Makarem Ajyad Makkah Hotel",
+   "name_ar": null,
+   "latlng": [
+    21.417085,
+    39.828382
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "midscale"
+  },
+  {
+   "id": "makkah-gf51c31fc",
+   "kind": "hotel",
+   "name": "voco Makkah by IHG",
+   "name_ar": null,
+   "latlng": [
+    21.408901,
+    39.817261
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "upscale"
+  },
+  {
+   "id": "makkah-g76e361b9",
+   "kind": "hotel",
+   "name": "Hilton Hotel & Convention Jabal Omar Makkah",
+   "name_ar": null,
+   "latlng": [
+    21.422906,
+    39.819554
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "upscale"
+  },
+  {
+   "id": "makkah-g5f1691ba",
+   "kind": "hotel",
+   "name": "Address Jabal Omar Makkah Hotel",
+   "name_ar": "فندق العنوان جبل عمر مكة",
+   "latlng": [
+    21.421563,
+    39.818812
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "luxury"
+  },
+  {
+   "id": "makkah-g512c0d2c",
+   "kind": "hotel",
+   "name": "Jabal Omar Hyatt Regency Makkah",
+   "name_ar": "جبل عمر حياة ريجنسي",
+   "latlng": [
+    21.420841,
+    39.822104
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "upscale"
+  },
+  {
+   "id": "makkah-gf5da6374",
+   "kind": "hotel",
+   "name": "Conrad Jabal Omar Makkah",
+   "name_ar": null,
+   "latlng": [
+    21.419386,
+    39.822398
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "luxury"
+  },
+  {
+   "id": "makkah-g9f307629",
+   "kind": "hotel",
+   "name": "M Hotel Makkah by Millennium",
+   "name_ar": null,
+   "latlng": [
+    21.40066,
+    39.814382
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "upscale"
+  },
+  {
+   "id": "makkah-gd50d2526",
+   "kind": "hotel",
+   "name": "فندق فيوليت",
+   "name_ar": "فندق فيوليت",
+   "latlng": [
+    21.418156,
+    39.853565
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "makkah-g8d677def",
+   "kind": "hotel",
+   "name": "Makarem Um Al Qura Hotel",
+   "name_ar": null,
+   "latlng": [
+    21.402311,
+    39.830733
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "midscale"
+  },
+  {
+   "id": "makkah-gb7dab1d5",
+   "kind": "hotel",
+   "name": "Almassa Grand Hotel",
+   "name_ar": null,
+   "latlng": [
+    21.41437,
+    39.827626
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "makkah-gc8049f73",
+   "kind": "hotel",
+   "name": "Emaar Grand Hotel Mecca",
+   "name_ar": null,
+   "latlng": [
+    21.41313,
+    39.821982
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "midscale"
+  },
+  {
+   "id": "makkah-gdf45640b",
+   "kind": "hotel",
+   "name": "Grand Makkah hotel Araek group",
+   "name_ar": "جراند مكة الغزة",
+   "latlng": [
+    21.432125,
+    39.829117
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "makkah-g93529206",
+   "kind": "hotel",
+   "name": "Jabal Omar Marriott Hotel, Makkah",
+   "name_ar": null,
+   "latlng": [
+    21.423224,
+    39.819054
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "upscale"
+  },
+  {
+   "id": "makkah-g9c3b5b2c",
+   "kind": "hotel",
+   "name": "DoubleTree by Hilton Jabal Omar Makkah",
+   "name_ar": null,
+   "latlng": [
+    21.423523,
+    39.817704
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "upscale"
+  },
+  {
+   "id": "makkah-ge42d6873",
+   "kind": "hotel",
+   "name": "شيراتون مكة جبل الكعبة",
+   "name_ar": "شيراتون مكة جبل الكعبة",
+   "latlng": [
+    21.425969,
+    39.819486
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "makkah-gf98037b1",
+   "kind": "hotel",
+   "name": "Al Safwah Royale Orchid",
+   "name_ar": "الصفوة رويال أوركيد",
+   "latlng": [
+    21.419687,
+    39.826563
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "upscale"
+  },
+  {
+   "id": "makkah-g4e610443",
+   "kind": "hotel",
+   "name": "Tilal Jabal Al Kabah Hotel",
+   "name_ar": "تلال جبل الكعبة",
+   "latlng": [
+    21.425438,
+    39.819535
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "makkah-gaa759f5c",
+   "kind": "hotel",
+   "name": "DoubleTree by Hilton Makkah Aziziyah",
+   "name_ar": null,
+   "latlng": [
+    21.40101,
+    39.872546
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "upscale"
+  }
+ ]
+}

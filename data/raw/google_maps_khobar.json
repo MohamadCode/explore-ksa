@@ -1,6 +1,4338 @@
 {
  "city": "khobar",
  "kinds": {
+  "restaurant": {
+   "ours": 15,
+   "google": 70,
+   "coverage_pct": {
+    "rating": 100,
+    "hours": 94,
+    "thumbnail": 99,
+    "website": 80
+   },
+   "matched": [],
+   "closed": [],
+   "pin_conflicts": [],
+   "near_check": [
+    {
+     "ours": "khobar-r18",
+     "ours_name": "كايسيكي سوشي ونودلز",
+     "google_name": "مشويات زهرة دمشق / Zahrat Damascus Restaurant",
+     "m": 89,
+     "score": 0.16
+    },
+    {
+     "ours": "khobar-r18",
+     "ours_name": "كايسيكي سوشي ونودلز",
+     "google_name": "B75 Specialty Coffee",
+     "m": 144,
+     "score": 0.24
+    },
+    {
+     "ours": "khobar-r18",
+     "ours_name": "كايسيكي سوشي ونودلز",
+     "google_name": "Line Espresso Bar & Roastery",
+     "m": 91,
+     "score": 0.21
+    },
+    {
+     "ours": "khobar-r18",
+     "ours_name": "كايسيكي سوشي ونودلز",
+     "google_name": "Sand Rose Suite Hotel",
+     "m": 127,
+     "score": 0.44
+    },
+    {
+     "ours": "khobar-r19",
+     "ours_name": "ارمين",
+     "google_name": "اوف.وايت",
+     "m": 2,
+     "score": 0.31
+    }
+   ],
+   "unmatched_ours": [
+    "khobar-r01",
+    "khobar-r02",
+    "khobar-r03",
+    "khobar-r04",
+    "khobar-r05",
+    "khobar-r06",
+    "khobar-r07",
+    "khobar-r08",
+    "khobar-r09",
+    "khobar-r15",
+    "khobar-r16",
+    "khobar-r17",
+    "khobar-r18",
+    "khobar-r19",
+    "khobar-r20"
+   ],
+   "new": [
+    {
+     "kind": "restaurant",
+     "name": "مطعم شجرة الدر",
+     "place_id": "ChIJU4DpXTboST4RCDe3S_UF7xM",
+     "data_id": "0x3e49e8365de98053:0x13ef05f54bb73708",
+     "latlng": [
+      26.2933374,
+      50.217887
+     ],
+     "rating": 4.7,
+     "reviews": 29520,
+     "price": null,
+     "type": "مطعم مأكولات مصرية",
+     "address": "Opp. Al Mana Hospital, شارع الأمير طلال, حي الخبر الشمالية, الخبر 31411",
+     "hours": {
+      "الخميس": "١١:٠٠ص–٢:٠٠ص",
+      "الجمعة": "١١:٠٠ص–٢:٠٠ص",
+      "السبت": "١١:٠٠ص–١:٠٠ص",
+      "الأحد": "١١:٠٠ص–١:٠٠ص",
+      "الاثنين": "١١:٠٠ص–١:٠٠ص",
+      "الثلاثاء": "١١:٠٠ص–١:٠٠ص",
+      "الأربعاء": "١١:٠٠ص–١:٠٠ص"
+     },
+     "open_state": "مغلق · يفتح عند الساعة ١١ ص",
+     "website": "https://shajarataldurr-ksa.onrender.com/",
+     "phone": "011 518 5202",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeHnXd3EGhBHiYli9zFkvsgcHi_OOWKCZJtxWUvxv5w1OUReNIox2YMid8kEvTfYkULhSu6PbmoSDUrmlpB_Xa_MTmOI3BCheJ-pAwwhHo1dApYUGFRhn3-1tji5UPJtHuyI-iO=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "اوف.وايت",
+     "place_id": "ChIJ8S20tFPpST4R2lFqaekHfeE",
+     "data_id": "0x3e49e953b4b42df1:0xe17d07e9696a51da",
+     "latlng": [
+      26.2929686,
+      50.2228698
+     ],
+     "rating": 4.5,
+     "reviews": 15842,
+     "price": null,
+     "type": "مطعم",
+     "address": "617, الكورنيش, الخبر 34414",
+     "hours": {
+      "الخميس": "١:٠٠م–١٢:٠٠ص",
+      "الجمعة": "١:٠٠م–١٢:٠٠ص",
+      "السبت": "١:٠٠م–١٢:٠٠ص",
+      "الأحد": "١:٠٠م–١٢:٠٠ص",
+      "الاثنين": "١:٠٠م–١٢:٠٠ص",
+      "الثلاثاء": "١:٠٠م–١٢:٠٠ص",
+      "الأربعاء": "١:٠٠م–١٢:٠٠ص"
+     },
+     "open_state": "مغلق · يفتح عند الساعة ١ م",
+     "website": "https://khobar.offwhite-sa.com/ar/menu",
+     "phone": "050 693 1635",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe7RZ-pM8Bu_GGsSV_MychIwhKLcIqHlBNIEvUlocX0anyfA8ms2auyaJ-qDX-z18Hzj5Q141-0g_hkwZ8HS86kH1lpakXxAZdKUmOS-O8jfxGUww1DA4E9KDHAEIKWnuHFzoYZ=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "حارة ورد",
+     "place_id": "ChIJ4RTT3cHpST4Rd9t20amBAFo",
+     "data_id": "0x3e49e9c1ddd314e1:0x5a0081a9d176db77",
+     "latlng": [
+      26.2846974,
+      50.1961283
+     ],
+     "rating": 4.8,
+     "reviews": 15259,
+     "price": null,
+     "type": "مطعم مأكولات لبنانية",
+     "address": "طريق خادم الحرمين الشريفين, Street, الخبر 34446",
+     "hours": {
+      "الخميس": "٧:٠٠ص–١٢:٣٠ص",
+      "الجمعة": "٧:٠٠ص–١٢:٣٠ص",
+      "السبت": "٧:٠٠ص–١٢:٣٠ص",
+      "الأحد": "٧:٠٠ص–١٢:٣٠ص",
+      "الاثنين": "٧:٠٠ص–١٢:٣٠ص",
+      "الثلاثاء": "٧:٠٠ص–١٢:٣٠ص",
+      "الأربعاء": "٧:٠٠ص–١٢:٣٠ص"
+     },
+     "open_state": "مغلق · يفتح عند الساعة ٧ ص",
+     "website": "https://linktr.ee/haratward",
+     "phone": "050 388 8708",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe-HFoXNbmHZI70J2X6ft6wIerHHtyS47WrFe1U-KsLQeU15hr6kQuY2eX7i0wrec2qTApvoHqdN6eafVPeWYFrqRf7TSQjjqaC5RV1lNhIsE7AufffFTpRRY1pKvGVpALwNgYRhXsi7WZq=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Ninar restaurant",
+     "place_id": "ChIJH1JLbH_pST4RkkJBnfxUtvo",
+     "data_id": "0x3e49e97f6c4b521f:0xfab654fc9d414292",
+     "latlng": [
+      26.3065687,
+      50.183028199999995
+     ],
+     "rating": 4.5,
+     "reviews": 14678,
+     "price": null,
+     "type": "Restaurant",
+     "address": "Nearby Address:, 2692 Prince Faisal Bin Fahd Rd, Olaya, 2724, Al Khobar 34439",
+     "hours": {
+      "thursday": "8 AM–2:30 AM",
+      "friday": "8 AM–2 AM",
+      "saturday": "8 AM–2 AM",
+      "sunday": "8 AM–2 AM",
+      "monday": "8 AM–2 AM",
+      "tuesday": "8 AM–2 AM",
+      "wednesday": "8 AM–2 AM"
+     },
+     "open_state": "Closed · Opens 8 AM",
+     "website": "https://ninar.online/",
+     "phone": "053 799 0505",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLewn-yg0wbUdN_NDuIbNxtcb7QLoQymaVQUPADNKg-yRsFG61ptZZq29cqqeGkExMrxKUMpfMxsAtIK_ESkbooJY4ZhpyYjYPPF48nl80nw6NAJGwq7FnRmQXs6udLXzzeRvJf2=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Soldout Restaurant® مطعم سولد اوت",
+     "place_id": "ChIJvfF9cXLpST4Rm9uA9uh6Kzw",
+     "data_id": "0x3e49e972717df1bd:0x3c2b7ae8f680db9b",
+     "latlng": [
+      26.338647299999998,
+      50.208756
+     ],
+     "rating": 4.8,
+     "reviews": 13545,
+     "price": null,
+     "type": "Fast food restaurant",
+     "address": "Prince Sultan Road, Al Rakah Al Janubiyah, Al Khobar 34227",
+     "hours": {
+      "thursday": "11:30 AM–3 AM",
+      "friday": "12:30 PM–3 AM",
+      "saturday": "11:30 AM–2 AM",
+      "sunday": "11:30 AM–2 AM",
+      "monday": "11:30 AM–2 AM",
+      "tuesday": "11:30 AM–2 AM",
+      "wednesday": "11:30 AM–2 AM"
+     },
+     "open_state": "Closed · Opens 11:30 AM",
+     "website": "https://www.instagram.com/soldout.saudi/",
+     "phone": "050 828 0505",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdL3Rv6AJSlgMxf0jdaKcoLHYZA7Glm0q7ZdchkaiSn1UwST_LP4pRQI71O7tbFLzMVfzvpBb7LplRw6kdg8-OPPz-QbkDS-4RRDddv4dXXB-1UICQm7AxAeNKbw5oYF3W7WaXnKYSAGVw4=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Blue Garden Khobar بلو جاردن الخبر",
+     "place_id": "ChIJRbM8f7_DST4RRf5n_pah-uU",
+     "data_id": "0x3e49c3bf7f3cb345:0xe5faa196fe67fe45",
+     "latlng": [
+      26.2551003,
+      50.221004
+     ],
+     "rating": 4.1,
+     "reviews": 12592,
+     "price": null,
+     "type": "Lebanese restaurant",
+     "address": "Corniche Rd, الجنوبي, Al Khobar 34612",
+     "hours": {
+      "thursday": "7 AM–2 AM",
+      "friday": "12 PM–2 AM",
+      "saturday": "7 AM–1 AM",
+      "sunday": "7 AM–1 AM",
+      "monday": "7 AM–1 AM",
+      "tuesday": "7 AM–1 AM",
+      "wednesday": "7 AM–1 AM"
+     },
+     "open_state": "Closed · Opens 7 AM",
+     "website": "http://www.bluegardenrest.com/",
+     "phone": "050 737 3673",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc5LqEjDOZKtzeegC4vEepBlspXV4n3lxwlFi1Ry54Oms2oLrf2Wf2dxotbNXMkvggfZ5Vv8zW6l-8FFfjRrUD-kGOmJs8djKEgaPqY6itRc0-Zb3hfoMnxO-FExY-BwuVirF3m=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Steak House",
+     "place_id": "ChIJ9aXrr1zoST4R0WK5-3gF7rU",
+     "data_id": "0x3e49e85cafeba5f5:0xb5ee0578fbb962d1",
+     "latlng": [
+      26.2985099,
+      50.2228035
+     ],
+     "rating": 4.3,
+     "reviews": 9933,
+     "price": null,
+     "type": "Restaurant",
+     "address": "Prince Turkey Street, Al Khobar Al Shamalia, Al Khobar 34414",
+     "hours": {
+      "thursday": "11 AM–2 AM",
+      "friday": "1 PM–2 AM",
+      "saturday": "11 AM–1 AM",
+      "sunday": "11 AM–1 AM",
+      "monday": "11 AM–1 AM",
+      "tuesday": "11 AM–1 AM",
+      "wednesday": "11 AM–1 AM"
+     },
+     "open_state": "Closed · Opens 11 AM",
+     "website": null,
+     "phone": "055 477 2166",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcm-QkCw2zTms6kZYV1zs_42UytJrFi4eSE0HYoxozt338O1Rw-nVh8yhTCiLKH8Pbo_vgY9pGPOzB4fIf7M0HW1cnuADWcpykQJ1SNhkJRxhmT73aMmsFpALBSsIg2DoRsyvWs=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "The Peak",
+     "place_id": "ChIJ_9iUW9DnST4R9UM2tmXw238",
+     "data_id": "0x3e49e7d05b94d8ff:0x7fdbf065b63643f5",
+     "latlng": [
+      26.307668999999997,
+      50.180685399999994
+     ],
+     "rating": 4.5,
+     "reviews": 8882,
+     "price": null,
+     "type": "Hamburger restaurant",
+     "address": "2450 Prince Faisal Bin Fahd Road, Al Hada, Al Khobar 34439",
+     "hours": {
+      "thursday": "11 AM–2:30 AM",
+      "friday": "2 PM–2:30 AM",
+      "saturday": "11 AM–2:30 AM",
+      "sunday": "11 AM–2:30 AM",
+      "monday": "11 AM–2:30 AM",
+      "tuesday": "11 AM–2:30 AM",
+      "wednesday": "11 AM–2:30 AM"
+     },
+     "open_state": "Closed · Opens 11 AM",
+     "website": "https://linktr.ee/thepeak.sa",
+     "phone": "055 395 5467",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLexHCkye5f0CAJI4cZva0ZUKD0UgadQlVq53Bte21z7Y6ZfKJFS2QvQ6igbPSeBCsdYkyA23tgauXarx1VQAWAGVSa0PEFHC3cSwj0BelxH3bwKpNLPx4XufOXUwsABN_7g3lFj=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Piatto Restaurant",
+     "place_id": "ChIJIzYz6UroST4RjlWLYwBtbA0",
+     "data_id": "0x3e49e84ae9333623:0xd6c6d00638b558e",
+     "latlng": [
+      26.298516799999998,
+      50.2228004
+     ],
+     "rating": 4.4,
+     "reviews": 7721,
+     "price": null,
+     "type": "Italian restaurant",
+     "address": "فؤاد سنتر،،, Prince Turkey Street, Al Khobar Al Shamalia, Al Khobar 34414",
+     "hours": {
+      "thursday": "11 AM–2 AM",
+      "friday": "1 PM–2 AM",
+      "saturday": "11 AM–1 AM",
+      "sunday": "11 AM–1 AM",
+      "monday": "11 AM–1 AM",
+      "tuesday": "11 AM–1 AM",
+      "wednesday": "11 AM–1 AM"
+     },
+     "open_state": "Closed · Opens 11 AM",
+     "website": "https://www.piatto.com.sa/",
+     "phone": "055 477 2166",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcQ390tvXZE189iKyAQuYawj9V0hLkxCAvaSa41A4CrEfA2E83dA06kpAbgvLFpCtPyYHeGVctBp6l94uB-_heTp50R_xNUX8SU62N65aONRsfQrNfZHMgRNI8tIculJNXltKbf=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Brasa De Brazil Khobar",
+     "place_id": "ChIJNbAsSoHCST4RASKwAPp_udg",
+     "data_id": "0x3e49c2814a2cb035:0xd8b97ffa00b02201",
+     "latlng": [
+      26.272020299999998,
+      50.2205671
+     ],
+     "rating": 4.4,
+     "reviews": 7637,
+     "price": null,
+     "type": "Brazilian restaurant",
+     "address": "Al-Dhugaither leisure Island, Alkurnaish, Al Khobar 34611",
+     "hours": {
+      "thursday": "12 PM–1 AM",
+      "friday": "12 PM–1 AM",
+      "saturday": "12 PM–12 AM",
+      "sunday": "12 PM–12 AM",
+      "monday": "12 PM–12 AM",
+      "tuesday": "12 PM–12 AM",
+      "wednesday": "12 PM–12 AM"
+     },
+     "open_state": "Closed · Opens 12 PM",
+     "website": "https://www.brasadebrazil.com/OneLink/",
+     "phone": "013 881 4884",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcLyE68q-pl7uUfCepF6hVM82b8QpG_ktHgg2-FcGHXcSJN16TJjV_Jt1NMcsY5XqCYKFxa8q_0rtIL9MqbQaHy-yyBjE5UaH1OwCXP9Zgy4pLdca6I4mJbIwnpbS4WYlP5Agvy=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Karam Beirut - Al Khobar",
+     "place_id": "ChIJKzE4UlLDST4RkaJBh5V3mBQ",
+     "data_id": "0x3e49c3525238312b:0x149877958741a291",
+     "latlng": [
+      26.2723521,
+      50.2211958
+     ],
+     "rating": 4.2,
+     "reviews": 7607,
+     "price": null,
+     "type": "Lebanese restaurant",
+     "address": "Corniche،, Al-Dhugaither leisure Island, Al Khobar 34611",
+     "hours": {
+      "thursday": "12 PM–1 AM",
+      "friday": "1 PM–1 AM",
+      "saturday": "12 PM–12 AM",
+      "sunday": "12 PM–12 AM",
+      "monday": "12 PM–12 AM",
+      "tuesday": "12 PM–12 AM",
+      "wednesday": "12 PM–12 AM"
+     },
+     "open_state": "Closed · Opens 12 PM",
+     "website": "http://www.karambeirut.com/",
+     "phone": "053 591 4444",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdtZPYkx0dTWSqCHocKVB4nMuLXb8v8YcZyct9nKDMuD1Y2Ftv62Wy_HyeX42FXULHQOqecZoPvBDqvJbSWLQ6mLqzXsEAJZddDmyF-xF7N4DBtMMS97lAov7pn7nDTq5maep3P4g=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Oah Yamal Restaurant",
+     "place_id": "ChIJ2-OqXg_tNT4Rvdvo3es3Qgc",
+     "data_id": "0x3e35ed0f5eaae3db:0x74237ebdde8dbbd",
+     "latlng": [
+      26.284007199999998,
+      50.2203404
+     ],
+     "rating": 4,
+     "reviews": 7528,
+     "price": null,
+     "type": "Restaurant",
+     "address": "5th Street, كورنيش الخبر شارع كورنيش, Al Khobar",
+     "hours": {
+      "thursday": "12 PM–12 AM",
+      "friday": "12 PM–12 AM",
+      "saturday": "12 PM–12 AM",
+      "sunday": "12 PM–12 AM",
+      "monday": "12 PM–12 AM",
+      "tuesday": "12 PM–12 AM",
+      "wednesday": "12 PM–12 AM"
+     },
+     "open_state": "Closed · Opens 12 PM",
+     "website": null,
+     "phone": "055 012 3000",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf07DYema_ayLqKWGYqScZJct9nVxwW3DAN4pGG5q6vI6ahIyraKkK7j-3UvfUkqM3zvi1mf0clei792hqHWS21G9KmV14zYMeZ9YNzq61b_kZOe5_PM5SD9dmOqPyhpgOxnUE=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Pattis | باتي",
+     "place_id": "ChIJ84WtAO7oST4R3kIwg30Azk0",
+     "data_id": "0x3e49e8ee00ad85f3:0x4dce007d833042de",
+     "latlng": [
+      26.2883793,
+      50.2194058
+     ],
+     "rating": 4.4,
+     "reviews": 7385,
+     "price": null,
+     "type": "Mediterranean restaurant",
+     "address": "Prince Turkey Street, Al Khobar Al Shamalia, Al Khobar 34427",
+     "hours": {
+      "thursday": "7 AM–1 AM",
+      "friday": "7 AM–1 AM",
+      "saturday": "7 AM–12 AM",
+      "sunday": "7 AM–12 AM",
+      "monday": "7 AM–12 AM",
+      "tuesday": "7 AM–12 AM",
+      "wednesday": "7 AM–12 AM"
+     },
+     "open_state": "Closed · Opens 7 AM",
+     "website": null,
+     "phone": "013 881 8224",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfxSU-l-BbjbFqANrtYAS5YCykmN9GIcg1gzFi6EJotU1Nh8G5DDr91aJP_J8S6k_rkXKxh1bDgHZUZx6R3HdW_vVvfM4Q1inaUf4bfKNLFH4URuDCBzc2aemfc_NGsK8q3drb5Vg=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Fatto",
+     "place_id": "ChIJ016pBU7pST4R6i1ykWhTZ4M",
+     "data_id": "0x3e49e94e05a95ed3:0x8367536891722dea",
+     "latlng": [
+      26.3072794,
+      50.225048799999996
+     ],
+     "rating": 4.7,
+     "reviews": 7275,
+     "price": null,
+     "type": "Italian restaurant",
+     "address": "2286 6899 Al Jabha, Alkurnaish, Al Khobar 34413",
+     "hours": {
+      "thursday": "12 PM–1 AM",
+      "friday": "12 PM–1 AM",
+      "saturday": "12 PM–12 AM",
+      "sunday": "12 PM–12 AM",
+      "monday": "12 PM–12 AM",
+      "tuesday": "12 PM–12 AM",
+      "wednesday": "12 PM–12 AM"
+     },
+     "open_state": "Closed · Opens 12 PM",
+     "website": "https://www.instagram.com/fattoksa",
+     "phone": "9200 15085",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdqNoBDyLj7ncUyAohijsfT9CxnWjKojH8H-iChL8T7qmZcxrI_7LLfYlH64HXFh4XXhNu20J3bk63RBY5lK3wUFiJ86ZntjObTtjiI6uZuLs48Q03a7mr-wDsA3mKMemo01mQNJA=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Takara Restaurant ® مطعم تاكارا",
+     "place_id": "ChIJw6T38FbpST4RL3ndUNgAA5U",
+     "data_id": "0x3e49e956f0f7a4c3:0x950300d850dd792f",
+     "latlng": [
+      26.321277,
+      50.2200522
+     ],
+     "rating": 4.7,
+     "reviews": 7110,
+     "price": null,
+     "type": "Japanese restaurant",
+     "address": "3952 7332 22nd St, Al Yarmouk, Al Khobar 34412",
+     "hours": {
+      "thursday": "1 PM–1 AM",
+      "friday": "1 PM–1 AM",
+      "saturday": "1 PM–12 AM",
+      "sunday": "3 PM–12 AM",
+      "monday": "3 PM–12 AM",
+      "tuesday": "3 PM–12 AM",
+      "wednesday": "3 PM–12 AM"
+     },
+     "open_state": "Closed · Opens 1 PM",
+     "website": "http://takarasaudi.com/",
+     "phone": "050 383 0505",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdg1zxpyty4xOL2JXTqSC8NnW_OwIeFMjf6hoAwNR34rw60So_NEMYAFFq4CmiYPJzIrKh9_2vs4N1L9KB5O2oUs1lZ7lzpkrBCV4M0c-nyHlFyP0DtibDlnGs7XFD9jrTVUdc=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "لومي",
+     "place_id": "ChIJ8z1pV3rpST4Rt6-5YWtWmDQ",
+     "data_id": "0x3e49e97a57693df3:0x3498566b61b9afb7",
+     "latlng": [
+      26.30706,
+      50.225012199999995
+     ],
+     "rating": 4.7,
+     "reviews": 7072,
+     "price": null,
+     "type": "مطعم",
+     "address": "الكورنيش, الخبر 34413",
+     "hours": {
+      "الخميس": "١١:٣٠ص–١:٠٠ص",
+      "الجمعة": "٨:٠٠ص–١:٠٠ص",
+      "السبت": "٨:٠٠ص–١٢:٠٠ص",
+      "الأحد": "١١:٣٠ص–١٢:٠٠ص",
+      "الاثنين": "١١:٣٠ص–١٢:٠٠ص",
+      "الثلاثاء": "١١:٣٠ص–١٢:٠٠ص",
+      "الأربعاء": "١١:٣٠ص–١٢:٠٠ص"
+     },
+     "open_state": "مغلق · يفتح عند الساعة ١١:٣٠ ص",
+     "website": "https://instagram.com/lumeestreetksa",
+     "phone": "9200 15085",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe1k58WhdVqrJX4k8bIAXe_Z8cZ_nWCvQVUpR_ZuIhehQEYk4VHHG5hZK5o_Ub4w9w4-Azc5LL6OXskuHQxDhnOvKRkT8-hHwA5hIRaK4shklD8pe2SFmsqWvvOYViQqU6-l99AVliR_75f=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Sofret fayzah",
+     "place_id": "ChIJt3OkmSPpST4RwKn1QZp7MPY",
+     "data_id": "0x3e49e92399a473b7:0xf6307b9a41f5a9c0",
+     "latlng": [
+      26.306717,
+      50.224787899999995
+     ],
+     "rating": 4.6,
+     "reviews": 6518,
+     "price": null,
+     "type": "مطعم مأكولات لبنانية",
+     "address": "الكورنيش, الخبر 34413",
+     "hours": {
+      "الخميس": "١:٠٠م–١:٠٠ص",
+      "الجمعة": "١:٠٠م–١:٠٠ص",
+      "السبت": "١٢:٠٠م–١٢:٠٠ص",
+      "الأحد": "١٢:٠٠م–١٢:٠٠ص",
+      "الاثنين": "١٢:٠٠م–١٢:٠٠ص",
+      "الثلاثاء": "١٢:٠٠م–١٢:٠٠ص",
+      "الأربعاء": "١٢:٠٠م–١٢:٠٠ص"
+     },
+     "open_state": "مغلق · يفتح عند الساعة ١ م",
+     "website": "https://instagram.com/sofret_fayzah?igshid=YmMyMTA2M2Y=",
+     "phone": "055 211 8511",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdNlcOFsplwn0UcDVB8nvMcwPErGSZtaA8gYeSKfTlbZ97_3f4UFz6qwtnObLdTzb6HTF_4djbYxTFjPhCArhp11lkE-U7vWeh4D_h9CwRt1mW1FSRHWpX2_zUcNNG2SmY-Z_-_Rg=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "The Butcher Shop & Grill",
+     "place_id": "ChIJn7_0WP7oST4R6AlV234Sd20",
+     "data_id": "0x3e49e8fe58f4bf9f:0x6d77127edb5509e8",
+     "latlng": [
+      26.3195224,
+      50.221849999999996
+     ],
+     "rating": 4.7,
+     "reviews": 5947,
+     "price": null,
+     "type": "Steak house",
+     "address": "Prince Turkey Street, Al Yarmouk, Al Khobar 34422",
+     "hours": {
+      "thursday": "10 AM–2 AM",
+      "friday": "12 PM–2 AM",
+      "saturday": "10 AM–1 AM",
+      "sunday": "10 AM–1 AM",
+      "monday": "10 AM–1 AM",
+      "tuesday": "10 AM–1 AM",
+      "wednesday": "10 AM–1 AM"
+     },
+     "open_state": "Closed · Opens 10 AM",
+     "website": "https://butchershoparabia.com/?y_source=1_ODIzODUyNDktNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
+     "phone": "013 822 4174",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeKMeL3DBHw-y_JdinUUjogizfzaeqR_EbyS4Xq1H7zNHpq_ebCF6ALGFYcDKeZ-H_WUIjFF08mN87jUdvIWwVFFkveFlRMGTWFXSpK1ij7SaVt3rruaPznWRxyAgkTYneAMsh4=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "The Pantry Restaurant",
+     "place_id": "ChIJA23adiTpST4RmJr5WiB9i38",
+     "data_id": "0x3e49e92476da6d03:0x7f8b7d205af99a98",
+     "latlng": [
+      26.3090409,
+      50.2148706
+     ],
+     "rating": 4.5,
+     "reviews": 4928,
+     "price": null,
+     "type": "Restaurant",
+     "address": "Next to Dr. Sulaiman AL-Habib Hospital, King Salman Bin Abdulaziz Rd, Al Bandariyah, Al Khobar 34423",
+     "hours": {
+      "thursday": "8 AM–1 AM",
+      "friday": "8 AM–1 AM",
+      "saturday": "8 AM–12 AM",
+      "sunday": "8 AM–12 AM",
+      "monday": "8 AM–12 AM",
+      "tuesday": "8 AM–12 AM",
+      "wednesday": "8 AM–12 AM"
+     },
+     "open_state": "Closed · Opens 8 AM",
+     "website": "https://www.instagram.com/pantryksa",
+     "phone": "013 858 4338",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfYE7ixpsi19fsWnaIKxuJ_CtDKcalqs10sgMjeI2hcp6UI6XIMzV76Xca3Azju9dvbtwAQgmbDSyn8Toc_yf0oATbEICsNsfcG0J6ZWNJQd_HW8nVLbpaO3mOUpKCLGSGEV96IhA=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "مطعم خبريه ..الخبر",
+     "place_id": "ChIJBaFDVTLpST4R2erWcDy-7L4",
+     "data_id": "0x3e49e9325543a105:0xbeecbe3c70d6ead9",
+     "latlng": [
+      26.311318999999997,
+      50.2230985
+     ],
+     "rating": 4.6,
+     "reviews": 4703,
+     "price": null,
+     "type": "مطعم مأكولات لبنانية",
+     "address": "شارع الامير تركي, Prince Turki Street, الخبر 34423",
+     "hours": {
+      "الخميس": "٦:٣٠ص–١١:٣٠م",
+      "الجمعة": "٦:٣٠ص–١١:٣٠م",
+      "السبت": "٦:٣٠ص–١١:٣٠م",
+      "الأحد": "٦:٣٠ص–١١:٣٠م",
+      "الاثنين": "٦:٣٠ص–١١:٣٠م",
+      "الثلاثاء": "٦:٣٠ص–١١:٣٠م",
+      "الأربعاء": "٦:٣٠ص–١١:٣٠م"
+     },
+     "open_state": "مغلق · يفتح عند الساعة ٦:٣٠ ص",
+     "website": "https://www.instagram.com/khabriehkhobar",
+     "phone": "058 068 6892",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcGjy8LSbjXFFGTf9IvRHcIx14wGS_CMlHDD251gtMPkrazttMAs_A4M98QWLmkZqWAhoN7Ktqr_J_oNMqjHpq3CkaHUZA8ouNy1pn2WJZZbrbnsI-6wsvEY5AYuaZNK1Exv-iT=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Golden Gate Restaurant Alkhobar Corniche مطعم جولدن جيت كورنيش الخبر",
+     "place_id": "ChIJEzvlqUzDST4RG4R60fzV7Gs",
+     "data_id": "0x3e49c34ca9e53b13:0x6becd5fcd17a841b",
+     "latlng": [
+      26.2722142,
+      50.2155474
+     ],
+     "rating": 4.3,
+     "reviews": 4518,
+     "price": null,
+     "type": "Restaurant",
+     "address": "Prince Abdulelah St, Aldugheither Village, Al Khobar 34611",
+     "hours": {
+      "thursday": "6 AM–12 AM",
+      "friday": "6 AM–12 AM",
+      "saturday": "6 AM–12 AM",
+      "sunday": "6 AM–12 AM",
+      "monday": "6 AM–12 AM",
+      "tuesday": "6 AM–12 AM",
+      "wednesday": "6 AM–12 AM"
+     },
+     "open_state": "Closed · Opens 6 AM",
+     "website": "http://golengateksa.com/",
+     "phone": "053 308 8181",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdwOaH8XpwtqOLOPQwvYwFF2uIZJtshvL9Cd1M_IpygT62Akk7W6QzwBriAP7sRoRdIiWdxcbGnHpkG__-HyN126rXb458S4LhcGum73AbA5Ns6RBUA3MbpHUBxh46jaQrWEQ9x=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Taya Restaurant Khobar",
+     "place_id": "ChIJz1WqcT_oST4RyHd6F3c5NaQ",
+     "data_id": "0x3e49e83f71aa55cf:0xa4353977177a77c8",
+     "latlng": [
+      26.291945499999997,
+      50.2071153
+     ],
+     "rating": 4.2,
+     "reviews": 4514,
+     "price": null,
+     "type": "Seafood restaurant",
+     "address": "Cross No 12, 12th Street, Al Aqrabiyah, King Abdul Aziz Road, Al Khobar",
+     "hours": {
+      "thursday": "12 PM–1 AM",
+      "friday": "1 PM–1 AM",
+      "saturday": "12 PM–12 AM",
+      "sunday": "12 PM–12 AM",
+      "monday": "12 PM–12 AM",
+      "tuesday": "12 PM–12 AM",
+      "wednesday": "12 PM–12 AM"
+     },
+     "open_state": "Closed · Opens 12 PM",
+     "website": "https://taya-restaurant.com/OneLink/",
+     "phone": "058 291 9730",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcKO5OSzJ1L2e6opxPfjqvyGgr2e8C4u0Z7Ab2SfdX_6v6mPzHHcvHxMW4L-MXCpjPQh_L-uuhbaROrLZ3EFelcI5jM6EqaKMR3QVOESXRBsiAI38TDCKpxHE6Ka8ypP5UgcTX1lQ=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Mughal Restaurant - مطعم مغل",
+     "place_id": "ChIJwWFDCjHoST4RVYAZ7XvRyeY",
+     "data_id": "0x3e49e8310a4361c1:0xe6c9d17bed198055",
+     "latlng": [
+      26.2881158,
+      50.217777999999996
+     ],
+     "rating": 4,
+     "reviews": 4353,
+     "price": null,
+     "type": "Pakistani restaurant",
+     "address": "Cross 9, 6967 Prince Musaid Street, Al Khobar Al Shamalia, Al Khobar 34427",
+     "hours": {
+      "thursday": "12–11:30 PM",
+      "friday": "12–11:30 PM",
+      "saturday": "12–11:30 PM",
+      "sunday": "12–11:30 PM",
+      "monday": "12–11:30 PM",
+      "tuesday": "12–11:30 PM",
+      "wednesday": "12–11:30 PM"
+     },
+     "open_state": "Closed · Opens 12 PM",
+     "website": "http://www.mughal.com.sa/",
+     "phone": "013 898 2570",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcQxqrpfcUaRIh7FqJOuDk1_HgVnj828Yl45-sNPqsR6QXuT5WZGKA84y5YVE6PWTwUXVzdQsCmWMTytV8kY4HReA600WW6wI3_uTVLjBVw3C7kH3IOLwtKS-LMpQCT5hnN9Uc8dg=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Swiss Butter - Corniche Park",
+     "place_id": "ChIJb4NFBgDpST4Rjm7IUdbmhDg",
+     "data_id": "0x3e49e9000645836f:0x3884e6d651c86e8e",
+     "latlng": [
+      26.3072859,
+      50.2249457
+     ],
+     "rating": 4.6,
+     "reviews": 4314,
+     "price": null,
+     "type": "Steak house",
+     "address": "Park, Alkurnaish, Al Khobar 34413",
+     "hours": {
+      "thursday": "12 PM–1 AM",
+      "friday": "12 PM–1 AM",
+      "saturday": "12 PM–1 AM",
+      "sunday": "12 PM–1 AM",
+      "monday": "12 PM–1 AM",
+      "tuesday": "12 PM–1 AM",
+      "wednesday": "12 PM–1 AM"
+     },
+     "open_state": "Closed · Opens 12 PM",
+     "website": "https://swissbutter.com/",
+     "phone": "054 466 4145",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLen5FxbJ9slXhsEsrm6m4eZXy9AgxpacxkiTDFQaX98190nrRRZC9pkTuTeCYYI-ux1qFgTxBS2CMxgvEfG3LmOmVN-zpP32dXgjwAcFBeUxhzuvGyX-wNxe-jJqgRTtrOKu69Q8YcDX-cr=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "مطعم شيخدار - الخبر",
+     "place_id": "ChIJMXp4wTLDST4RSHPocni-euk",
+     "data_id": "0x3e49c332c1787a31:0xe97abe7872e87348",
+     "latlng": [
+      26.2724916,
+      50.2161857
+     ],
+     "rating": 4.7,
+     "reviews": 4297,
+     "price": null,
+     "type": "مطعم مأكولات مشوية",
+     "address": "شارع الأمير تركي, قرية الدغيثر, الخبر 34611",
+     "hours": {
+      "الخميس": "١٢:٠٠م–١:٠٠ص",
+      "الجمعة": "١٢:٠٠م–١:٠٠ص",
+      "السبت": "١٢:٠٠م–١:٠٠ص",
+      "الأحد": "١٢:٠٠م–١:٠٠ص",
+      "الاثنين": "١٢:٠٠م–١:٠٠ص",
+      "الثلاثاء": "١٢:٠٠م–١:٠٠ص",
+      "الأربعاء": "١٢:٠٠م–١:٠٠ص"
+     },
+     "open_state": "مغلق · يفتح عند الساعة ١٢ م",
+     "website": "http://shekhdarres.com/",
+     "phone": "9200 22530",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdRkXBFeuHa6xaL93vDE7VgX_zeZ4rMvrlVZad6keuQOWDW0yHd04gNK6G2NOUqyQb-y9KPvulSQvf6s7_9IhVXy3UFmDqonO42PirxAiABT3IH6PVNi5ibSDvT-QpgKO4zmSp1K2dgEqZk=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "مطاعم غصن الزيتون",
+     "place_id": "ChIJozUKrFvoST4RBcvO2OiYJl4",
+     "data_id": "0x3e49e85bac0a35a3:0x5e2698e8d8cecb05",
+     "latlng": [
+      26.3057704,
+      50.2113308
+     ],
+     "rating": 4.7,
+     "reviews": 3916,
+     "price": null,
+     "type": "مطعم",
+     "address": "شارع ابن بسام الأندلسي, البندرية, الخبر 34424",
+     "hours": {
+      "الخميس": "نعمل على مدار 24 ساعة",
+      "الجمعة": "نعمل على مدار 24 ساعة",
+      "السبت": "نعمل على مدار 24 ساعة",
+      "الأحد": "نعمل على مدار 24 ساعة",
+      "الاثنين": "نعمل على مدار 24 ساعة",
+      "الثلاثاء": "نعمل على مدار 24 ساعة",
+      "الأربعاء": "نعمل على مدار 24 ساعة"
+     },
+     "open_state": "مفتوح على مدار الساعة",
+     "website": "https://olivebranch.foodics.online/menu/-188850",
+     "phone": "056 266 5485",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcq3-Jxw4t0e2SlAHpuETPib5_pa-7YQ_kbp4BX5q3M8WsKxbUioeoMU-1n6RPm-5jhoA4v__ri_N8FdhN4uZR_H3L0_O_3V1t85Mt39Y-A74c74VIqAAkKu_sRc6iR08N3rXFQ5vOjhVnr=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "SOUL KITCHEN",
+     "place_id": "ChIJo2QYnW3pST4RM6Il6S9c6Kk",
+     "data_id": "0x3e49e96d9d1864a3:0xa9e85c2fe925a233",
+     "latlng": [
+      26.302920399999998,
+      50.2086852
+     ],
+     "rating": 4.3,
+     "reviews": 3723,
+     "price": null,
+     "type": "Seafood restaurant",
+     "address": "Prince Faisal Bin Fahd Road, Al Hizam Al Akhdar, Al Khobar 34433",
+     "hours": {
+      "thursday": "11 AM–11 PM",
+      "friday": "11 AM–11 PM",
+      "saturday": "11 AM–11 PM",
+      "sunday": "11 AM–11 PM",
+      "monday": "11 AM–11 PM",
+      "tuesday": "11 AM–12 AM",
+      "wednesday": "11 AM–12 AM"
+     },
+     "open_state": "Closed · Opens 11 AM",
+     "website": "https://okmenuqr.com/9546053/dinein",
+     "phone": "013 331 4441",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeX0UIt8vvbdMaoSwKJsyy0uRJXU65PXEPtKTFHOE4pxDOax0aFWJC0-6LSBjUf7jB_LFZiPS4jInuJgFQGu6J3OzqDGCO_bWfFEwSVB48pyKDaH2aT9lLtu76jxno-5c8Qi0op=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "San Carlo Cicchetti Al Khobar",
+     "place_id": "ChIJyZ9sBbLpST4ReM4ZMZwOEFY",
+     "data_id": "0x3e49e9b2056c9fc9:0x56100e9c3119ce78",
+     "latlng": [
+      26.3173061,
+      50.203820799999995
+     ],
+     "rating": 4.3,
+     "reviews": 3626,
+     "price": null,
+     "type": "Italian restaurant",
+     "address": "7694 Prince Hamoud bin Abdulaziz street, Al Hizam Al Thahabi, Al Khobar 34432",
+     "hours": {
+      "thursday": "12 PM–1:30 AM",
+      "friday": "12 PM–1:30 AM",
+      "saturday": "12 PM–12 AM",
+      "sunday": "12 PM–12 AM",
+      "monday": "12 PM–12 AM",
+      "tuesday": "12 PM–12 AM",
+      "wednesday": "12 PM–12 AM"
+     },
+     "open_state": "Closed · Opens 12 PM",
+     "website": "https://www.sancarlocicchetti.sa/",
+     "phone": "9200 04789",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc_uEOKHtH3AClW4hq3ZQtsjZtW-ElfwS1jvvX_iRH67oLrFMCKrh112K5MWgJkN5kuomAgGrqJOHdHzfLZbCpkiWvlZkFy2zBJD-_HB5QKNoxU8o06afsGqJPEeyDPA94n69LGJw=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "ILFIGO",
+     "place_id": "ChIJE2SRr6rnST4RTq35n1Gv9VE",
+     "data_id": "0x3e49e7aaaf916413:0x51f5af519ff9ad4e",
+     "latlng": [
+      26.305891,
+      50.1836176
+     ],
+     "rating": 4.3,
+     "reviews": 3589,
+     "price": null,
+     "type": "Italian restaurant",
+     "address": "City walk, 2230 Prince Faisal Bin Fahd Road, Olaya, Al Khobar 34445",
+     "hours": {
+      "thursday": "11 AM–1 AM",
+      "friday": "11 AM–1 AM",
+      "saturday": "11 AM–1 AM",
+      "sunday": "11 AM–1 AM",
+      "monday": "11 AM–1 AM",
+      "tuesday": "11 AM–1 AM",
+      "wednesday": "11 AM–1 AM"
+     },
+     "open_state": "Closed · Opens 11 AM",
+     "website": "https://www.instagram.com/ilfigo.saudi/",
+     "phone": "053 413 3389",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeEB2maBi-Nydbw64LMIdcJ3XRUrXZmseotY-xytpy35wvp1dL5YI23Scm6srs18DdenNbEfnF6nBnDon3rORpYoVMv_W-Z3E0cO9fX9aoK1L747zGJcV4G-BNSe5ljMynDXluWot6qOcPi=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "كيلو مشكل الخبر",
+     "place_id": "ChIJo2yILXXpST4R85vuQ0EjpFo",
+     "data_id": "0x3e49e9752d886ca3:0x5aa4234143ee9bf3",
+     "latlng": [
+      26.2925723,
+      50.2184112
+     ],
+     "rating": 4.7,
+     "reviews": 3421,
+     "price": null,
+     "type": "مطعم",
+     "address": "شارع الأمير سعد, حي الخبر الشمالية, الخبر 34425",
+     "hours": {
+      "الخميس": "١٢:٠٠م–٢:٠٠ص",
+      "الجمعة": "١٢:٠٠م–٢:٠٠ص",
+      "السبت": "١٢:٠٠م–٢:٠٠ص",
+      "الأحد": "١٢:٠٠م–٢:٠٠ص",
+      "الاثنين": "١٢:٠٠م–٢:٠٠ص",
+      "الثلاثاء": "١٢:٠٠م–٢:٠٠ص",
+      "الأربعاء": "١٢:٠٠م–٢:٠٠ص"
+     },
+     "open_state": "مغلق · يفتح عند الساعة ١٢ م",
+     "website": "https://kilomeshakil.emcan-group.com/",
+     "phone": "057 709 2592",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdQHA_i3x82wSuFp4D8bTUDSw7Rv8a9d6HCFherGrEYvyDJ4C1zVEHH8kTiNaqFmiCCP1uLVsMMKmajFcmWlvQ-aSaDl9hubOJMJ9MvJGz4YG-TImi1yeTxf0SRIe6oa-i32xbDjrNtNx4X=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "La Gondola جاندولا",
+     "place_id": "ChIJr6yRdDHoST4R6cB2lgIcly0",
+     "data_id": "0x3e49e8317491acaf:0x2d971c029676c0e9",
+     "latlng": [
+      26.2882882,
+      50.2181078
+     ],
+     "rating": 4.4,
+     "reviews": 3251,
+     "price": null,
+     "type": "Italian restaurant",
+     "address": "76Q9+86, 10th St, Al Khobar Al Shamalia, Al Khobar 34427",
+     "hours": {
+      "thursday": "12–11:30 PM",
+      "friday": "12–11:30 PM",
+      "saturday": "12–11:30 PM",
+      "sunday": "12–11:30 PM",
+      "monday": "12–11:30 PM",
+      "tuesday": "12–11:30 PM",
+      "wednesday": "12–11:30 PM"
+     },
+     "open_state": "Closed · Opens 12 PM",
+     "website": "http://www.sanbok.com/",
+     "phone": "9200 07000",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeOK-Le_n8FKLFFi_rALd6U7O3oI_VBd_wbwiUvNQVfaHFee7jJmL2NvGPJ2sPBHLBBeS4GdRedY5_Eb_Pz-eLTF3KsOm4yXfKS0vFmtiegEmGuvSDFgJcUQX54c4Czo1Pbio9C=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Naya Daur",
+     "place_id": "ChIJa1zZlSTpST4RQOWYPs7VZXU",
+     "data_id": "0x3e49e92495d95c6b:0x7565d5ce3e98e540",
+     "latlng": [
+      26.319848699999998,
+      50.2217187
+     ],
+     "rating": 4.6,
+     "reviews": 3106,
+     "price": null,
+     "type": "Indian restaurant",
+     "address": "Prince Turkey Street, Al Yarmouk, Al Khobar 34422",
+     "hours": {
+      "thursday": "12–11:45 PM",
+      "friday": "12:30–11:45 PM",
+      "saturday": "12–11:45 PM",
+      "sunday": "12–11:45 PM",
+      "monday": "12–11:45 PM",
+      "tuesday": "12–11:45 PM",
+      "wednesday": "12–11:45 PM"
+     },
+     "open_state": "Closed · Opens 12 PM",
+     "website": "https://linktr.ee/nayadaur_sa",
+     "phone": "053 033 0132",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcZK-0591C8BauIWtQH46hDGgEYc8sV-OBiIjnzb8Sh3-NO3zU9GxpWyN6Obt5OjKk8YzSZD_iTLU9Es1U4cOxt9sBkDD3h7u7tyXJfvBGW3XXtswSL4hWiABK6gPyQjtL4OE9J=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Café Lilou",
+     "place_id": "ChIJieZPTcLpST4RywDy-0rPDKQ",
+     "data_id": "0x3e49e9c24d4fe689:0xa40ccf4afbf200cb",
+     "latlng": [
+      26.306855,
+      50.2249371
+     ],
+     "rating": 4.7,
+     "reviews": 3008,
+     "price": null,
+     "type": "French restaurant",
+     "address": "حي, 6831 2271 Al Jabha, Alkurnaish, Al Khobar 34413",
+     "hours": {
+      "thursday": "8 AM–1 AM",
+      "friday": "8 AM–1 AM",
+      "saturday": "8 AM–12 AM",
+      "sunday": "12 PM–12 AM",
+      "monday": "12 PM–12 AM",
+      "tuesday": "12 PM–12 AM",
+      "wednesday": "12 PM–12 AM"
+     },
+     "open_state": "Closed · Opens 8 AM",
+     "website": "https://requeue.net/?id=1VyKq2At78zrAncDGwMGHRXYfaZLr%2BnKllqa6W1kyGQ%3D&linkType=restaurant",
+     "phone": "9200 15085",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLezmn90vd5Zh3S8Tcl9FG5prifVmFLduXDi7oaaxlExbbI3Xo1TeDVLrdbrP2jIA5YvEnVK6Jbyarxemp1e826b0AFV_0RJO3sUiD8Z62NtiMbLD-9WxLRCh3oYdM3Ds9qHYNbnBVGnHW4=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Century Cuisine",
+     "place_id": "ChIJwX7uGEroST4Rwhl3gTy42zg",
+     "data_id": "0x3e49e84a18ee7ec1:0x38dbb83c817719c2",
+     "latlng": [
+      26.297004299999998,
+      50.2195751
+     ],
+     "rating": 4.4,
+     "reviews": 2977,
+     "price": null,
+     "type": "Restaurant",
+     "address": "Prince Musaid Street, Al Khobar Al Shamalia, Al Khobar 34425",
+     "hours": {
+      "thursday": "12 PM–12 AM",
+      "friday": "12 PM–12 AM",
+      "saturday": "12 PM–12 AM",
+      "sunday": "12 PM–12 AM",
+      "monday": "12 PM–12 AM",
+      "tuesday": "12 PM–12 AM",
+      "wednesday": "12 PM–12 AM"
+     },
+     "open_state": "Closed · Opens 12 PM",
+     "website": "https://www.instagram.com/century.cuisine/",
+     "phone": "056 133 3445",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc3YvX-5pEBu9IoYXGw7T_MsW0MqRZMUVFv7_-jVUKJwhYaO_AMV1179CIwb8XkpdE6TtiatMxJ3xLT2pR64Qidnu7JWDYP-NPyBqvSSrKiVajT6futKOc2NeGmzVaW0khKxgWe=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Belgravian Brasserie",
+     "place_id": "ChIJ-9acohPpST4Rrhmgp8vJ_3s",
+     "data_id": "0x3e49e913a29cd6fb:0x7bffc9cba7a019ae",
+     "latlng": [
+      26.2817343,
+      50.222226799999994
+     ],
+     "rating": 4.2,
+     "reviews": 2413,
+     "price": null,
+     "type": "Brasserie",
+     "address": "Ground Floor, Al Matal, Alkurnaish, 6536, Al Khobar 34414",
+     "hours": {
+      "thursday": "8 AM–12 AM",
+      "friday": "8 AM–12 AM",
+      "saturday": "8 AM–12 AM",
+      "sunday": "8 AM–12 AM",
+      "monday": "8 AM–12 AM",
+      "tuesday": "8 AM–12 AM",
+      "wednesday": "8 AM–12 AM"
+     },
+     "open_state": "Closed · Opens 8 AM",
+     "website": "https://belgravianbrasserie.com/",
+     "phone": "9200 12594",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLei9QbwkJ7tmxYjWlSPb1uSioidTTG6jfHcaSL4MLc7iRUOnrtg1Tg0ZRGnbGcbJqbHqT8nHkfa4CAiax2pzd6lKRJFtCKybXiUDYwPcWm6CyinI4PPfiEVWg2n4mJiuTPp08qZCw=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "مطعم مقيمر Mugaimer Restaurant",
+     "place_id": "ChIJo1y1IwDpST4RrABJx16Lb8o",
+     "data_id": "0x3e49e90023b55ca3:0xca6f8b5ec74900ac",
+     "latlng": [
+      26.2759644,
+      50.2169765
+     ],
+     "rating": 4.3,
+     "reviews": 2267,
+     "price": null,
+     "type": "Indian restaurant",
+     "address": "Mugaimer Restaurant, Prince Turkey Street, Aldugheither Village, Al Khobar 34611",
+     "hours": {
+      "thursday": "12:30 PM–12:30 AM",
+      "friday": "12:30 PM–12:30 AM",
+      "saturday": "12:30 PM–12:30 AM",
+      "sunday": "12:30 PM–12:30 AM",
+      "monday": "12:30 PM–12:30 AM",
+      "tuesday": "12:30 PM–12:30 AM",
+      "wednesday": "12:30 PM–12:30 AM"
+     },
+     "open_state": "Closed · Opens 12:30 PM",
+     "website": "https://www.instagram.com/mugaimer?igsh=MXU5bGQwNTB3ZTF2Mg==",
+     "phone": "059 518 8604",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeksv_T_AidgvhGjDoGHZsUSplLLRFamDFg_fd-tPJff-jvWM1laTOLV_vxNfC1f-O_mF1XYwFQ-hBFvIB2Uc_NUo0WDWEYdLdT-JPQ1lCNAEr6uZMFdyMCDqAmrTpyg9XmpUXd=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Burj Al Hamam - Al Khobar برج الحمام",
+     "place_id": "ChIJ6VUYCwDpST4RtUuOT3eRX_g",
+     "data_id": "0x3e49e9000b1855e9:0xf85f91774f8e4bb5",
+     "latlng": [
+      26.303504699999998,
+      50.2170947
+     ],
+     "rating": 4.7,
+     "reviews": 2259,
+     "price": null,
+     "type": "Lebanese restaurant",
+     "address": "3501 King Faisal Ibn Abd Al Aziz, Al Bandariyah, EKDA8682، 8682, Al Khobar 34424",
+     "hours": {
+      "thursday": "12 PM–1:30 AM",
+      "friday": "12 PM–1:30 AM",
+      "saturday": "12 PM–12:30 AM",
+      "sunday": "12 PM–12:30 AM",
+      "monday": "12 PM–12:30 AM",
+      "tuesday": "12 PM–12:30 AM",
+      "wednesday": "12 PM–12:30 AM"
+     },
+     "open_state": "Closed · Opens 12 PM",
+     "website": "https://www.burjalhamamksa.com/",
+     "phone": "9200 08460",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcgdCImE3NiGwDhViqRexd90-LwXU56rV1d0B9EL0Hv4VH7j6Fig1EIMucGeU-oF2o3vtWMU7i0dQ25yODpN0WQheoY-papwaMxO_EsIpGbmI3w94F6IpucN5SsjyqYcbuDDGu4CZ2EFomE=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Umbrella restaurant - Alkhobar",
+     "place_id": "ChIJKzEERWXpST4RqX2BiZKExQA",
+     "data_id": "0x3e49e9654504312b:0xc5849289817da9",
+     "latlng": [
+      26.3194375,
+      50.2218125
+     ],
+     "rating": 4.7,
+     "reviews": 2027,
+     "price": null,
+     "type": "Restaurant",
+     "address": "Al Yarmouk, Al Khobar 34422",
+     "hours": {
+      "thursday": "7 AM–11:45 PM",
+      "friday": "7–11:15 AM, 12:15–11:45 PM",
+      "saturday": "7 AM–11:45 PM",
+      "sunday": "7 AM–11:45 PM",
+      "monday": "7 AM–11:45 PM",
+      "tuesday": "7 AM–11:45 PM",
+      "wednesday": "7 AM–11:45 PM"
+     },
+     "open_state": "Closed · Opens 7 AM",
+     "website": "http://linktr.ee/umbrella_menu",
+     "phone": "053 488 8328",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfGWmqz7wRrmNXhpnNNBSQKrbjMvyWlayEhWB8w6CrMyimkFiO5QKJVXs9MowA8mDWSNugypwAImSL4k5JVNYK5qs8wZW2AHc5xiukKpkvkDhUJv7gQYEGVmVC8wnN6p_4PcsV-=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "فطور الأولين Alawlen Breakfast",
+     "place_id": "ChIJjep9F8_pST4RkVPZhoxNOK4",
+     "data_id": "0x3e49e9cf177dea8d:0xae384d8c86d95391",
+     "latlng": [
+      26.2948317,
+      50.2173351
+     ],
+     "rating": 4.7,
+     "reviews": 2012,
+     "price": null,
+     "type": "مطعم",
+     "address": "شارع الملك سعود, حي الخبر الشمالية, الخبر 34426",
+     "hours": {
+      "الخميس": "٥:٣٠ص–١٢:٠٠م, ٦:٣٠–١٠:٣٠م",
+      "الجمعة": "٦:٠٠–١٠:٠٠ص",
+      "السبت": "٥:٣٠ص–١٢:٠٠م, ٦:٣٠–١٠:٣٠م",
+      "الأحد": "٥:٣٠ص–١٢:٠٠م, ٦:٣٠–١٠:٣٠م",
+      "الاثنين": "٥:٣٠ص–١٢:٠٠م, ٦:٣٠–١٠:٣٠م",
+      "الثلاثاء": "٥:٣٠ص–١٢:٠٠م, ٦:٣٠–١٠:٣٠م",
+      "الأربعاء": "٥:٣٠ص–١٢:٠٠م, ٦:٣٠–١٠:٣٠م"
+     },
+     "open_state": "مغلق · يفتح عند الساعة ٥:٣٠ ص",
+     "website": "https://instagram.com/alawlen.breakfast?igshid=YmMyMTA2M2Y=",
+     "phone": "058 312 3611",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLepr33r56GYg2T-m3uj9sP1d28alO9ngIuWGXovbnq2VHr7RFnimKLtzzCySSV5ILci_itBER1GjrztxfUrny8uDJp3-aBavsHUN2y9snQbeVXnyxs4rIirNlzLEHiXDoE9ga4S=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Nozomi Khobar",
+     "place_id": "ChIJm9hhLpzpST4Ro9jCw-CuhfM",
+     "data_id": "0x3e49e99c2e61d89b:0xf385aee0c3c2d8a3",
+     "latlng": [
+      26.281831999999998,
+      50.222160599999995
+     ],
+     "rating": 4.6,
+     "reviews": 1983,
+     "price": null,
+     "type": "Japanese restaurant",
+     "address": "6536 Al Matal, Alkurnaish, 2nd Floor, Al Khobar 34414",
+     "hours": {
+      "thursday": "1 PM–12:45 AM",
+      "friday": "1 PM–12:45 AM",
+      "saturday": "1 PM–12:45 AM",
+      "sunday": "1 PM–12:45 AM",
+      "monday": "1 PM–12:45 AM",
+      "tuesday": "1 PM–12:45 AM",
+      "wednesday": "1 PM–12:45 AM"
+     },
+     "open_state": "Closed · Opens 1 PM",
+     "website": "http://nozomiksa.co/",
+     "phone": "013 806 3030",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcLVziH6ZGBQFD9FIOnWTw5wHEUgGOe7aYUACpqF7HTJfY2Wla8UYOA_AIPNHrkOlRRmGVh4gDqwg0I1q8Hr1Q8hR88CkrN52c1mO6gZEkZXgU6538qPqALDeJnGZIUVxlxsLPK=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Mangata",
+     "place_id": "ChIJcXIke6TpST4RKt4xm88VD8Y",
+     "data_id": "0x3e49e9a47b247271:0xc60f15cf9b31de2a",
+     "latlng": [
+      26.282152699999997,
+      50.222287699999995
+     ],
+     "rating": 4.5,
+     "reviews": 1911,
+     "price": null,
+     "type": "Mediterranean restaurant",
+     "address": "Matal Complex مجمع مطل, Alkurnaish, Al Khobar 34414",
+     "hours": {
+      "thursday": "7:30 AM–12:30 AM",
+      "friday": "7:30 AM–12:30 AM",
+      "saturday": "7:30 AM–12:30 AM",
+      "sunday": "7:30 AM–12:30 AM",
+      "monday": "7:30 AM–12:30 AM",
+      "tuesday": "7:30 AM–12:30 AM",
+      "wednesday": "7:30 AM–12:30 AM"
+     },
+     "open_state": "Closed · Opens 7:30 AM",
+     "website": "http://www.mangatalounge.com/",
+     "phone": "053 112 2589",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLerpBSWcJiBFiVfczV6_PpNf9gEoXAP6VMU5VaT2gYgmgS3X0_F5njThD4kwxfkHVhSIAVbP4k0SLExDQjEVO45E17UTKhnTPICcYGKJqBowc3tbRfN3q-1MMq58I_Y4Mmfl3q9=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "The Roam",
+     "place_id": "ChIJ6THrJgDpST4REkQ645MVnxo",
+     "data_id": "0x3e49e90026eb31e9:0x1a9f1593e33a4412",
+     "latlng": [
+      26.2975052,
+      50.219434799999995
+     ],
+     "rating": 4.7,
+     "reviews": 1897,
+     "price": null,
+     "type": "Restaurant",
+     "address": "Prince Saad St, Al Khobar Al Shamalia, Al Khobar 34425",
+     "hours": {
+      "thursday": "12 PM–2:30 AM",
+      "friday": "1 PM–2:30 AM",
+      "saturday": "1 PM–1 AM",
+      "sunday": "12 PM–1 AM",
+      "monday": "12 PM–1 AM",
+      "tuesday": "12 PM–1 AM",
+      "wednesday": "12 PM–1 AM"
+     },
+     "open_state": "Closed · Opens 12 PM",
+     "website": "https://theroam.my.taker.io/menu/",
+     "phone": "054 607 2553",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLccpyEpi6TVGS5M35L6VHauUinOBcoBxZ7VioHAjf7PbapBxG6u9a6Q5Wz7sbAo1iMw55uscZWxIAZC2y6xO5Fzj0rqZl1Is4bPEXj53CjloyBHOykD7-ks5ElCbR9rc2_c3F0LGGdrGMU=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Somewhere",
+     "place_id": "ChIJU7YLW0fnST4Rf2dD-W04viw",
+     "data_id": "0x3e49e7475b0bb653:0x2cbe386df943677f",
+     "latlng": [
+      26.30809,
+      50.1785344
+     ],
+     "rating": 4.6,
+     "reviews": 1700,
+     "price": null,
+     "type": "Restaurant",
+     "address": "Prince Faisal Bin Fahd Road, Al Hada, Al Khobar 34439",
+     "hours": {
+      "thursday": "9 AM–12 AM",
+      "friday": "9 AM–12 AM",
+      "saturday": "9 AM–12 AM",
+      "sunday": "9 AM–12 AM",
+      "monday": "9 AM–12 AM",
+      "tuesday": "9 AM–12 AM",
+      "wednesday": "9 AM–12 AM"
+     },
+     "open_state": "Closed · Opens 9 AM",
+     "website": "https://letustakeyousomewhere.com/social-media-ksa",
+     "phone": "9200 24788",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfv9wCYCsWQEbSmrnPsH-gf3Fj682xX2LaGMXnYh6hIkPbBUX8Ipl6Vf2m4qjEXToYYQPQsKAe7tpbCYzmsdcriwdPx-I8NCS8ugVHXDbTtBivXJx90UpsMnkvxUqw9xx-Kcy7Ysj2fKqg=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Shahrazad Restaurant",
+     "place_id": "ChIJL8536UDoST4R4-LvyYZPvbE",
+     "data_id": "0x3e49e840e977ce2f:0xb1bd4f86c9efe2e3",
+     "latlng": [
+      26.293698199999998,
+      50.207400799999995
+     ],
+     "rating": 4.1,
+     "reviews": 1547,
+     "price": null,
+     "type": "Restaurant",
+     "address": "7228 King Fahd Bin Abdulaziz Rd, Madinat Al Umal, Al Khobar 34442",
+     "hours": {
+      "thursday": "7 AM–1 AM",
+      "friday": "7 AM–1 AM",
+      "saturday": "7 AM–1 AM",
+      "sunday": "7 AM–1 AM",
+      "monday": "7 AM–1 AM",
+      "tuesday": "7 AM–1 AM",
+      "wednesday": "7 AM–1 AM"
+     },
+     "open_state": "Closed · Opens 7 AM",
+     "website": "https://shahrazade-restaurant.com/",
+     "phone": "013 864 0110",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdIQcA8vON_A07wDcnODJPaCVS8Dra6hiXpt18ibG1bsxpmgsHNpcYPO6GC1BT5fwc0ccU64ZphWekVNjfnJaE-QnCY0kw3wwQJ9geL0Sp4XA2Jwb03_b6dQ6stG16gFFKT1kGn=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Zahid Bhai",
+     "place_id": "ChIJU29m-PPnST4RRZK9xBbJxKQ",
+     "data_id": "0x3e49e7f3f8666f53:0xa4c4c916c4bd9245",
+     "latlng": [
+      26.299024,
+      50.1760668
+     ],
+     "rating": 4.7,
+     "reviews": 1249,
+     "price": null,
+     "type": "Modern Indian restaurant",
+     "address": "Bashar Ibn Burd St, Olaya, Al Khobar 34447",
+     "hours": {
+      "thursday": "10 AM–12 AM",
+      "friday": "10 AM–12 AM",
+      "saturday": "10 AM–12 AM",
+      "sunday": "10 AM–12 AM",
+      "monday": "10 AM–12 AM",
+      "tuesday": "10 AM–12 AM",
+      "wednesday": "10 AM–12 AM"
+     },
+     "open_state": "Closed · Opens 10 AM",
+     "website": "https://ellmenus.com/menu-zahid-bhai-restaurant",
+     "phone": "055 492 3349",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcJd1-2O7jX5t7HZzMRIcTWUd6PevoNtuQ7HQfgSrrNfoK27j9IT_BaZkNoVGMCRLPKRUmjwmqn2IDNJ6zS7E5fEbyjt1-DZtktXKUGUP19gbA7f4Z8o_dPD3ifHxpbl2Dmrh5BD9BAkIw=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "مطعم امواج الخبر - Amwaj alkhobar",
+     "place_id": "ChIJ34Bdr7rpST4RcLwbv-X35VI",
+     "data_id": "0x3e49e9baaf5d80df:0x52e5f7e5bf1bbc70",
+     "latlng": [
+      26.277320699999997,
+      50.1930282
+     ],
+     "rating": 4.7,
+     "reviews": 1035,
+     "price": null,
+     "type": "Seafood restaurant",
+     "address": "3776 Makkah Al Mukarramah St, Al-Thuqbah, 7962, Al Khobar 34623",
+     "hours": {
+      "thursday": "10 AM–11 PM",
+      "friday": "10 AM–11 PM",
+      "saturday": "10 AM–11 PM",
+      "sunday": "10 AM–11 PM",
+      "monday": "10 AM–11 PM",
+      "tuesday": "10 AM–11 PM",
+      "wednesday": "10 AM–11 PM"
+     },
+     "open_state": "Closed · Opens 10 AM",
+     "website": "https://instagram.com/amwaj.alkhobar?igshid=YmMyMTA2M2Y=",
+     "phone": "050 922 2191",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLciWz_FNgh2fF7UtJNlv6ecmvTdMgzsvJ0MHIIWxGXuls1S3KBHzKDwXtZ3HLWd819jXzjkH5X4v6uVPCaW0YuRB53qTE59uoSuW-plhFhaSZ6xUyrI15YkMgEQKD7HCZahq5Tn=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Asmahan Restaurant",
+     "place_id": "ChIJ0Q_S9UjnST4RHMz8oinFhAQ",
+     "data_id": "0x3e49e748f5d20fd1:0x484c529a2fccc1c",
+     "latlng": [
+      26.2905919,
+      50.178427
+     ],
+     "rating": 4.6,
+     "reviews": 834,
+     "price": null,
+     "type": "Restaurant",
+     "address": "Olaya, Custodian of Two Holy Mosques Road, Al Khobar 31952",
+     "hours": {
+      "thursday": "6 AM–11 PM",
+      "friday": "6 AM–11 PM",
+      "saturday": "6 AM–11 PM",
+      "sunday": "6 AM–11 PM",
+      "monday": "6 AM–11 PM",
+      "tuesday": "6 AM–11 PM",
+      "wednesday": "6 AM–11 PM"
+     },
+     "open_state": "Closed · Opens 6 AM",
+     "website": "https://www.hyattrestaurants.com/en/al-khobar/restaurant/asmahan-al-khobar",
+     "phone": "013 331 1234",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd8JWalQbl9Kb1vUxeoAkO7w2uca0VgCb8Hy0P1LKe1XONESp8wBqDMBAVKJ3kkt74eYnn4_jyzh5YOrli7hvUtl8wEu_OEdOWFkeVhmZ7eyB1oNsIwtrlJ_IFe0NmbufdMt2CK=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "مشويات زهرة دمشق / Zahrat Damascus Restaurant",
+     "place_id": "ChIJgea6wrTpST4RbKwwDc0-Ls4",
+     "data_id": "0x3e49e9b4c2bae681:0xce2e3ecd0d30ac6c",
+     "latlng": [
+      26.296806699999998,
+      50.2180859
+     ],
+     "rating": 4.2,
+     "reviews": 803,
+     "price": null,
+     "type": "Restaurant",
+     "address": "22nd St, تقاطع, شارع الملك سعود, Al Khobar",
+     "hours": {
+      "thursday": "12 PM–1 AM",
+      "friday": "12 PM–1 AM",
+      "saturday": "12 PM–1 AM",
+      "sunday": "12 PM–1 AM",
+      "monday": "12 PM–1 AM",
+      "tuesday": "12 PM–1 AM",
+      "wednesday": "12 PM–1 AM"
+     },
+     "open_state": "Closed · Opens 12 PM",
+     "website": "https://www.instagram.com/zahratdimashk",
+     "phone": "013 867 7766",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe6XuXqFZfWXUbBfqKMzLXx7WCiP4hHB4A-BmKceEfShoquzzZ18x4kpJdtu6eOe9AccJXLkQcAkmjF-9xbed_H24GQMorNdFzbdw0ZiaioATrqpbzRTe7awio_gy-nvftmZJvN=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Finding Sushi Al Khobar",
+     "place_id": "ChIJu68wZwPpST4RIyefPnCvKh8",
+     "data_id": "0x3e49e9036730afbb:0x1f2aaf703e9f2723",
+     "latlng": [
+      26.303640599999998,
+      50.2220857
+     ],
+     "rating": 4.6,
+     "reviews": 582,
+     "price": null,
+     "type": "Japanese restaurant",
+     "address": "St, Al Gosaibi Village Al Yarmouk, Al Khobar 34424",
+     "hours": {
+      "thursday": "4 PM–12:30 AM",
+      "friday": "1 PM–12:30 AM",
+      "saturday": "1–11:30 PM",
+      "sunday": "4–11:30 PM",
+      "monday": "4–11:30 PM",
+      "tuesday": "4–11:30 PM",
+      "wednesday": "4–11:30 PM"
+     },
+     "open_state": "Closed · Opens 4 PM",
+     "website": "https://www.findingsushi.sa/",
+     "phone": "055 597 8291",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfEibMkEQIaCGQ-Gkhs_7NLWHuOrd79w7E0DxshUTi7hTmHrz06IuGD-r2pxprTNyCyNVJyKEgYtcFy0F4y9D2b8rGPGRD3BhIDSpbszJ6Tluf2fH24QvcRBKpWgH_SYoroudFv9zaq28sH=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "KL10 Restaurant - Al Khobar",
+     "place_id": "ChIJNaZplUrDST4RZab34YTCHAw",
+     "data_id": "0x3e49c34a9569a635:0xc1cc284e1f7a665",
+     "latlng": [
+      26.2667953,
+      50.1983451
+     ],
+     "rating": 4.2,
+     "reviews": 547,
+     "price": null,
+     "type": "Indian restaurant",
+     "address": "shara, 25th St, Al-Thuqbah, Al Khobar 34625",
+     "hours": {
+      "thursday": "5:30 AM–1 AM",
+      "friday": "5:30 AM–1 AM",
+      "saturday": "5:30 AM–1 AM",
+      "sunday": "5:30 AM–1 AM",
+      "monday": "5:30 AM–1 AM",
+      "tuesday": "5:30 AM–1 AM",
+      "wednesday": "5:30 AM–1 AM"
+     },
+     "open_state": "Closed · Opens 5:30 AM",
+     "website": "https://kl10restaurant.com/",
+     "phone": "053 804 5557",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcomcDLoqintg7MdBFYkzCDkqucH4xcb3BSd5hyYFXV5843kBsNZJeGrgewwUpLCBKmlxuxZCvAK041T6MnjbvqIuOfqH3gobrfLON-hjge__Y2y05itOrZwEmiAUwf2ltjJeH_WFJ1-HyN=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Chicken Picnic Restaurant .U.S.JAMAL.SHEZA GROUP KHOBAR",
+     "place_id": "ChIJr7NJVAHpST4RWSGhLNNIFkc",
+     "data_id": "0x3e49e9015449b3af:0x471648d32ca12159",
+     "latlng": [
+      26.2771996,
+      50.2112039
+     ],
+     "rating": 4.2,
+     "reviews": 307,
+     "price": null,
+     "type": "Restaurant",
+     "address": "7th St, Aldugheither Village, Al Khobar 34611",
+     "hours": {
+      "thursday": "12 PM–2 AM",
+      "friday": "12 PM–2 AM",
+      "saturday": "12 PM–2 AM",
+      "sunday": "12 PM–2 AM",
+      "monday": "12 PM–2 AM",
+      "tuesday": "12 PM–2 AM",
+      "wednesday": "12 PM–2 AM"
+     },
+     "open_state": "Closed · Opens 12 PM",
+     "website": null,
+     "phone": "056 109 3548",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfuB3KyVA2cctUjswiZd8nfMVTQyIx3RLlOg7KaJMaqa-JwbCkJdyKJJkiDNb1thCb8LJY-ttp2VFkgpFNv_AtNVSYTT9MNTmZJqvRBT1GDR1IRF7SxYndQRYzQQaS-jJssk2Hq1A=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Primavera Restaurant",
+     "place_id": "ChIJMaJlu3ToST4RnB9mHD2j4Ec",
+     "data_id": "0x3e49e874bb65a231:0x47e0a33d1c661f9c",
+     "latlng": [
+      26.2863492,
+      50.1876098
+     ],
+     "rating": 4.5,
+     "reviews": 294,
+     "price": null,
+     "type": "Restaurant",
+     "address": "75PQ+G2Q, Custodian of The Two Holy Mosques Rd, Al-Thuqbah, Al Khobar 34623",
+     "hours": {
+      "thursday": "6:30 AM–11 PM",
+      "friday": "6:30 AM–11 PM",
+      "saturday": "6:30 AM–11 PM",
+      "sunday": "6:30 AM–11 PM",
+      "monday": "6:30 AM–11 PM",
+      "tuesday": "6:30 AM–11 PM",
+      "wednesday": "6:30 AM–11 PM"
+     },
+     "open_state": "Closed · Opens 6:30 AM",
+     "website": "http://www.crowneplaza.com/alkhobar",
+     "phone": "013 814 8900",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcjvkGl4oYoR-VT1QVzYk_FzIglHtKZRFS7G2gk_gSpfunPDQMGyu3bVqEJtEzm30gjq9szbaTngzWhzJIcaUVQLEMMcQzdiYVfsdRKLjY0xT1qNjSWUXJtiItGatPyzMcIfBStLA=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Deboned Al Khobar AL Olaya | ديبوند الخبر العليا",
+     "place_id": "ChIJT308pRjnST4RGbN1YlGekiI",
+     "data_id": "0x3e49e718a53c7d4f:0x22929e516275b319",
+     "latlng": [
+      26.2991624,
+      50.174889699999994
+     ],
+     "rating": 4.4,
+     "reviews": 138,
+     "price": null,
+     "type": "Restaurant",
+     "address": "Bashar Ibn Burd St, Olaya, Al Khobar 34448",
+     "hours": {
+      "thursday": "11 AM–2 AM",
+      "friday": "11 AM–2 AM",
+      "saturday": "11 AM–2 AM",
+      "sunday": "11 AM–2 AM",
+      "monday": "11 AM–2 AM",
+      "tuesday": "11 AM–2 AM",
+      "wednesday": "11 AM–2 AM"
+     },
+     "open_state": "Closed · Opens 11 AM",
+     "website": "https://www.deboned.com/",
+     "phone": "9200 34985",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd7dN6vDcGaUnjeGeP4B4ykUhIPG15nTyNpAYjx0tOCXBayF7OkCuSLFZwiRAXWnUY4ANtYHQ7vFQE9sCXapzKqLrqPEN6LXRJRBPOrq7mc_bq-YaBrRl8KzqmU9XtkVpE5EElX3WbHGvA=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Palmette Restaurant and Café",
+     "place_id": "ChIJmcaswMjDST4R5Lknc1u_5vM",
+     "data_id": "0x3e49c3c8c0acc699:0xf3e6bf5b7327b9e4",
+     "latlng": [
+      26.2213669,
+      50.2129822
+     ],
+     "rating": 4.7,
+     "reviews": 132,
+     "price": null,
+     "type": "Eclectic restaurant",
+     "address": "Ground Floor, 6368 King Fahd Bin Abdulaziz Rd, Al Hamra, Al Khobar 34628",
+     "hours": {
+      "thursday": "6:30 AM–11 PM",
+      "friday": "6:30 AM–11 PM",
+      "saturday": "6:30 AM–11 PM",
+      "sunday": "6:30 AM–11 PM",
+      "monday": "6:30 AM–11 PM",
+      "tuesday": "6:30 AM–11 PM",
+      "wednesday": "6:30 AM–11 PM"
+     },
+     "open_state": "Closed · Opens 6:30 AM",
+     "website": null,
+     "phone": "055 825 5934",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdRwtgSyg6Isdd8bJM6k6IDrWIwBPIwzskUM2zIMGIRcqejAffJdzd1Ol1RAfgjERUKlpLmGMEoGgxscedlbDgCWca96lrH1xCQ7jtF2PzyjxhF4sYrTET9Dao7xhvWLPAfllf0xUFD9r6W=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Bumbu Asia Restaurant",
+     "place_id": "ChIJl-XHHXHpST4Rq4D-Mu_9sfM",
+     "data_id": "0x3e49e9711dc7e597:0xf3b1fdef32fe80ab",
+     "latlng": [
+      26.295582,
+      50.214639999999996
+     ],
+     "rating": 4.7,
+     "reviews": 125,
+     "price": null,
+     "type": "Restaurant",
+     "address": "3272 King Fahd St, Al Khobar Al Shamalia, EKDA7829, 7829, Al Khobar 34425",
+     "hours": {
+      "thursday": "11 AM–11 PM",
+      "friday": "11 AM–11 PM",
+      "saturday": "11 AM–10 PM",
+      "sunday": "11 AM–10 PM",
+      "monday": "11 AM–10 PM",
+      "tuesday": "11 AM–10 PM",
+      "wednesday": "11 AM–10 PM"
+     },
+     "open_state": "Closed · Opens 11 AM",
+     "website": null,
+     "phone": "050 546 0321",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe_1fBYyhNoOBfaLkNC3NJ2bHjum3jeabgVyKQ4U7M0DPjN1LGGavMstEPO0Ic8N_1DOSGBK_rjuU8OBacl9fW4LjM8qnQOwmc_K4eEhpN42bJiHXDqBX5G-lQqCSJDBUX91kVD6mmAMNpF=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Al Khobar Subekhha",
+     "place_id": "ChIJDbXVZZ3CST4RoE1xrhs4jJ4",
+     "data_id": "0x3e49c29d65d5b50d:0x9e8c381bae714da0",
+     "latlng": [
+      26.273310199999997,
+      50.2126209
+     ],
+     "rating": 4.6,
+     "reviews": 77,
+     "price": null,
+     "type": "Hyderabadi restaurant",
+     "address": "76F7+82H, Aldugheither Village, Al Khobar 34611",
+     "hours": {
+      "thursday": "7 AM–7 PM",
+      "friday": "7 AM–7 PM",
+      "saturday": "Closed",
+      "sunday": "Closed",
+      "monday": "7 AM–7 PM",
+      "tuesday": "7 AM–7 PM",
+      "wednesday": "7 AM–7 PM"
+     },
+     "open_state": "Closed · Opens 7 AM",
+     "website": null,
+     "phone": "059 701 4856",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLezR8FhlLXYn231E1fAz1gfPWZGy7PoLQFLH-yI5OPyqI_pLEUYFc56Jp40e0iQz4MpA6_wmfE3N_JD5Tc5k9FgkQP8u5FtgCvmoZkXp8v8P0wrQJ7mMLInsRaOfa5GKx7nORFR=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Taj Restaurant khobar",
+     "place_id": "ChIJ0fAgQw3pST4RE2om-xpBsNo",
+     "data_id": "0x3e49e90d4320f0d1:0xdab0411afb266a13",
+     "latlng": [
+      26.2772929,
+      50.211297699999996
+     ],
+     "rating": 4.1,
+     "reviews": 68,
+     "price": null,
+     "type": "Indian restaurant",
+     "address": "Al Khobar Al Janubiyah, 8894, 2329, Al Khobar 34611",
+     "hours": {
+      "thursday": "6 AM–12 AM",
+      "friday": "6 AM–12 AM",
+      "saturday": "6 AM–12 AM",
+      "sunday": "6 AM–12 AM",
+      "monday": "6 AM–12 AM",
+      "tuesday": "6 AM–12 AM",
+      "wednesday": "6 AM–12 AM"
+     },
+     "open_state": "Closed · Opens 6 AM",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeC-cOUDhoCLU8s-AHFJrfcRTa7QNv-zzn7K5pm89rs0auu1hGBXh8g7UlBcGkLLgIyr8g0pYyBX6jlPW_wmdDYi4XXkTiaq1R78x024z02TzdOsMUhmcJtq_jqF1CKxBNgKcWf=w1000-h1000-c-n",
+     "permanently_closed": false
+    }
+   ]
+  },
+  "cafe": {
+   "ours": 6,
+   "google": 67,
+   "coverage_pct": {
+    "rating": 100,
+    "hours": 99,
+    "thumbnail": 100,
+    "website": 82
+   },
+   "matched": [],
+   "closed": [],
+   "pin_conflicts": [],
+   "near_check": [
+    {
+     "ours": "khobar-r10",
+     "ours_name": "برو 92",
+     "google_name": "Midway Pakistani Family Restaurant, Al Khobar",
+     "m": 102,
+     "score": 0.07
+    },
+    {
+     "ours": "khobar-r13",
+     "ours_name": "هاف مليون",
+     "google_name": "I Love Khobar",
+     "m": 118,
+     "score": 0.22
+    },
+    {
+     "ours": "khobar-r21",
+     "ours_name": "ب لبن",
+     "google_name": "Tulum Cafe",
+     "m": 116,
+     "score": 0.17
+    },
+    {
+     "ours": "khobar-r21",
+     "ours_name": "ب لبن",
+     "google_name": "Centro Corniche by Rotana",
+     "m": 78,
+     "score": 0.21
+    }
+   ],
+   "unmatched_ours": [
+    "khobar-r10",
+    "khobar-r11",
+    "khobar-r12",
+    "khobar-r13",
+    "khobar-r14",
+    "khobar-r21"
+   ],
+   "new": [
+    {
+     "kind": "cafe",
+     "name": "Shrq Coffee Roasters (Alkurnaish ) | (مقهى ومحمصة شرق (الكورنيش",
+     "place_id": "ChIJS4r4YRXpST4RVh7tdWkJsm0",
+     "data_id": "0x3e49e91561f88a4b:0x6db2096975ed1e56",
+     "latlng": [
+      26.311608099999997,
+      50.2230026
+     ],
+     "rating": 4.5,
+     "reviews": 8749,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "Prince Turkey Street, Alkurnaish, 4243, Saudi Arabia, Al Khobar 34423",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": "http://shrqcoffee.com/",
+     "phone": "050 687 8881",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfq218k3PS6M5VHS1Qog3FR55XD26aPFfqkvSkdxBXXzWUJ9D0gAaKStIGkkOrNDOJV6fiJewTZMevxRLUGbdWwuH4KkkKYIIJcRXvSexo17ZDGaDW4vItTBPqLurSAk3L87TmV=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Qaf Coffee Roasters محمصة ومقهى قاف",
+     "place_id": "ChIJly_bpCzmST4RYXbjL527_lA",
+     "data_id": "0x3e49e62ca4db2f97:0x50febb9d2fe37661",
+     "latlng": [
+      26.3024891,
+      50.1775768
+     ],
+     "rating": 4.4,
+     "reviews": 7480,
+     "price": null,
+     "type": "Cafe",
+     "address": "21 St, Olaya, Al Khobar 34447",
+     "hours": {
+      "thursday": "6 AM–2 AM",
+      "friday": "6 AM–2 AM",
+      "saturday": "6 AM–12 AM",
+      "sunday": "6 AM–12 AM",
+      "monday": "6 AM–12 AM",
+      "tuesday": "6 AM–12 AM",
+      "wednesday": "6 AM–12 AM"
+     },
+     "open_state": "Closed · Opens 6 AM",
+     "website": "http://www.qafcoffee.com/",
+     "phone": "053 770 2228",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLevRaJCOAQxsF-PBGqRhTzVULvk2y84jq8Dot8mljgkS6urNcpzsOicDSUZExGrpPah3dqzLftUeMUd6o1LAAYTBKOVrtFWM1aIt9cVCMTpNp0ZLwUht4bZMJePdqESbdJFWvo=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "namq cafe",
+     "place_id": "ChIJvQOWKnDpST4RYKCGnwam1GE",
+     "data_id": "0x3e49e9702a9603bd:0x61d4a6069f86a060",
+     "latlng": [
+      26.3194125,
+      50.2228569
+     ],
+     "rating": 4.4,
+     "reviews": 6929,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "Prince Turkey Street, Alkurnaish, Al Khobar 34412",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": "http://www.namqcafe.com/",
+     "phone": "059 964 9105",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeOH4zcm89HwWjTKHcu6u9k5RQMfMcOSYgT_Frbzbpex_X9QiZSUrgBHsyBvvwl5DDMGL5MqJycjgue17Rnk_bRvQZlwFRtoLWYNiAyzFbEx6Q_SNk7-EbSajqZjQX12ilKUxAUdb2xpei7=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "مقهى ومحمصة وودز (الخبر) | WOODS Cafe and Roastery (Khobar)",
+     "place_id": "ChIJw05CnSHpST4RaD_JEE4i_Gk",
+     "data_id": "0x3e49e9219d424ec3:0x69fc224e10c93f68",
+     "latlng": [
+      26.3130416,
+      50.2237048
+     ],
+     "rating": 4.6,
+     "reviews": 5053,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "Prince Turkey Street, Alkurnaish, Al Khobar 34413",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": "https://woodsksa.com/",
+     "phone": "055 098 3699",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfl6XH6epfwn3P9gaop5ZxgEiFqtC8V0Ns6wmobXDsbhKSlRxlvqZ5En18qBCkuGStMD-EjgF-FXIlBMXtZ9ztK_q6Heig8jsrriY1rDJk8l8gKVOcZQL6Y1r7N3cD7V4ZJ1vxx=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "The Usual - Ulaya",
+     "place_id": "ChIJ72tN9GDpST4RZAC56OK6eLQ",
+     "data_id": "0x3e49e960f44d6bef:0xb478bae2e8b90064",
+     "latlng": [
+      26.305518499999998,
+      50.1833982
+     ],
+     "rating": 4.6,
+     "reviews": 3546,
+     "price": null,
+     "type": "Dessert shop",
+     "address": "Prince Faisal Bin Fahd Rd, Olaya, Al Khobar 34445",
+     "hours": {
+      "thursday": "12 PM–1 AM",
+      "friday": "12 PM–1 AM",
+      "saturday": "12 PM–12 AM",
+      "sunday": "12 PM–12 AM",
+      "monday": "12 PM–12 AM",
+      "tuesday": "12 PM–12 AM",
+      "wednesday": "12 PM–12 AM"
+     },
+     "open_state": "Closed · Opens 12 PM",
+     "website": "https://www.tryusual.com/",
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfAGHbJ3_N0lTzDQPwukzjQvMme61FXF5BbUxDqt7tlfDCwaLRNiJvECDhIhM17KE_7mpR-NdFsjhAfkO9f3d2nLva5KTVb6FbvXmtXRGmNJd5GB1MVHuG6XtoCx_X3sAGbdy0_og=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Lily Cafe & Flowers",
+     "place_id": "ChIJnc8VhaPnST4RErlYiVSWHyg",
+     "data_id": "0x3e49e7a38515cf9d:0x281f96548958b912",
+     "latlng": [
+      26.305422,
+      50.1831744
+     ],
+     "rating": 4.6,
+     "reviews": 3302,
+     "price": null,
+     "type": "Cafe",
+     "address": "City walk, Prince Faisal Bin Fahd Road, Olaya, Al Khobar 34445",
+     "hours": {
+      "thursday": "12:30 PM–12 AM",
+      "friday": "12:30 PM–12 AM",
+      "saturday": "12:30 PM–12 AM",
+      "sunday": "12:30 PM–12 AM",
+      "monday": "12:30 PM–12 AM",
+      "tuesday": "12:30 PM–12 AM",
+      "wednesday": "12:30 PM–12 AM"
+     },
+     "open_state": "Closed · Opens 12:30 PM",
+     "website": "https://lily-sa.com/",
+     "phone": "055 239 9962",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeAihOP5mDA5K1MSrWsWFVZ6mH9g0ljI0_0zOQH5gGb6ba4eAgKxyvGS2j76cXS2eF6nzcyBtrGcku4EqRId5jIytDZx5Lko6IQMe8elGVL7hyzhnfN1EPN93ozJv177yDzOdIS=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Andes Coffee Roasters",
+     "place_id": "ChIJ4U8AahbpST4RAOwAGtEE8CY",
+     "data_id": "0x3e49e9166a004fe1:0x26f004d11a00ec00",
+     "latlng": [
+      26.297771599999997,
+      50.2190152
+     ],
+     "rating": 4.6,
+     "reviews": 3176,
+     "price": null,
+     "type": "Cafe",
+     "address": "8067 شارع الأمير طلال، الخبر الشمالية،, Al Khobar 34425",
+     "hours": {
+      "thursday": "6 AM–11:30 PM",
+      "friday": "12:30–11:30 PM",
+      "saturday": "6 AM–11 PM",
+      "sunday": "6 AM–11 PM",
+      "monday": "6 AM–11 PM",
+      "tuesday": "6 AM–11 PM",
+      "wednesday": "6 AM–11 PM"
+     },
+     "open_state": "Closed · Opens 6 AM",
+     "website": "https://instagram.com/andesroasters?igshid=m20gq9urpipn",
+     "phone": "054 460 7313",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdZZqPUFdZfKg8w1T4qTSVkjhQCVfAs4vJEIyWsz9OAMm3NImwUP2OEZr9yR1bB9AVv5FEHMG7bpsG8n3zBJ7uuJK6hzwtBFyTmn3snr_76yKujf5Zae0gEzVUEhORnY7F0gsDKJw=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Balancd Coffee",
+     "place_id": "ChIJuTzUEQ7pST4RtFuLLuaUu6E",
+     "data_id": "0x3e49e90e11d43cb9:0xa1bb94e62e8b5bb4",
+     "latlng": [
+      26.304992199999997,
+      50.2170139
+     ],
+     "rating": 4.4,
+     "reviews": 3100,
+     "price": null,
+     "type": "Cafe",
+     "address": "King Faisal Ibn Abd Al Aziz, Al Bandariyah, Al Khobar 34424",
+     "hours": {
+      "thursday": "6 AM–3 AM",
+      "friday": "11 AM–3 AM",
+      "saturday": "8 AM–3 AM",
+      "sunday": "6 AM–3 AM",
+      "monday": "6 AM–3 AM",
+      "tuesday": "6 AM–3 AM",
+      "wednesday": "6 AM–3 AM"
+     },
+     "open_state": "Closed · Opens 6 AM",
+     "website": "http://www.balancdcoffee.com/",
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLehEBmMwgi5xX2N7il-z99-_6SqwvZ5PbQbDYEDVPRqL7P-pHIlDK-3kXdCmJohAp5A-JooJ8qqmEvgUHH4nG9y2nMMQ1g6MGe32ZiJYxg51X1AtWRbm1QScIytYbA0bDZ5BzD2yA=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Cafe Bateel MATAL Seaview",
+     "place_id": "ChIJU6xIJFLpST4RGv_325pDmMI",
+     "data_id": "0x3e49e9522448ac53:0xc298439adbf7ff1a",
+     "latlng": [
+      26.282207399999997,
+      50.2222929
+     ],
+     "rating": 4.5,
+     "reviews": 2851,
+     "price": null,
+     "type": "Restaurant",
+     "address": "Alkurnaish, Al Khobar 34414",
+     "hours": {
+      "thursday": "7:30 AM–1 AM",
+      "friday": "7:30 AM–1 AM",
+      "saturday": "7:30 AM–1 AM",
+      "sunday": "7:30 AM–1 AM",
+      "monday": "7:30 AM–1 AM",
+      "tuesday": "7:30 AM–1 AM",
+      "wednesday": "7:30 AM–1 AM"
+     },
+     "open_state": "Closed · Opens 7:30 AM",
+     "website": "https://bateel.com/",
+     "phone": "053 255 2899",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcDS82vXWbFyVe-IO-j0DC_L8hLqy6ltPjHP3HNOAYhvXQgLv6434wLIIx0M9tD69gYzEChMuM6YRBdZe7beWckNBzTj_x7ioXVZWomPxnYcUc9UfRo40DqwW2HKxH23soCMEOMbA=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "COSMO",
+     "place_id": "ChIJ0bRjQFPoST4RU7SC23WAXyg",
+     "data_id": "0x3e49e8534063b4d1:0x285f8075db82b453",
+     "latlng": [
+      26.3107513,
+      50.2232121
+     ],
+     "rating": 4.1,
+     "reviews": 2848,
+     "price": null,
+     "type": "Cafe",
+     "address": "Prince Turkey Street, Al Yarmouk, Al Khobar 34423",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": "https://www.instagram.com/cosmocafe_sa",
+     "phone": "9200 14024",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdThh0j-M-ROOVwsnyhQHpbYlxSzR-Xqte_4BqScfEug3SyVc-32XGlg7P70nhysMZvLMFY-8KO0cdlUJAHMiYX1bq7uIhiGIRKAxlehTeNPxvOox_BCMO3wLYqtMvs2dyzLDWN=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "مقهى ومحمصة شرق (العليا) Shrq Coffee Roasters (Olaya)",
+     "place_id": "ChIJc9PRYsbnST4RIo_BvnmULPo",
+     "data_id": "0x3e49e7c662d1d373:0xfa2c9479bec18f22",
+     "latlng": [
+      26.298858199999998,
+      50.179148399999995
+     ],
+     "rating": 4.7,
+     "reviews": 2845,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "Zaid ibn AlKatab, Olaya, Al Khobar 30987",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": "https://shrqcoffee.com/",
+     "phone": "055 903 8404",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe9JWaD_LPm7qHFmS47PrbnlayJMbw9vr1_Na84pb4OoI2QUieeZHBULfkqFvy_T2i4XuRF-JLuZMiXKNc8FZJqzv_MVVFKKJcAJ2w5bFXlJogKyWaTPeLD5nJ5MvYwqn52rFZ8=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Seven Seeds‎",
+     "place_id": "ChIJA_DCWLTnST4RO5zdVzTLM-E",
+     "data_id": "0x3e49e7b458c2f003:0xe133cb3457dd9c3b",
+     "latlng": [
+      26.2986643,
+      50.1781369
+     ],
+     "rating": 4.7,
+     "reviews": 2677,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "Zaid Bin Al Khatab St, Olaya, Al Khobar 34447",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": "https://linktr.ee/7sevenseeds",
+     "phone": "055 918 1402",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcU3QhF1x15QfWyv0v_KvYfR8FWGtNfviMO6Q6KyHJ5mKX0yOBeiwjrZF1PzhlL19Aa4G6f31F7v4wmhNXbvMtEA-Mdwz3upaHdrDDdOtH-yKhJqTXh3fzLWFkwHZkQ_fRHlW2V=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "مقهى ومحمصة اودن",
+     "place_id": "ChIJ_2WoyezpST4RZhXa2ac-R_Q",
+     "data_id": "0x3e49e9ecc9a865ff:0xf4473ea7d9da1566",
+     "latlng": [
+      26.321260799999997,
+      50.2216987
+     ],
+     "rating": 4.3,
+     "reviews": 2585,
+     "price": null,
+     "type": "مقهى إسبرسو",
+     "address": "شارع الأمير تركي, الكورنيش, الخبر 34412",
+     "hours": {
+      "الخميس": "نعمل على مدار 24 ساعة",
+      "الجمعة": "نعمل على مدار 24 ساعة",
+      "السبت": "نعمل على مدار 24 ساعة",
+      "الأحد": "نعمل على مدار 24 ساعة",
+      "الاثنين": "نعمل على مدار 24 ساعة",
+      "الثلاثاء": "نعمل على مدار 24 ساعة",
+      "الأربعاء": "نعمل على مدار 24 ساعة"
+     },
+     "open_state": "مفتوح على مدار الساعة",
+     "website": "https://instagram.com/ouden.sa",
+     "phone": "9200 32839",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcL8P9FpmKL8rgAYYBZo8fUcn_DJ4Mnda7qHcTSOPimArlf5WqEx7zSfAJqlXi5AF8LHzVNjmcTCwQuKGMJa04xLunLoDSUlCQ5nZBcWyvh5tdQka-Mj-n8fLxnv7UaxnZSiely=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "The 3rd Place",
+     "place_id": "ChIJWX9dW_vpST4RD4-byDMcoVQ",
+     "data_id": "0x3e49e9fb5b5d7f59:0x54a11c33c89b8f0f",
+     "latlng": [
+      26.2993921,
+      50.2151905
+     ],
+     "rating": 4.4,
+     "reviews": 2560,
+     "price": null,
+     "type": "Cafe",
+     "address": "King Fahd St, Al Khobar Al Shamalia, Al Khobar 34426",
+     "hours": {
+      "thursday": "7 AM–12 AM",
+      "friday": "7 AM–12 AM",
+      "saturday": "7 AM–11 PM",
+      "sunday": "7 AM–11 PM",
+      "monday": "7 AM–11 PM",
+      "tuesday": "7 AM–11 PM",
+      "wednesday": "7 AM–11 PM"
+     },
+     "open_state": "Closed · Opens 7 AM",
+     "website": null,
+     "phone": "055 046 1742",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf6TybMm_HcOERK_7gddj4Zx7iD6KBwRbgn_fpgwG7SDocGSBn3ph7_36PGDGsCSkbwJSXQLqQqhhqASD4A09hjKJNMopjCWGHpHYB0r9HmfXFW6Cywfqezyq4Cs8ScYdPMX02xFw=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Sensations Coffee كوفي سنسيشنز",
+     "place_id": "ChIJoZv06UvoST4RTUF_gfca3-4",
+     "data_id": "0x3e49e84be9f49ba1:0xeedf1af7817f414d",
+     "latlng": [
+      26.299845899999998,
+      50.2202145
+     ],
+     "rating": 4.3,
+     "reviews": 2477,
+     "price": null,
+     "type": "Cafe",
+     "address": "27 Prince Musaid Street, Al Khobar Al Shamalia, Al Khobar 34425",
+     "hours": {
+      "thursday": "8 AM–1 AM",
+      "friday": "1 PM–1 AM",
+      "saturday": "9 AM–12 AM",
+      "sunday": "8 AM–12 AM",
+      "monday": "8 AM–12 AM",
+      "tuesday": "8 AM–12 AM",
+      "wednesday": "8 AM–12 AM"
+     },
+     "open_state": "Closed · Opens 8 AM",
+     "website": "http://www.sensations.cafe/",
+     "phone": "050 494 0404",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdlMnB7IaQjs6F93Yw5mPw51p5NHzK02EnQv7Yc50HJorgHLHo8OU1Ib6TkQry5IZTU__QUV10lrmkahw_mHv-eKcxx-e-XQY-clCadM1EEkGNMDIGFYJDnVyZJayb9EMAFxHTK=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Opinion",
+     "place_id": "ChIJaYBJ-C3pST4Rjl0FiOdWLw0",
+     "data_id": "0x3e49e92df8498069:0xd2f56e788055d8e",
+     "latlng": [
+      26.317822,
+      50.2025444
+     ],
+     "rating": 4.8,
+     "reviews": 2424,
+     "price": null,
+     "type": "Cafe",
+     "address": "Al Hizam Al Thahabi, Al Khobar 34432",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": "http://opinion.sa/",
+     "phone": "050 688 5567",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLca44UiYLY-RBImsmnEjVd-Z1tLO9x8eMMEKJ98XQ2T_kJYdH1rXLGTuZETFJ9F03yS8DpHTiW9n7y8A2fRt5Iolbf7uV3yvtSLsyWIuyAttA63s1z1GRC8xULI_tEVOz8KC3fmVWddtWON=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "SOIR CAFÉ",
+     "place_id": "ChIJe2_aKHLpST4RRfU95Ok36Rg",
+     "data_id": "0x3e49e97228da6f7b:0x18e937e9e43df545",
+     "latlng": [
+      26.282118699999998,
+      50.222020699999995
+     ],
+     "rating": 4.1,
+     "reviews": 2173,
+     "price": null,
+     "type": "Cafe",
+     "address": "1st Floor, 6536 Al Matal, Alkurnaish, Al Khobar 34414",
+     "hours": {
+      "thursday": "8 AM–1 AM",
+      "friday": "8 AM–1 AM",
+      "saturday": "8 AM–12 AM",
+      "sunday": "8 AM–12 AM",
+      "monday": "8 AM–12 AM",
+      "tuesday": "8 AM–12 AM",
+      "wednesday": "8 AM–12 AM"
+     },
+     "open_state": "Closed · Opens 8 AM",
+     "website": "https://soir-cafe.yallaqrcodes.com/?_gl=1*aus0jr*_ga*MTgwNDgzMzg0NS4xNjcyMjIwNTAy*_ga_5DS0R5MF9N*MTY3MjQ0MzM3NS4xNy4xLjE2NzI0NDM0MjIuMC4wLjA.&fbclid=PAAablVEahN4wxl4FWXRIMzPWiiIvLaCHvIdpinp-yiNzLbyhKQCOjbIpMJT0",
+     "phone": "054 737 3373",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLet3rtxF7oMsCTBnYQOWg_6LoQb2Qv3oRHjiECrfwgBhrSYXq3-wZPfDew4oUgXtzkxq_bTjpYwgZ9ermgC-RUq1tVqnGl4_eJ1AmuDDAyh6rv7Vly5-P82nkMGUWge-SxQcjVi=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Olabs Café & Roastery",
+     "place_id": "ChIJ207patXpST4RTeRe70CiHbE",
+     "data_id": "0x3e49e9d56ae94edb:0xb11da240ef5ee44d",
+     "latlng": [
+      26.3033979,
+      50.2062557
+     ],
+     "rating": 4.2,
+     "reviews": 2098,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "6102 5022 Prince Faisal Bin Fahd Road, Al Hizam Al Akhdar, Al Khobar 34433",
+     "hours": {
+      "thursday": "6 AM–1 AM",
+      "friday": "6 AM–1 AM",
+      "saturday": "6 AM–12 AM",
+      "sunday": "6 AM–12 AM",
+      "monday": "6 AM–12 AM",
+      "tuesday": "6 AM–12 AM",
+      "wednesday": "6 AM–12 AM"
+     },
+     "open_state": "Closed · Opens 6 AM",
+     "website": "https://instagram.com/olabsme?igshid=MzRlODBiNWFlZA==",
+     "phone": "053 257 7735",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeZbcw2wfgHTDN5MOYFFlsrReM30L6e_z8EtMEV0xgFYqwUbY9pgttxgshlryIjPXNZbuSf9mVIQHEH-VPadEFeUxgiPh9yyWAMSU3tN8vKYLbv2pfhQpqY6y0HDxeepJ2jPHYt=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Soil Roasters",
+     "place_id": "ChIJ9cYn8n7pST4RV-eQcfyIfq8",
+     "data_id": "0x3e49e97ef227c6f5:0xaf7e88fc7190e757",
+     "latlng": [
+      26.3133645,
+      50.223734199999996
+     ],
+     "rating": 4.5,
+     "reviews": 1906,
+     "price": null,
+     "type": "Cafe",
+     "address": "2185 Prince Turkey Street, حي الكورنيش, EKAA7575، 7575, Al Khobar 34413",
+     "hours": {
+      "thursday": "6 AM–12 AM",
+      "friday": "6 AM–12 AM",
+      "saturday": "6 AM–11 PM",
+      "sunday": "6 AM–11 PM",
+      "monday": "6 AM–11 PM",
+      "tuesday": "6 AM–11 PM",
+      "wednesday": "6 AM–11 PM"
+     },
+     "open_state": "Closed · Opens 6 AM",
+     "website": "https://soilroasters.com/",
+     "phone": "013 809 7788",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdUJKRWT6W4-FPXgBUWWEUi83X8eXmdR5QjeQefkmFYYw3TFjyeZtr6-x9Q2gaicP4TP52nHgEOURILskLi82oczOFU6fFe_H8rxMr3dFsCn3wldyGrCXdhyQqwTVnZPe9RpMG9EqW23YFW=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "مو كوفي | Mo Cafe",
+     "place_id": "ChIJh0M5AA7pST4RW6f_2kKqq7A",
+     "data_id": "0x3e49e90e00394387:0xb0abaa42daffa75b",
+     "latlng": [
+      26.3078297,
+      50.2243819
+     ],
+     "rating": 4.2,
+     "reviews": 1872,
+     "price": null,
+     "type": "Cafe",
+     "address": "Prince Turkey Street, Alkurnaish, Al Khobar 34413",
+     "hours": {
+      "thursday": "12 PM–12 AM",
+      "friday": "Open 24 hours",
+      "saturday": "12 PM–1 AM",
+      "sunday": "12 PM–12 AM",
+      "monday": "12 PM–12 AM",
+      "tuesday": "12 PM–12 AM",
+      "wednesday": "4 PM–12 AM"
+     },
+     "open_state": "Closed · Opens 12 PM",
+     "website": "https://mocafe.sa/",
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfnm9xgdmyDT6PUBYievI7_o4_LefjaIeELIGdXXdHEuO_OpwJyR_YMoP1bVrYMOjIvKcLHYZ4tXF1fCqYeluWYcynfs8M5cqDYYfi6yxLasGzZkkRH6aGvtakgARGerkRGhrbL=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Cay",
+     "place_id": "ChIJewKZw6jpST4RCGUhLluji3Q",
+     "data_id": "0x3e49e9a8c399027b:0x748ba35b2e216508",
+     "latlng": [
+      26.2820969,
+      50.2221444
+     ],
+     "rating": 4.3,
+     "reviews": 1814,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "Prince Turkey Street, Alkurnaish, Al Khobar 34414",
+     "hours": {
+      "thursday": "8 AM–2 AM",
+      "friday": "8–11:30 AM, 1 PM–2 AM",
+      "saturday": "8 AM–2 AM",
+      "sunday": "8 AM–2 AM",
+      "monday": "8 AM–2 AM",
+      "tuesday": "8 AM–2 AM",
+      "wednesday": "8 AM–2 AM"
+     },
+     "open_state": "Closed · Opens 8 AM",
+     "website": "https://www.instagram.com/caycafe.sa/",
+     "phone": "053 335 0708",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdzz0tornOw1NMtxYxeu3cZ77LVy-4q-a3VEwxz8a59l2oOyN1qw1f7s1CtgYiZu13nTq59Prf0NXEHy7bAu0WFzH6YqMY2OSzQNbl6fQ9qjKkigf611xgCiNf4LizfoCs8iGZu=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "مقهى فيال",
+     "place_id": "ChIJz_ZARmHpST4RI3TEGCAMCmA",
+     "data_id": "0x3e49e9614640f6cf:0x600a0c2018c47423",
+     "latlng": [
+      26.3002506,
+      50.2166777
+     ],
+     "rating": 4.6,
+     "reviews": 1748,
+     "price": null,
+     "type": "كافيه",
+     "address": "بن عبدالعزيز, حي الخبر الشمالية, شارع الأمير ناصر",
+     "hours": {
+      "الخميس": "٣:٠٠م–٢:٠٠ص",
+      "الجمعة": "٣:٠٠م–٢:٠٠ص",
+      "السبت": "٣:٠٠م–٢:٠٠ص",
+      "الأحد": "٣:٠٠م–٢:٠٠ص",
+      "الاثنين": "٣:٠٠م–٢:٠٠ص",
+      "الثلاثاء": "٣:٠٠م–١٢:٠٠ص",
+      "الأربعاء": "نعمل على مدار 24 ساعة"
+     },
+     "open_state": "مغلق · يفتح عند الساعة ٣ م",
+     "website": "https://instagram.com/vialrest.sa?igshid=YWJhMjlhZTc=",
+     "phone": "055 831 0609",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe8sDy5XfuWjwfI8OwayHSrwariOKpnP-JgNn1JYbnnq7nj6iDQsFO2R8EMrhUsp-CfOHIPXUhdxEWBTv5RqOlzYVv5uHHniA8-t_wSKjx_5VD_YnR-nlyjT61NAOBO0tMro-8=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "A PLUS",
+     "place_id": "ChIJG0PcHs7nST4RXIuW6VGFNJo",
+     "data_id": "0x3e49e7ce1edc431b:0x9a348551e9968b5c",
+     "latlng": [
+      26.299574099999997,
+      50.1739508
+     ],
+     "rating": 4.3,
+     "reviews": 1710,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "Bashar Ibn Burd St, Olaya, Al Khobar 34448",
+     "hours": {
+      "thursday": "6 AM–3 AM",
+      "friday": "6 AM–3 AM",
+      "saturday": "6 AM–2 AM",
+      "sunday": "6 AM–2 AM",
+      "monday": "6 AM–2 AM",
+      "tuesday": "6 AM–2 AM",
+      "wednesday": "6 AM–2 AM"
+     },
+     "open_state": "Closed · Opens 6 AM",
+     "website": "https://tr.ee/LKwi76tJzP",
+     "phone": "050 880 8016",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcYAyQf_sihu7tfU-iYCT5bpJH4GCn1Z4rrFgHqUA288NvyT9KGqXaek7JkB9klhH8Hlb75uGxwa4W0Egt82tGH_E12Z-zGUO51yLY4bqMGWUswbkMpHCsIqoR6ArY2QpHM3Ywz-g=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "نـوك كافـيه الراكة | Knock cafe Alrakkah",
+     "place_id": "ChIJNYRjsg7pST4R1DqavxePe1o",
+     "data_id": "0x3e49e90eb2638435:0x5a7b8f17bf9a3ad4",
+     "latlng": [
+      26.3373419,
+      50.2014588
+     ],
+     "rating": 4.2,
+     "reviews": 1625,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "6079 Prince Sultan Road, Al Rakah Al Janubiyah, Al Khobar 34227",
+     "hours": {
+      "thursday": "7 AM–1 AM",
+      "friday": "7 AM–1 AM",
+      "saturday": "7 AM–12:30 AM",
+      "sunday": "7 AM–12:30 AM",
+      "monday": "7 AM–12:30 AM",
+      "tuesday": "7 AM–12:30 AM",
+      "wednesday": "7 AM–12:30 AM"
+     },
+     "open_state": "Closed · Opens 7 AM",
+     "website": "https://linktr.ee/knock.saudi",
+     "phone": "055 459 4504",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdIIuLpQGlB-bc9r1ojTokt1uAxhRWVupYvQ626dWDljj67vh1cRV9YTL50PRuVHQoM6yecpxdTPCAfOe-gUQMJx6qTi1SZ0U_ypJ2qXyUyoYqatWmQl7UrtH3wUzPIN89xrhQj7A=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "SAJE cafe | سيج",
+     "place_id": "ChIJpYOEbO7pST4RWs778wE7jlU",
+     "data_id": "0x3e49e9ee6c8483a5:0x558e3b01f3fbce5a",
+     "latlng": [
+      26.291943699999997,
+      50.2085989
+     ],
+     "rating": 4.5,
+     "reviews": 1487,
+     "price": null,
+     "type": "Cafe",
+     "address": "13th Street, Al Khobar Al Shamalia, Al Khobar 34428",
+     "hours": {
+      "thursday": "7 AM–1 AM",
+      "friday": "12 PM–1 AM",
+      "saturday": "7 AM–12 AM",
+      "sunday": "7 AM–12 AM",
+      "monday": "7 AM–12 AM",
+      "tuesday": "7 AM–12 AM",
+      "wednesday": "7 AM–12 AM"
+     },
+     "open_state": "Closed · Opens 7 AM",
+     "website": "https://www.sajestore.com/",
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcBzb6MS1lOB5BFp9yHUsCZKNJ84lJYqYHyU7AQlygU5St87jWni7FY3ZdTDBfOnB2h7iAjOgWUwt0ljbqushYdylvE5AAz4_Qqq3-VQ9j2VjKe3pRxBFY_7oPCtY-Wn6w507i0=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "اونيكو كافية Unico Cafe",
+     "place_id": "ChIJ1fUVjUrpST4RJOfdZ6qTqTs",
+     "data_id": "0x3e49e94a8d15f5d5:0x3ba993aa67dde724",
+     "latlng": [
+      26.2998446,
+      50.2169458
+     ],
+     "rating": 4.8,
+     "reviews": 1396,
+     "price": null,
+     "type": "مقهى",
+     "address": "شارع الملك خالد, حي الخبر الشمالية, الخبر 34425",
+     "hours": {
+      "الخميس": "٨:٠٠ص–١:٠٠ص",
+      "الجمعة": "٣:٠٠م–١:٠٠ص",
+      "السبت": "٨:٠٠ص–١١:٣٠م",
+      "الأحد": "٨:٠٠ص–١١:٣٠م",
+      "الاثنين": "٨:٠٠ص–١١:٣٠م",
+      "الثلاثاء": "٨:٠٠ص–١١:٣٠م",
+      "الأربعاء": "٨:٠٠ص–١١:٣٠م"
+     },
+     "open_state": "مغلق · يفتح عند الساعة ٨ ص",
+     "website": "https://www.instagram.com/sa.unico",
+     "phone": "058 099 6680",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLesLl1bprf21W_16tmLAmpv0IGxwc03EgcobDJbmnYskPzlt3CrOTT3AexkYlKm0qxLmAJQKYpK1qwZIt67Yvz0dK0QZKahRvRyO8pPB1Z47bXLR8tlGbBSa7m1CvP5BZ-sovQWtmWRxYhk=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "مقهى ومحمصة كوفيكا",
+     "place_id": "ChIJr-hmya_pST4RNM94rD19pMo",
+     "data_id": "0x3e49e9afc966e8af:0xcaa47d3dac78cf34",
+     "latlng": [
+      26.2837112,
+      50.220211199999994
+     ],
+     "rating": 4.6,
+     "reviews": 1387,
+     "price": null,
+     "type": "Cafe",
+     "address": "Prince Turkey Street, Alkurnaish, Al Khobar 34446",
+     "hours": {
+      "thursday": "6 AM–2 AM",
+      "friday": "6 AM–2 AM",
+      "saturday": "6 AM–1 AM",
+      "sunday": "6 AM–1 AM",
+      "monday": "6 AM–1 AM",
+      "tuesday": "6 AM–1 AM",
+      "wednesday": "6 AM–1 AM"
+     },
+     "open_state": "Closed · Opens 6 AM",
+     "website": null,
+     "phone": "055 125 0056",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcAp4hw9yad6rKS1E2ySJNCWzAiLPPXFMAmTPMUJ0Tt5ujfPpDtyGDnby-pMwGfqahaSywuPRA4MqC8iO8qmlhe6YV7ihn2vfRgmiYV9207bHYEj2Tuml-uTv7bCxVDoZi3BnvJ=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "‏Blue Star Cafe | بلو ستار كافيه",
+     "place_id": "ChIJXVWRiYXpST4RX5_ra6FQn94",
+     "data_id": "0x3e49e9858991555d:0xde9f50a16beb9f5f",
+     "latlng": [
+      26.3272612,
+      50.215125
+     ],
+     "rating": 4.1,
+     "reviews": 1346,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "King Faisal Ibn Abd Al Aziz, Alkurnaish, Al Khobar 34412",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": "https://linktr.ee/bluestarcafe_ksa",
+     "phone": "054 683 8551",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfC22HUQVb0HK7Bpj_l92JSoKjbKrr0knfZf3HWCsZoSp8NeFwnxlmC1IItqXs4OizQK-X4AVdwlVRcy57sELp5G5nnh4znwKZAxmyD1yqdZBlsc4UwOplL1_Pawx0ckmJeYhNX=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "سلاف | Soulaf Coffee",
+     "place_id": "ChIJIYzPkLvpST4R7aX46vgBIXE",
+     "data_id": "0x3e49e9bb90cf8c21:0x712101f8eaf8a5ed",
+     "latlng": [
+      26.337239,
+      50.2015767
+     ],
+     "rating": 4.4,
+     "reviews": 1336,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "Prince Sultan Road, Al Rakah Al Janubiyah, Al Khobar 34611",
+     "hours": {
+      "thursday": "5 AM–2 AM",
+      "friday": "5 AM–2 AM",
+      "saturday": "5 AM–1 AM",
+      "sunday": "5 AM–1 AM",
+      "monday": "5 AM–1 AM",
+      "tuesday": "5 AM–1 AM",
+      "wednesday": "5 AM–1 AM"
+     },
+     "open_state": "Closed · Opens 5 AM",
+     "website": "https://linktr.ee/soulaf_coffee",
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeypcrgy3y8d6DxwUpDlO6V1RsMCtlc7cJ6NXI0VGhd7YH-ckGQ9wX59paQPwXXjdeH0VQGNMhDcBiDjaOPCsLl7b53s0YWoOj1fB39C2dJ5UsKzv9Oqrzlvx0oMsop7INxQdyN=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Line Espresso Bar & Roastery",
+     "place_id": "ChIJfxSEPPzpST4R3jt-TzNvO5o",
+     "data_id": "0x3e49e9fc3c84147f:0x9a3b6f334f7e3bde",
+     "latlng": [
+      26.2958954,
+      50.2190825
+     ],
+     "rating": 4.5,
+     "reviews": 1298,
+     "price": null,
+     "type": "Espresso bar",
+     "address": "21st Street, الخبر الشمالية - شارع الأمير سعد Prince Saad, Al Khobar 34425",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": "https://lineesspresso.com/",
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfuP1zSg862ph1Ajf2x0x3cmqtM-r3PtLj3NNoL_JWdU1myQtx3rbVoPzyvrCvuWCBHfPF9Y-1MvaSE-Rt0ZR6hCqfgmGbXkW0pP9QVCgVTQyGtZTfTjiWfk2LyRYzX1_6XjwC5Bg=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Elephant Cafe",
+     "place_id": "ChIJCyyQOoHpST4RkfQ7OdcKQgs",
+     "data_id": "0x3e49e9813a902c0b:0xb420ad7393bf491",
+     "latlng": [
+      26.3096762,
+      50.2163593
+     ],
+     "rating": 4.2,
+     "reviews": 1221,
+     "price": null,
+     "type": "Cafe",
+     "address": "Al Bandariyah, Al Khobar 34423",
+     "hours": {
+      "thursday": "7:30 AM–1:30 AM",
+      "friday": "12:30 PM–1:30 AM",
+      "saturday": "7:30 AM–12:30 AM",
+      "sunday": "7:30 AM–12:30 AM",
+      "monday": "7:30 AM–12:30 AM",
+      "tuesday": "7:30 AM–12:30 AM",
+      "wednesday": "7:30 AM–12:30 AM"
+     },
+     "open_state": "Closed · Opens 7:30 AM",
+     "website": "https://instagram.com/elephantcafe.ksa?utm_source=ig_profile_share&igshid=12e81h9oqel70",
+     "phone": "059 816 6417",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdDHApKSxR7MLLWBOrJgsq5KcCB1x4pZZmqyzExZ1GOSZLX_lw5oZrwB6QE6HoPT2kjI-tmwP9po5UYtreNUr4YgjodicZjInrMl98uCLT8beXai5eUD8BGPwCu6_NrdISjzPE=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Density Coffee Roasters | مقهى ومحمصة دينستي",
+     "place_id": "ChIJddXeQ8rpST4RO6wwwoo8o3I",
+     "data_id": "0x3e49e9ca43ded575:0x72a33c8ac230ac3b",
+     "latlng": [
+      26.319717599999997,
+      50.222760099999995
+     ],
+     "rating": 4.4,
+     "reviews": 1186,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "Prince Turkey Street, Alkurnaish, Al Khobar 34412",
+     "hours": {
+      "thursday": "6:30 AM–1 AM",
+      "friday": "12:30 PM–1 AM",
+      "saturday": "6:30 AM–12 AM",
+      "sunday": "6:30 AM–12 AM",
+      "monday": "6:30 AM–12 AM",
+      "tuesday": "6:30 AM–12 AM",
+      "wednesday": "6:30 AM–12 AM"
+     },
+     "open_state": "Closed · Opens 6:30 AM",
+     "website": "http://densitycoffee.com/",
+     "phone": "053 077 5666",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdp3YYDK-4jqdwnGALNu-TFIzW9M3Yc5OjByNNsV0OI2giaHbAoHzfPayn7Wc9recSasRCoY4diKyCyaL9WnluR2qWw4bNtdgiH2vkjXhZMPGkGwdjRdcukangOJG-JMoUwTts=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "THE BLOOM",
+     "place_id": "ChIJWS-dQgDnST4R-ey1F_xhL5s",
+     "data_id": "0x3e49e700429d2f59:0x9b2f61fc17b5ecf9",
+     "latlng": [
+      26.3075565,
+      50.1812305
+     ],
+     "rating": 4.3,
+     "reviews": 1186,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "855J+2FF, Prince Faisal Bin Fahd Road, Al Hada, Al Khobar 34439",
+     "hours": {
+      "thursday": "6:30 AM–2 AM",
+      "friday": "12:30 PM–2 AM",
+      "saturday": "6:30 AM–12 AM",
+      "sunday": "6:30 AM–12 AM",
+      "monday": "6:30 AM–12 AM",
+      "tuesday": "6:30 AM–12 AM",
+      "wednesday": "6:30 AM–12 AM"
+     },
+     "open_state": "Closed · Opens 6:30 AM",
+     "website": "https://www.instagram.com/thebloom.sa",
+     "phone": "053 088 4068",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeQoZT4BH4h0HVOitQGmQrK18f-Szj31stdG2pYF8k5gcgdBwVzn6Nsv3Eopv_Pni4yEV2dN35TkI2F_ykLN_9v9xozJvTpLSLHDAv_jOKlQ7lndTtXnuqeDJELVEkbDgp0RIKOEw=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "ATYPICAL",
+     "place_id": "ChIJzTYSmmLpST4RJt1g8yJvdeM",
+     "data_id": "0x3e49e9629a1236cd:0xe3756f22f360dd26",
+     "latlng": [
+      26.3059554,
+      50.1902352
+     ],
+     "rating": 4.3,
+     "reviews": 1103,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "6391 Prince Faisal Bin Fahd Road, Al Hizam Al Akhdar, Al Khobar 34436",
+     "hours": {
+      "thursday": "6 AM–1 AM",
+      "friday": "6 AM–1 AM",
+      "saturday": "6 AM–12 AM",
+      "sunday": "6 AM–12 AM",
+      "monday": "6 AM–12 AM",
+      "tuesday": "6 AM–12 AM",
+      "wednesday": "6 AM–12 AM"
+     },
+     "open_state": "Closed · Opens 6 AM",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfVy7NAyBYem9_4Yme5NL_0txBvM6A-WjN8wLfIcU2N9d1jkzSa5bfsJL2JDGexhkbRjgqDFhY9LdGTCQQZc93Mrb_vN773Kdwsks-dVa42o7-jvgCUakt-B3w54Ybx-HUNrti2=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Inside café",
+     "place_id": "ChIJZddeXw_pST4RIGa2cuuRLaw",
+     "data_id": "0x3e49e90f5f5ed765:0xac2d91eb72b66620",
+     "latlng": [
+      26.310541399999998,
+      50.224208499999996
+     ],
+     "rating": 4.1,
+     "reviews": 1043,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "Alkurnaish, Al Khobar 34413",
+     "hours": {
+      "thursday": "7 AM–2 AM",
+      "friday": "7 AM–2 AM",
+      "saturday": "7 AM–2 AM",
+      "sunday": "7 AM–2 AM",
+      "monday": "7 AM–2 AM",
+      "tuesday": "7 AM–2 AM",
+      "wednesday": "7 AM–2 AM"
+     },
+     "open_state": "Closed · Opens 7 AM",
+     "website": "https://www.instagram.com/insidecafe.sa",
+     "phone": "053 763 3003",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLemX1KYfxkB_AUTUn8gdGQxtD1PCTCiCx5xj3HeMBJoeBgSC7K_Hr5lW4qac7Ja2-UxBajLqsUqUfpFzdbA_AAnC4fn99i3pMWqzm6Bk1757xbl2DOjASfjpAmp-NpoafMqyTyfnA=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Khobar 101 Canteen",
+     "place_id": "ChIJ7VywOfrpST4Rm88QzVoUlV4",
+     "data_id": "0x3e49e9fa39b05ced:0x5e95145acd10cf9b",
+     "latlng": [
+      26.2979359,
+      50.2098914
+     ],
+     "rating": 4.2,
+     "reviews": 1026,
+     "price": null,
+     "type": "Cafe",
+     "address": "22nd St, Al Khobar Al Shamalia, Al Khobar 32211",
+     "hours": {
+      "thursday": "7 AM–1 AM",
+      "friday": "7 AM–1 AM",
+      "saturday": "7 AM–1 AM",
+      "sunday": "7 AM–1 AM",
+      "monday": "7 AM–1 AM",
+      "tuesday": "7 AM–1 AM",
+      "wednesday": "7 AM–1 AM"
+     },
+     "open_state": "Closed · Opens 7 AM",
+     "website": "https://instagram.com/khobar101?igshid=MzRlODBiNWFlZA==",
+     "phone": "058 184 5471",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd8qqu8PoVk5cJq1X_SkOOFMeYhgksi_9bTQQZ8qiEIGc-VAMgtM-gvz3htoWpMEo6oZoHSW6_88miLWzeAYSL3azQvSZojHo2zcMXLX6SX7Fv_1D18T5VD8A8oqDAwsKpC6usA=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Effect Coffee",
+     "place_id": "ChIJTSi3q9nnST4RsFE7lnuMp28",
+     "data_id": "0x3e49e7d9abb7284d:0x6fa78c7b963b51b0",
+     "latlng": [
+      26.297527199999998,
+      50.178490599999996
+     ],
+     "rating": 4.7,
+     "reviews": 1021,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "Zaid Bin Al Khatab St, Olaya, Al Khobar 34448",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": "https://www.instagram.com/effect.coffee/profilecard/?igsh=cGRwdmdmcWc1dDA4",
+     "phone": "050 244 3461",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdPHXOjAsgsebI_8J1rAO0_iY2MX-t6_jwM8CFDpO8R9eg5XsMjd0wdDi8SyI6Z4BFin7HmJ52ZCMxOaBZNhVmlzAp0d_yy4W-sZh5DTwhM5qG8dLBCfKc_hG-3vlxLiGjHxeR2F_xBU5E=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "مقهى ومحمصة graph",
+     "place_id": "ChIJFbYH8t3pST4Ri-WehFyikJk",
+     "data_id": "0x3e49e9ddf207b615:0x9990a25c849ee58b",
+     "latlng": [
+      26.3213552,
+      50.2198523
+     ],
+     "rating": 4.3,
+     "reviews": 793,
+     "price": null,
+     "type": "كافيه",
+     "address": "3952 22، اليرموك، الخبر 34422 7332،, اليرموك،, الخبر 34422",
+     "hours": {
+      "الخميس": "نعمل على مدار 24 ساعة",
+      "الجمعة": "نعمل على مدار 24 ساعة",
+      "السبت": "نعمل على مدار 24 ساعة",
+      "الأحد": "نعمل على مدار 24 ساعة",
+      "الاثنين": "نعمل على مدار 24 ساعة",
+      "الثلاثاء": "نعمل على مدار 24 ساعة",
+      "الأربعاء": "نعمل على مدار 24 ساعة"
+     },
+     "open_state": "مفتوح على مدار الساعة",
+     "website": "https://instagram.com/graph_coffee?igshid=MWZjMTM2ODFkZg==",
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdvNSIMTTMggUOdgswDZ44hxRtD3SyqoTeTdAz95l3Q-WebjLBULOCB0DNQWbB7hejli8SDX71BgT5y2vrUI1btFPv_YeZkI7tJP-vXOptvoiuq7pTSVLNoaTTotCQyeigm6OxW=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "CORE COFFEE & ROASTERY",
+     "place_id": "ChIJZ8rbOrTpST4RItdqWPG5oLw",
+     "data_id": "0x3e49e9b43adbca67:0xbca0b9f1586ad722",
+     "latlng": [
+      26.325043299999997,
+      50.2075896
+     ],
+     "rating": 4.4,
+     "reviews": 732,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "Salaheddin Al Ayoubi Street, Al Bustan, Al Khobar 34422",
+     "hours": {
+      "thursday": "6 AM–1 AM",
+      "friday": "6 AM–1 AM",
+      "saturday": "6 AM–12 AM",
+      "sunday": "6 AM–12 AM",
+      "monday": "6 AM–12 AM",
+      "tuesday": "6 AM–12 AM",
+      "wednesday": "6 AM–12 AM"
+     },
+     "open_state": "Closed · Opens 6 AM",
+     "website": "http://www.corecoffee.co/",
+     "phone": "059 658 6320",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdSssuRgl8_ruuZtvjeongndo4bT9O7KNbXND33og7MWnSE5nqpRGNnBQgBJG8Ez2X2nIEDXVh_mig6QXLa-CJV_WxdY4FFXqI5V-sm6spwdQSvTVlefd_-aTv87U1G3GJ19lo=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Aged | ايجد",
+     "place_id": "ChIJqWWBxGzpST4RkfrrcnA7h8g",
+     "data_id": "0x3e49e96cc48165a9:0xc8873b7072ebfa91",
+     "latlng": [
+      26.299196799999997,
+      50.202166
+     ],
+     "rating": 4.7,
+     "reviews": 653,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "22nd St, Madinat Al Umal, Al Khobar 34441",
+     "hours": {
+      "thursday": "8 AM–2 AM",
+      "friday": "8 AM–2 AM",
+      "saturday": "8 AM–2 AM",
+      "sunday": "8 AM–12 AM",
+      "monday": "8 AM–12 AM",
+      "tuesday": "8 AM–12 AM",
+      "wednesday": "8 AM–12 AM"
+     },
+     "open_state": "Closed · Opens 8 AM",
+     "website": "https://instagram.com/aged.sa?igshid=YzdkMWQ2MWU=",
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfcO3JD_xFYswIYJZw73ZoEmpUXOWkQ_YOwN_L4T35i3He3-T7W_RJU2gxMwoGitUw-jRUfg2wthXgW2a6a-zUZqd7b-9kESESBYLSD5RA1ybMZupfPIX-LwvUe0cZdnslkchub=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Rosalie Cafe",
+     "place_id": "ChIJn_YDlxDnST4RrIphlNrl0f4",
+     "data_id": "0x3e49e7109703f69f:0xfed1e5da94618aac",
+     "latlng": [
+      26.290465899999997,
+      50.178489199999994
+     ],
+     "rating": 4.6,
+     "reviews": 649,
+     "price": null,
+     "type": "Cafe",
+     "address": "Al Olaya, 3266 Custodian of Two Holy Mosques Road, Al Khobar 31952",
+     "hours": {
+      "thursday": "8 AM–11 PM",
+      "friday": "8 AM–11 PM",
+      "saturday": "8 AM–11 PM",
+      "sunday": "8 AM–11 PM",
+      "monday": "8 AM–11 PM",
+      "tuesday": "8 AM–11 PM",
+      "wednesday": "8 AM–11 PM"
+     },
+     "open_state": "Closed · Opens 8 AM",
+     "website": "https://www.hyattrestaurants.com/en/al-khobar/cafe/rosalie-french-patisserie",
+     "phone": "013 331 1234",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfi0x1cXCtC9Q2RxmaK7O6Ns5AmllVmsFaXa8saN6xvpgibdk8rh7kICKlvIqVhXG8GtLML5Q6FTCjnTOHIoaRlZaVeZaAxcVh94vANecpHxSNRH6gBhX5QOku7IWhhYTK4jstyDw=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "About coffee",
+     "place_id": "ChIJeQovbwDpST4Rux7rXpC93M0",
+     "data_id": "0x3e49e9006f2f0a79:0xcddcbd905eeb1ebb",
+     "latlng": [
+      26.2985655,
+      50.2103131
+     ],
+     "rating": 4.5,
+     "reviews": 637,
+     "price": null,
+     "type": "كافيه",
+     "address": "ابن عبدالعزيز، 2837, EKDA8141، 8141 الامير فواز, الخبر 34426",
+     "hours": {
+      "الخميس": "٧:٠٠ص–٢:٠٠ص",
+      "الجمعة": "٣:٣٠م–٢:٠٠ص",
+      "السبت": "١٢:٠٠م–١٢:٠٠ص",
+      "الأحد": "٧:٠٠ص–١٢:٠٠ص",
+      "الاثنين": "٧:٠٠ص–١٢:٠٠ص",
+      "الثلاثاء": "٧:٠٠ص–١٢:٠٠ص",
+      "الأربعاء": "٧:٠٠ص–١٢:٠٠ص"
+     },
+     "open_state": "مغلق · يفتح عند الساعة ٧ ص",
+     "website": "https://www.instagram.com/aboutcoffee.sa",
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf0LATr_lB3siblVgR03vsZCfSZb15i_PUr7UE3M7RO0kP7idMz3PunTubVCx-_gZardcq3LrxTzB9p737OWfCe9TnH9zbdwmr9E6mgMhWEBh5ppFs49o0Nlj88xzaUck9_AWix_aFhQo-X=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Wacafe Al Khobar| وكف الخبر",
+     "place_id": "ChIJI2SmBWHpST4RZFpp-vXk-TY",
+     "data_id": "0x3e49e96105a66423:0x36f9e4f5fa695a64",
+     "latlng": [
+      26.319775,
+      50.216890799999994
+     ],
+     "rating": 4.4,
+     "reviews": 636,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "3680 22 EKDA3680 7260, حي اليرموك, Al Khobar 34422",
+     "hours": {
+      "thursday": "6 AM–1 AM",
+      "friday": "6 AM–1 AM",
+      "saturday": "6 AM–1 AM",
+      "sunday": "6 AM–1 AM",
+      "monday": "6 AM–1 AM",
+      "tuesday": "6 AM–1 AM",
+      "wednesday": "6 AM–1 AM"
+     },
+     "open_state": "Closed · Opens 6 AM",
+     "website": "https://wacafe.sa/",
+     "phone": "059 343 0716",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdsOE9YeVsJIe0Uo8VHGzvcVAFJcSUS83DKG-B4lsTeozwXLbuv6j9rIqUlhvNQSop_uVg4lOp3zmJDI1q-P8_6dOsApaGHSKV9FaFCTNpJ6FvZ6ItWklEc1IY2dtkTBWpppEXb=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "طريق اربعين",
+     "place_id": "ChIJq6_mTQDpST4R8pGH0jGvs-c",
+     "data_id": "0x3e49e9004de6afab:0xe7b3af31d28791f2",
+     "latlng": [
+      26.2976732,
+      50.219516999999996
+     ],
+     "rating": 4.7,
+     "reviews": 516,
+     "price": null,
+     "type": "كافيه",
+     "address": "EKDB8057 3751 الامير سعد بن عبدالعزيز, 8057, الخبر 34425",
+     "hours": {
+      "الخميس": "٩:٠٠ص–٢:٠٠ص",
+      "الجمعة": "١٢:٣٠م–٢:٠٠ص",
+      "السبت": "٩:٠٠ص–٢:٠٠ص",
+      "الأحد": "٩:٠٠ص–٢:٠٠ص",
+      "الاثنين": "٩:٠٠ص–٢:٠٠ص",
+      "الثلاثاء": "٩:٠٠ص–٢:٠٠ص",
+      "الأربعاء": "٩:٠٠ص–٢:٠٠ص"
+     },
+     "open_state": "مغلق · يفتح عند الساعة ٩ ص",
+     "website": "http://t-40.com/",
+     "phone": "055 196 9683",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcclnElAebJlCnx9oGyvfwaOYVxneVkn03rAEmHlwY9xp-2sj1_a6gZ8C8Rt8iwpD4z7_1H1Hheh0Tt1mlU5zqtOUfEYk8XikRfKPsV-34vi_JCsB4WVdfhtxMqBCiXCbRFFkxcW8hT4SI=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Bisket Cafe",
+     "place_id": "ChIJb2fkwhzpST4RPtvRcQBsMGc",
+     "data_id": "0x3e49e91cc2e4676f:0x67306c0071d1db3e",
+     "latlng": [
+      26.2915241,
+      50.2167927
+     ],
+     "rating": 4.5,
+     "reviews": 457,
+     "price": null,
+     "type": "Cafe",
+     "address": "76R8+JP3, 14th St, Al Khobar Al Shamalia, King saud",
+     "hours": {
+      "thursday": "9:30 AM–12 AM",
+      "friday": "1 PM–12 AM",
+      "saturday": "9:30 AM–12 AM",
+      "sunday": "9:30 AM–12 AM",
+      "monday": "9:30 AM–12 AM",
+      "tuesday": "9:30 AM–12 AM",
+      "wednesday": "9:30 AM–12 AM"
+     },
+     "open_state": "Closed · Opens 9:30 AM",
+     "website": "https://www.facebook.com/BisketCafeKhobar",
+     "phone": "050 766 6918",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeFcB-F3E-mD-64273nnRagYoiX8uMR85D7lFceezpAiTlSJ8F11YqR41arqgL3s9DTpyJIYB9vBrNRS4SBRnxUNGLu2GC-quLdbgbGjF3LI-HSEaqq5vCseqjvVNFJeWCuKdYU2g=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Black Horse Cafe",
+     "place_id": "ChIJo07D8CTnST4RQ_JTxNm9w2A",
+     "data_id": "0x3e49e724f0c34ea3:0x60c3bdd9c453f243",
+     "latlng": [
+      26.3033337,
+      50.181145699999995
+     ],
+     "rating": 4.5,
+     "reviews": 429,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "EKJA2225، 2225 ابو امامه الحارثي، 7000، حي العليا،, Al Khobar 34446،",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": "http://blackhorse.sa/",
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfzyLrPJpvAq7hBrRn-25d7dCMQOuFCQI2lmWvWJfFf0yv64oY4nJB8kIQjc-zZtxq7WCsfI-mkWXUhhjMGnzxm7lBe3HF4YYFqpB90OVVqjiwUaj3JqoERwtMXrC5Labfs1DaksA=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Cafe!n",
+     "place_id": "ChIJD0lgbO7pST4R3kYKozNAAq8",
+     "data_id": "0x3e49e9ee6c60490f:0xaf024033a30a46de",
+     "latlng": [
+      26.299510899999998,
+      50.2128551
+     ],
+     "rating": 4.6,
+     "reviews": 416,
+     "price": null,
+     "type": "كافيه",
+     "address": "حي الخبر الشمالية, الخبر 34426",
+     "hours": {
+      "الخميس": "٧:٠٠ص–٢:٠٠ص",
+      "الجمعة": "١٢:٠٠م–٢:٠٠ص",
+      "السبت": "٧:٠٠ص–١٢:٠٠ص",
+      "الأحد": "٧:٠٠ص–١٢:٠٠ص",
+      "الاثنين": "٧:٠٠ص–١٢:٠٠ص",
+      "الثلاثاء": "٧:٠٠ص–١٢:٠٠ص",
+      "الأربعاء": "٧:٠٠ص–١٢:٠٠ص"
+     },
+     "open_state": "مغلق · يفتح عند الساعة ٧ ص",
+     "website": "https://www.instagram.com/cafein.23",
+     "phone": "059 651 7963",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd_ws-GXsMT6eQOV-RP-x2akVUcCYjIH2daNgC3zxaZB1ik4N0khb6IhDOsc-zLi_krxKW-3zOZ5DMijJ6X5zxsgBDnJoRa9MV0PlqOOZFTdACL2_Tt-GuTlfnjseu3yDXLPFtC=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "20 UR",
+     "place_id": "ChIJF5CdofnnST4RMJFkXrpa5EM",
+     "data_id": "0x3e49e7f9a19d9017:0x43e45aba5e649130",
+     "latlng": [
+      26.2987503,
+      50.1755262
+     ],
+     "rating": 4.4,
+     "reviews": 379,
+     "price": null,
+     "type": "Cafe",
+     "address": "Olaya, Al Khobar 34446",
+     "hours": {
+      "thursday": "8 AM–2 AM",
+      "friday": "8 AM–2 AM",
+      "saturday": "8 AM–2 AM",
+      "sunday": "8 AM–2 AM",
+      "monday": "8 AM–2 AM",
+      "tuesday": "8 AM–2 AM",
+      "wednesday": "8 AM–2 AM"
+     },
+     "open_state": "Closed · Opens 8 AM",
+     "website": "https://20urcoffee.com/",
+     "phone": "050 696 2020",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcezNXmQmwRMcMPDoFxI_wmlILIgSlCTVs3-3CTAmwV72qCk2SbAGIPCIFvg67Im2fNjRJkHWRABP2UfL2xK2HN-Qv5LlDNOvmBFmpIg93L-3ISj1ZTv_Nq7FYwXu6UX1Ob_KexYNzX8WcJ=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "PAUSE CAFE",
+     "place_id": "ChIJWROf02fDST4RxhFvUxpPbrc",
+     "data_id": "0x3e49c367d39f1359:0xb76e4f1a536f11c6",
+     "latlng": [
+      26.2200573,
+      50.2124637
+     ],
+     "rating": 4.3,
+     "reviews": 355,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "PAUSE, Al Khobar 34628",
+     "hours": {
+      "thursday": "6 AM–2 AM",
+      "friday": "6 AM–2 AM",
+      "saturday": "6 AM–2 AM",
+      "sunday": "6 AM–2 AM",
+      "monday": "6 AM–2 AM",
+      "tuesday": "6 AM–2 AM",
+      "wednesday": "6 AM–2 AM"
+     },
+     "open_state": "Closed · Opens 6 AM",
+     "website": "https://instagram.com/pa1u1se_cafe?igshid=NmZiMzY2Mjc=",
+     "phone": "050 283 5835",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd9AItmsSgkSaOVSixDOfGq_Ny9MEL5Z55msX8hOU0c12gIwt2IzH_brYfY8OqF-Ox50eLNgfFtrXMSu4CepYr_TURnfFfANYrm-HoU3tMPl4wHjoSrtWarCPpd3ohzhrW2l9MP=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "ROSTA Cafe | مقهى روستا",
+     "place_id": "ChIJYxBr0BHpST4RzkQ0Os2t05c",
+     "data_id": "0x3e49e911d06b1063:0x97d3adcd3a3444ce",
+     "latlng": [
+      26.2896461,
+      50.218294
+     ],
+     "rating": 4.6,
+     "reviews": 352,
+     "price": null,
+     "type": "Cafe",
+     "address": "10th St, Al Khobar Al Shamalia, Al Khobar 31952",
+     "hours": {
+      "thursday": "6 AM–1 AM",
+      "friday": "1 PM–1 AM",
+      "saturday": "6 AM–12 AM",
+      "sunday": "6 AM–12 AM",
+      "monday": "6 AM–12 AM",
+      "tuesday": "6 AM–12 AM",
+      "wednesday": "6 AM–12 AM"
+     },
+     "open_state": "Closed · Opens 6 AM",
+     "website": "https://www.instagram.com/rosta.ksa?igsh=a21tZHI1MGJkbjRy&utm_source=qr",
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLecpLIO72909llGaGyiI9fmtyALk04JwhCDJ7fh_NodYbSl5f3TGKKs--L8DFS4MdSkjCSI1fxCd1Ug9KiDZO6noZJaFG0wokmpwCKudEKC4qawV-PVu9MBm54HNWX03B-SHGg=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Alloy cafe",
+     "place_id": "ChIJr0-fRQDpST4RE_a9pjVeahc",
+     "data_id": "0x3e49e900459f4faf:0x176a5e35a6bdf613",
+     "latlng": [
+      26.299948999999998,
+      50.2139099
+     ],
+     "rating": 4.5,
+     "reviews": 333,
+     "price": null,
+     "type": "كافيه",
+     "address": "76X7+WG, حي الخبر الشمالية, الخبر 34426",
+     "hours": {
+      "الخميس": "٧:٣٠ص–١٢:٠٠ص",
+      "الجمعة": "١٢:٣٠م–١٢:٠٠ص",
+      "السبت": "٧:٣٠ص–١٢:٠٠ص",
+      "الأحد": "٧:٣٠ص–١٢:٠٠ص",
+      "الاثنين": "٧:٣٠ص–١٢:٠٠ص",
+      "الثلاثاء": "٧:٣٠ص–١٢:٠٠ص",
+      "الأربعاء": "٧:٣٠ص–١٢:٠٠ص"
+     },
+     "open_state": "مغلق · يفتح عند الساعة ٧:٣٠ ص",
+     "website": "https://www.instagram.com/alloycafee?igsh=YnEzend3cTVlaG9i&utm_source=qr",
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc0iPHhV3_XUVKNHmG3rU-MatSteBztB0tV_dsMWg4xfhq20cJvd8h8hI8MW4vNHDJwB_RsI5YAuJLEiemvBB0WwInoCXMZOSvtMo-itf9Yt0Q4j_YSpsEK3n18khXBhLrQSmblguMJcQz6=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Roast Coffee Roastery",
+     "place_id": "ChIJZWe9RwDpST4RykeAxNYk5m0",
+     "data_id": "0x3e49e90047bd6765:0x6de624d6c48047ca",
+     "latlng": [
+      26.325202299999997,
+      50.2082377
+     ],
+     "rating": 4.6,
+     "reviews": 317,
+     "price": null,
+     "type": "Cafe",
+     "address": "7991 صلاح الدين الايوبي, حي الروابي, EKDA2777، 2777, Al Khobar 34421",
+     "hours": {
+      "thursday": "6 AM–2 AM",
+      "friday": "6 AM–2 AM",
+      "saturday": "6 AM–12 AM",
+      "sunday": "6 AM–12 AM",
+      "monday": "6 AM–12 AM",
+      "tuesday": "6 AM–12 AM",
+      "wednesday": "6 AM–12 AM"
+     },
+     "open_state": "Closed · Opens 6 AM",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeap4UJOCQldr2DJZ3rIUgbCVz2myYh84LfJlYk7gdOx55_z40cRcL0ZuD8esaMnYrbtbt1MDdgVSzKxupVdd_NAaWqjwkHhItKMdXo6Y-PAjH6mZFEJqRfH-dLRIVxMZ3uXyT_uHUgzST9=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Green & Brown",
+     "place_id": "ChIJ9Xc7CcvpST4RZ3wPpSLNosk",
+     "data_id": "0x3e49e9cb093b77f5:0xc9a2cd22a50f7c67",
+     "latlng": [
+      26.2815007,
+      50.214104
+     ],
+     "rating": 4.9,
+     "reviews": 269,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "A Street, Al Khobar Al Shamalia, King Faisal St, 00000",
+     "hours": {
+      "thursday": "4 PM–12 AM",
+      "friday": "4 PM–12 AM",
+      "saturday": "4 PM–12 AM",
+      "sunday": "4 PM–12 AM",
+      "monday": "4 PM–12 AM",
+      "tuesday": "4 PM–12 AM",
+      "wednesday": "4 PM–12 AM"
+     },
+     "open_state": "Closed · Opens 4 PM",
+     "website": null,
+     "phone": "053 662 9994",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdnOoW-4dbWJZwJ2gAxCtL0gehhIuGqXh5EXBVNCB42_gaEWSfHiuroc3_yLqLdKJJ1fRpFGUuSkmQyjUxWNuYFQxkJHj1g8zprtC8P-FkLfGEHi55ObwP25_9P_2_kvIbYOUt0mEUOBBBw=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "COPLANT Cafe | كوبلانت الخبر الشمالية",
+     "place_id": "ChIJR_O25MLpST4RFdSkHq030Z0",
+     "data_id": "0x3e49e9c2e4b6f347:0x9dd137ad1ea4d415",
+     "latlng": [
+      26.3010731,
+      50.217901499999996
+     ],
+     "rating": 4.4,
+     "reviews": 234,
+     "price": null,
+     "type": "Cafe",
+     "address": "Prince Faisal Bin Fahd Road, Al Khobar Al Shamalia, Al Khobar 34425",
+     "hours": {
+      "thursday": "7 AM–2 AM",
+      "friday": "12:30 PM–2 AM",
+      "saturday": "7 AM–1 AM",
+      "sunday": "7 AM–1 AM",
+      "monday": "7 AM–1 AM",
+      "tuesday": "7 AM–1 AM",
+      "wednesday": "7 AM–1 AM"
+     },
+     "open_state": "Closed · Opens 7 AM",
+     "website": "https://coplant.sa/",
+     "phone": "056 255 7020",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfxHe1i_v1VnRywHXfrxg_7bxDZHPFt12LieGjy1ZtS1TwKq8yfCv5sf3JIIbMfr84zOaI3eRtN6TuWxtSNU8BhVGMG8pYWTvitBa3_JU8LlTdxVfTIvp-O58HF4rVhbj5vJfs-Eysn_pM=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "B75 Specialty Coffee",
+     "place_id": "ChIJnbTCXB7pST4RrEpesz6naDg",
+     "data_id": "0x3e49e91e5cc2b49d:0x3868a73eb35e4aac",
+     "latlng": [
+      26.2969124,
+      50.2171422
+     ],
+     "rating": 4.9,
+     "reviews": 190,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "22nd St, cross faisal, Al Khobar 31952",
+     "hours": {
+      "thursday": "8 AM–1 AM",
+      "friday": "12 PM–1 AM",
+      "saturday": "12 PM–1 AM",
+      "sunday": "8 AM–1 AM",
+      "monday": "8 AM–1 AM",
+      "tuesday": "8 AM–1 AM",
+      "wednesday": "8 AM–1 AM"
+     },
+     "open_state": "Closed · Opens 8 AM",
+     "website": null,
+     "phone": "057 377 7558",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLclghbl0O29qHQ3-pL7gHfgOFelFYS5qLk59TEmEOH3xqMjlL_WFVrmEXViU5XMuIs28LoMciWwfw0iEPAMk-FDWuZgqEN5vkDViUChKWTsVcGpKBfPt0ot6BvMP6n_feAoy-i72gHFqi54=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Blé Café",
+     "place_id": "ChIJ_y4Dn5fpST4RTCSTdmacZFQ",
+     "data_id": "0x3e49e9979f032eff:0x54649c667693244c",
+     "latlng": [
+      26.298838699999997,
+      50.2196899
+     ],
+     "rating": 4.7,
+     "reviews": 183,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "Prince Saad St, Al Khobar Al Shamalia, Al Khobar 34425",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": "053 683 2783",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc1I_Mf9DdL53BCrtwIngV-PZ-zSoqKKXI5G5uJguBasQ_CkaGbYnYy6HZAW10NFMj5OCx-TiJ3KiwmvMmzUcwJz2pRCNGHOtigvjeiaXncmLLvU6z2uDIRd8paZIsQw5keFVz_E789HRQ7=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "مقهى ومحمصة سمبلسيتي | Simplicity cafe & roastery",
+     "place_id": "ChIJqYAiVwDpST4RQnGgm3sn5Kk",
+     "data_id": "0x3e49e900572280a9:0xa9e4277b9ba07142",
+     "latlng": [
+      26.288136299999998,
+      50.207606
+     ],
+     "rating": 4.7,
+     "reviews": 183,
+     "price": null,
+     "type": "كافيه",
+     "address": "8290 شارع الأمير مشعل, حي الخبر الشمالية, الخبر 34428",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": "059 101 1199",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLci0-miYlcLCdVv60tnQWsmwmv-l_goEYZkhnZkS-NSJaFagnbSyeK_ttSz7tsNudRUP5tApL92SJTaPHKQ1iUsBwBBYX9dneHZtvGdTI_iNKLopj6vn2IetN-wvhqR3OE1PxT_vCIIq2AC=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Funzilla Play Cafe - City Walk",
+     "place_id": "ChIJrbr9cWXpST4RQpQEgKnGiZY",
+     "data_id": "0x3e49e96571fdbaad:0x9689c6a980049442",
+     "latlng": [
+      26.3064578,
+      50.1838613
+     ],
+     "rating": 4.6,
+     "reviews": 158,
+     "price": null,
+     "type": "Cafe",
+     "address": "6520 Prince Faisal Bin Fahd Road, Olaya, Al Khobar 34439",
+     "hours": {
+      "thursday": "2:30–11:30 PM",
+      "friday": "2:30 PM–12 AM",
+      "saturday": "12 AM–10:30 PM",
+      "sunday": "2:30–10:30 PM",
+      "monday": "2:30–10:30 PM",
+      "tuesday": "2:30–10:30 PM",
+      "wednesday": "2:30–10:30 PM"
+     },
+     "open_state": "Closed · Opens 2:30 PM",
+     "website": "https://www.funzilla.com.sa/",
+     "phone": "056 407 9353",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLferUeQBylH_YHuEfOqTtxe_6cFo44BygO3B_mDdjKhD3UGSziG4H8_Nlu7G13IRn6DucCemaxkU-GVFjZ4YFOdaDX5c2RavRA55OTGAQ1XB95vhGf50ek1rMv6jpKfjy8rA4L1=w1000-h1000-c-n",
+     "permanently_closed": false
+    }
+   ]
+  },
+  "hotel": {
+   "ours": 7,
+   "google": 55,
+   "coverage_pct": {
+    "rating": 100,
+    "hours": 0,
+    "thumbnail": 100,
+    "website": 80
+   },
+   "matched": [
+    {
+     "ours": "khobar-h01",
+     "ours_name": "كمبنسكي العثمان",
+     "score": 1.0,
+     "km": 0.03,
+     "google": {
+      "kind": "hotel",
+      "name": "Kempinski Al Othman Hotel Al Khobar",
+      "place_id": "ChIJR4bEz47lST4R_04g8ZXmVFw",
+      "data_id": "0x3e49e58ecfc48647:0x5c54e695f1204eff",
+      "latlng": [
+       26.3669998,
+       50.1777953
+      ],
+      "rating": 4.7,
+      "reviews": 18894,
+      "price": "$146",
+      "type": "Hotel",
+      "address": "ص ب 840, طريق الملك سعود, Al Qashlah, Dammam 31952",
+      "hours": null,
+      "open_state": null,
+      "website": "https://www.kempinski.com/en/hotel-al-othman?utm_medium=organic&utm_source=google&utm_campaign=KIDMM1&utm_content=gmb&source=S308962248",
+      "phone": "013 829 4444",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdIWKVgCkXyDpzTIAeAUjm0WSVe078HaLOCsuQPo6IUqb4OptkahQpFfy1diqI7YOwrk72qsBM4TvvAS36ohn1PLjmfpoV5KOuPpO38FYc6flnBqdp7YkjKhJMbS1OabMazibgWdCIdWnNB=w1000-h1000-c-n",
+      "permanently_closed": false
+     }
+    },
+    {
+     "ours": "khobar-h02",
+     "ours_name": "سوفيتيل الخبر الكورنيش",
+     "score": 1.0,
+     "km": 0.02,
+     "google": {
+      "kind": "hotel",
+      "name": "Sofitel Al Khobar The Corniche",
+      "place_id": "ChIJt0tLhLLpST4RhUcD26PS61k",
+      "data_id": "0x3e49e9b2844b4bb7:0x59ebd2a3db034785",
+      "latlng": [
+       26.276569,
+       50.220135
+      ],
+      "rating": 4.6,
+      "reviews": 16905,
+      "price": "$120",
+      "type": "Hotel",
+      "address": "South Corniche Road, Alkurnaish, Al Khobar 31952",
+      "hours": null,
+      "open_state": null,
+      "website": "http://sofitel.accor.com/hotels/5988?merchantid=seo-maps-SA-5988&sourceid=aw-cen&utm_source=google+Maps&utm_medium=seo+maps&utm_campaign=seo+maps&utm_term=Sofitel-Launch",
+      "phone": "013 881 7000",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdQX-yqGBXljDQTb2cAMPm77pbWn3wvuZkxHIqJ_Vjbe9a5FfiC1hQP2BQJU_AALZwCeDOIr3H9QLc9r9r36-AvxJPFJOqBJf2lcdKF9yNecQJhn4HQ8NfwQiraxXKfXUOzLbdA=w1000-h1000-c-n",
+      "permanently_closed": false
+     }
+    },
+    {
+     "ours": "khobar-h03",
+     "ours_name": "لو ميريديان الخبر",
+     "score": 1.0,
+     "km": 0.07,
+     "google": {
+      "kind": "hotel",
+      "name": "Le Méridien Al Khobar",
+      "place_id": "ChIJGz9DXEvoST4RaFBk5_pVEjE",
+      "data_id": "0x3e49e84b5c433f1b:0x311255fae7645068",
+      "latlng": [
+       26.3016145,
+       50.2236682
+      ],
+      "rating": 4.4,
+      "reviews": 9473,
+      "price": "$136",
+      "type": "Hotel",
+      "address": "Corniche Rd, Alkurnaish, Al Khobar 31952",
+      "hours": null,
+      "open_state": null,
+      "website": "https://www.marriott.com/en-us/hotels/dhamd-le-meridien-al-khobar/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
+      "phone": "013 896 9000",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfnCaOvRns7zDOqZm9MnV8nTfh_Xut6cOo3dOIbXgN9f4WqSFvV1IFNDLggoXIO5D8DKx7g4yQakDkcl0KjW4CjlDcPFKwfJ096c3Wjr14Jvy1GDU7HAJ04tjvcBou_4KTDikbihGLIMlX4=w1000-h1000-c-n",
+      "permanently_closed": false
+     }
+    },
+    {
+     "ours": "khobar-h04",
+     "ours_name": "موفنبيك الخبر",
+     "score": 1.0,
+     "km": 0.02,
+     "google": {
+      "kind": "hotel",
+      "name": "Mövenpick Al Khobar",
+      "place_id": "ChIJA9OP3_roST4R7vdG9HSQ6JY",
+      "data_id": "0x3e49e8fadf8fd303:0x96e89074f446f7ee",
+      "latlng": [
+       26.3223092,
+       50.2168117
+      ],
+      "rating": 4.5,
+      "reviews": 7846,
+      "price": "$106",
+      "type": "Hotel",
+      "address": "Prince Turkey Street, Al Yarmouk, Al Khobar 31952",
+      "hours": null,
+      "open_state": null,
+      "website": "https://movenpick.accor.com/en/middle-east/saudi-arabia/al-khobar/hotel-al-khobar.html?merchantid=seo-maps-SA-B4L8&sourceid=aw-cen&utm_medium=seo+maps&utm_source=google+Maps&utm_campaign=seo+maps&utm_content=Al-Khobar",
+      "phone": "013 810 9800",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcJ2jTNJuAlq2A9JWNARdoOHg3ZgPSEt7RjHjUhe4lTHyUfCb7IM1aZkfRj_pxVF2Vjvj8alSqu0wrBSRfkdSav6-xmnV3xSAop7LrVLFZihMHnrO6w7tWIvcucSGMKat1dSuP_YGLYY23o=w1000-h1000-c-n",
+      "permanently_closed": false
+     }
+    },
+    {
+     "ours": "khobar-h05",
+     "ours_name": "هوليداي إن الخبر الكورنيش",
+     "score": 0.95,
+     "km": 0.09,
+     "google": {
+      "kind": "hotel",
+      "name": "Holiday Inn AlKhobar - Corniche",
+      "place_id": "ChIJxaCOksHoST4RjEV5GMFSJg0",
+      "data_id": "0x3e49e8c1928ea0c5:0xd2652c11879458c",
+      "latlng": [
+       26.316817099999998,
+       50.217110399999996
+      ],
+      "rating": 4.1,
+      "reviews": 8106,
+      "price": "NZ$136",
+      "type": "Hotel",
+      "address": "8689+M3J, Al Yarmouk, طريق الملك فيصل، حي اليرموك،, Al Khobar 31952",
+      "hours": null,
+      "open_state": null,
+      "website": "https://www.ihg.com/holidayinn/hotels/us/en/al-khobar/dhaak/hoteldetail?cm_mmc=GoogleMaps-_-HI-_-SA-_-DHAAK",
+      "phone": "013 867 1111",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe82AAJpeLO-Eju6sDAMH-PFHdEoiDvcvWntb-SXAbj0gERwPXYOzqAaLCoWc4VzJqzNBDGBFCXevP_5YPaceUCBsCilYX3AgkAtHt0xK_WlZObXK46vUUOfBZwCYIMdjHGQKE65w=w1000-h1000-c-n",
+      "permanently_closed": false
+     }
+    },
+    {
+     "ours": "khobar-h06",
+     "ours_name": "جولدن توليب الخبر",
+     "score": 1.0,
+     "km": 0.02,
+     "google": {
+      "kind": "hotel",
+      "name": "Golden Tulip",
+      "place_id": "ChIJmxIAAOPoST4RzAK4rT9PgKs",
+      "data_id": "0x3e49e8e30000129b:0xab804f3fadb802cc",
+      "latlng": [
+       26.267111,
+       50.216093
+      ],
+      "rating": 3.5,
+      "reviews": 3210,
+      "price": "$44",
+      "type": "Hotel",
+      "address": "7688+R9H, Prince Turkey Street, Al Sahil, Al Khobar 34611",
+      "hours": null,
+      "open_state": null,
+      "website": "https://www.louvrehotels.com/en-us/hotels/golden-tulip-al-khobar?cid=a%3Ase+b%3Agmb+c%3Aemea+i%3Agbp+e%3Agtu+g%3Aho+h%3ASAALKLAAC&facilitatorId=GOOGLE",
+      "phone": "013 889 3222",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdSzQgu5sfD_PuMSmqKCfHIKmvKiOohG1UuVkAiZ8IEyf2ckYkgkVlk7cFmcOjf59NG6C7BPl34Zl85baxZ1Y0IapAlP6f-fuQOM91-SRhHq9lKR5EFzOTBP5nLXvSawEoJDV-QaUuXAA-K=w1000-h1000-c-n",
+      "permanently_closed": false
+     }
+    }
+   ],
+   "closed": [],
+   "pin_conflicts": [],
+   "near_check": [
+    {
+     "ours": "khobar-h07",
+     "ours_name": "بريرا الخبر",
+     "google_name": "Dar Rayhaan by Rotana",
+     "m": 107,
+     "score": 0.33
+    }
+   ],
+   "unmatched_ours": [
+    "khobar-h07"
+   ],
+   "new": [
+    {
+     "kind": "hotel",
+     "name": "Crowne Plaza al Khobar by IHG",
+     "place_id": "ChIJezY0UUrvST4RVKOzIUO80Us",
+     "data_id": "0x3e49ef4a5134367b:0x4bd1bc4321b3a354",
+     "latlng": [
+      26.2860882,
+      50.1874219
+     ],
+     "rating": 4.6,
+     "reviews": 12877,
+     "price": "$45",
+     "type": "Hotel",
+     "address": "King Abdullah Street, Al-Thuqbah, Al Khobar 34623",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.ihg.com/crowneplaza/hotels/gb/en/al-khobar/dhakb/hoteldetail?cm_mmc=GoogleMaps-_-CP-_-SA-_-DHAKB",
+     "phone": "013 814 8900",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcjaLDeZq2PUOhNyW8yRIfF0o9t7H4kq5bCHDNiw3-H0DvPhsJTRZcoxhQOAVmTxz8RfU9QVlTP3QoKAyPCsmB6NTRRA1LNmrYFwQJoW09P3ZbsOKs_sfVkJC3BYXv5dU85vrTWKw=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "InterContinental al Khobar by IHG",
+     "place_id": "ChIJxySrfzDoST4Rk_pV6VB7uJM",
+     "data_id": "0x3e49e8307fab24c7:0x93b87b50e955fa93",
+     "latlng": [
+      26.303731199999998,
+      50.2110516
+     ],
+     "rating": 4.7,
+     "reviews": 9137,
+     "price": "$112",
+     "type": "Hotel",
+     "address": "Ibn Bassam Al Andalusi St, Street, Al Khobar 34424",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.ihg.com/intercontinental/hotels/gb/en/al-khobar/dhaha/hoteldetail?cm_mmc=GoogleMaps-_-IC-_-SA-_-DHAHA",
+     "phone": "013 845 2888",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLejCPI8vC82VFTeAVVLL_id0cwvT6xS_OHl5sfHeaqaVip9XYUmMWRS_lD5LK4YoJ4W5zre8Ac9dd5VB9BH0GZuf0efBeaAdMzYP3iSrLQsJ2RuAoj8OtqMfSAogGujQWkBAzwtBQ=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Centro Corniche by Rotana",
+     "place_id": "ChIJTfJK3RfpST4RZCuTH_bBQSM",
+     "data_id": "0x3e49e917dd4af24d:0x2341c1f61f932b64",
+     "latlng": [
+      26.3053131,
+      50.2235039
+     ],
+     "rating": 4.5,
+     "reviews": 8586,
+     "price": "$61",
+     "type": "Hotel",
+     "address": "6681 Al Amir Turki - Al Kurnaish Dist. Unit No 1, Al Khobar 34413",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.rotana.com/centrocorniche",
+     "phone": "013 821 9111",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd48qyi7oE2PbtHtD1Ufe58KaqvYPaIuEEzyG6LkkpbZ0Vw6E2YXhqYozxtbRGdhQPoK6iCJkhNNcfmiaEJtfaU6LguKnmA6Z_A4K2XC_3-lkzCLTKB1wIXhlDT0AMr6w9NLg4=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Grand Hyatt Al Khobar Hotel and Residences",
+     "place_id": "ChIJKS1tEufnST4Reeh6nV9_cOo",
+     "data_id": "0x3e49e7e7126d2d29:0xea707f5f9d7ae879",
+     "latlng": [
+      26.290465899999997,
+      50.178411399999995
+     ],
+     "rating": 4.6,
+     "reviews": 8571,
+     "price": "$164",
+     "type": "Resort hotel",
+     "address": "Al Olaya, 3266 Custodian of Two Holy Mosques Road, Al Khobar 31952",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.hyatt.com/grand-hyatt/en-US/dmmgh-grand-hyatt-al-khobar?src=corp_lclb_google_seo_dmmgh&utm_source=google&utm_medium=organic&utm_campaign=lmr",
+     "phone": "013 331 1234",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfAraCh3qE501ftE267NO94LJzNpzrKXGvxtrIdI2Z5krSMYMJVuT6t15eQrDL1AkarSXd-gM1oCDEq-Q0bMrciWJ9ctTDLwXy1Lh3isjqJp4Brdyei6CEA0-LKGUXopPXQZ6oS7w=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "DoubleTree by Hilton Dhahran",
+     "place_id": "ChIJZasYvxboST4RBKgUddd3LA0",
+     "data_id": "0x3e49e816bf18ab65:0xd2c77d77514a804",
+     "latlng": [
+      26.304118,
+      50.1745367
+     ],
+     "rating": 4.1,
+     "reviews": 6079,
+     "price": "$49",
+     "type": "Hotel",
+     "address": "King Saud Bin Abdulaziz Road Dhahran, Al Khobar 31952",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.hilton.com/en/hotels/dhaaudi-doubletree-dhahran/?SEO_id=GMB-EMEA-DI-DHAAUDI",
+     "phone": "013 331 1144",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdWQmD9SyPc5ZWNUbuK-_yEKWJ8qJvCw9WHixYbjSB7dTDR82lPiStCTCuOhKZN2GLYMpmmpxdhZvUHI1ZJWSeerfwCntciPhJW3mTliFdYK_BGaCLhlrnq00y54mkRxygcNw6F=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Aloft by Marriott Dhahran",
+     "place_id": "ChIJ0-tBwi3mST4R38E9UqFyICo",
+     "data_id": "0x3e49e62dc241ebd3:0x2a2072a1523dc1df",
+     "latlng": [
+      26.304536799999997,
+      50.174095099999995
+     ],
+     "rating": 4.1,
+     "reviews": 5289,
+     "price": "NZ$160",
+     "type": "Hotel",
+     "address": "21 St, King Saud Branch Road Crossing, Al Khobar",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.marriott.com/en-us/hotels/dhadl-aloft-dhahran/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
+     "phone": "013 816 4444",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcNa9aQS6d0OOchdIbV_uwgcp7Taw4PJmrNkUbCLnKirr8Ev9lgf52SWN-SflE_H4s3QjtirJK-cGrL38fWPZ6l-dDe3sJzVDvQdNH2PCxyCBp5f82CHSQ0XIenerYhtuoDYX0TkzvZAQ=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "voco al Khobar by IHG",
+     "place_id": "ChIJG0LPPJLpST4R2ocZnsRqppI",
+     "data_id": "0x3e49e9923ccf421b:0x92a66ac49e1987da",
+     "latlng": [
+      26.286560599999998,
+      50.1866334
+     ],
+     "rating": 4.6,
+     "reviews": 5158,
+     "price": "NZ$226",
+     "type": "Hotel",
+     "address": "Dhahran Road, Al-Thuqbah, King Abdullah Street, Al Khobar",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.ihg.com/voco/hotels/us/en/al-khobar/dhako/hoteldetail?cm_mmc=GoogleMaps-_-VX-_-SA-_-DHAKO",
+     "phone": "013 512 5555",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfXDdxW_oUqqegOZhRxzNwRYoYePEmY2-3EXG4efibrG_e_IF1A2xPzlwY9hvJQWneUzhKo6xuzRCSnpt1wCyI2T3CQ35HoxtybMXl8UOK5CcHgY8e9Cv7-hC5uhIpUk0fRwB0b=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Ascott Corniche Al Khobar",
+     "place_id": "ChIJ3fmqXVPoST4RPn-jy6zDioU",
+     "data_id": "0x3e49e8535daaf9dd:0x858ac3accba37f3e",
+     "latlng": [
+      26.311761999999998,
+      50.2228573
+     ],
+     "rating": 4.4,
+     "reviews": 4775,
+     "price": "NZ$214",
+     "type": "Hotel",
+     "address": "Prince Turkey Street, Al Yarmouk, Al Khobar 34423",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.discoverasr.com/en/ascott-the-residence/saudi-arabia/ascott-corniche-al-khobar?utm_source=google&utm_medium=maps&utm_campaign=hq-google-maps-alwayson--all-en-meati-sa-ascottcornichealkhobar--gbp&--&cid=map::gg::hq:ind:::all:en:meati:sa:ascottcornichealkhobar:0:gbp:0:::",
+     "phone": "013 845 9700",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdimhoIvUyi4Txp07fEDbBF9rIJEb5bKbWu1YESLUe6_655CZaega3oV-8_xjxNMEu6ZznXIuGBJ8K9gElcM9kocyMyKyuNnmeihD8LYMYrv_NZ9TwO33XNbd1om_acFesIixPS2Q=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Hilton Al Khobar King Fahd Causeway",
+     "place_id": "ChIJs9OTZADDST4RCIVcUb72FT8",
+     "data_id": "0x3e49c3006493d3b3:0x3f15f6be515c8508",
+     "latlng": [
+      26.2213756,
+      50.2130801
+     ],
+     "rating": 4.7,
+     "reviews": 4637,
+     "price": "$83",
+     "type": "Hotel",
+     "address": "3828 King Fahd Bin Abdulaziz Rd, Al Hamra, 6368, Al Khobar 34628",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.hilton.com/en/hotels/dmmkfhi-hilton-al-khobar-king-fahd-causeway/?SEO_id=GMB-EMEA-HI-DMMKFHI",
+     "phone": "013 806 4666",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdANVDoN-AbmInBi2uj_PU4zuzuJ9bdIoeRpwua9Igs5JyHgKY8imxJkxcTZ972Rj1ZJDcnNO4LIwAZTagBRLMDKjAWszJO8j0XDqe99mmcVa2uE5fYiv1znjtdJX2HOTEgr9ZOd9XBDaSW=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Hilton Garden Inn Al Khobar",
+     "place_id": "ChIJFSvmiC7mST4RKx3i3rP0cZw",
+     "data_id": "0x3e49e62e88e62b15:0x9c71f4b3dee21d2b",
+     "latlng": [
+      26.3069441,
+      50.1757877
+     ],
+     "rating": 4.2,
+     "reviews": 4435,
+     "price": "$60",
+     "type": "Hotel",
+     "address": "King Saud Bin Abdulaziz Rd, Olaya, Al Khobar 34447",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.hilton.com/en/hotels/dhaakgi-hilton-garden-inn-al-khobar/?SEO_id=GMB-EMEA-GI-DHAAKGI",
+     "phone": "9200 20064",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdHAysLzSIEtB3MzIzkhwfJF6YK6ZrUS74KpE06jugr6Tgw9TNZDsdy5Nk_CYVXyYE1vVLihpmDmvX6SthKI96uqSp8Nly5gFYbUeZwSPfSFu84tBE8fWAEoYkicc06w9RSoqaj=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Somerset Downtown Al Khobar by The Ascott Limited",
+     "place_id": "ChIJE5xX6ifDST4R3iGbkcQgagI",
+     "data_id": "0x3e49c327ea579c13:0x26a20c4919b21de",
+     "latlng": [
+      26.302208,
+      50.213604
+     ],
+     "rating": 4.7,
+     "reviews": 4103,
+     "price": "NZ$215",
+     "type": "Hotel",
+     "address": "District, Unit No. 7657, 3082 Prince Faisal Ibn Fahd Road - Al Bandariyah, Al Khobar 34424",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.discoverasr.com/en/somerset-serviced-residence/saudi-arabia/somerset-downtown-al-khobar?utm_source=google&utm_medium=maps&utm_campaign=hq-google-maps-alwayson--all-en-meati-sa-somersetdowntownalkhobar--gbp&--&cid=map::gg::hq:ind:::all:en:meati:sa:somersetdowntownalkhobar:0:gbp:0:::",
+     "phone": "013 831 4000",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeXB_7IJNaPY2kE4ribmv30ktNFzmnyHNfPUBlIMBAch88yLAWqlD3eMzIUthZA5cFrc_zZM6MkjwMnQjdoQ0_F4N0feHjPdv-IG1eXoEjPy8ftzuMZFNSVfPPgA_cOjbw1TswlKcxtZxY=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Warwick Al Khobar",
+     "place_id": "ChIJo4MuSTHoST4RB6Em491glZw",
+     "data_id": "0x3e49e831492e83a3:0x9c9560dde326a107",
+     "latlng": [
+      26.299630099999998,
+      50.220900099999994
+     ],
+     "rating": 4.2,
+     "reviews": 4036,
+     "price": "$96",
+     "type": "Hotel",
+     "address": "Prince Musaid Street, Al Khobar Al Shamalia, Al Khobar 34425",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.warwickhotels.com/warwick-al-khobar/?utm_source=google&utm_medium=local&utm_campaign=seo",
+     "phone": "013 831 3900",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfege-2w5IomFmqaWdo50RNpmGmTer1EJhALEXDZaZIYxBvmdITTVigWQK8mkDmKSZu2u5LWNVyEKl2jRZHBfjh1IFzdMxQEbxD_fYgtWldosjKQCdtXXeJJv0VIXKbgcn3FIkVp8ktLc94=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "منتجع بودل جاردينيا",
+     "place_id": "ChIJoRg8bj3bST4RsKbImhURe-A",
+     "data_id": "0x3e49db3d6e3c18a1:0xe07b11159ac8a6b0",
+     "latlng": [
+      26.2986875,
+      50.199687499999996
+     ],
+     "rating": 4.2,
+     "reviews": 3281,
+     "price": "$68",
+     "type": "Serviced apartment",
+     "address": "75XX+FV, Al Aqrabiyah, بن عبد العزيز, , 7792 3961 الامير حمود, Al Khobar 34446",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": "011 829 5900",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeZjsnDpkaprQVJeNo5mFRnsLXqi34YN7EjFqcjsnCizpt04dWegSha-AM-_EVQtJJylqWESGomWkch-HxoABuGZlpPVeYK5uYquX-jYdYK92yuTItoY2vqWdUG4W3twrUQW2PYQA=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "نافيتي ورويك الخبر",
+     "place_id": "ChIJLSfNbIPCST4R7-sif_vyefM",
+     "data_id": "0x3e49c2836ccd272d:0xf379f2fb7f22ebef",
+     "latlng": [
+      26.2720256,
+      50.216036599999995
+     ],
+     "rating": 4.1,
+     "reviews": 3268,
+     "price": "NZ$92",
+     "type": "Hotel",
+     "address": "Bin AbdulAziz Street, Prince Turki, Al Khobar 50251",
+     "hours": null,
+     "open_state": null,
+     "website": "http://www.warwickhotels.com/",
+     "phone": "013 897 1799",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc2hgngyZQWqUWDhZmAVsTs6q8alieLj1bB7khN23ub9MYVifEor4aiiboZeVS26JdPeoC4O26JnJ3JJrH4ELG4BUp_2DH8mTs-j_u52VxsZCqNbn9C-NyIeNT9XnCbVczLmJLQ=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Radisson Hotel Al Khobar",
+     "place_id": "ChIJJ7E5HOnoST4RcjDT5VUmEzg",
+     "data_id": "0x3e49e8e91c39b127:0x38132655e5d33072",
+     "latlng": [
+      26.3292204,
+      50.2110043
+     ],
+     "rating": 4,
+     "reviews": 3255,
+     "price": "NZ$186",
+     "type": "Hotel",
+     "address": "Bin Abdulaziz Road, Al Rawabi District, King Faisal, Al Khobar 34421",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.radissonhotels.com/en-us/hotels/radisson-al-khobar?cid=a:se+b:gmb+c:emea+i:local+e:rad+d:mea+h:SAKHO1",
+     "phone": "013 810 0800",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf2X5VkPQjs-0OgZ5NFRidDV9_qpa6KAaC0dVMgtweVNB-kz4ZbRUG62Q8qUydyWcFlNpJb9V7CZ4u8aLhZBlmyPCZXj_9dgEqAWA15a_HHbNWFTnOYzmCtosNUZeUoaEWybdaLvJ2Hx20F=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Normas Hotel",
+     "place_id": "ChIJA6wBRIPCST4RCjfLZOrhAlc",
+     "data_id": "0x3e49c2834401ac03:0x5702e1ea64cb370a",
+     "latlng": [
+      26.2706947,
+      50.2149885
+     ],
+     "rating": 4.1,
+     "reviews": 2798,
+     "price": "NZ$99",
+     "type": "Hotel",
+     "address": "Prince Abdulelah St, Aldugheither Village, Al Khobar 34611",
+     "hours": null,
+     "open_state": null,
+     "website": "https://normashotel.com/",
+     "phone": "9200 05228",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfVgdPIRAEMNVQ3cusC45EYN6HOGDtJ-r9Y8uxX9JIPQ-fiu4jboBYq90Es-STj-NjqFkDIzrRDDI9RQt3zgotcerX-X0UIo3a_IGF8trXsxVXQqpXcVKxXRS45JBWs5_5FpvBswg=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "The proud hotel",
+     "place_id": "ChIJqaF4-d7DST4RTnClPYVfIig",
+     "data_id": "0x3e49c3def978a1a9:0x28225f853da5704e",
+     "latlng": [
+      26.2108134,
+      50.196318
+     ],
+     "rating": 4.3,
+     "reviews": 2270,
+     "price": "NZ$90",
+     "type": "Hotel",
+     "address": "Abdullah Ibn Thahlan St, Al Khuzama, Al Khobar 34718",
+     "hours": null,
+     "open_state": null,
+     "website": "https://proudhotel.com/",
+     "phone": "013 802 9000",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLewIt-M_0Z2SkG-T7zPtDoaDK14B_Ng51BjbejKU0HwX4jjhNLFEfYxblj8ciRRv-aFU8zSOyiDx51EHWduF3J2LJX8tIcCI4OPRx71r5iifO1nmXAQs57KVDnKeCwsG86siUOW=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Holiday Inn & Suites Al Khobar by IHG",
+     "place_id": "ChIJcdoHzQzoST4R0ue8I1QV0Tk",
+     "data_id": "0x3e49e80ccd07da71:0x39d1155423bce7d2",
+     "latlng": [
+      26.2946538,
+      50.1705508
+     ],
+     "rating": 4.3,
+     "reviews": 1823,
+     "price": "$79",
+     "type": "Hotel",
+     "address": "Dist, Olaya, 2532 Khadim Al Haramain Ash Sharifain Rd, Al Khobar 34448",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.ihg.com/holidayinn/hotels/gb/en/al-khobar/dhasa/hoteldetail?cm_mmc=GoogleMaps-_-HI-_-SA-_-DHASA",
+     "phone": "013 829 5999",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcBTxNOgt6AC3Bmk7kKTkZ2ioOtC3h-FJvwXhNrEri5F9k7nUvVnTenaLA-kytn6uIpPiVfXyMXar0SP1JW3fKRIP9yzfAiyyIF7oymco8Epf0FUUbvnCrQi5ZIwxRyWjIDsRcfsg=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Dar Rayhaan by Rotana",
+     "place_id": "ChIJs9ObsmfpST4R101jWScuUpc",
+     "data_id": "0x3e49e967b29bd3b3:0x97522e2759634dd7",
+     "latlng": [
+      26.283987,
+      50.199931199999995
+     ],
+     "rating": 4.6,
+     "reviews": 1552,
+     "price": "$62",
+     "type": "Hotel",
+     "address": "76M2+H2R, Custodian of The Two Holy Mosques Rd, Madinat Al Umal, Al Khobar 34443",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.rotana.com/rayhaanhotelandresorts/kingdomofsaudiarabia/alkhobar/darrayhaanbyrotana",
+     "phone": "013 845 2999",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe8Z0kcE44sEkaMLBRfxtvHHHgMS7jmn8-hodrWeXpQ8cfx2vmPB_HRnZ0YVdJRuweufhLDXjNiknD5YOsnD8fPRp9zLPNreqUsIdA9BCFwr7dEXRtVkK7_6fYHtP0qEWv1uVDGBw=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Enala Hotel Khobar",
+     "place_id": "ChIJp3kt6NPFST4R5WXVEsSDIjQ",
+     "data_id": "0x3e49c5d3e82d79a7:0x342283c412d565e5",
+     "latlng": [
+      26.1770893,
+      50.1875265
+     ],
+     "rating": 4.3,
+     "reviews": 1466,
+     "price": "$36",
+     "type": "Hotel",
+     "address": "55GP+VX8, 617, Al Tahliyah, Al Khobar 34715",
+     "hours": null,
+     "open_state": null,
+     "website": "https://dyafa.sa/",
+     "phone": "055 408 0650",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLchGI146QhUnd_H5fwM_G5ybJ7w9t_IXW6P-IzWIyMHlG0HRwol9pvv5kz-V4wdOrvPSZJWwZg6NGWYJqPQVMyyM2Mf0dvf_x7CpMwU3N4EPzLR63yRXPQZ37yXGU4UW2pvciwdO-StHJsM=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Marriott Executive Apartments Al Khobar",
+     "place_id": "ChIJWfoCZBLpST4R9WQceBmXeYc",
+     "data_id": "0x3e49e9126402fa59:0x87799719781c64f5",
+     "latlng": [
+      26.298175999999998,
+      50.2001797
+     ],
+     "rating": 4.6,
+     "reviews": 1174,
+     "price": "$151",
+     "type": "Hotel",
+     "address": "District, Building 7791, Prince Hammoud Bin Abdul Aziz Street., Al Aqrabiyah, Al Khobar 31952",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.marriott.com/en-us/hotels/dmmka-marriott-executive-apartments-al-khobar/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
+     "phone": "013 848 1400",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdlxxF7iGycMAe_2Yr5_oppVTAyHG0QEcqn-B8QQUCyL515jI5GBTtk5BNw36WoyEcTqa61cdtcrwVJgOHQ0FauLA_BHjgZspsG_y8QIt_UiLldBym2Bf_1HeaOA7yA1HhZdMfC94ULZcM=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Hilton Garden Inn Al Khobar King Fahd Causeway",
+     "place_id": "ChIJlVTdawDDST4R0mB5L0tZY9I",
+     "data_id": "0x3e49c3006bdd5495:0xd263594b2f7960d2",
+     "latlng": [
+      26.2306909,
+      50.212866899999995
+     ],
+     "rating": 4.7,
+     "reviews": 892,
+     "price": "$67",
+     "type": "Hotel",
+     "address": "King Fahd Bin Abdulaziz Rd, Al Hamra, Al Khobar 34628",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.hilton.com/en/hotels/dmmfcgi-hilton-garden-inn-al-khobar-king-fahd-causeway/?SEO_id=GMB-EMEA-GI-DMMFCGI",
+     "phone": "9200 35725",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfAzBMMAtWRDBNhHpXb0tU7Odn3O7YLBFeb7onao-W_wIKDWoj8sukQqQQZgDTEcIH_GMOyeQZy6K5EPaDBkFiJRNqUwQ9BVhIrjuRdIbWYWnqpzkRonfdqYZjefHfiK4stX7AD-2fJawdU=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "MORA HOTEL فندق مورا",
+     "place_id": "ChIJa2XF47jDST4RKEkmdXe7aE0",
+     "data_id": "0x3e49c3b8e3c5656b:0x4d68bb7775264928",
+     "latlng": [
+      26.235583899999998,
+      50.216302299999995
+     ],
+     "rating": 4.1,
+     "reviews": 812,
+     "price": "$57",
+     "type": "Hotel",
+     "address": "حي الخور, EEAB2303، 2303 الشاطئ، 8159, Al Khobar 34614",
+     "hours": null,
+     "open_state": null,
+     "website": "https://morahotel.bookmystay.io/?utm_source=gmb&utm_campaign=website_buttton",
+     "phone": "055 352 0999",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfs5bfBwpDvKI0b_nDgyzmMhfrf-pEniR9-8UlZVd6hWcoNCXd32it1J9mcbd8nqryRgCuMhQVsc8UCxzo2Bspp1jxoDPlbKnaNz9NJVgkQ8a7PKgaZiUGvB8eBH-pfpAX6IDotaQ=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "بيست ليفل",
+     "place_id": "ChIJs8sRxgbDST4R9NnWiEGcbjk",
+     "data_id": "0x3e49c306c611cbb3:0x396e9c4188d6d9f4",
+     "latlng": [
+      26.2336875,
+      50.1950625
+     ],
+     "rating": 4.2,
+     "reviews": 794,
+     "price": "$49",
+     "type": "Serviced apartment",
+     "address": "65MW+F2, 2077 King Khalid Rd، حي الحمراء, 7755, Al Khobar 34628",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": "013 346 2855",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfhfnEWDphjymLPQrGPTA5zC4hNZX8PqyWoVOWmIXgMGQkz-7KoApR-WDDSzgTTx5mz98kpM2V_3RmLCCfqojiSCesE0sPqTRIuoYJbpvDkWkj78jFbolRpyRZNk-iC6Eo9rvuJqCslbM5F=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Kara Hotel فندق كارا",
+     "place_id": "ChIJYVBnwdrDST4RhKEHD_toAy8",
+     "data_id": "0x3e49c3dac1675061:0x2f0368fb0f07a184",
+     "latlng": [
+      26.274031899999997,
+      50.215466
+     ],
+     "rating": 4.5,
+     "reviews": 731,
+     "price": "$39",
+     "type": "Hotel",
+     "address": "Prince Abdulmajeed St, Aldugheither Village, Al Khobar 34611",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.swiftbook.io/inst/#home?propertyId=381NfkKcZtSBTJ0mm8LNr1YTY0NDE=&JDRN=Y&checkIn=2026-10-08&checkOut=2026-10-09&currency=SAR&adult=2&child=0&source=mapresults&utm_source=GoogleListing&utm_medium=free&utm_campaign=GoogleListing&m_currency=SAR",
+     "phone": "056 539 0902",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfMOy8LOmfYwguM4FhhxVZ3VMZ7oGF_ihf5ghiD7huvwrz2RVOByd_l1wmtRjXkjnIpRexCvJzs9MINQc_zxMYIfB6pJVZ-J7qyINZJMfqhOXh50e2VyHM8jpZ-54U3H6tTG4vf=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Safwat alkhobar hotel",
+     "place_id": "ChIJYy4S-SvmST4RpiwN6n9D8Bo",
+     "data_id": "0x3e49e62bf9122e63:0x1af0437fea0d2ca6",
+     "latlng": [
+      26.3064778,
+      50.1782019
+     ],
+     "rating": 4,
+     "reviews": 710,
+     "price": "$53",
+     "type": "Hotel",
+     "address": "حي, جوار عبداللطيف جميل, Olaya, Al Khobar 31952",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.safwatalkhobar.com/",
+     "phone": "059 179 4208",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcwoOpJHRofFaG1r6Fxis0YVLXkh9XmI8E-LdESXbCvN-iDfjXATDRDjQkDCYUKeNGQQG-rS0XGgZkfDYglIj7TStBomRCFDZTX26gh1vEwGZKcbCCs6EPd1q7WtI7OOAciC6SbFy7GTKU=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Ramada Encore by Wyndham Al Khobar Corniche",
+     "place_id": "ChIJI4FXXjvpST4RlJrUKxtR9V4",
+     "data_id": "0x3e49e93b5e578123:0x5ef5511b2bd49a94",
+     "latlng": [
+      26.309189099999998,
+      50.2144644
+     ],
+     "rating": 4.4,
+     "reviews": 503,
+     "price": "NZ$131",
+     "type": "Hotel",
+     "address": "King salama Road, Al Bandariyah, Al Khobar 34423",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.wyndhamhotels.com/ramada/khobar-saudi-arabia/ramada-encore-al-khobar-king-salman-road/overview?CID=LC:wmcic5n98gs1g0r:52450&iata=00093796",
+     "phone": "9200 13215",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdZ0pUHEW4z-AyPxZclATVZDvwhL7TG91XSh6Jc_DCCJMWgy3rT3yUtmv2YpdrzYhCjFnhfPzUFs8gFc_U-8TuLZMs55oEIcBM6un0ZPZrGW6z0cC6Cm5caYT7h-9A_fVv6GbWCf5xw8yzI=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "SAS Residence & Hotel",
+     "place_id": "ChIJU_52KwDnST4RXApQjRHXEgY",
+     "data_id": "0x3e49e7002b76fe53:0x612d7118d500a5c",
+     "latlng": [
+      26.303173599999997,
+      50.1741969
+     ],
+     "rating": 4.2,
+     "reviews": 466,
+     "price": "$43",
+     "type": "Serviced accommodation",
+     "address": "EKJA2902, 7647, Al Khobar 34447",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": "013 897 4444",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf1YDAZd20lM6UErimAInyOO3Sv_VKgAoKVK6Nniq74bw3mfnDJdJOx4cfzV02LNfVmnwNNzQ8J-p7Xyx5yZNO09lbXiaYeXHG5H3yJoF_cdKlXg3D-uhU5TLWPqY7t7zCzUX3fQAVY2R0=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Sand Rose Suite Hotel",
+     "place_id": "ChIJ-Yh9GjboST4RBnYc3oxcsUc",
+     "data_id": "0x3e49e8361a7d88f9:0x47b15c8cde1c7606",
+     "latlng": [
+      26.2949196,
+      50.2185752
+     ],
+     "rating": 4.1,
+     "reviews": 350,
+     "price": "$37",
+     "type": "Extended stay hotel",
+     "address": "3651 Prince Talal St, Al Khobar Al Shamalia, Al Khobar 34425",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.booking.com/hotel/sa/wrd-lrml-llshqq-lfndqy.html",
+     "phone": "056 829 7047",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW3pzB2-Hh2UmfZ7ha2k2CEN1EuXbUAhkQFFwLKFz1tkCFnjDq5_XP0_lhrmvEKwiwysVSE8JieskDMAiHiLqT4zFI-fr-GpUFT6XymwSLwHYT3IYunRPK-ul7GbniR4-_He5FMa6aJ6tUx9RS_he9ecQ3rd9H-3WgM_oSvW4S59HHQdzOGvUZSRRg=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "قمر البحر",
+     "place_id": "ChIJQ6SaBgDDST4R8da5eRTCLQo",
+     "data_id": "0x3e49c300069aa443:0xa2dc21479b9d6f1",
+     "latlng": [
+      26.2344108,
+      50.211734899999996
+     ],
+     "rating": 4.1,
+     "reviews": 316,
+     "price": "NZ$89",
+     "type": "Extended stay hotel",
+     "address": "EEDD3718, 7844 Ruqa'a St, 3718, Al Khobar 34628",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.booking.com/Share-GkxJN4",
+     "phone": "013 346 2507",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd_g46QAz2s4M2vBF8a_LdmQcgvMl1sjK6sb96sLonY4f5WYMNXT7KCBsn-9Wkd1fcpOdTlXfGIg8rDdl1IJitH5MPvho4KC3X_wlvrVkAsMnFSVw_O0nYcD2kT23-fI2NHsk8skU1EOt5d=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Novotel Dhahran Hotel & Residences",
+     "place_id": "ChIJIVkUhnbnST4RyJuyI2i_ThA",
+     "data_id": "0x3e49e77686145921:0x104ebf6823b29bc8",
+     "latlng": [
+      26.317093999999997,
+      50.142767
+     ],
+     "rating": 4.8,
+     "reviews": 208,
+     "price": "$83",
+     "type": "Hotel",
+     "address": "KFUPM, 3917, 7443, Dhahran 31261",
+     "hours": null,
+     "open_state": null,
+     "website": "https://all.accor.com/lien_externe.svlt?goto=fiche_hotel&code_hotel=B6G6&merchantid=seo-maps-SA-B6G6&sourceid=aw-cen&utm_medium=seo%20maps&utm_source=google%20Maps&utm_campaign=seo%20maps",
+     "phone": "013 512 8080",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcqC-bvJekGnVa_8Ph56LgVJHKb6TIHO7rykRW99-hPIs7lkHmwJCc3cPOvLVB1pBizfwkO_XckDBSMAdcDBNd8l7hVlG0_COIZO2Fihjb5ppJ4-xFBL57OuStqvLflwsvowcJ8REChqtDw=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "فندق هيلز",
+     "place_id": "ChIJkxLmYADDST4RskXS9VKyhTc",
+     "data_id": "0x3e49c30060e61293:0x3785b252f5d245b2",
+     "latlng": [
+      26.2033919,
+      50.2124528
+     ],
+     "rating": 4.8,
+     "reviews": 149,
+     "price": "$89",
+     "type": "Hotel",
+     "address": "بن سعود, طريق الملك فهد بن عبدالعزيز, Al Khobar 34714",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": "053 004 0029",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeUQsKwZZhUuFI5L6BHU1GszNGfc_boC2tl1xUs0RnddRr5XB_ddDFn4vBrKAaTi954OkVneDKSFKkiboVD-UZRNmfAecJWXuMaiy9eht6GClhG_JCGi3AwqvVhgcSP1bhg1vm3BS3HiBg=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "دلو للشقق المخدومة",
+     "place_id": "ChIJV5QhVTznST4R3_YSY00ccjM",
+     "data_id": "0x3e49e73c55219457:0x33721c4d6312f6df",
+     "latlng": [
+      26.2938336,
+      50.1792758
+     ],
+     "rating": 4.7,
+     "reviews": 58,
+     "price": "$34",
+     "type": "Hotel",
+     "address": "حى, Olaya, شارع 6 أ خلف كارفور الراشد مول, Al Khobar 31952",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": "013 663 6888",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdPTQKcKKoM4PWNsPSjXUbk22B1j_iaCnk95CmEdWZf45xkGefM4vOb7-tT94QQl3ycaqAJLowb3yOHjySvIFBO8ZZ8aUf50FBC1bDEQqmrRyiKSRfSozI7aMZ0oTZ02M46O7IkbRGFohQ3=w1000-h1000-c-n",
+     "permanently_closed": false
+    }
+   ]
+  },
   "attraction": {
    "ours": 7,
    "google": 18,
@@ -15,7 +4347,7 @@
      "ours": "khb-corniche",
      "ours_name": "كورنيش الخبر",
      "score": 1.0,
-     "km": 1.3,
+     "km": 0.91,
      "google": {
       "kind": "attraction",
       "name": "Khobar Corniche",
@@ -49,22 +4381,22 @@
     {
      "ours": "khb-water-tower",
      "ours_name": "برج مياه الخبر",
-     "score": 0.62,
-     "km": 1.38,
+     "score": 1.0,
+     "km": 0.01,
      "google": {
       "kind": "attraction",
-      "name": "Al Khobar Northern Corniche",
-      "place_id": "ChIJj2PzAbLpST4RXfPQsbf8zUo",
-      "data_id": "0x3e49e9b201f3638f:0x4acdfcb7b1d0f35d",
+      "name": "Khobar Water Tower",
+      "place_id": "ChIJ__-_rrHpST4RMuEaMl4Snkc",
+      "data_id": "0x3e49e9b1aebfffff:0x479e125e321ae132",
       "latlng": [
-       26.306751,
-       50.2274732
+       26.307893099999998,
+       50.231879899999996
       ],
-      "rating": 4.6,
-      "reviews": 4274,
+      "rating": 4.5,
+      "reviews": 1858,
       "price": null,
-      "type": "State park",
-      "address": "864G+PX5, Corniche Rd, Alkurnaish, Al Khobar 34413",
+      "type": "Tourist attraction",
+      "address": "Corniche Rd, Alkurnaish, Al Khobar 34413",
       "hours": {
        "thursday": "Open 24 hours",
        "friday": "Open 24 hours",
@@ -77,7 +4409,7 @@
       "open_state": "Open 24 hours",
       "website": null,
       "phone": null,
-      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfhVL0ntBOukFImpmWyBUnxG6guVBDOBOeFHIB1GKX5caByd3O0MNnfk93laFLJ5o8T3dk6_GNlV4Gu5aNQKObR5feemMrNryP3hysAi4BRExQPQG9itkh3leW3QXrwImxEDrF8=w1000-h1000-c-n",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdtu1yKLoGCZplYwQG5FihOFPHDqzgH3QBCYkM1l0V0y1UwFvoHKKDlipTWKEAYgaFKNQVrrGpAfzsSWTp-F1EkBIjcV0NCHlVtWiQ9D7hQDqNxJ5k3k_yNsjduHWF9n4LSbiQh8Q=w1000-h1000-c-n",
       "permanently_closed": false
      }
     },
@@ -85,7 +4417,7 @@
      "ours": "khb-ithra",
      "ours_name": "إثراء — مركز الملك عبدالعزيز الثقافي العالمي",
      "score": 0.95,
-     "km": 0.49,
+     "km": 0.04,
      "google": {
       "kind": "attraction",
       "name": "King Abdulaziz Center for World Culture - Ithra",
@@ -119,7 +4451,22 @@
    ],
    "closed": [],
    "pin_conflicts": [],
-   "near_check": [],
+   "near_check": [
+    {
+     "ours": "khb-ajdan",
+     "ours_name": "ممشى أجدان",
+     "google_name": "Oah Yamal Restaurant",
+     "m": 121,
+     "score": 0.42
+    },
+    {
+     "ours": "khb-ajdan",
+     "ours_name": "ممشى أجدان",
+     "google_name": "مقهى ومحمصة كوفيكا",
+     "m": 88,
+     "score": 0.35
+    }
+   ],
    "unmatched_ours": [
     "khb-scitech",
     "khb-ajdan",
@@ -233,6 +4580,35 @@
      "website": null,
      "phone": null,
      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeQNvO-oBP8giqsLirv1QJsm6amlJie33zOeYN6o1iOivVw0IAf363ds6Gu4IjSfNSmgDtUkgeTmP0gZdqed86oboUYPF_mqEfaG-GRdymMqkiPgaUn5TL0-W8MtCrQxw0PkNJf=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "Al Khobar Northern Corniche",
+     "place_id": "ChIJj2PzAbLpST4RXfPQsbf8zUo",
+     "data_id": "0x3e49e9b201f3638f:0x4acdfcb7b1d0f35d",
+     "latlng": [
+      26.306751,
+      50.2274732
+     ],
+     "rating": 4.6,
+     "reviews": 4274,
+     "price": null,
+     "type": "State park",
+     "address": "864G+PX5, Corniche Rd, Alkurnaish, Al Khobar 34413",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfhVL0ntBOukFImpmWyBUnxG6guVBDOBOeFHIB1GKX5caByd3O0MNnfk93laFLJ5o8T3dk6_GNlV4Gu5aNQKObR5feemMrNryP3hysAi4BRExQPQG9itkh3leW3QXrwImxEDrF8=w1000-h1000-c-n",
      "permanently_closed": false
     },
     {
@@ -388,5 +4764,5 @@
    ]
   }
  },
- "searches_used_now": 1
+ "searches_used_now": 0
 }
