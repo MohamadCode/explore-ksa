@@ -24,20 +24,6 @@
   --radius: 6px;
   --head: 112px;          /* sticky header height (brand row + city tabs) */
 }
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --salt: #0d1719; --paper: #132124; --ink: #e3ebe9; --ink-2: #93a6a7; --rule: #26383b;
-    --sea: #6fbcc7; --sea-wash: #173236; --roshan: #d69b6c; --land: #1c2b2c; --water: #0f2f37;
-    --ok: #6cc08c; --warn: #e0a257; --bad: #e98276; --seg-food: #caa15a; --seg-act: #7fb3a3; --seg-move: #8f9ba6;
-    color-scheme: dark;
-  }
-}
-:root[data-theme="dark"] {
-  --salt: #0d1719; --paper: #132124; --ink: #e3ebe9; --ink-2: #93a6a7; --rule: #26383b;
-  --sea: #6fbcc7; --sea-wash: #173236; --roshan: #d69b6c; --land: #1c2b2c; --water: #0f2f37;
-  --ok: #6cc08c; --warn: #e0a257; --bad: #e98276; --seg-food: #caa15a; --seg-act: #7fb3a3; --seg-move: #8f9ba6;
-  color-scheme: dark;
-}
 
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
@@ -397,44 +383,6 @@ input[type="range"] { width: 100%; accent-color: var(--sea); }
 @media (max-width: 1240px) { .brand-sub { display: none; } }
 @media (max-width: 1000px) { .nav a { padding: 6px 7px; font-size: .9rem; } }
 
-/* ---------- city themes
-   Jeddah: Red Sea teal + roshan wood (the original palette) · Makkah: the black of the Kiswa + its gold ·
-   Madinah: the green of the Green Dome + marble white · Riyadh: Kingdom Centre's night steel + Najdi mud ·
-   Dammam: Gulf navy + dhow teak · Khobar: Water Tower blue + Corniche sunset ·
-   Abha: Rijal Almaa stone red + Al-Qatt yellow, fog-grey sky · Taif: Taif rose + leaf green. */
-:root { --hero-a: #e3eeee; --hero-b: #f3f5f3; --sk-ink: var(--sea); --sk-fill: var(--paper); --gold: #b88a2e; --dome: #2f8a57; --kaaba: #161616; }
-:root[data-city="makkah"] { --salt: #f7f4ec; --paper: #fffdf8; --ink: #1d1a14; --ink-2: #6a6152; --rule: #e1d9c6; --sea: #2a2620; --sea-wash: #efe6cf;
-  --roshan: #94701c; --land: #ece5d6; --water: #d6dfe0; --seg-food: #b98a3e; --seg-act: #7d7464; --hero-a: #ece2c6; --hero-b: #f7f4ec; --sk-ink: #2a2620; --gold: #c4972f; }
-:root[data-city="madinah"] { --salt: #f2f6f1; --paper: #ffffff; --ink: #14241b; --ink-2: #56685d; --rule: #d5e0d7; --sea: #1d6a44; --sea-wash: #dcebe1;
-  --roshan: #9a7536; --land: #e7e6dc; --water: #d3e2e0; --seg-act: #5e8f74; --hero-a: #d8eadf; --hero-b: #f2f6f1; --sk-ink: #1d6a44; --dome: #2f9a5f; }
-:root[data-city="riyadh"] { --salt: #f5f3ef; --paper: #ffffff; --ink: #161c26; --ink-2: #5d6573; --rule: #dcd9d2; --sea: #2f4a75; --sea-wash: #e0e6f0;
-  --roshan: #a35f2b; --land: #ebe2d3; --water: #d4dde6; --seg-act: #6f86a8; --hero-a: #dfe5ee; --hero-b: #f1e7d8; --sk-ink: #2f4a75; }
-:root[data-city="dammam"] { --salt: #f1f4f6; --paper: #ffffff; --ink: #122230; --ink-2: #566776; --rule: #d4dde4; --sea: #1a4e6e; --sea-wash: #dae6ef;
-  --roshan: #8a5a2c; --land: #e9e4da; --water: #c9dde8; --hero-a: #d3e3ee; --hero-b: #f1f4f6; --sk-ink: #1a4e6e; }
-:root[data-city="khobar"] { --salt: #f2f5f8; --paper: #ffffff; --ink: #142233; --ink-2: #576779; --rule: #d6dee8; --sea: #2366a5; --sea-wash: #dde8f4;
-  --roshan: #bf5a2a; --land: #ece6dc; --water: #c8dcef; --hero-a: #fbe3d2; --hero-b: #dbe8f5; --sk-ink: #2366a5; }
-:root[data-city="abha"] { --salt: #f6f3f1; --paper: #ffffff; --ink: #241a17; --ink-2: #6d5f5a; --rule: #e2d8d3; --sea: #8c3b2a; --sea-wash: #f1e1da;
-  --roshan: #b07a12; --land: #ebe5dd; --water: #d5dfe3; --seg-act: #a2685c; --hero-a: #efe0d6; --hero-b: #e3ebee; --sk-ink: #8c3b2a; }
-:root[data-city="taif"] { --salt: #f7f2f4; --paper: #ffffff; --ink: #26161d; --ink-2: #6e5a63; --rule: #e6d6dd; --sea: #a3375e; --sea-wash: #f4dfe7;
-  --roshan: #4d7a3a; --land: #ebe6df; --water: #d6e0e2; --seg-act: #b06f88; --hero-a: #f5dde6; --hero-b: #e6efe1; --sk-ink: #a3375e; }
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) { --hero-a: #13282b; --hero-b: #0d1719; --sk-fill: #132124; --kaaba: #050505; }
-  :root:not([data-theme="light"])[data-city="makkah"] { --salt: #12110e; --paper: #1b1915; --ink: #ece6d8; --ink-2: #a89f8c; --rule: #332e25; --sea: #d6b25a; --sea-wash: #2c2718;
-    --roshan: #e2c278; --land: #201d17; --water: #142228; --hero-a: #262013; --hero-b: #12110e; --sk-ink: #d6b25a; --sk-fill: #1b1915; }
-  :root:not([data-theme="light"])[data-city="madinah"] { --salt: #0e1612; --paper: #14201a; --ink: #e3ece6; --ink-2: #94a89b; --rule: #24362c; --sea: #6cc595; --sea-wash: #173027;
-    --roshan: #d6ae6c; --land: #19251f; --water: #0f2a2c; --hero-a: #13291f; --hero-b: #0e1612; --sk-ink: #6cc595; --sk-fill: #14201a; }
-  :root:not([data-theme="light"])[data-city="riyadh"] { --salt: #0f131a; --paper: #161c25; --ink: #e4e8ef; --ink-2: #97a1b1; --rule: #283141; --sea: #8eb0e4; --sea-wash: #1c2840;
-    --roshan: #dc9a62; --land: #1c2027; --water: #121e2c; --hero-a: #172238; --hero-b: #0f131a; --sk-ink: #8eb0e4; --sk-fill: #161c25; }
-  :root:not([data-theme="light"])[data-city="dammam"] { --salt: #0d151b; --paper: #132029; --ink: #e2eaf0; --ink-2: #93a5b3; --rule: #243644; --sea: #72b4dc; --sea-wash: #16303f;
-    --roshan: #d5a06c; --land: #18232b; --water: #0e2a3b; --hero-a: #122b3b; --hero-b: #0d151b; --sk-ink: #72b4dc; --sk-fill: #132029; }
-  :root:not([data-theme="light"])[data-city="khobar"] { --salt: #0e141b; --paper: #141d27; --ink: #e3e9f0; --ink-2: #95a3b3; --rule: #263444; --sea: #7fb2ea; --sea-wash: #1a2d44;
-    --roshan: #ee9a6a; --land: #19212a; --water: #102840; --hero-a: #2a1d1a; --hero-b: #102135; --sk-ink: #7fb2ea; --sk-fill: #141d27; }
-  :root:not([data-theme="light"])[data-city="abha"] { --salt: #15100e; --paper: #1e1714; --ink: #eee4df; --ink-2: #ab9b94; --rule: #3a2c27; --sea: #e39a82; --sea-wash: #35211b;
-    --roshan: #e8b24a; --land: #221b18; --water: #12202a; --hero-a: #2e1d18; --hero-b: #15100e; --sk-ink: #e39a82; --sk-fill: #1e1714; }
-  :root:not([data-theme="light"])[data-city="taif"] { --salt: #160e12; --paper: #1f151a; --ink: #f0e4e9; --ink-2: #ae9aa3; --rule: #3a2a31; --sea: #ec8fb0; --sea-wash: #3a1d29;
-    --roshan: #9cc47e; --land: #221a1e; --water: #12202a; --hero-a: #2f1824; --hero-b: #160e12; --sk-ink: #ec8fb0; --sk-fill: #1f151a; }
-}
-
 /* ---------- hero: the city's landmarks as a line drawing */
 .hero { background: linear-gradient(180deg, var(--hero-a), var(--hero-b)); border-bottom: 1px solid var(--rule); margin-top: calc(-1 * clamp(20px, 4vw, 44px)); margin-bottom: clamp(20px, 3vw, 36px); overflow: hidden; }
 .hero-in { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); align-items: end; gap: var(--gap); min-height: 170px; }
@@ -486,17 +434,6 @@ input[type="range"] { width: 100%; accent-color: var(--sea); }
 .city-card .cc-sky { display: block; height: 54px; overflow: hidden; color: var(--sk-ink); margin-bottom: 4px; }
 .city-card .cc-sky svg { height: 54px; width: auto; max-width: 100%; }
 /* each city card wears its own city's colours */
-.city-card[data-theme-city="makkah"] { --sk-ink: #2a2620; --sea: #2a2620; --gold: #c4972f; }
-.city-card[data-theme-city="madinah"] { --sk-ink: #1d6a44; --sea: #1d6a44; }
-.city-card[data-theme-city="riyadh"] { --sk-ink: #2f4a75; --sea: #2f4a75; }
-.city-card[data-theme-city="jeddah"] { --sk-ink: #0c5b69; --sea: #0c5b69; }
-.city-card[data-theme-city="dammam"] { --sk-ink: #1a4e6e; --sea: #1a4e6e; }
-.city-card[data-theme-city="khobar"] { --sk-ink: #2366a5; --sea: #2366a5; }
-.city-card[data-theme-city="abha"] { --sk-ink: #8c3b2a; --sea: #8c3b2a; --roshan: #b07a12; }
-.city-card[data-theme-city="taif"] { --sk-ink: #a3375e; --sea: #a3375e; --roshan: #4d7a3a; }
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) .city-card { --sk-ink: var(--ink-2) !important; --sea: var(--ink) !important; }
-}
 
 /* ---------- page heads (places / food / stay / transport) */
 .page-head { background: linear-gradient(180deg, var(--hero-a), var(--hero-b)); border-bottom: 1px solid var(--rule); margin-top: calc(-1 * clamp(20px, 4vw, 44px)); margin-bottom: 18px; }
@@ -675,16 +612,6 @@ input[type="range"] { width: 100%; accent-color: var(--sea); }
 .pano-meta { font-size: .75rem; color: var(--roshan); }
 .pano-city a:hover .pano-name, .pano-city a:focus-visible .pano-name { color: var(--sk-ink); }
 .pano-city a:hover .pano-sky { border-bottom-color: var(--sk-ink); }
-.pano-city[data-theme-city="makkah"] { --sk-ink: #2a2620; --gold: #c4972f; }
-.pano-city[data-theme-city="madinah"] { --sk-ink: #1d6a44; }
-.pano-city[data-theme-city="riyadh"] { --sk-ink: #2f4a75; }
-.pano-city[data-theme-city="jeddah"] { --sk-ink: #0c5b69; }
-.pano-city[data-theme-city="dammam"] { --sk-ink: #1a4e6e; }
-.pano-city[data-theme-city="khobar"] { --sk-ink: #2366a5; }
-.pano-city[data-theme-city="abha"] { --sk-ink: #8c3b2a; --sea: #8c3b2a; --roshan: #b07a12; }
-.pano-city[data-theme-city="taif"] { --sk-ink: #a3375e; --sea: #a3375e; --roshan: #4d7a3a; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .pano-city { --sk-ink: var(--ink-2) !important; } }
-:root[data-theme="dark"] .pano-city { --sk-ink: var(--ink-2) !important; }
 .ksa-cols { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--gap); }
 .ksa-cols .how { margin-top: 14px; }
 .src-list { margin: 14px 0 0; padding-inline-start: 1.2em; display: grid; gap: 8px; color: var(--ink); font-size: var(--s-1); line-height: 1.8; }
@@ -692,21 +619,4 @@ input[type="range"] { width: 100%; accent-color: var(--sea); }
 @media (max-width: 760px) { .ksa-cols { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 520px) { .pano { grid-template-columns: repeat(2, minmax(0, 1fr)); } .ksa-composer { grid-template-columns: minmax(0, 1fr); } .pano-sky { height: 64px; } }
 
-/* ---------- the theme button (data-theme="dark") repeats every system-dark rule above */
-:root[data-theme="dark"] { --hero-a: #13282b; --hero-b: #0d1719; --sk-fill: #132124; --kaaba: #050505; }
-:root[data-theme="dark"][data-city="makkah"] { --salt: #12110e; --paper: #1b1915; --ink: #ece6d8; --ink-2: #a89f8c; --rule: #332e25; --sea: #d6b25a; --sea-wash: #2c2718;
-    --roshan: #e2c278; --land: #201d17; --water: #142228; --hero-a: #262013; --hero-b: #12110e; --sk-ink: #d6b25a; --sk-fill: #1b1915; }
-:root[data-theme="dark"][data-city="madinah"] { --salt: #0e1612; --paper: #14201a; --ink: #e3ece6; --ink-2: #94a89b; --rule: #24362c; --sea: #6cc595; --sea-wash: #173027;
-    --roshan: #d6ae6c; --land: #19251f; --water: #0f2a2c; --hero-a: #13291f; --hero-b: #0e1612; --sk-ink: #6cc595; --sk-fill: #14201a; }
-:root[data-theme="dark"][data-city="riyadh"] { --salt: #0f131a; --paper: #161c25; --ink: #e4e8ef; --ink-2: #97a1b1; --rule: #283141; --sea: #8eb0e4; --sea-wash: #1c2840;
-    --roshan: #dc9a62; --land: #1c2027; --water: #121e2c; --hero-a: #172238; --hero-b: #0f131a; --sk-ink: #8eb0e4; --sk-fill: #161c25; }
-:root[data-theme="dark"][data-city="dammam"] { --salt: #0d151b; --paper: #132029; --ink: #e2eaf0; --ink-2: #93a5b3; --rule: #243644; --sea: #72b4dc; --sea-wash: #16303f;
-    --roshan: #d5a06c; --land: #18232b; --water: #0e2a3b; --hero-a: #122b3b; --hero-b: #0d151b; --sk-ink: #72b4dc; --sk-fill: #132029; }
-:root[data-theme="dark"][data-city="khobar"] { --salt: #0e141b; --paper: #141d27; --ink: #e3e9f0; --ink-2: #95a3b3; --rule: #263444; --sea: #7fb2ea; --sea-wash: #1a2d44;
-    --roshan: #ee9a6a; --land: #19212a; --water: #102840; --hero-a: #2a1d1a; --hero-b: #102135; --sk-ink: #7fb2ea; --sk-fill: #141d27; }
-:root[data-theme="dark"][data-city="abha"] { --salt: #15100e; --paper: #1e1714; --ink: #eee4df; --ink-2: #ab9b94; --rule: #3a2c27; --sea: #e39a82; --sea-wash: #35211b;
-    --roshan: #e8b24a; --land: #221b18; --water: #12202a; --hero-a: #2e1d18; --hero-b: #15100e; --sk-ink: #e39a82; --sk-fill: #1e1714; }
-:root[data-theme="dark"][data-city="taif"] { --salt: #160e12; --paper: #1f151a; --ink: #f0e4e9; --ink-2: #ae9aa3; --rule: #3a2a31; --sea: #ec8fb0; --sea-wash: #3a1d29;
-    --roshan: #9cc47e; --land: #221a1e; --water: #12202a; --hero-a: #2f1824; --hero-b: #160e12; --sk-ink: #ec8fb0; --sk-fill: #1f151a; }
-:root[data-theme="dark"] .city-card { --sk-ink: var(--ink-2) !important; --sea: var(--ink) !important; }
 :root[data-theme="dark"] .lf-area .t { background: rgba(20,28,30,.88); color: #e8eeee; }

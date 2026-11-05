@@ -140,6 +140,7 @@
     $$("[data-i18n-ph]").forEach((el) => { el.placeholder = pick(L, el.dataset.i18nPh); });
     $$("[data-i18n-aria]").forEach((el) => { el.setAttribute("aria-label", pick(L, el.dataset.i18nAria)); });
     $("#foot").innerHTML = L.foot;
+    paintCredits();
   }
   // ------------------------------------------------------------------ light / dark
   // The device setting decides until the visitor presses the button; then the choice is remembered.
@@ -148,6 +149,7 @@
   function paintThemeBtn() {
     const b = $("#theme-btn"), dark = themeNow() === "dark", label = dark ? T().themeToLight : T().themeToDark;
     if (!b) return;
+    document.documentElement.dataset.mode = dark ? "dark" : "light";
     b.classList.toggle("is-dark", dark);
     b.setAttribute("aria-label", label); b.title = label;
     const meta = document.querySelector('meta[name="color-scheme"]');
@@ -186,6 +188,7 @@
   }
   function renderView() {
     const v = state.view, sec = LIST_VIEWS[v] ? "explore" : v;
+    document.body.dataset.view = v;
     $$(".view").forEach((s) => { s.hidden = s.dataset.view !== sec; });
     $$(".nav a, .tabbar a").forEach((a) => { if (a.dataset.view === v) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
     document.documentElement.dataset.city = v === "ksa" ? "ksa" : state.city;
@@ -213,6 +216,31 @@
   }
 
   // ------------------------------------------------------------------ city chrome (theme, tabs, titles, links)
+  /* A real photo leads the hero only where a licensed landscape one exists (Wikimedia Commons, with its credit);
+     everywhere else the illustrated scene stands in. */
+  /* One curated Wikimedia Commons photo per city (static/city-photos.js: file, author and licence come from Commons).
+     It leads the hero, fills the page banners and the city cards; the illustrated scene underneath stands in if it fails to load. */
+  const CP = window.EJ_CITY_PHOTOS || {};
+  const cpImg = (slug, cls, pos) => (CP[slug] ? `<img class="${cls}" src="${esc(CP[slug].src)}" alt="" loading="lazy" decoding="async" style="object-position:${esc(pos || CP[slug].pos || "50% 50%")}" onerror="this.remove()">` : "");
+  const cpCredit = (slug) => {
+    const x = CP[slug]; if (!x) return "";
+    return `${esc(T().photoBy(x.author))} · ${x.license_url ? `<a href="${esc(x.license_url)}" target="_blank" rel="noopener">${esc(x.license)}</a>` : esc(x.license)} · <a href="${esc(x.page)}" target="_blank" rel="noopener">Wikimedia Commons</a>`;
+  };
+  function paintHeroPhoto(slug) {
+    const img = $("#hero-img"), cr = $("#hero-credit"), x = CP[slug];
+    img.hidden = true; cr.hidden = true; img.onload = img.onerror = null;
+    if (!x) { img.removeAttribute("src"); return; }
+    img.style.objectPosition = x.pos || "50% 50%";
+    img.onload = () => { if (state.city === slug) { img.hidden = false; cr.hidden = false; } };
+    img.onerror = () => { img.hidden = true; cr.hidden = true; };
+    img.src = x.src;
+    cr.innerHTML = cpCredit(slug);
+  }
+  function paintCredits() {
+    const el = $("#foot-credits"); if (!el) return;
+    const list = Object.keys(CP).map((s) => `<li><a href="${esc(CP[s].page)}" target="_blank" rel="noopener">${esc(s === "ksa" ? (EN() ? "Kingdom" : "المملكة") : cityName(CITIES[s]))}</a>: ${esc(CP[s].author)}, ${esc(CP[s].license)}</li>`).join("");
+    el.innerHTML = list ? `<strong>${EN() ? "City photos (Wikimedia Commons)" : "صور المدن (ويكيميديا كومنز)"}</strong><ul>${list}</ul>` : "";
+  }
   function renderCityChrome() {
     const c = C(), L = T();
     document.documentElement.dataset.city = c.slug;
@@ -223,8 +251,16 @@
     $$(".nav a, .tabbar a, a.brand").forEach((a) => { a.href = hashFor(a.dataset.view); });
     $$("[data-go]").forEach((a) => { a.href = hashFor(a.dataset.go); });
     $$("[data-i18n]").forEach((el) => { const v = pick(L, el.dataset.i18n); if (typeof v === "function") el.textContent = v(cityName()); });
-    const sky = EJSkyline(c.slug, L.skyAlt(cityName()));
-    $("#skyline").innerHTML = sky; $("#ex-skyline").innerHTML = sky; $("#tr-skyline").innerHTML = sky;
+    const art = EJScene.hero(c.slug);
+    const banner = art + cpImg(c.slug, "scene-photo");
+    $("#scene").innerHTML = art; $("#ex-skyline").innerHTML = banner; $("#tr-skyline").innerHTML = banner;
+    $$("#hero, .page-head").forEach((el) => { el.dataset.sky = c.slug; });
+    paintHeroPhoto(c.slug);
+    const hero = $("#hero"); hero.classList.remove("enter"); void hero.offsetWidth; hero.classList.add("enter");
+    $("#hero-cities").innerHTML = CITY_ORDER.map((s) => {
+      const x = CITIES[s];
+      return `<button type="button" data-city="${s}" aria-pressed="${s === state.city}"><span class="hc-art" data-sky="${s}" aria-hidden="true">${EJScene.tile(s + "-strip", s)}${cpImg(s, "tile-photo")}</span><span class="hc-name">${esc(EN() ? x.name_en : x.name_ar)}</span></button>`;
+    }).join("");
     $("#h-region").textContent = cf(c, "region") || "";
     $("#h-city").textContent = cityName();
     $("#h-coord").textContent = cf(c, "coord");
@@ -259,6 +295,7 @@
   // ------------------------------------------------------------------ country home
   function renderKsa() {
     const L = T(), K = L.ksa;
+    $("#ksa-scene").innerHTML = EJScene.hero("ksa") + cpImg("ksa", "scene-photo");
     $("#ksa-h").textContent = K.h; $("#ksa-lede").textContent = K.lede;
     $("#ksa-label").textContent = K.label; $("#ksa-input").placeholder = K.ph;
     $("#ksa-tries").innerHTML = CITY_ORDER.slice(0, 4).map((s) => {
@@ -269,7 +306,7 @@
     $("#ksa-cities").innerHTML = CITY_ORDER.map((s) => {
       const x = CITIES[s];
       return `<li class="pano-city" data-theme-city="${s}"><a href="${hashFor("home", s)}">
-        <span class="pano-sky" aria-hidden="true">${EJSkyline(s, "")}</span>
+        <span class="pano-art" data-sky="${s}" aria-hidden="true">${EJScene.tile(s, s)}${cpImg(s, "tile-photo")}</span>
         <span class="pano-name">${esc(EN() ? x.name_en : x.name_ar)}</span><span class="pano-en">${esc(EN() ? x.name_ar : x.name_en)}</span>
         <span class="pano-line">${esc(cf(x, "headline"))}</span>
         <span class="pano-meta">${L.cnt.attraction(x.counts.attractions)} · ${L.cnt.food(x.counts.restaurants)} · ${L.cnt.hotel(x.counts.hotels)}</span></a></li>`;
@@ -295,8 +332,8 @@
       ["places", L.cnt.attraction(attrs.length)], ["food", L.cnt.food(rests.length)],
       ["stay", L.cnt.hotel(hotels.length)], ["transport", L.transportCount((c.transport || []).length)],
     ];
-    $("#sections").innerHTML = secs.map(([v, n]) => `<li class="sec sec-${v}"><a href="${hashFor(v)}"><span class="sec-ico" aria-hidden="true">${ICONS[v]}</span>
-      <span class="sec-t">${esc(L.nav[v])}</span><span class="sec-d">${esc(L.secDesc[v])}</span><span class="sec-n">${esc(n)}</span></a></li>`).join("");
+    $("#sections").innerHTML = secs.map(([v, n], i) => `<li class="sec sec-${v}" data-sky="${c.slug}"><a href="${hashFor(v)}"><span class="sec-art" aria-hidden="true">${cpImg(c.slug, "tile-photo", ["18% 50%", "50% 25%", "82% 55%", "50% 85%"][i])}</span><span class="sec-art sec-art2" aria-hidden="true">${cpImg(c.slug, "tile-photo", ["78% 40%", "20% 70%", "30% 30%", "75% 20%"][i])}</span><span class="sec-ico" aria-hidden="true">${ICONS[v]}</span>
+      <span class="sec-body"><span class="sec-t">${esc(L.nav[v])}</span><span class="sec-d">${esc(L.secDesc[v])}</span><span class="sec-n">${esc(n)}</span></span></a></li>`).join("");
 
     $("#areas-list").innerHTML = areas.map((a, i) => {
       const own = attrs.filter((x) => x.area_id === a.id);
@@ -307,10 +344,11 @@
       const picks = own.slice(0, 3).map((x) => `<button type="button" class="linkish" data-place="${x.id}">${esc(nm(x))}</button>`).join(EN() ? ", " : "، ");
       const meta = [own.length ? L.cnt.attraction(own.length) : "", food ? L.cnt.food(food) : "", hc ? L.cnt.hotel(hc) : ""].filter(Boolean).join(" · ");
       const leadList = lead ? `<ul class="lead-list">${own.map((x) => `<li><button type="button" class="linkish" data-place="${x.id}">${esc(nm(x))}</button><span>${esc(whyOf(x) || descOf(x))}</span></li>`).join("")}</ul>` : "";
-      return `<li class="area${lead ? " lead" : ""}${pic ? " has-photo" : ""}">
+      return `<li class="area${lead ? " lead" : ""}${pic ? " has-photo" : ""}" data-sky="${c.slug}">
+        ${pic ? "" : `<div class="area-art" aria-hidden="true">${EJScene.tile(a.id, c.slug)}</div>`}
         ${pic ? `<figure class="area-photo"><button type="button" data-place="${pic.id}" aria-label="${esc(nm(pic))}"><img src="${esc(pic.photo_url)}" alt="" loading="lazy"></button>
           <figcaption><span>${bidi(nm(pic))}</span><small>${photoCredit(pic)}</small></figcaption></figure>` : ""}
-        <div class="area-top"><span class="area-n">${i + 1}</span><h3 class="area-name"><a href="${hashFor("places")}" data-area="${a.id}">${esc(areaName(a.id))}</a></h3></div>
+        <div class="area-top"><h3 class="area-name"><a href="${hashFor("places")}" data-area="${a.id}">${esc(areaName(a.id))}</a></h3></div>
         <p class="area-lede">${esc(EN() ? a.lede_en || a.lede_ar : a.lede_ar)}</p>
         <p class="area-meta">${meta}</p>
         ${lead ? leadList : picks ? `<p class="area-picks">${esc(L.startWith)} ${picks}</p>` : ""}
@@ -349,7 +387,7 @@
     $("#city-cards").innerHTML = CITY_ORDER.map((s) => {
       const x = CITIES[s];
       return `<li class="city-card${s === state.city ? " current" : ""}" data-theme-city="${s}"><button type="button" data-city="${s}">
-        <span class="cc-sky" aria-hidden="true">${EJSkyline(s, "")}</span>
+        <span class="cc-art" data-sky="${s}" aria-hidden="true">${EJScene.tile(s, s)}${cpImg(s, "tile-photo")}</span>
         <span class="cc-top"><span class="cc-name">${esc(EN() ? x.name_en : x.name_ar)}</span><span class="cc-en">${esc(EN() ? x.name_ar : x.name_en)}</span></span>
         <span class="cc-line">${esc(cf(x, "headline"))}</span>
         <span class="cc-meta">${L.cnt.attraction(x.counts.attractions)} · ${L.cnt.food(x.counts.restaurants)} · ${L.cnt.hotel(x.counts.hotels)}</span>
@@ -863,7 +901,7 @@
     paintThemeBtn();
     if (darkQuery) darkQuery.addEventListener?.("change", paintThemeBtn);
     document.addEventListener("click", (e) => {
-      const t = e.target.closest("button[data-city],[data-try],[data-place],[data-area],[data-day],[data-step],[data-tier],[data-food],[data-filter],[data-mode]");
+      const t = e.target.closest("button[data-city],[data-try],[data-place],[data-area],[data-day],[data-step],[data-tier],[data-food],[data-filter],#tr-mode [data-mode]");
       if (!t) return;
       if (t.dataset.city) { e.preventDefault(); if (state.view === "ksa") { location.hash = hashFor("home", t.dataset.city); return; } if (t.dataset.city !== state.city) { location.hash = hashFor(t.closest("#city-cards") ? "home" : state.view, t.dataset.city); } return; }
       if (t.dataset.try) { goPlan(t.dataset.try); return; }

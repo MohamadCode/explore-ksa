@@ -6,11 +6,13 @@
 <title>اكتشف المملكة العربية السعودية · Explore Kingdom of Saudi Arabia</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Noto+Naskh+Arabic:wght@400;600&family=Reem+Kufi:wght@500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300..600&family=Noto+Sans+Arabic:wght@300..700&display=swap">
 <link rel="stylesheet" href="/static/vendor/leaflet/leaflet.css">
 <link rel="stylesheet" href="/static/styles.css">
+<link rel="stylesheet" href="/static/design.css">
 <script>/* light / dark chosen with the header button (else the device setting) — set before paint, no flash */
-try { var t = localStorage.getItem("ksa-theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}</script>
+try { var t = localStorage.getItem("ksa-theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}
+document.documentElement.dataset.mode = document.documentElement.dataset.theme || (window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");</script>
 </head>
 <body>
 <!--APP-->
@@ -41,18 +43,26 @@ try { var t = localStorage.getItem("ksa-theme"); if (t === "light" || t === "dar
 <main id="main">
   <!-- ============================== COUNTRY HOME (first page for new visitors) -->
   <section class="view" id="view-ksa" data-view="ksa" hidden>
-    <div class="wrap ksa">
-      <div class="ksa-hero">
-        <h1 class="display ksa-h" id="ksa-h"></h1>
-        <p class="ksa-lede" id="ksa-lede"></p>
-        <form class="ksa-composer" id="ksa-composer" autocomplete="off">
-          <label class="sr" for="ksa-input" id="ksa-label"></label>
-          <textarea id="ksa-input" rows="2"></textarea>
-          <button class="btn btn-primary" type="submit" data-i18n="go"></button>
-        </form>
-        <ul class="tries-list ksa-tries" id="ksa-tries"></ul>
+    <div class="hero hero-ksa" data-sky="ksa">
+      <div class="scene" id="ksa-scene" aria-hidden="true"></div>
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="wrap hero-in">
+        <div class="hero-copy">
+          <h1 class="hero-city ksa-h" id="ksa-h"></h1>
+          <p class="hero-headline" id="ksa-lede"></p>
+          <form class="composer ksa-composer" id="ksa-composer" autocomplete="off">
+            <label class="sr" for="ksa-input" id="ksa-label"></label>
+            <div class="composer-row">
+              <textarea id="ksa-input" rows="1"></textarea>
+              <button class="btn btn-primary" type="submit" data-i18n="go"></button>
+            </div>
+            <div class="tries"><ul class="tries-list ksa-tries" id="ksa-tries"></ul></div>
+          </form>
+        </div>
       </div>
-      <h2 class="sr" id="ksa-cities-h"></h2>
+    </div>
+    <div class="wrap ksa">
+      <h2 class="h2 ksa-cities-h" id="ksa-cities-h"></h2>
       <ol class="pano" id="ksa-cities" aria-labelledby="ksa-cities-h"></ol>
       <div class="ksa-cols">
         <section><h2 class="h3" id="ksa-how-h"></h2><ol class="how" id="ksa-how"></ol></section>
@@ -63,37 +73,40 @@ try { var t = localStorage.getItem("ksa-theme"); if (t === "light" || t === "dar
 
   <!-- ============================== HOME -->
   <section class="view" id="view-home" data-view="home">
-    <div class="hero">
+    <div class="hero" id="hero" data-sky="jeddah">
+      <div class="scene" id="scene" aria-hidden="true"></div>
+      <img class="hero-img" id="hero-img" alt="" hidden>
+      <div class="hero-shade" aria-hidden="true"></div>
       <div class="wrap hero-in">
-        <div class="hero-name">
-          <p class="hero-region" id="h-region"></p>
-          <p class="hero-city" id="h-city"></p>
+        <div class="hero-copy">
+          <h1 class="hero-city" id="h-city"></h1>
+          <p class="hero-meta"><span id="h-region"></span><span class="dot" aria-hidden="true"></span><span class="coord" id="h-coord"></span></p>
+          <p class="hero-headline" id="h-headline"></p>
+          <form class="composer" id="home-composer" autocomplete="off">
+            <label class="composer-label" for="home-input" id="home-label"></label>
+            <div class="composer-row">
+              <textarea id="home-input" rows="1" data-i18n-ph="homePh"></textarea>
+              <button class="btn btn-primary" type="submit" data-i18n="go"></button>
+            </div>
+            <div class="tries">
+              <ul class="tries-list" id="home-tries"></ul>
+            </div>
+          </form>
         </div>
-        <div class="skyline" id="skyline"></div>
+        <nav class="hero-cities" id="hero-cities" data-i18n-aria="cityAria"></nav>
+        <p class="hero-credit" id="hero-credit" hidden></p>
       </div>
     </div>
-    <div class="opening wrap">
-      <div class="opening-text">
-        <p class="coord" id="h-coord"></p>
-        <h1 class="display" id="h-headline"></h1>
+
+    <section class="intro wrap" aria-label="map">
+      <div class="intro-text">
         <p class="lede" id="h-lede"></p>
-        <form class="composer" id="home-composer" autocomplete="off">
-          <label class="composer-label" for="home-input" id="home-label"></label>
-          <div class="composer-row">
-            <textarea id="home-input" rows="2" data-i18n-ph="homePh"></textarea>
-            <button class="btn btn-primary" type="submit" data-i18n="go"></button>
-          </div>
-          <div class="tries">
-            <span class="tries-label" data-i18n="try"></span>
-            <ul class="tries-list" id="home-tries"></ul>
-          </div>
-        </form>
       </div>
-      <figure class="opening-map">
+      <figure class="intro-map">
         <div class="map" id="home-map" role="img"></div>
         <figcaption class="map-cap" id="home-map-cap"></figcaption>
       </figure>
-    </div>
+    </section>
 
     <section class="band wrap" aria-labelledby="h-sec">
       <header class="band-head">
@@ -149,13 +162,13 @@ try { var t = localStorage.getItem("ksa-theme"); if (t === "light" || t === "dar
 
   <!-- ============================== PLACES / FOOD / STAY (one list + map view) -->
   <section class="view" id="view-explore" data-view="explore" hidden>
-    <div class="page-head">
+    <div class="page-head" data-sky="jeddah">
+      <div class="scene scene-sm" id="ex-skyline" aria-hidden="true"></div>
       <div class="wrap page-head-in">
         <div>
           <h1 class="h2" id="ex-title"></h1>
           <p class="band-note" id="ex-note"></p>
         </div>
-        <div class="skyline skyline-sm" id="ex-skyline" aria-hidden="true"></div>
       </div>
     </div>
     <div class="wrap explore">
@@ -184,13 +197,13 @@ try { var t = localStorage.getItem("ksa-theme"); if (t === "light" || t === "dar
 
   <!-- ============================== TRANSPORT -->
   <section class="view" id="view-transport" data-view="transport" hidden>
-    <div class="page-head">
+    <div class="page-head" data-sky="jeddah">
+      <div class="scene scene-sm" id="tr-skyline" aria-hidden="true"></div>
       <div class="wrap page-head-in">
         <div>
           <h1 class="h2" id="tr-title"></h1>
           <p class="band-note" data-i18n="pages.transport.note"></p>
         </div>
-        <div class="skyline skyline-sm" id="tr-skyline" aria-hidden="true"></div>
       </div>
     </div>
     <div class="wrap transport">
@@ -296,6 +309,7 @@ try { var t = localStorage.getItem("ksa-theme"); if (t === "light" || t === "dar
 
 <footer class="foot wrap">
   <p id="foot"></p>
+  <div class="foot-credits" id="foot-credits"></div>
   <p class="mode" id="mode-note"></p>
 </footer>
 
@@ -311,7 +325,8 @@ try { var t = localStorage.getItem("ksa-theme"); if (t === "light" || t === "dar
 <script src="/static/vendor/leaflet/leaflet.js"></script>
 <script src="/static/data.js"></script>
 <script src="/static/i18n.js"></script>
-<script src="/static/skylines.js"></script>
+<script src="/static/scenes.js"></script>
+<script src="/static/city-photos.js"></script>
 <script src="/static/engine.js"></script>
 <script src="/static/map.js"></script>
 <script src="/static/app.js"></script>
