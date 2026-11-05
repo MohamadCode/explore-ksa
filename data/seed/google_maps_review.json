@@ -1,0 +1,36 @@
+{
+ "_how": "A person's decisions on the Google Maps comparison (data/raw/google_maps_<city>.json, from collect.google_maps_serp). 'reject' = an automatic match that is wrong (our id -> why). 'same' = one of our places that Google lists under another name (our id -> Google place_id, why). 'skip' = a Google place that must not be added (place_id -> why). 'names' = a corrected name for a Google place (place_id -> {name, name_ar}). Pin corrections go in location_overrides.json as usual.",
+ "reject": {
+  "abha-r12": "Google's 'Fog Walkway' is the walkway, not Fog Coffee (1.4 km apart)",
+  "taif-r12": "'Meshraq Restaurant' is a different restaurant from Meteora; the names only share letters",
+  "taif-h05": "Google's 'مطعم رماج' is a restaurant, our place is Ramaj Hotel",
+  "taif-h06": "'Vender Hotel' is not Lavender Hotel (570 m apart, different names)"
+ },
+ "same": {
+  "abha-h04": {
+   "place_id": "ChIJizMxgShX4xURIhFkjKrcpQk",
+   "why": "W Suites written in Arabic (دبليو سويتس), 12 m from our pin"
+  },
+  "taif-r09": {
+   "place_id": "ChIJ-yMe8jyJ6RURnAvcgm3xXd0",
+   "why": "Restaurant Kinda = مطاعم كندة, 40 m from our pin"
+  },
+  "abha-h01": {
+   "place_id": "ChIJY74OfwBV4xURBZq-vBdGG-8",
+   "why": "Braira Hotel: same name; Google's pin has the same latitude as the Visit Saudi pin to 6 decimals but a longitude 16 km east, in the hotel's district (Visit Saudi longitude is wrong)"
+  },
+  "taif-h05": {
+   "place_id": "ChIJ3aVrUdiJ6RURxMG2Ox21MSE",
+   "why": "Remaj Hotel = فندق رماج, 20 m from our pin"
+  }
+ },
+ "skip": {
+  "ChIJY9xjgOhV4xURCoz4rIbIDHY": "Jorry Elite is the building that holds Ala Bali and La Scene, which we already list"
+ },
+ "names": {
+  "ChIJ3yIeZRiJ6RURjTACbcgLSRQ": {
+   "name_ar": "مبشور الطائف",
+   "why": "Google's Arabic title carries a note ('no other branches') after the name"
+  }
+ }
+}

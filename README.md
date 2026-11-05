@@ -24,7 +24,7 @@ The script creates a private Python environment, installs Flask, starts the serv
 ```bash
 pip install -r requirements.txt
 python app.py                 # http://localhost:5000
-python -m unittest -v         # 42 tests, incl. a 2,000-scenario planner sweep over all eight cities
+python -m unittest -v         # 51 tests, incl. a 2,000-scenario planner sweep over all eight cities
 ```
 
 **Showing it to colleagues on the same Wi-Fi:** the server prints a second address such as
@@ -55,13 +55,20 @@ Optional keys — copy `.env.example` to `.env`:
 | Madinah | 4 | 9 | 12 | 5 | OSM / Visit Saudi, checked |
 | Dammam | 3 | 6 | 7 | 6 | OSM / Visit Saudi, checked |
 | Al Khobar | 4 | 7 | 11 | 6 | OSM / Visit Saudi, checked |
-| Abha | 4 | 13 | 19 | 7 | Visit Saudi official pages + OSM |
-| Taif | 4 | 12 | 14 | 7 | Visit Saudi official pages + OSM |
+| Abha | 4 | 13 | 74 | 27 | Visit Saudi official pages + OSM + Google Maps |
+| Taif | 4 | 12 | 69 | 27 | Visit Saudi official pages + OSM + Google Maps |
 
 Official data (tasks T1–T4): every city shows the Ministry of Tourism's average hotel and serviced-apartment
 rate (H1 2026); 72 attractions link to their official Visit Saudi page; events carry officially announced dates
 with their source and a ticket button (webook or the official site). Sources: `docs/sources.md`.
 Location checks: `docs/data_verification.md`.
+
+Google Maps data (fallback for the official Places API, which needs a Google Cloud account we could not get in
+time): `collect/google_maps_serp.py` runs Google Maps searches through SerpApi from a GitHub Actions workflow
+(`.github/workflows/google-maps.yml`, key in the repository secret `SERPAPI_API_KEY`). It adds 55 restaurants
+and cafés and 20 hotels to each of Abha and Taif (rated 4.0 or more with 50+ reviews, still open, inside the
+city), and gives matched places of ours a rating, opening hours and a photo. A person's decisions are in
+`data/seed/google_maps_review.json`. The site credits every such rating and photo to Google Maps.
 
 Each city has its own areas, curated attractions with Arabic descriptions, annual events, restaurants,
 cafés and hotels across price tiers, its own example requests and ready-made days, and its own map.
@@ -69,7 +76,7 @@ Jeddah's data is unchanged from the original Jeddah build (byte-identical rows).
 
 **Honest limits:** every pin now comes from OpenStreetMap, an official Visit Saudi page, or a recorded
 decision with its evidence; places that could not be confirmed were removed rather than guessed
-(`docs/data_verification.md`). Abha and Taif pins rest mostly on Visit Saudi alone, because OSM is thin there.
+(`docs/data_verification.md`). Abha and Taif pins rest mostly on Visit Saudi alone, because OSM is thin there; Google Maps is now a second source for the places it matched.
 Prices are still estimates (`collect/pricing.py`) next to the Ministry's city average. Dammam, Madinah and
 Khobar lack some hotel tiers, so such requests fall back to the nearest available tier.
 
@@ -131,7 +138,7 @@ Schema = the report's ER diagram (CITY, ATTRACTION, HOTEL, RESTAURANT, USER, ITI
 4. **Re-balance** — lock one category (e.g. luxury hotel) or change the budget: the other categories are
    re-fitted and the reply lists exactly what changed. If it cannot fit, it says by how much.
 
-Tests (`tests/test_agent.py`, 42 tests): budget never exceeded when a plan is reported feasible; totals add up;
+Tests (`tests/test_agent.py`, 51 tests): budget never exceeded when a plan is reported feasible; totals add up;
 no duplicate stops; every stop is in the requested city; lunch stays near the morning stop; same request =
 same plan; city detection; LLM failure falls back; responses well under the 3 s requirement.
 

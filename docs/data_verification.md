@@ -73,6 +73,21 @@ in Khobar, 4 hotels in Dammam, and restaurants and hotels in Abha and Taif. Thei
 Restaurant, café and hotel decisions (81) are listed with their evidence in `data/seed/location_overrides.json`
 and in the `decision` column of `data/raw/location_report.csv`.
 
+## Third source: Google Maps (November 2026)
+
+`python -m collect.google_maps_serp` compared our Abha and Taif places with Google Maps (through SerpApi,
+26 searches). A place is matched when the names agree (words every place shares, like "restaurant" or the city,
+are ignored) and the pins are within 1.5 km. A person checked every match, conflict and nearby pair;
+the decisions and their reasons are in `data/seed/google_maps_review.json`.
+
+- 21 of our places matched, among them Zurna, Giorno, Joy Venue, Warwick Taif and Al-Kaaki Palace. They now
+  carry Google's pin, rating, review count, opening hours and photo.
+- **Braira Hotel (Abha)**: Google's pin has the same latitude as the Visit Saudi pin but a longitude 16 km
+  further east, in the hotel's district. The Visit Saudi longitude was wrong; Google's pin is used.
+- 4 automatic matches were wrong and rejected (Fog Coffee vs. the Fog Walkway, Meteora vs. Meshraq,
+  Ramaj Hotel vs. a restaurant of the same name, Lavender vs. Vender Hotel). Two places Google lists under
+  another name were matched by hand (W Suites, Kinda).
+
 ## Still open
 
 - 45 Abha/Taif places and one Dammam museum rest on a single source (the official Visit Saudi pin), because

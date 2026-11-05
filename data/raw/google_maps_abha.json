@@ -1,0 +1,4317 @@
+{
+ "city": "abha",
+ "kinds": {
+  "restaurant": {
+   "ours": 11,
+   "google": 64,
+   "coverage_pct": {
+    "rating": 100,
+    "hours": 84,
+    "thumbnail": 97,
+    "website": 53
+   },
+   "matched": [
+    {
+     "ours": "abha-r04",
+     "ours_name": "مطعم سدف",
+     "score": 0.95,
+     "km": 0.0,
+     "google": {
+      "kind": "restaurant",
+      "name": "سدف | Sadaf",
+      "place_id": "ChIJfwHYIBJV4xURRCNswmvlybo",
+      "data_id": "0x15e3551220d8017f:0xbac9e56bc26c2344",
+      "latlng": [
+       18.2337427,
+       42.5062125
+      ],
+      "rating": 4.1,
+      "reviews": 4168,
+      "price": null,
+      "type": "مطعم للإفطار",
+      "address": "6455 2973 طريق الملك عبد العزيز, الشرفية, أبها 62542",
+      "hours": {
+       "الخميس": "نعمل على مدار 24 ساعة",
+       "الجمعة": "١٢:٠٠–١١:٣٠ص, ١:٠٠م–١٢:٠٠ص",
+       "السبت": "نعمل على مدار 24 ساعة",
+       "الأحد": "نعمل على مدار 24 ساعة",
+       "الاثنين": "نعمل على مدار 24 ساعة",
+       "الثلاثاء": "نعمل على مدار 24 ساعة",
+       "الأربعاء": "نعمل على مدار 24 ساعة"
+      },
+      "open_state": "مفتوح على مدار الساعة",
+      "website": "https://sadfasir.com/",
+      "phone": null,
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdUuNUfs8kxfHtUohDGmF0fg52DIPbM4XzIFlLu5A5UmPffr0QcKJrPt-zpaYSMMmiv1t-3mMJtCiar2t8o5cslIe3veTNogc42WEwT3LXdPpYVU5la1LPvLo6M7KCKZXgZrRS1IZsrCIn8=w1000-h1000-c-n",
+      "permanently_closed": false
+     }
+    },
+    {
+     "ours": "abha-r05",
+     "ours_name": "مطعم Cello",
+     "score": 0.95,
+     "km": 0.03,
+     "google": {
+      "kind": "restaurant",
+      "name": "Cello Veranda",
+      "place_id": "ChIJSRKL4ZZX4xURZ6w_ZORjoLU",
+      "data_id": "0x15e35796e18b1249:0xb5a063e4643fac67",
+      "latlng": [
+       18.220682099999998,
+       42.469988
+      ],
+      "rating": 4,
+      "reviews": 1054,
+      "price": null,
+      "type": "Italian restaurant",
+      "address": "6FC9+GRM, Abha Al Jadidah, Abha 62512",
+      "hours": {
+       "thursday": "4:30–11:30 PM",
+       "friday": "4:30 PM–12 AM",
+       "saturday": "4:30 PM–12 AM",
+       "sunday": "4:30 PM–12 AM",
+       "monday": "4:30–11:30 PM",
+       "tuesday": "4:30–11:30 PM",
+       "wednesday": "4:30–11:30 PM"
+      },
+      "open_state": "Closed · Opens 4:30 PM",
+      "website": "https://mytable.sa/share/profile/793666",
+      "phone": "059 715 0864",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdURpa3kLY3LVv1dmS1PAdKw1Qz4gtwEeoA96_ISrdXMs3SAtotFSLwR3YIDQKKdogfxLRa_YIbC2a8uBOH3LW-IL4MGs3tA_5x0nqWYqdi1wXe2bLXO3bmcg9KntAKQoDYzzYH=w1000-h1000-c-n",
+      "permanently_closed": false
+     }
+    },
+    {
+     "ours": "abha-r06",
+     "ours_name": "مطعم على بالي",
+     "score": 0.94,
+     "km": 0.03,
+     "google": {
+      "kind": "restaurant",
+      "name": "Aala Bali Abha",
+      "place_id": "ChIJbe38WgBT4xURRfp9LZCKhkI",
+      "data_id": "0x15e353005afced6d:0x42868a902d7dfa45",
+      "latlng": [
+       18.2000742,
+       42.4993376
+      ],
+      "rating": 3.9,
+      "reviews": 983,
+      "price": null,
+      "type": "Lebanese restaurant",
+      "address": "5FXX+WRX, حديقة أبو خيال, Al Shifa, Abha 62521",
+      "hours": {
+       "thursday": "7–11 AM, 12:30 PM–12 AM",
+       "friday": "7–11 AM, 1 PM–12 AM",
+       "saturday": "7–11 AM, 12:30 PM–12 AM",
+       "sunday": "7–11 AM, 12:30 PM–12 AM",
+       "monday": "7–11 AM, 12:30 PM–12 AM",
+       "tuesday": "7–11 AM, 12:30 PM–12 AM",
+       "wednesday": "7–11 AM, 12:30 PM–12 AM"
+      },
+      "open_state": "Closed · Opens 7 AM",
+      "website": null,
+      "phone": "054 277 3279",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdgXt0HZipTs-kiUzK2JKtGmXEsueGcwNYY6UtElep1zaNgAxc-yh2OphxojWZ_WsecsyrEjM5biqyLpGKCNQEYNWBUFyI-HLLFYnOX4CaWDqsahvAgDpc2dkcuQMq8Rjce4DCaCtsFtVl-=w1000-h1000-c-n",
+      "permanently_closed": false
+     }
+    },
+    {
+     "ours": "abha-r07",
+     "ours_name": "مطعم كرمنا",
+     "score": 1.0,
+     "km": 0.34,
+     "google": {
+      "kind": "restaurant",
+      "name": "KARAMNA Abha",
+      "place_id": "ChIJcezOOgBV4xURgj28i3Z1REk",
+      "data_id": "0x15e355003aceec71:0x494475768bbc3d82",
+      "latlng": [
+       18.2561063,
+       42.491035499999995
+      ],
+      "rating": 4,
+      "reviews": 3781,
+      "price": null,
+      "type": "Lebanese restaurant",
+      "address": "7F4R+FF, Sky Village, Abha 62545",
+      "hours": {
+       "thursday": "1 PM–2 AM",
+       "friday": "1 PM–2 AM",
+       "saturday": "1 PM–2 AM",
+       "sunday": "1 PM–2 AM",
+       "monday": "1 PM–2 AM",
+       "tuesday": "1 PM–2 AM",
+       "wednesday": "1 PM–1 AM"
+      },
+      "open_state": "Closed · Opens 1 PM",
+      "website": "https://mymenus.site/menu/karamna-ksa/67d3f4cda8982?fbclid=PAQ0xDSwKKvK1leHRuA2FlbQIxMQABp_rb1R4l4yhwXeG_Od_zGC9AYgJYnFPWBfXHWUgXQu2LujTbGJ2CX7E4Xdfw_aem_2huJzcWs9G7PKne3n8pgvQ",
+      "phone": "050 800 0760",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcZn3UuPyf6xBWEx30_yxLVM7h0r82st5aK9JDOec7EBnn1MQwO2JSnDLC7GQ6Lp1I5V-M68Kre86xIlO9mWT5g22Z5ACkRs40X1n7Bayhnihw0h7o86GOGB0ZjpLmkWyXb8hE_sEalIKg=w1000-h1000-c-n",
+      "permanently_closed": false
+     }
+    },
+    {
+     "ours": "abha-r08",
+     "ours_name": "جوي فينيو",
+     "score": 1.0,
+     "km": 0.07,
+     "google": {
+      "kind": "restaurant",
+      "name": "Joy Venue Abha",
+      "place_id": "ChIJURUNOH5T4xURLVUB2Tgaidk",
+      "data_id": "0x15e3537e380d1551:0xd9891a38d901552d",
+      "latlng": [
+       18.1969238,
+       42.5075898
+      ],
+      "rating": 4.4,
+      "reviews": 12683,
+      "price": null,
+      "type": "Fine dining restaurant",
+      "address": "شارع بيض, Al Dabab, Abha 62522",
+      "hours": {
+       "thursday": "8 AM–1 AM",
+       "friday": "1 PM–1 AM",
+       "saturday": "8 AM–12 AM",
+       "sunday": "8 AM–12 AM",
+       "monday": "8 AM–12 AM",
+       "tuesday": "8 AM–12 AM",
+       "wednesday": "8 AM–12 AM"
+      },
+      "open_state": "Closed · Opens 8 AM",
+      "website": "http://joyvenue.net/",
+      "phone": "055 195 6675",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdmR2wHm6oMjqXoQCpZeoV-yJ5NVGt5RCrxTTALFS_ltFzcB8St3i6sZFJiA6KeoQf9WIq2vLjCKyyJ6IfxZmgB_fJ8lL5zogwKqClvAJVswd1N2jrYHeDnszjpd63o0JC5-oF3=w1000-h1000-c-n",
+      "permanently_closed": false
+     }
+    },
+    {
+     "ours": "abha-r09",
+     "ours_name": "زورنا",
+     "score": 0.95,
+     "km": 0.03,
+     "google": {
+      "kind": "restaurant",
+      "name": "ZURNA - زورنا",
+      "place_id": "ChIJr___dJar_BURyZRGeC5k874",
+      "data_id": "0x15fcab9674ffffaf:0xbef3642e784694c9",
+      "latlng": [
+       18.2407228,
+       42.607008799999996
+      ],
+      "rating": 4.4,
+      "reviews": 3866,
+      "price": null,
+      "type": "Restaurant",
+      "address": "King Fahd Rd, Al-Mozvin, Abha 62583",
+      "hours": {
+       "thursday": "6:30–10:30 AM, 12 PM–12 AM",
+       "friday": "6:30–10:30 AM, 12 PM–12 AM",
+       "saturday": "6:30–10:30 AM, 12 PM–12 AM",
+       "sunday": "6:30–10:30 AM, 12 PM–12 AM",
+       "monday": "6:30–10:30 AM, 12 PM–12 AM",
+       "tuesday": "6:30–10:30 AM, 12 PM–12 AM",
+       "wednesday": "6:30–10:30 AM, 12 PM–12 AM"
+      },
+      "open_state": "Closed · Opens 6:30 AM",
+      "website": "https://www.jorryelite.com/",
+      "phone": "054 377 9024",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfL1jBjuET8uowMJ_wjseAAjkyuIm25gSdGfvrLz62bGV2b23LhYjXXvyECL0l74rgxzyeBrKXfeRGuTbrygbAYvhX0Rawz7s4aUXT0003RgACirXHvUUWKvtGertbAR-9fsGwzZg=w1000-h1000-c-n",
+      "permanently_closed": false
+     }
+    }
+   ],
+   "closed": [],
+   "pin_conflicts": [],
+   "near_check": [
+    {
+     "ours": "abha-r02",
+     "ours_name": "مطعم باب التراث",
+     "google_name": "مطعم روستيكانا ابها",
+     "m": 52,
+     "score": 0.25
+    },
+    {
+     "ours": "abha-r02",
+     "ours_name": "مطعم باب التراث",
+     "google_name": "Abha Rose Hotel - Downtown Abha",
+     "m": 59,
+     "score": 0.17
+    },
+    {
+     "ours": "abha-r03",
+     "ours_name": "العريش",
+     "google_name": "مطعم روستيكانا ابها",
+     "m": 105,
+     "score": 0.1
+    },
+    {
+     "ours": "abha-r03",
+     "ours_name": "العريش",
+     "google_name": "Abha Rose Hotel - Downtown Abha",
+     "m": 71,
+     "score": 0.21
+    }
+   ],
+   "unmatched_ours": [
+    "abha-r01",
+    "abha-r02",
+    "abha-r03",
+    "abha-r10",
+    "abha-r11"
+   ],
+   "new": [
+    {
+     "kind": "restaurant",
+     "name": "Mahrani Restaurant",
+     "place_id": "ChIJJy56xohV4xURnejZdbLOzFA",
+     "data_id": "0x15e35588c67a2e27:0x50ccceb275d9e89d",
+     "latlng": [
+      18.217437099999998,
+      42.5225502
+     ],
+     "rating": 4.7,
+     "reviews": 10980,
+     "price": null,
+     "type": "Indian restaurant",
+     "address": "King Abdul Aziz Rd, الحزام, حى الربوة, Abha 62523",
+     "hours": {
+      "thursday": "12 PM–12:30 AM",
+      "friday": "12 PM–12:30 AM",
+      "saturday": "12 PM–12:30 AM",
+      "sunday": "12 PM–12:30 AM",
+      "monday": "12 PM–12:30 AM",
+      "tuesday": "12 PM–12:30 AM",
+      "wednesday": "12 PM–12:30 AM"
+     },
+     "open_state": "Closed · Opens 12 PM",
+     "website": "https://qrco.de/bcpj56",
+     "phone": "055 257 6655",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLftqBur2A8lyt8B5locDuxrmre4rLnkCROXIFpxNgYKQEGK_MpwWFIgS0E_KFPxTCJKl9RtYzZncE1QuuDjnp5w3m2tdOFfo2lwPP-51RdKOxBrsJ61yblndtv4hhwFynw4Rl8=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Indianights",
+     "place_id": "ChIJ6azJ0s9U4xURANdWKgJz4Jo",
+     "data_id": "0x15e354cfd2c9ace9:0x9ae073022a56d700",
+     "latlng": [
+      18.2277977,
+      42.5436287
+     ],
+     "rating": 4.2,
+     "reviews": 6975,
+     "price": null,
+     "type": "Indian restaurant",
+     "address": "مجمع رفالا بلازا, King Fahd Rd, Alarin, Abha 62528",
+     "hours": {
+      "thursday": "12:30 PM–1 AM",
+      "friday": "12:30 PM–1 AM",
+      "saturday": "12:30 PM–1 AM",
+      "sunday": "12:30 PM–1 AM",
+      "monday": "12:30 PM–1 AM",
+      "tuesday": "12:30 PM–1 AM",
+      "wednesday": "12:30 PM–1 AM"
+     },
+     "open_state": "Closed · Opens 12:30 PM",
+     "website": "https://sites.google.com/view/lialy-el-hend-1-2-3/%D9%84%D9%8A%D8%A7%D9%84%D9%8A-%D8%A7%D9%84%D9%87%D9%86%D8%AF-1",
+     "phone": "054 943 4766",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf2aEXHtywxy0IFykMrCftMaCvMCcpQAZgrhFVYicDbJZLOG_ZpiYDDtZwcm3HTV-YX8PZrgZZyy0CLSTbnWC39Cym2TWwp3SdTahrAkCtc6GSFtdxRrG8e1N2-WrfMd3sjULqbuQ=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Tonir",
+     "place_id": "ChIJfa3SwTtX-xURhr8FA0LhI9U",
+     "data_id": "0x15fb573bc1d2ad7d:0xd523e1420305bf86",
+     "latlng": [
+      18.2549086,
+      42.6306833
+     ],
+     "rating": 4.4,
+     "reviews": 6083,
+     "price": null,
+     "type": "Fine dining restaurant",
+     "address": "King Fahd Rd, Abha 62437",
+     "hours": {
+      "thursday": "1 PM–12 AM",
+      "friday": "1 PM–12 AM",
+      "saturday": "1 PM–12 AM",
+      "sunday": "1 PM–12 AM",
+      "monday": "1 PM–12 AM",
+      "tuesday": "1 PM–12 AM",
+      "wednesday": "1 PM–12 AM"
+     },
+     "open_state": "Closed · Opens 1 PM",
+     "website": "https://tonir.yallaqrcodes.com/branch/1/menu/",
+     "phone": "053 770 3732",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLciJZOLeXMQ7YxVKEpu9UE0Y6vK2QeRY13Ru-621OzIVmzVj3bxe02rEFItKX9qC0CUditP5gQp4sIpPHA91mW_gx2UBA9cxl4vhKJ4KdiqpfaX3Ud2hkLNs58KUsCLBy2rWnlOqg=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "KOFTECI",
+     "place_id": "ChIJ0eJWfzhT4xURQBwSOMhXtEQ",
+     "data_id": "0x15e353387f56e2d1:0x44b457c838121c40",
+     "latlng": [
+      18.201421099999997,
+      42.5075083
+     ],
+     "rating": 4.5,
+     "reviews": 5794,
+     "price": null,
+     "type": "Turkish restaurant",
+     "address": "شارع الرباط, Thirah, Abha 62521",
+     "hours": {
+      "thursday": "1 PM–1:30 AM",
+      "friday": "1 PM–1:30 AM",
+      "saturday": "1 PM–1:30 AM",
+      "sunday": "1 PM–1:30 AM",
+      "monday": "1 PM–1:30 AM",
+      "tuesday": "1 PM–1:30 AM",
+      "wednesday": "1 PM–1:30 AM"
+     },
+     "open_state": "Closed · Opens 1 PM",
+     "website": null,
+     "phone": "053 226 0330",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf_Lr7e2w2u76jLbZB11YGcvVYs1faBY027QQiah3P7rX4vSXJRw-3nDIfindvxekO22M4vrJyWGAb0Dn6P2NP-zJW6ADmH7sOWI2XXv2ZFnoL1B9awlmIW2C__G0dPWOR48XWYRpcp67ax=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Olive Garden Abha-مطعم أوليف جاردن أبها",
+     "place_id": "ChIJg6hoh6xV4xUR7eJ3Epd0X2o",
+     "data_id": "0x15e355ac8768a883:0x6a5f74971277e2ed",
+     "latlng": [
+      18.2562247,
+      42.491296999999996
+     ],
+     "rating": 4.7,
+     "reviews": 5081,
+     "price": null,
+     "type": "Italian restaurant",
+     "address": "7724 Wadi Al Ahmed Street, Abha 62545",
+     "hours": {
+      "thursday": "12 PM–2 AM",
+      "friday": "12:30 PM–2 AM",
+      "saturday": "12 PM–2 AM",
+      "sunday": "12 PM–2 AM",
+      "monday": "12 PM–2 AM",
+      "tuesday": "12 PM–2 AM",
+      "wednesday": "12 PM–2 AM"
+     },
+     "open_state": "Closed · Opens 12 PM",
+     "website": "https://www.olivegarden.sa/",
+     "phone": "059 600 0087",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfi87d_7MxYTYOCy7_GPoltSUZitQvWgdxvSdIwv-8pW1fzaqWBS3FSLMMZJiVCvabooKbxPoNL_UHwcknfQ8FXpGKJnaS1WChtuDTSiU4z7LLEblVQDfnWyeg_d0qrYi6zOY6KFA=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "بنباستك برجر bunbastic burger",
+     "place_id": "ChIJvYlUfGlV4xURD8Yy8H-WeYw",
+     "data_id": "0x15e355697c5489bd:0x8c79967ff032c60f",
+     "latlng": [
+      18.2189572,
+      42.528928799999996
+     ],
+     "rating": 4.7,
+     "reviews": 5046,
+     "price": null,
+     "type": "Restaurant",
+     "address": "6G9H+JJ, مجمع الفرقان, Mansak, Abha 62523",
+     "hours": {
+      "wednesday": "11 AM–4 AM",
+      "thursday": "11 AM–4 AM",
+      "friday": "1 PM–4 AM",
+      "saturday": "12 PM–4 AM",
+      "sunday": "11 AM–4 AM",
+      "monday": "11 AM–4 AM",
+      "tuesday": "11 AM–4 AM"
+     },
+     "open_state": "Closes soon · 4 AM · Reopens 11 AM",
+     "website": "https://bunbastic.tryorder.net/app",
+     "phone": "9200 16186",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLczfFDRDNQuvHwA7wHafYRwSDa5PGKF0Iv_woawB_0Ii2_Cahhbuw5TWypHXQ3vd97Az_eEGs5dKmoDT3U6ct6RXXRbsp3YNcy1WHZLEznqqUncSSbimgSMXAGjEaytrOdDWGD1Ssh5tnUe=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Saraya Palace",
+     "place_id": "ChIJVcwoURhT4xURiej7-djgc9Q",
+     "data_id": "0x15e353185128cc55:0xd473e0d8f9fbe889",
+     "latlng": [
+      18.2007354,
+      42.4956752
+     ],
+     "rating": 4.3,
+     "reviews": 4702,
+     "price": null,
+     "type": "Restaurant",
+     "address": "King Abdul Aziz Rd, As Sarawat, Abha 62511",
+     "hours": {
+      "thursday": "12 PM–1 AM",
+      "friday": "1 PM–1 AM",
+      "saturday": "12 PM–12 AM",
+      "sunday": "12 PM–12 AM",
+      "monday": "12 PM–12 AM",
+      "tuesday": "12 PM–12 AM",
+      "wednesday": "12 PM–12 AM"
+     },
+     "open_state": "Closed · Opens 12 PM",
+     "website": null,
+     "phone": "055 670 0911",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLev31Flht724C3-IRBCzBc7zkTab82v2tSjmJthqsOlZc7mc7ZcwDPaH3Z-M8yg8KRDjkzRsCp-tNeIPNevrkht2hseBZUeC9KtjRCpaTlv3_UFJj0vsuh89aWYPipr_D8dLhQ=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Meshraq Restaurant",
+     "place_id": "ChIJVXsVgsBV4xUR_mRTwh-r3CQ",
+     "data_id": "0x15e355c082157b55:0x24dcab1fc25364fe",
+     "latlng": [
+      18.2315349,
+      42.4986319
+     ],
+     "rating": 4.1,
+     "reviews": 4513,
+     "price": null,
+     "type": "Restaurant",
+     "address": "3211 طريق الملك عبدالعزيز، الوردتين، أبها 62521 9515،",
+     "hours": {
+      "thursday": "5:30 AM–1 AM",
+      "friday": "5:30 AM–1 AM",
+      "saturday": "5:30 AM–1 AM",
+      "sunday": "5:30 AM–1 AM",
+      "monday": "5:30 AM–1 AM",
+      "tuesday": "5:30 AM–1 AM",
+      "wednesday": "5:30 AM–1 AM"
+     },
+     "open_state": "Closed · Opens 5:30 AM",
+     "website": null,
+     "phone": "050 341 7367",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcmdNoIMhTsYwLKl7oqiaOdajY6eo2hlWpCbzQjeSVT3Qdseb1IgTQz7s6UK9Fas-aNcirLSKHLSCL2l3J9-xxzoGy6SRn28crQ_Cy2I15Ge7iQw7z4lNWshwSB0TcVzNTlGycw=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "RAJ Abha",
+     "place_id": "ChIJcVR8qopT4xURVGl36wcdrMs",
+     "data_id": "0x15e3538aaa7c5471:0xcbac1d07eb776954",
+     "latlng": [
+      18.2137898,
+      42.4922683
+     ],
+     "rating": 4.1,
+     "reviews": 3414,
+     "price": null,
+     "type": "Indian restaurant",
+     "address": "حي, Al Muftaha, Abha 62521",
+     "hours": {
+      "thursday": "1 PM–2 AM",
+      "friday": "1 PM–2 AM",
+      "saturday": "1 PM–2 AM",
+      "sunday": "1 PM–2 AM",
+      "monday": "1 PM–2 AM",
+      "tuesday": "1 PM–2 AM",
+      "wednesday": "1 PM–2 AM"
+     },
+     "open_state": "Closed · Opens 1 PM",
+     "website": "https://apps.apple.com/app/id6449389390",
+     "phone": "017 222 3555",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf-i3N0Rcx09DSggexRU4xmNAuDZcUP6hHZhjzjYwpLpTddqhrSfH55ZloSYKhCT5PZ_sVWgPkTU0eP1XOwxUjf06fRnKhDXdFM5GZosVggYxVNjBMvbUseCWqvMF7gPMo2YQg=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Turkish House Restaurant",
+     "place_id": "ChIJL9e8Dpmr_BURz_uQNMl6Ivk",
+     "data_id": "0x15fcab990ebcd72f:0xf9227ac93490fbcf",
+     "latlng": [
+      18.2392096,
+      42.581359899999995
+     ],
+     "rating": 4,
+     "reviews": 3366,
+     "price": null,
+     "type": "Turkish restaurant",
+     "address": "6409 King Fahd Rd, المحالة, 3198, Abha 62561",
+     "hours": {
+      "thursday": "12:30 PM–12:30 AM",
+      "friday": "12:30 PM–12:30 AM",
+      "saturday": "12:30 PM–12:30 AM",
+      "sunday": "12:30 PM–12:30 AM",
+      "monday": "12:30 PM–12:30 AM",
+      "tuesday": "12:30 PM–12:30 AM",
+      "wednesday": "12:30 PM–12:30 AM"
+     },
+     "open_state": "Closed · Opens 12:30 PM",
+     "website": null,
+     "phone": "050 222 0916",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLda7zIm69s3gFEg5NBI4WbfibkY-AtYAA6XkKq0nAuHWiB861QFntXROwI8O1rjHrGlnf8BtPPbEjg6VCmk_Z6FczaukkEPKy8ZPeuGAFB34cWs2oG0m9XOUuTCi6YQA9FvJyMT2w=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "مطعم فارفيلي الإيطالي",
+     "place_id": "ChIJ61bFIVpV4xURsT-eaGKRo3c",
+     "data_id": "0x15e3555a21c556eb:0x77a39162689e3fb1",
+     "latlng": [
+      18.2297594,
+      42.5468486
+     ],
+     "rating": 4.5,
+     "reviews": 3138,
+     "price": null,
+     "type": "Italian restaurant",
+     "address": "King Fahd Rd, Alarin, Abha 62528",
+     "hours": {
+      "thursday": "1 PM–1 AM",
+      "friday": "1 PM–1 AM",
+      "saturday": "1 PM–12 AM",
+      "sunday": "1 PM–12 AM",
+      "monday": "1 PM–12 AM",
+      "tuesday": "1 PM–12 AM",
+      "wednesday": "1 PM–12 AM"
+     },
+     "open_state": "Closed · Opens 1 PM",
+     "website": "https://qr.finedinemenu.com/farfyly?table=sample",
+     "phone": "053 903 9390",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeaswcqAP8UgcB-X8NL39gf8XmHKtEtRHH064lHRaJaMDYnBeH28O1QCwbJQLvd_8tle8TtaUu_mGqmyoeDyYQTx7Mec6o2ZKHbflI09x-Qj6GbAm9GTOSZoGqnBij08rpBX-p9Qw=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "street corner restaurant مطعم زاوية الشارع",
+     "place_id": "ChIJZYN3U8xV4xUR4jjDxP5yFKA",
+     "data_id": "0x15e355cc53778365:0xa01472fec4c338e2",
+     "latlng": [
+      18.219264199999998,
+      42.5292637
+     ],
+     "rating": 4.1,
+     "reviews": 2918,
+     "price": null,
+     "type": "Takeout restaurant",
+     "address": "King Fahd Rd, Mansak, Abha 62523",
+     "hours": {
+      "wednesday": "12 PM–4 AM",
+      "thursday": "12 PM–4 AM",
+      "friday": "12 PM–4 AM",
+      "saturday": "12 PM–4 AM",
+      "sunday": "12 PM–4 AM",
+      "monday": "12 PM–4 AM",
+      "tuesday": "12 PM–4 AM"
+     },
+     "open_state": "Closes soon · 4 AM · Reopens 12 PM",
+     "website": "https://sites.google.com/view/street8corner",
+     "phone": "054 224 2246",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcJge0MyduLFYpKkmlFVPh_PO-7L841c7y4qf6JwP9KTa-PKOIOtEvguBE5BXnJUked3YnTlhM5zcaIUrCoL4jwNAGtuLuaVnDSlBV6PlNMYx6ESnp4I42aXaNoHvModHWKbFpt=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Abha High City Lookout 2",
+     "place_id": "ChIJD8B9hbBT4xURlAfEFCzXzdI",
+     "data_id": "0x15e353b0857dc00f:0xd2cdd72c14c40794",
+     "latlng": [
+      18.199828,
+      42.4954683
+     ],
+     "rating": 4.6,
+     "reviews": 2437,
+     "price": null,
+     "type": "Tourist attraction",
+     "address": "8993 King Abdul Aziz Rd, As Sarawat, 4820, Abha 62511",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": "053 545 9095",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd-3am-BgmSOj0jHd85pyJBC0-jbADA1gzNqPLQVVnB-wfF7rV7NhPUp8OECG_hXYJTF4v1t4uZmmUa6YvnOXdPzI8ZeO0LhfrfcSXw9FG6YynA_dQhYr0ZMl9Ip7JZnMNqL2oWIOcHaew=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "PAUL Bakery & Restaurant",
+     "place_id": "ChIJ6YkrAyer_BURlDIJlGSdsOE",
+     "data_id": "0x15fcab27032b89e9:0xe1b09d6494093294",
+     "latlng": [
+      18.2381581,
+      42.580709299999995
+     ],
+     "rating": 4.4,
+     "reviews": 2308,
+     "price": null,
+     "type": "French restaurant",
+     "address": "Al-Rashid Mall, Ground floor, Abha 62581",
+     "hours": null,
+     "open_state": null,
+     "website": "http://www.paularabia.com/",
+     "phone": "017 231 8013",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfTA1Veh4r7gjYonYxXNV-4_R8pje8cKG71VCtlJJu_No82m1NBAV6ylPO62Hvewl3GQL9POVO7thsnTU77aby124vCyJ5op35HRlwth9_JbB-TwoWWtAfpbs-ziZHdHt4cZEQ=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "WBJ ABHA",
+     "place_id": "ChIJAfOOqq9V4xURBaACs3r2n1w",
+     "data_id": "0x15e355afaa8ef301:0x5c9ff67ab302a005",
+     "latlng": [
+      18.2568374,
+      42.4914141
+     ],
+     "rating": 4.8,
+     "reviews": 2095,
+     "price": null,
+     "type": "Hamburger restaurant",
+     "address": "Sama, Abha 59083",
+     "hours": {
+      "thursday": "1 PM–12 AM",
+      "friday": "1 PM–12 AM",
+      "saturday": "1 PM–12 AM",
+      "sunday": "1 PM–12 AM",
+      "monday": "1 PM–12 AM",
+      "tuesday": "1 PM–12 AM",
+      "wednesday": "1 PM–12 AM"
+     },
+     "open_state": "Closed · Opens 1 PM",
+     "website": null,
+     "phone": "053 888 2470",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdq1IzvXy7SWbzUb0cQ7OjL5EBTUP3xeeZ_1O726gaAB7HbFJ58x9pZgCKz6uLodwXJ3N3-zPTAGSdSBkEDWtc_MWFSfKaAgg28Zm1Nj-n_tMUcmNetSaSra3SFWFD4QceToitT18mw84jO=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "La-Scene",
+     "place_id": "ChIJRYJtpPir_BURCSko9jBQi6Y",
+     "data_id": "0x15fcabf8a46d8245:0xa68b5030f6282909",
+     "latlng": [
+      18.237187499999997,
+      42.579812499999996
+     ],
+     "rating": 4.7,
+     "reviews": 2042,
+     "price": null,
+     "type": "Restaurant",
+     "address": "6HPH+VWP، البديع، Abha 62581, Abha 62521",
+     "hours": {
+      "thursday": "9 AM–12 PM, 1–11:30 PM",
+      "friday": "1–11:30 PM",
+      "saturday": "9 AM–12 PM, 1–11:30 PM",
+      "sunday": "9 AM–12 PM, 1–11:30 PM",
+      "monday": "9 AM–12 PM, 1–11:30 PM",
+      "tuesday": "9 AM–12 PM, 1–11:30 PM",
+      "wednesday": "9 AM–12 PM, 1–11:30 PM"
+     },
+     "open_state": "Closed · Opens 9 AM",
+     "website": "https://www.instagram.com/lascene.sa",
+     "phone": "054 277 3280",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLekdMRSMvg85VSofIR1jy1bRuZ8sIJbb8gwtQVVcBsWQH1046597RPojnhtFSttp8k4BiqZszbBZpGQSpqIXmbPPSBKOEjHiY7S99GvvK9buaoz_GiZKQ71JQclS3kkjklr1o8=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "مطعم روستيكانا ابها",
+     "place_id": "ChIJkcLSkEZT4xURsQLoWIdK2Ig",
+     "data_id": "0x15e3534690d2c291:0x88d84a8758e802b1",
+     "latlng": [
+      18.210106,
+      42.4906046
+     ],
+     "rating": 4.2,
+     "reviews": 1989,
+     "price": null,
+     "type": "مطعم أطباق اللحوم",
+     "address": "طريق الملك عبد العزيز, المفتاحة, أبها 62521",
+     "hours": {
+      "الخميس": "١٢:٣٠م–٢:٣٠ص",
+      "الجمعة": "١:٠٠م–٢:٣٠ص",
+      "السبت": "١٢:٣٠م–١:٠٠ص",
+      "الأحد": "١٢:٣٠م–١:٠٠ص",
+      "الاثنين": "١٢:٣٠م–١:٠٠ص",
+      "الثلاثاء": "١٢:٣٠م–١:٠٠ص",
+      "الأربعاء": "١٢:٣٠م–١:٠٠ص"
+     },
+     "open_state": "مغلق · يفتح عند الساعة ١٢:٣٠ م",
+     "website": "https://sites.google.com/view/rusticana1",
+     "phone": "055 452 8555",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcjcOKC_nDwQaPftLR9RMPm6jyK9rNT2a3SKxBzxUUFujvmtsiT4PgOgtzjWI9QmJAHoP06Mv6YU9qaq9_3V2L9kGxPhFC61U63SfFozFocQcU3JYZ-lUpsYtK9dx-I3NnDy0lkLYgFTJTL=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Bergley",
+     "place_id": "ChIJSTGErXhV4xURSfw2TQ7ySKM",
+     "data_id": "0x15e35578ad843149:0xa348f20e4d36fc49",
+     "latlng": [
+      18.233133499999997,
+      42.5047567
+     ],
+     "rating": 4.3,
+     "reviews": 1905,
+     "price": null,
+     "type": "Hamburger restaurant",
+     "address": "King Abdul Aziz Rd, As Sharafiyah, Abha 62542",
+     "hours": {
+      "thursday": "1 PM–2 AM",
+      "friday": "1 PM–2 AM",
+      "saturday": "1 PM–2 AM",
+      "sunday": "1 PM–2 AM",
+      "monday": "1 PM–2 AM",
+      "tuesday": "1 PM–2 AM",
+      "wednesday": "1 PM–2 AM"
+     },
+     "open_state": "Closed · Opens 1 PM",
+     "website": null,
+     "phone": "059 309 3382",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeWxKwQCg_TJqee-uwJf1K0z9IFqI2LWptRd5h0mUPjEPUgCIQ9uJhVWYWT-K1rkDVgDTzKo6YQBNg3RMvmyfBFlz1mirZgU8Knl4z58Kl_ML2X94tOzqO9ErCipaFPFZPqaIBtzf6nhn1O=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Kaya Grilled",
+     "place_id": "ChIJHx2wJQCr_BURjrGHn9f9yy8",
+     "data_id": "0x15fcab0025b01d1f:0x2fcbfdd79f87b18e",
+     "latlng": [
+      18.2529443,
+      42.597438
+     ],
+     "rating": 4.5,
+     "reviews": 1897,
+     "price": null,
+     "type": "Turkish restaurant",
+     "address": "الطريق العام, Almahalah, Abha 62561",
+     "hours": {
+      "thursday": "1 PM–12 AM",
+      "friday": "1 PM–12 AM",
+      "saturday": "1 PM–12 AM",
+      "sunday": "1 PM–12 AM",
+      "monday": "1 PM–12 AM",
+      "tuesday": "1 PM–12 AM",
+      "wednesday": "1 PM–12 AM"
+     },
+     "open_state": "Closed · Opens 1 PM",
+     "website": null,
+     "phone": "059 733 1697",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLendbaZ8gC1MyvoS2EAJz7Y6UYGthk8AoF9e0OdO5WluQDagmhWQJ5Ixjwyxu8hYoIC-suta1vK0ZhuAo70zizhjmM7Sq7WEP_bbYZTdT5NsnRPCPKljNAs_nZ4VLHH-Ma_TMzAN1udZR8=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "كابي CABI",
+     "place_id": "ChIJyQcKU2tV4xURTP90RNE1IMU",
+     "data_id": "0x15e3556b530a07c9:0xc52035d14474ff4c",
+     "latlng": [
+      18.219383,
+      42.5293894
+     ],
+     "rating": 4.1,
+     "reviews": 1828,
+     "price": null,
+     "type": "مطعم",
+     "address": "3385 طريق الملك فهد، المنسك، أبها 62523 9902،",
+     "hours": {
+      "الخميس": "١:٠٠م–٣:٠٠ص",
+      "الجمعة": "١:٠٠م–٣:٠٠ص",
+      "السبت": "١:٠٠م–٢:٠٠ص",
+      "الأحد": "١:٠٠م–٢:٠٠ص",
+      "الاثنين": "١:٠٠م–٢:٠٠ص",
+      "الثلاثاء": "١:٠٠م–٢:٠٠ص",
+      "الأربعاء": "١:٠٠م–٢:٠٠ص"
+     },
+     "open_state": "مغلق · يفتح عند الساعة ١ م",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfb9kOdx7Yp_pS0CeuHYzOoYl4FUO9QEzzOZKdLjykYd5L5hM1wWVsfvM5bT8VZ5whH0BujJBOwIR_SsNr4hXUrA9tx6ZCEGjH7h-Z3G6XSNUyx0ruk8RzxU7K1tgKbyhx5SBVr=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "صباحك",
+     "place_id": "ChIJTx6zEACr_BURdbq5GFrPdAo",
+     "data_id": "0x15fcab0010b31e4f:0xa74cf5a18b9ba75",
+     "latlng": [
+      18.2394309,
+      42.580641799999995
+     ],
+     "rating": 4.5,
+     "reviews": 1683,
+     "price": null,
+     "type": "Breakfast restaurant",
+     "address": "King Fahd Rd, Almahalah, Abha 62561",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": "https://linktr.ee/sabahk.sa",
+     "phone": "053 885 6689",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfZrx1adQE4CxvcUsp6nQ4EnOcuN8XfO0oFnbCKZLnQ7YZ9MbhA5UvHup_WyANCcnhnWlF1zWFrKK14TZenEuvGUXv397B43sZ7pU1ydY_oN_JiXjvfOosm0mIF1j1clUVcwXId5frawNsa=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "اشاز الهندي",
+     "place_id": "ChIJtf7i8xNV4xURKs038R0MtL8",
+     "data_id": "0x15e35513f3e2feb5:0xbfb40c1df137cd2a",
+     "latlng": [
+      18.217778799999998,
+      42.5249175
+     ],
+     "rating": 4.3,
+     "reviews": 1521,
+     "price": null,
+     "type": "Restaurant",
+     "address": "الشارع العام, حي الربوة, Abha 62523",
+     "hours": {
+      "thursday": "12:30 PM–12:30 AM",
+      "friday": "1 PM–12:30 AM",
+      "saturday": "12:30 PM–12:30 AM",
+      "sunday": "12:30 PM–12:30 AM",
+      "monday": "12:30 PM–12:30 AM",
+      "tuesday": "12:30 PM–12:30 AM",
+      "wednesday": "12:30 PM–12:30 AM"
+     },
+     "open_state": "Closed · Opens 12:30 PM",
+     "website": null,
+     "phone": "056 083 4361",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfxNfxp_zNBJlnYy9csvXxVUj13zg7htp6k8OWbh5nZJ_JDAqGm89PGN1VplgtllBScRszI4TCQn-sIrTvpeywroh4ecz-BW0ycSvamFQxj14A6lL0HHJdecyNOI3DwN56d2EWtRco78DJd=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Quartz Executive | كوارتز التنفيذية",
+     "place_id": "ChIJ2a2hUcer_BURatI6f_iMqD0",
+     "data_id": "0x15fcabc751a1add9:0x3da88cf87f3ad26a",
+     "latlng": [
+      18.2255079,
+      42.595831
+     ],
+     "rating": 4.5,
+     "reviews": 1184,
+     "price": null,
+     "type": "Restaurant",
+     "address": "asir, abha, Street Amr ibn al-Jamuh 6597 عسير، ابها، شارع عمرو بن الجموع 6597, Abha 62584",
+     "hours": null,
+     "open_state": null,
+     "website": "http://www.quartz-hotel.com/",
+     "phone": "017 227 7776",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdBrUvPvNrIziy_3QPGi08U1NUNNgj7KMzhM4m1pYsf_sZTyKtVQqgZsF-aaY7jHssRT2o1xJCp1G0lUXgqkX_jfbEvKqd_-LnIrTkwVWayL6n9Au_1vJ846xSeITTbqUcLncRFMQ=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "ElMoez ST Restaurant مطعم شارع المعز",
+     "place_id": "ChIJUfUuyQhV4xURkHpxkL_1sV0",
+     "data_id": "0x15e35508c92ef551:0x5db1f5bf90717a90",
+     "latlng": [
+      18.2199058,
+      42.511815999999996
+     ],
+     "rating": 4,
+     "reviews": 1027,
+     "price": null,
+     "type": "Egyptian restaurant",
+     "address": "King Khalid Road, An Nasab, Abha 62521",
+     "hours": {
+      "thursday": "12 PM–12 AM",
+      "friday": "12 PM–1 AM",
+      "saturday": "12 PM–12 AM",
+      "sunday": "12 PM–12 AM",
+      "monday": "12 PM–12 AM",
+      "tuesday": "12 PM–12 AM",
+      "wednesday": "12 PM–12 AM"
+     },
+     "open_state": "Closed · Opens 12 PM",
+     "website": "http://elmoezst.com/",
+     "phone": "054 267 9327",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeaai7vDyOcGIYZi6qIqc_XCbDhPqq_kFFe3tb3Jg_YlRuv4qyv2ByjSNs_15qOMXTfYuu0xJGD5fV1TaMi819AsxpHx_T5BrHyxhSFeRBhFFXyN9HfucpHX8y5sJyprqEFaOxX=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "رايس اند سوشي هاوس Rice & Sushi House I",
+     "place_id": "ChIJ1WgWmAar_BURWJUce2iAojA",
+     "data_id": "0x15fcab06981668d5:0x30a280687b1c9558",
+     "latlng": [
+      18.219982599999998,
+      42.551575199999995
+     ],
+     "rating": 4.4,
+     "reviews": 887,
+     "price": null,
+     "type": "Asian restaurant",
+     "address": "شارع الغروب, Abha 62527",
+     "hours": {
+      "thursday": "12:30 PM–12:30 AM",
+      "friday": "12:30 PM–12:30 AM",
+      "saturday": "12:30 PM–12:30 AM",
+      "sunday": "12:30 PM–12:30 AM",
+      "monday": "12:30 PM–12:30 AM",
+      "tuesday": "12:30 PM–12:30 AM",
+      "wednesday": "12:30 PM–12:30 AM"
+     },
+     "open_state": "Closed · Opens 12:30 PM",
+     "website": "https://iwtsp.com/966550008590",
+     "phone": "055 721 1198",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcR5pgX_hAZUSh5p2WEhpO8AqurewwiiV2jjfbjhNDet0dWrlJ7vlufb8LeAHGYcOBnSipydooP6SVMtaBb5sRYeeJAV9Rq6e6UNiVhXJEHao0UZSNjYFqcgsekzC-6I_FNpRIQ3VqGR8vV=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Senso Abha",
+     "place_id": "ChIJB8VXVgBT4xURGQbpmGsUDEU",
+     "data_id": "0x15e353005657c507:0x450c146b98e90619",
+     "latlng": [
+      18.200010499999998,
+      42.499257199999995
+     ],
+     "rating": 4.4,
+     "reviews": 797,
+     "price": null,
+     "type": "Italian restaurant",
+     "address": "3247 King Abdul Aziz Rd, As Sarawat, ABDA6067، 6067, Abha 62521",
+     "hours": {
+      "thursday": "7–11 AM, 1–11:30 PM",
+      "friday": "7–11 AM, 1–11:30 PM",
+      "saturday": "7–11 AM, 1–11:30 PM",
+      "sunday": "7–11 AM, 1–11:30 PM",
+      "monday": "7–11 AM, 1–11:30 PM",
+      "tuesday": "7–11 AM, 1–11:30 PM",
+      "wednesday": "7–11 AM, 1–11:30 PM"
+     },
+     "open_state": "Closed · Opens 7 AM",
+     "website": "https://linktr.ee/senso.sa",
+     "phone": "054 277 3279",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcpv-o4HVqWuUzFpOsTlVJUJOWTm431gfPW0AQJZ7R_MWvp3-oGREg6xo5kK11SgA8HeeBtR3N5QlN-lXRggy2SonOgbBS5R4Hcls73qC99asmnUZmnWGRlq5U7toNWTUZzgMIubOwIi5m8=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "W Sandwich ️",
+     "place_id": "ChIJ28xcRF1T4xUROpgh1buzCsM",
+     "data_id": "0x15e3535d445cccdb:0xc30ab3bbd521983a",
+     "latlng": [
+      18.1961956,
+      42.5243052
+     ],
+     "rating": 4.1,
+     "reviews": 610,
+     "price": null,
+     "type": "Restaurant",
+     "address": "King Abdullah Rd, Al Rabwah, Abha 62523",
+     "hours": {
+      "wednesday": "6 AM–4 AM",
+      "thursday": "6 AM–4 AM",
+      "friday": "6–11 AM, 1 PM–4 AM",
+      "saturday": "6 AM–4 AM",
+      "sunday": "6 AM–4 AM",
+      "monday": "6 AM–4 AM",
+      "tuesday": "6 AM–4 AM"
+     },
+     "open_state": "Closes soon · 4 AM · Reopens 6 AM",
+     "website": null,
+     "phone": "017 250 4477",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdVeSXHcG0QYVFcU5vdVuldKCCFtEkbAL5XdRdJW4wVS5g8PXCg4739RICnjZzLsicwlKJGc1Ez107YhFtl57PJSqZ2PB0BwYq6JZCIdCb1_gmaBeCIFlChG_ppIIUZLh-iHuTv=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Lorenzo Pizza | لورينزو بيتزا",
+     "place_id": "ChIJ51WrFHNV4xUR4w_lDvmQIVw",
+     "data_id": "0x15e3557314ab55e7:0x5c2190f90ee50fe3",
+     "latlng": [
+      18.216648,
+      42.5222763
+     ],
+     "rating": 4.4,
+     "reviews": 507,
+     "price": null,
+     "type": "Pizza restaurant",
+     "address": "9615 King Abdul Aziz Rd, Al Rabwah, Abha 62523",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": "https://lorenzo.com.sa/ar",
+     "phone": "9200 51999",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdSi2SEzlcmBzffYqwdmcrf2ohnqSgzr0Y7s1NReRNmrJyy8DsHXj-Dgr-xbFmJ74DZt2JxUYzpkpIABxh2X4DGWPlAJCTkgUsUGm3UKEUtEE4IW8-yuFISNl6GTDMJggkV454=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "RIZZO ريزو",
+     "place_id": "ChIJq8ShEdmr_BURw2f65GjfagU",
+     "data_id": "0x15fcabd911a1c4ab:0x56adf68e4fa67c3",
+     "latlng": [
+      18.2405466,
+      42.6045149
+     ],
+     "rating": 4,
+     "reviews": 428,
+     "price": null,
+     "type": "Restaurant",
+     "address": "Lavanda Park Mall, Al-Mozvin, Abha 62583",
+     "hours": {
+      "thursday": "12 PM–1 AM",
+      "friday": "1 PM–1 AM",
+      "saturday": "12:30 PM–12:30 AM",
+      "sunday": "12 PM–12 AM",
+      "monday": "12 PM–12 AM",
+      "tuesday": "12 PM–12 AM",
+      "wednesday": "12 PM–12 AM"
+     },
+     "open_state": "Closed · Opens 12 PM",
+     "website": "https://app.qlub.io/qr/sa/rizzo_abh_alarin/9f5fcf18-563f-450e-b256-92c8f5ce9c06/_/_/feb7c9943b/qsr/EVKbL?lang=ar&source=landingP",
+     "phone": "054 636 0222",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeC0PAz4YGk5vnZWRavVSCQzR4P2nzLTtb5erM9-3CFdkIrmfLsUPDM8XLGLlqaRz2AeJcQE2vHeUDWc6RmdAHd8NKUGnPizYn6wjyjVXLKCIVdhOLbhuKD3DcuKfRMn9IGIWd37LcVX6gW=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Grills Garden",
+     "place_id": "ChIJ93tRrSVV4xURacQY-S9uV4A",
+     "data_id": "0x15e35525ad517bf7:0x80576e2ff918c469",
+     "latlng": [
+      18.220626,
+      42.5178197
+     ],
+     "rating": 4.1,
+     "reviews": 393,
+     "price": null,
+     "type": "Grill",
+     "address": "مجمع ليالي, طريق الملك فهد, Al Manhal, Abha 62521",
+     "hours": {
+      "thursday": "3 PM–1:30 AM",
+      "friday": "3 PM–1:30 AM",
+      "saturday": "3 PM–1:30 AM",
+      "sunday": "3 PM–1:30 AM",
+      "monday": "3 PM–1:30 AM",
+      "tuesday": "3 PM–1:30 AM",
+      "wednesday": "3 PM–1:30 AM"
+     },
+     "open_state": "Closed · Opens 3 PM",
+     "website": null,
+     "phone": "050 118 8627",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeZW7E3fRcgEqpO0MFt_DeO9IQPQM_gJRkRkn7jKuD_Lfa-1b4iKE37BeXwnyM6YvIxljX7VS2DQfoPyEwupY76m9zGWivWUh2HAynmEIb-1Gs9emdjLDX2j5NbmyW19AKky5Q=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Asha's Indian Taste Restaurant",
+     "place_id": "ChIJ6cTINABV4xUR1iFOHMVVZ0M",
+     "data_id": "0x15e3550034c8c4e9:0x436755c51c4e21d6",
+     "latlng": [
+      18.2178401,
+      42.5248208
+     ],
+     "rating": 4.5,
+     "reviews": 333,
+     "price": null,
+     "type": "Asian restaurant",
+     "address": "6G9F+4XH, Al Rabwah, Abha 62523",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdiZY5aX6v2UiBXAFrpfJLOrf8kg_8h5NnflpdDUYstmKxr8RCEZVVwNwm5JOaVdnxg66XrEiJSPX7OI8J_zlZo7uJdnuu0Emha9Fd4wPkXuis0Vne44BiothZ7D8fh_DZ92a8=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Abha High City Viewpoint",
+     "place_id": "ChIJiyXfG3hT4xUR7lkP6_VlCBM",
+     "data_id": "0x15e353781bdf258b:0x130865f5eb0f59ee",
+     "latlng": [
+      18.2008944,
+      42.4950944
+     ],
+     "rating": 4.7,
+     "reviews": 252,
+     "price": null,
+     "type": "Tourist attraction",
+     "address": "6F2W+925, Near, منتزه عسير الوطني،, طريق الملك عبدالعزيز،, الشفاء،, Abha 62511",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfxUN27JleWe1f4v9NTt6er_5zqDCBDLPxRTPfvhPS8V4psJzIPQCwCqwYW8SaRSyYaCUyrMsD6Rrry-wM-6azBR1Lxd68jke_pdSOkjMzSP_N1f26qdCSnnYtZjqBLwbNbKKxsgx-MNXYC=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Tikka Plus Indian Restaurant",
+     "place_id": "ChIJXRj8IgBV4xUR2tMYYT62_Kc",
+     "data_id": "0x15e3550022fc185d:0xa7fcb63e6118d3da",
+     "latlng": [
+      18.2250951,
+      42.499773
+     ],
+     "rating": 4.3,
+     "reviews": 246,
+     "price": null,
+     "type": "Asian restaurant",
+     "address": "8835 Al Riyadh, 3337, Abha 62521",
+     "hours": {
+      "thursday": "12 PM–1 AM",
+      "friday": "12 PM–1 AM",
+      "saturday": "12 PM–1 AM",
+      "sunday": "12 PM–1 AM",
+      "monday": "12 PM–1 AM",
+      "tuesday": "12 PM–1 AM",
+      "wednesday": "12 PM–1 AM"
+     },
+     "open_state": "Closed · Opens 12 PM",
+     "website": null,
+     "phone": "017 231 0111",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf8yTRYKnoIJUexKAN09GzqItZDr1NuKjiSvXTSp7K6hf-j93xeGpiE-1bjTUsL3EMH7iHFc00i_2v4rqx9Q5_PitFD8iOUZJjQCk47vIeUjA8YTvtEyb1Fh0jlNtlOpcMBmS8=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Shrimp shack شرمبشاك",
+     "place_id": "ChIJOztdydGp_BURY01QhY1prKU",
+     "data_id": "0x15fca9d1c95d3b3b:0xa5ac698d85504d63",
+     "latlng": [
+      18.2367577,
+      42.6422977
+     ],
+     "rating": 4.7,
+     "reviews": 232,
+     "price": null,
+     "type": "Seafood restaurant",
+     "address": "Airport road, Sirr ad Ghalidh, Abha 62586",
+     "hours": {
+      "thursday": "12 PM–12 AM",
+      "friday": "12 PM–12 AM",
+      "saturday": "12 PM–12 AM",
+      "sunday": "12 PM–12 AM",
+      "monday": "12 PM–12 AM",
+      "tuesday": "12 PM–12 AM",
+      "wednesday": "12 PM–12 AM"
+     },
+     "open_state": "Closed · Opens 12 PM",
+     "website": "https://shrimpshack.com.sa/",
+     "phone": "9200 29209",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcI7pMxJGdAPQrX5P5NGf1IWHHT4KQ3aB1CF2T-47E8icvqllAC5GsPC2HZ09EEYYoRp0Ycuc8iMt12NVQfNmV57Wt6A7HfC29GoNjnwZfNDkHRAGLwBtZmSHtxN725gX_WCJDGgzgCHMM2=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Shawe Drive-Thru Abha",
+     "place_id": "ChIJLVOVXwBT4xURYoayBxMkU6I",
+     "data_id": "0x15e353005f95532d:0xa253241307b28662",
+     "latlng": [
+      18.2028091,
+      42.5146004
+     ],
+     "rating": 4.1,
+     "reviews": 225,
+     "price": null,
+     "type": "Restaurant",
+     "address": "Al Dabab, Abha 62522",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": "051 010 0123",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdHgEAcLUrVCWgToGG0QGpvxlPI6EXuFaOAsXxCenxqCdkeJ4jiE6dfRssIQK_RInhMpW8tnuOXCoIateAYaqD4-hKGP5etBBbAcgeIhrihDlNOQLGx7C5_R9AWzAI7H6suCh1ZIEfmo3Y=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Makhon | ماخون",
+     "place_id": "ChIJncHQcm-r_BURJSQlC1Amsos",
+     "data_id": "0x15fcab6f72d0c19d:0x8bb226500b252425",
+     "latlng": [
+      18.2380204,
+      42.5654141
+     ],
+     "rating": 4.5,
+     "reviews": 215,
+     "price": null,
+     "type": "Fast food restaurant",
+     "address": "King Fahd Rd, Guraiger, Abha 62529",
+     "hours": {
+      "wednesday": "12:10 PM–5 AM",
+      "thursday": "2 PM–5 AM",
+      "friday": "2 PM–5 AM",
+      "saturday": "12:10 PM–5 AM",
+      "sunday": "12:10 PM–5 AM",
+      "monday": "12:10 PM–5 AM",
+      "tuesday": "12:10 PM–5 AM"
+     },
+     "open_state": "Open · Closes 5 AM · Reopens 2 PM",
+     "website": "https://makhon.co/",
+     "phone": "055 202 6218",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfkezCOlbF-tN1Qgqu5SpBOYnI6hEtHYFPBrW8_1_YLFNqLaKWsFAEvrdc1AtGOaJnGWWTpkwOek0RFKMtc4LVtxTfUB-RC3ZV3xlWstIg12u8y43P84IOBzC_nt7H4RD66L92m-urcTXA=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Mahboob | محبوب",
+     "place_id": "ChIJ-zqesMdT4xURMwvKR4kzRdM",
+     "data_id": "0x15e353c7b09e3afb:0xd345338947ca0b33",
+     "latlng": [
+      18.2100311,
+      42.494428
+     ],
+     "rating": 4.2,
+     "reviews": 164,
+     "price": null,
+     "type": "Shawarma restaurant",
+     "address": "Prince Amir Faisal ibn Khalid, Al Shifa, Abha 62521",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": "https://onelink.to/qp72xf",
+     "phone": "053 021 4061",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfRS7qT2lxszz8uIvKBDvoy_fUsvdM0ZLhsuzLmlGl5e3wWDKloUtdAGtdKqQHVT1ERIBK6ND3fXiB6DnLTmBe8Ife--yzsr5uhoXIMh_N8hB0L7z0wWDgd1P3kYF0DgATwZ_4eGeO9pIMP=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "مطعم ناجل للأسماك عائلي NAJIL SEAFOOD FAMILY RESTAURANT ABHA",
+     "place_id": "ChIJHx6EmRmp_BURNvXxAp4JNGc",
+     "data_id": "0x15fca91999841e1f:0x6734099e02f1f536",
+     "latlng": [
+      18.2106055,
+      42.656668499999995
+     ],
+     "rating": 4.5,
+     "reviews": 157,
+     "price": null,
+     "type": "Seafood restaurant",
+     "address": "Tariq ibn asheem طريق, مطار, Abha 62437",
+     "hours": {
+      "thursday": "12 PM–1 AM",
+      "friday": "12 PM–1 AM",
+      "saturday": "12 PM–1 AM",
+      "sunday": "12 PM–1 AM",
+      "monday": "12 PM–1 AM",
+      "tuesday": "12 PM–1 AM",
+      "wednesday": "12 PM–1 AM"
+     },
+     "open_state": "Closed · Opens 12 PM",
+     "website": null,
+     "phone": "057 955 9871",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeCShUVDjBrhq7T3ioVGUv7jmHCGNB2woIMk5W2g7b5eH9HtP9rdYS0TWl3QTczRXMGaUg6Z8J29qSj6kkiujPA2I8dtr1hN0K9tA0tdEFFQZfR8GzfzrMdRGTnJSI7CaOuPNZeV8sW32k=w1000-h1000-c-n",
+     "permanently_closed": false
+    }
+   ]
+  },
+  "cafe": {
+   "ours": 8,
+   "google": 67,
+   "coverage_pct": {
+    "rating": 100,
+    "hours": 93,
+    "thumbnail": 99,
+    "website": 49
+   },
+   "matched": [
+    {
+     "ours": "abha-r13",
+     "ours_name": "جيورنو",
+     "score": 1.0,
+     "km": 0.01,
+     "google": {
+      "kind": "restaurant",
+      "name": "Giorno",
+      "place_id": "ChIJeTitgi9T4xURmKrtIfwCgio",
+      "data_id": "0x15e3532f82ad3879:0x2a8202fc21edaa98",
+      "latlng": [
+       18.1984287,
+       42.507441799999995
+      ],
+      "rating": 4.5,
+      "reviews": 8294,
+      "price": null,
+      "type": "Italian restaurant",
+      "address": "Al Dabab, Abha 62522",
+      "hours": null,
+      "open_state": null,
+      "website": "https://linktr.ee/giorno.rest",
+      "phone": "055 258 0280",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcC8gl9-pzWoaCnN4wbfUojzv-EglcUk_vzZ07LDBPRBonG2BqZ-luOZscq8WLQjHO7AtYak1TAmbHw20S0fLTTL1OZgRXJsDjPYLQ9N-l1k18o8l1pOMyw8U7-gVYTBY00L2cP=w1000-h1000-c-n",
+      "permanently_closed": false
+     }
+    },
+    {
+     "ours": "abha-r16",
+     "ours_name": "لاسين",
+     "score": 0.93,
+     "km": 0.03,
+     "google": {
+      "kind": "cafe",
+      "name": "La Scene Abha",
+      "place_id": "ChIJEQBSh9xT4xURIvo9Wngaatk",
+      "data_id": "0x15e353dc87520011:0xd96a1a785a3dfa22",
+      "latlng": [
+       18.200105699999998,
+       42.499179399999996
+      ],
+      "rating": 3.8,
+      "reviews": 125,
+      "price": null,
+      "type": "Coffee shop",
+      "address": "3247 King Abdul Aziz Rd, As Sarawat, ABDA6067، 6067, Abha 62521",
+      "hours": {
+       "thursday": "9:30 AM–12:30 AM",
+       "friday": "9:30 AM–12:30 AM",
+       "saturday": "9:30 AM–12:30 AM",
+       "sunday": "9:30 AM–12:30 AM",
+       "monday": "9:30 AM–12:30 AM",
+       "tuesday": "9:30 AM–12:30 AM",
+       "wednesday": "9:30 AM–12:30 AM"
+      },
+      "open_state": "Closed · Opens 9:30 AM",
+      "website": null,
+      "phone": "054 277 3279",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc3m1TbQoW2c_0gEoime2Fwoe2zCjzytT332J1D5mRJMR409KUxEyIXbZY3IMggEXMMtpAcEe6JSU7KpfOFcUucY-vDcpE9Sn-TleC25n_oA1J_FFdkEVMqPv-xiT8DYrKIwTN_VA=w1000-h1000-c-n",
+      "permanently_closed": false
+     }
+    }
+   ],
+   "closed": [],
+   "pin_conflicts": [
+    {
+     "ours": "abha-r17",
+     "ours_name": "وزاب كافيه",
+     "google_name": "Wezzab Café",
+     "km": 7.4,
+     "ours_latlng": [
+      18.208677,
+      42.586074
+     ],
+     "google_latlng": [
+      18.2086772,
+      42.6561118
+     ]
+    }
+   ],
+   "near_check": [
+    {
+     "ours": "abha-r14",
+     "ours_name": "فيرندا كافيه",
+     "google_name": "Meshraq Restaurant",
+     "m": 55,
+     "score": 0.43
+    }
+   ],
+   "unmatched_ours": [
+    "abha-r12",
+    "abha-r14",
+    "abha-r15",
+    "abha-r17",
+    "abha-r18",
+    "abha-r19"
+   ],
+   "new": [
+    {
+     "kind": "cafe",
+     "name": "Fog Walkway",
+     "place_id": "ChIJffROLgRT4xUROcxZPfERzME",
+     "data_id": "0x15e353042e4ef47d:0xc1cc11f13d59cc39",
+     "latlng": [
+      18.1978233,
+      42.5080471
+     ],
+     "rating": 4.6,
+     "reviews": 7131,
+     "price": null,
+     "type": "Tourist attraction",
+     "address": "3972 Wadi Baiyd, Al Dabab, 8680, Abha 62522",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdpXAaZL8knsRym7Oy7KakN-EQPE7T9S4N7rS5wIQJic9uMD0JGzqXiUz822gq9jw-2ClCJyp11bEh2dgGflDmp6BoX9YyfnlSwwvzonM1t9sI3ur9PxKar3nivzcovvqRMlounDXCn2-Cr=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "8oz Coffee",
+     "place_id": "ChIJr8VoZuGr_BURAR15uwuDivY",
+     "data_id": "0x15fcabe16668c5af:0xf68a830bbb791d01",
+     "latlng": [
+      18.242693799999998,
+      42.6113723
+     ],
+     "rating": 4.1,
+     "reviews": 3426,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "King Fahad Rd, Sirr ad Ghalidh, Abha 62521",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": "050 067 6541",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeYn5aLRm39ttFv_KyQ-Tt6-IWTwwgnbwRFzSdyLOWrktmHLXDF-iJRm5oDpVsca5TVHhCZtsNYKTO96ls23Tp1YNsNprLMbCPyoa3k0UGvVe3L8kBkVJFhDPUjd-UnQVy-VgqYVw=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "بلومنق | مطعم ومقهى",
+     "place_id": "ChIJISw0UX9T4xUR94DX4CtNh7A",
+     "data_id": "0x15e3537f51342c21:0xb0874d2be0d780f7",
+     "latlng": [
+      18.204978699999998,
+      42.4920161
+     ],
+     "rating": 4.3,
+     "reviews": 3278,
+     "price": null,
+     "type": "Cafe",
+     "address": "King Abdul Aziz Rd, As Sarawat, Abha 62511",
+     "hours": {
+      "thursday": "7 AM–1 AM",
+      "friday": "1 PM–1 AM",
+      "saturday": "7 AM–1 AM",
+      "sunday": "7 AM–1 AM",
+      "monday": "7 AM–1 AM",
+      "tuesday": "7 AM–1 AM",
+      "wednesday": "7 AM–1 AM"
+     },
+     "open_state": "Closed · Opens 7 AM",
+     "website": "https://blooming.flovra.app/",
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfrXgWFIclQ3uuNbWnTQiXZXm8NoaU8k2Y-mhvp9HjUCtfqMhPVFo_uKcb9Y7C4Es4kLqQZepPpCirEmn22SVy8-3JWP1IN5XXdTNOho7buNu4DrTbK5TfSMwkZOO0NPEvIVIUV=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "CULT Abha",
+     "place_id": "ChIJCeXPq71V4xUR_QOGgPM_09I",
+     "data_id": "0x15e355bdabcfe509:0xd2d33ff3808603fd",
+     "latlng": [
+      18.2210531,
+      42.5233954
+     ],
+     "rating": 4,
+     "reviews": 3056,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "King Abdul Aziz Rd, Alarin, Abha 62524",
+     "hours": {
+      "thursday": "6 AM–1 AM",
+      "friday": "1 PM–1 AM",
+      "saturday": "6 AM–1 AM",
+      "sunday": "6 AM–12 AM",
+      "monday": "6 AM–12 AM",
+      "tuesday": "6 AM–12 AM",
+      "wednesday": "6 AM–12 AM"
+     },
+     "open_state": "Closed · Opens 6 AM",
+     "website": "https://instagram.com/cult.sa?igshid=ihdbwobzaq8o",
+     "phone": "050 148 8222",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLev63AKlDp-8gN8o5uzw7dLWFgja0O7rGSJYzWd1mJGSGfNFQp6ORW6-Www6zgcJUrEEwr9jwHIUcJNDWqlbXNdEEG-TkkhhBB54miUZZDrMWqLWHO6lNsOnI_lPnuv7WEAnCc-=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Kangaroo cafe - Lavanada Park Mall",
+     "place_id": "ChIJo5QaLkRV4xURZ4ZqimeSyQM",
+     "data_id": "0x15e355442e1a94a3:0x3c992678a6a8667",
+     "latlng": [
+      18.240035199999998,
+      42.6045255
+     ],
+     "rating": 4.1,
+     "reviews": 2587,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "لافاندا بارك, King Fahd Rd, Al-Mozvin, Abha 62583",
+     "hours": {
+      "thursday": "7 AM–1 AM",
+      "friday": "12:30 PM–1 AM",
+      "saturday": "7 AM–1 AM",
+      "sunday": "7 AM–1 AM",
+      "monday": "7 AM–1 AM",
+      "tuesday": "7 AM–1 AM",
+      "wednesday": "7 AM–1 AM"
+     },
+     "open_state": "Closed · Opens 7 AM",
+     "website": "https://instagram.com/kangaroo.cafe?igshid=YmMyMTA2M2Y=",
+     "phone": "050 019 0025",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeKfMe2Ffx0HZj_xgewspOHaMwndfliv-2Q08UO0JGNOHZGvj870OywT0_B7VA__nOcXRea_xsVUqj5EhvJyEmnN1L5xA8Nw0dmRiF4S-IDyUw5MzXuICqk-Xzear1lxsh50khD=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "مقهى بكر",
+     "place_id": "ChIJ52e_SUBV4xURVex0scjDrr0",
+     "data_id": "0x15e3554049bf67e7:0xbdaec3c8b174ec55",
+     "latlng": [
+      18.212934999999998,
+      42.5208984
+     ],
+     "rating": 4.3,
+     "reviews": 2032,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "7438 King Abdul Aziz Rd, Al Andalus, 5548, Abha 62521",
+     "hours": {
+      "thursday": "6 AM–1 AM",
+      "friday": "1 PM–1 AM",
+      "saturday": "6 AM–12 AM",
+      "sunday": "6 AM–12 AM",
+      "monday": "6 AM–12 AM",
+      "tuesday": "6 AM–12 AM",
+      "wednesday": "6 AM–12 AM"
+     },
+     "open_state": "Closed · Opens 6 AM",
+     "website": "https://instagram.com/bkr_sa?r=nametag",
+     "phone": "050 385 0687",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLflK8qJMYmyrXcDj3N3FqQCMfncdma__5TVJatsrEYflztaGOxO8_TQ3Hveqv9rQrqt1y_PWIzRiLgEmyxM_ANk0CCPsKOAI-GE1xlW2C6ptr3jUBZcu-M7xaakTfNflLP154sIS9Zxnizv=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Croi Bakehouse Abha",
+     "place_id": "ChIJORRoLwBV4xURFPAaSrcBzzU",
+     "data_id": "0x15e355002f681439:0x35cf01b74a1af014",
+     "latlng": [
+      18.2563735,
+      42.491579699999996
+     ],
+     "rating": 4.6,
+     "reviews": 2004,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "7F4R+FF, Abha 62545",
+     "hours": {
+      "thursday": "3 PM–12 AM",
+      "friday": "3 PM–12 AM",
+      "saturday": "3 PM–12 AM",
+      "sunday": "3 PM–12 AM",
+      "monday": "3 PM–12 AM",
+      "tuesday": "3 PM–12 AM",
+      "wednesday": "3 PM–12 AM"
+     },
+     "open_state": "Closed · Opens 3 PM",
+     "website": "http://croiksa.com/",
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdDKxrzhTjuWrIWnPIKkZ1eCtEd2N4i5Nnl2RpUTZ3WLCAc3Rak802BV7fatHQdKfsIFEVj2kZtkdeTSW4zrJcDDCFQ3XSKAQIEpEj7ni9GNvb7oQH-Bh-futcdvelocAiakKqc6whHLu_Y=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Caffeine Lab",
+     "place_id": "ChIJ3-sCVwBV4xURg2H8I0hpuiU",
+     "data_id": "0x15e355005702ebdf:0x25ba694823fc6183",
+     "latlng": [
+      18.2419243,
+      42.5057887
+     ],
+     "rating": 4.2,
+     "reviews": 1865,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "3048 شارع إبراهيم الحديثي, ABJA7309, 7309, Abha 62542",
+     "hours": {
+      "thursday": "6:30 AM–1 AM",
+      "friday": "6:30 AM–1 AM",
+      "saturday": "6:30 AM–12 AM",
+      "sunday": "6:30 AM–12 AM",
+      "monday": "6:30 AM–12 AM",
+      "tuesday": "6:30 AM–12 AM",
+      "wednesday": "6:30 AM–12 AM"
+     },
+     "open_state": "Closed · Opens 6:30 AM",
+     "website": "http://caffeinelab.me/",
+     "phone": "050 563 5764",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdrJy6ReqUaTuuqptbPob8CyGxRtsE1kNKzB2fX66l1o0cJXIHmMCs-67IQ1eSvOaMFTLVJ5GlZZCLw4cgelzqrap3Lz_NSjLAsFJ5dHrRo9KN2_zFRZYZM87cAWXnOWMk805K0NjG4A_Pc=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Kaya Cafe - Abha",
+     "place_id": "ChIJB67mNAFV4xURP9QCNkJwubQ",
+     "data_id": "0x15e3550134e6ae07:0xb4b970423602d43f",
+     "latlng": [
+      18.214022999999997,
+      42.4928167
+     ],
+     "rating": 4.1,
+     "reviews": 1833,
+     "price": null,
+     "type": "Cafe",
+     "address": "King Khalid Rd, Al Muftaha, Abha 62521",
+     "hours": {
+      "thursday": "7 AM–2 AM",
+      "friday": "7 AM–2 AM",
+      "saturday": "6 AM–12:30 AM",
+      "sunday": "6 AM–12:30 AM",
+      "monday": "6 AM–12:30 AM",
+      "tuesday": "6 AM–12:30 AM",
+      "wednesday": "6 AM–12:30 AM"
+     },
+     "open_state": "Closed · Opens 7 AM",
+     "website": "https://instagram.com/kayacafeksa?r=nametag",
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe7Ynr7wICE5fjD9u7tIsPzHg1VZJLCmYrhzCgqbun2SICqPTTPilm-tcPjb78bByoV9DBiPkG7--XobyGTzVgYKklW4Cu1vjg5xUo4CCK6fbVpfU3TZ898qV5AV_IlJ5qzSFnc=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Camel Step",
+     "place_id": "ChIJX6_4byBT4xURT1sKTjCx2Ug",
+     "data_id": "0x15e353206ff8af5f:0x48d9b1304e0a5b4f",
+     "latlng": [
+      18.2101783,
+      42.4943449
+     ],
+     "rating": 4.4,
+     "reviews": 1720,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "7184 Al Muftahah Dist, 2734 Saud Ibn Abdulaziz, Abha 62521",
+     "hours": {
+      "thursday": "6:30 AM–11 PM",
+      "friday": "7:30 AM–12 AM",
+      "saturday": "7:30 AM–12 AM",
+      "sunday": "6:30 AM–11 PM",
+      "monday": "6:30 AM–11 PM",
+      "tuesday": "6:30 AM–11 PM",
+      "wednesday": "6:30 AM–11 PM"
+     },
+     "open_state": "Closed · Opens 6:30 AM",
+     "website": "https://camelstep.com/en-sa/pages/113708",
+     "phone": "9200 00689",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcV8y5JUVwj3Pn-PLjM8v2-HjcrTU_cK0ciDuKIXVcIlg1cPlOcL2DgRpOp3JFmBQwXEigyz9rndWZzQm7NwyzMB_6Y1thMDxcSvrTxgejeSaK_3f0BRyLT1UKmqhWcoAd1HJzRUsORFyM=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "ايسز كوفي - النميص",
+     "place_id": "ChIJFQ05nCxV4xUR935R8kL8pns",
+     "data_id": "0x15e3552c9c390d15:0x7ba6fc42f2517ef7",
+     "latlng": [
+      18.2138657,
+      42.5412147
+     ],
+     "rating": 4.3,
+     "reviews": 1719,
+     "price": null,
+     "type": "مقهى",
+     "address": "شارع النميص, المنسك, أبها 62527",
+     "hours": {
+      "الخميس": "نعمل على مدار 24 ساعة",
+      "الجمعة": "نعمل على مدار 24 ساعة",
+      "السبت": "نعمل على مدار 24 ساعة",
+      "الأحد": "نعمل على مدار 24 ساعة",
+      "الاثنين": "نعمل على مدار 24 ساعة",
+      "الثلاثاء": "نعمل على مدار 24 ساعة",
+      "الأربعاء": "نعمل على مدار 24 ساعة"
+     },
+     "open_state": "مفتوح على مدار الساعة",
+     "website": "http://www.esss.sa/",
+     "phone": "050 377 3966",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdwi4QvgAOe0l561zpsf7LcN9uT98BeYJeK6gc7ioCHNEa7dNzw2-PH1yxGZwmDm5qs56BRvoySRHNCF3sp-Cq6Z0cd2GsHRCulBCu6sb4OaRHA6ovWIOx-r8q6_pmfCHGMXfVspg=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "La Dose Café",
+     "place_id": "ChIJA6kYmYVT4xURgzYRRqgDf8A",
+     "data_id": "0x15e353859918a903:0xc07f03a846113683",
+     "latlng": [
+      18.2037802,
+      42.493406199999995
+     ],
+     "rating": 4,
+     "reviews": 1627,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "King Abdul Aziz Rd, حزام, Abha 62521",
+     "hours": null,
+     "open_state": null,
+     "website": "https://ladose.foodics.online/menu/-140654",
+     "phone": "053 666 3477",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLee5iCH9Mg7U4G_oIa6peG61O628zByGIfZEeq6-Wcv7ZK_0jP0Y7KLqHvTnveN7mfPFbBWQkKP-LWC897opyXGzTUCVdGuw0OorgsYA9QUD7FBBOPRK6C4FI1IohrDH4vb4FIS7ByFHJXm=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "مقهى جيا",
+     "place_id": "ChIJgXxX4mBU4xURG9irUVBv0IU",
+     "data_id": "0x15e35460e2577c81:0x85d06f5051abd81b",
+     "latlng": [
+      18.226128799999998,
+      42.508489399999995
+     ],
+     "rating": 4.3,
+     "reviews": 1344,
+     "price": null,
+     "type": "Cafe",
+     "address": "Al Riyadh, Street, Abha 62521",
+     "hours": {
+      "thursday": "7 AM–1 AM",
+      "friday": "12:30 PM–1 AM",
+      "saturday": "7 AM–1 AM",
+      "sunday": "7 AM–1 AM",
+      "monday": "7 AM–1 AM",
+      "tuesday": "7 AM–1 AM",
+      "wednesday": "7 AM–1 AM"
+     },
+     "open_state": "Closed · Opens 7 AM",
+     "website": "https://instagram.com/jiea_sa",
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdtngdmLSIxm0YFZtkbKlbL_aYKChvIBcxKGTSh2syUdewi5bPZKzAv4d_MOFPog4wacEHq5MFfAtA-Tj0HD46CuoVbU1iakgWIvsGPsmDh0QTnv69uMzPzQK0NdwZ4GrAkJkTDEw=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Hatay Café",
+     "place_id": "ChIJ4zQOo6ZT4xURuYL4_0LzFOs",
+     "data_id": "0x15e353a6a30e34e3:0xeb14f342fff882b9",
+     "latlng": [
+      18.199433,
+      42.500933599999996
+     ],
+     "rating": 4.1,
+     "reviews": 1324,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "5387 King Abdul Aziz Rd, Al Dabab, ABAA5387، 8914, Abha 62521",
+     "hours": {
+      "thursday": "7:30 AM–2 AM",
+      "friday": "1 PM–2 AM",
+      "saturday": "7:30 AM–1 AM",
+      "sunday": "7:30 AM–1 AM",
+      "monday": "7:30 AM–1 AM",
+      "tuesday": "7:30 AM–1 AM",
+      "wednesday": "7:30 AM–1 AM"
+     },
+     "open_state": "Closed · Opens 7:30 AM",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfEOhkwoN1buS8QL9Jm_drunqUZf3D2730D_mTvcKQGHQKz5IFWTZgZg1DKMpBJnmDghPY7PIlrkimilm-wIEu3XENsGzq0KHcFP_haA3lr88nE0P9Z4RDG61t3k_QgMbfYWLY0=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Flag Cafe - فلاق كافيه",
+     "place_id": "ChIJORivu1VV4xURczObbzz-NQE",
+     "data_id": "0x15e35555bbaf1839:0x135fe3c6f9b3373",
+     "latlng": [
+      18.221663,
+      42.523469399999996
+     ],
+     "rating": 4.3,
+     "reviews": 1141,
+     "price": null,
+     "type": "Cafe",
+     "address": "King Abdul Aziz Rd, Alarin, Abha 62521",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": "https://fans.link/FLAGCAFE",
+     "phone": "053 181 6697",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfKNTYnqC80B3usvNaT-MbwN3OSzSZZm_kVvEGMvpC6pX5dMC6bEW16ZrOZQWyiH830KB3Ubt8rLTtJ-xgFqQKaFvlWH95Mt8kBMF2cPpDkwwhmrQNk_HiAMvFb0c3r-jZANCDbyA=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "LA PAZ cafe",
+     "place_id": "ChIJFU95vrpV-xURXEEHlunH3us",
+     "data_id": "0x15fb55babe794f15:0xebdec7e99607415c",
+     "latlng": [
+      18.2544729,
+      42.628664799999996
+     ],
+     "rating": 4,
+     "reviews": 1120,
+     "price": null,
+     "type": "Cafe",
+     "address": "6079 King Fahd Rd, 2900, Abha 62563",
+     "hours": {
+      "thursday": "6:30 AM–12 AM",
+      "friday": "12 PM–12 AM",
+      "saturday": "6:30 AM–12 AM",
+      "sunday": "6:30 AM–12 AM",
+      "monday": "6:30 AM–12 AM",
+      "tuesday": "6:30 AM–12 AM",
+      "wednesday": "6:30 AM–12 AM"
+     },
+     "open_state": "Closed · Opens 6:30 AM",
+     "website": "https://linktr.ee/lapazksa?utm_source=linktree_profile_share&ltsid=7a789ce6-36e0-48aa-a4d6-a28c1067eb72",
+     "phone": "056 547 8885",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe_NdocM1fhCity2zoq-TZXjDt2YqQcASrObyVvv2YDvE7_TpvFkYhG_XDJ1m7NdNudnIktmpzmVNyL8oY_KEMnob9csCAzrlUmBxOfCWr2RHrsga-3VrhkEFgNWR34xvSvfP-8=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Abha Park",
+     "place_id": "ChIJU7OjVKmp_BURy41NU2qeVl4",
+     "data_id": "0x15fca9a954a3b353:0x5e569e6a534d8dcb",
+     "latlng": [
+      18.2126931,
+      42.6555458
+     ],
+     "rating": 4.2,
+     "reviews": 1087,
+     "price": null,
+     "type": "Amusement center",
+     "address": "Abha 62439",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": "055 400 1695",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeDdTSPQ3joxsSQwoGYVZvhQ7PBbP2c-Da0lt-a3KLcQjU8gM9YawZrXZZuVMisltWjB8gki290YbRZGHdIzk0fF9QIDD_PBo8rR5dxCiJoatlI3__8FnTsc5epd7hfBop0RSY9=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "CAVC CAFE | مقهى كافيك",
+     "place_id": "ChIJUyhYBwBT4xURUhYoFRtLbNE",
+     "data_id": "0x15e3530007582853:0xd16c4b1b15281652",
+     "latlng": [
+      18.2133915,
+      42.492895499999996
+     ],
+     "rating": 4.5,
+     "reviews": 1050,
+     "price": null,
+     "type": "Cafe",
+     "address": "Al Muftaha, Abha 62521",
+     "hours": {
+      "thursday": "7 AM–2 AM",
+      "friday": "7 AM–2 AM",
+      "saturday": "7 AM–2 AM",
+      "sunday": "7 AM–2 AM",
+      "monday": "7 AM–2 AM",
+      "tuesday": "7 AM–2 AM",
+      "wednesday": "7 AM–2 AM"
+     },
+     "open_state": "Closed · Opens 7 AM",
+     "website": null,
+     "phone": "057 594 9696",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfnXYQAvnxR8RD4OP-lVp59KLsc99n-U9jG0GVFzFxMv_C3-A9KV4nIzMElHmpABQ0LGEiezZhkHjYpVf_qHd-XzxEavRAzM1O7ZpnoSG2fme33k4OmqDIZGBpcIqp7Jx2p-xXfHvnwWsEi=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Nestretto Coffee | نستريتو كوفي",
+     "place_id": "ChIJ7bLARC1Z-xURJzxNAlJ4o_8",
+     "data_id": "0x15fb592d44c0b2ed:0xffa37852024d3c27",
+     "latlng": [
+      18.2002724,
+      42.4970265
+     ],
+     "rating": 4.1,
+     "reviews": 996,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "King Abdul Aziz Rd, Al Wardatain, Abha 62521",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "12–1 PM",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open · Closes 12 AM",
+     "website": "http://www.nestrettocoffee.com/",
+     "phone": "055 432 4763",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe535LqjvQcfQ5psMfvlAY7gj4cLoo1OpuwZuuzRHZ8nDnM7gMDcugyhAvCgIDmxyve8lhKCMyHcAi6HiMqkSBa5V7De9eIWcq5dXbV6TgGTP7nu01MN70dpdz0z4nYGCcqorhx=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "ماما بنز كافيه | Mamma Bunz Cafe‏",
+     "place_id": "ChIJdU7Cjbmr_BURyNLu3dxPO10",
+     "data_id": "0x15fcabb98dc24e75:0x5d3b4fdcddeed2c8",
+     "latlng": [
+      18.2376343,
+      42.5800742
+     ],
+     "rating": 4.6,
+     "reviews": 988,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "البديع، Abha 62581, Rashid Mall, Abha 62581",
+     "hours": {
+      "thursday": "7 AM–12 AM",
+      "friday": "1 PM–12 AM",
+      "saturday": "7 AM–12 AM",
+      "sunday": "7 AM–12 AM",
+      "monday": "7 AM–12 AM",
+      "tuesday": "7 AM–12 AM",
+      "wednesday": "7 AM–12 AM"
+     },
+     "open_state": "Closed · Opens 7 AM",
+     "website": null,
+     "phone": "9200 23545",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfnVfeydekhKPgE-31P6ptGH8pKiq-Kn6wPrCkJ_adSNb8kw_hi2k9Xqj9H7Zm0chlo0LjRdyjAxr0AJTXhw53Qr-0dpoSM84ZntdcQG3syO9NrhcPxyFwdYdmwWu2Mig0LRsgW=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "MEMORY LANE - ميموري لين",
+     "place_id": "ChIJzb7g0GWn5BUR_0hds-iw6o0",
+     "data_id": "0x15e4a765d0e0becd:0x8deab0e8b35d48ff",
+     "latlng": [
+      18.200000199999998,
+      42.498672
+     ],
+     "rating": 4.4,
+     "reviews": 790,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "Al Shifa, Abha 62521",
+     "hours": {
+      "thursday": "7 AM–12 AM",
+      "friday": "1 PM–12 AM",
+      "saturday": "7 AM–12 AM",
+      "sunday": "7 AM–12 AM",
+      "monday": "7 AM–12 AM",
+      "tuesday": "7 AM–12 AM",
+      "wednesday": "7 AM–12 AM"
+     },
+     "open_state": "Closed · Opens 7 AM",
+     "website": "http://www.jorryelite.com/",
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdsdysp6IzXAxbwFyErCz87uU4F_6jtZ4guqzlxnqeGIW6oMqznTfrtDQExTz1nDdCHT65qujYqzi0uMGZEoyoQ9QBc2bS-AQkqgXw-jyo0e1QxMuND2Uj9VEHZ0UfqlfvAyh2I=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "دورم Dorm Cafe",
+     "place_id": "ChIJmeLPJppT4xURdNrIloS7bVA",
+     "data_id": "0x15e3539a26cfe299:0x506dbb8496c8da74",
+     "latlng": [
+      18.214866999999998,
+      42.5212542
+     ],
+     "rating": 4.2,
+     "reviews": 714,
+     "price": null,
+     "type": "مقهى إسبرسو",
+     "address": "الحزام, الاندلس, أبها 62523",
+     "hours": {
+      "الخميس": "١٢:٠٠م–٢:٠٠ص",
+      "الجمعة": "١:٠٠م–٢:٠٠ص",
+      "السبت": "٧:٠٠ص–١٢:٠٠ص",
+      "الأحد": "٧:٠٠ص–١٢:٠٠ص",
+      "الاثنين": "٧:٠٠ص–١٢:٠٠ص",
+      "الثلاثاء": "٧:٠٠ص–١٢:٠٠ص",
+      "الأربعاء": "٧:٠٠ص–١٢:٠٠ص"
+     },
+     "open_state": "مغلق · يفتح عند الساعة ١٢ م",
+     "website": "https://linktr.ee/dorm.cafe.sa",
+     "phone": "056 320 8110",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcWBiD-P6JPjfmTjaS6lovwGI54iETDcMxJmHT58TpJxLYRJBahimSHrWL8Fv7-ryYNH01UQ8P0OANvH8syDQUR2fSjIdVLjwei42TtuOTe2E7wWO1IL8Hek-xH9x4P4M-AIxi5BEAFf4U=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Coffee Address | عنوان القهوة",
+     "place_id": "ChIJGVNqqbir_BURTcET9Fzyvik",
+     "data_id": "0x15fcabb8a96a5319:0x29bef25cf413c14d",
+     "latlng": [
+      18.2279817,
+      42.5591321
+     ],
+     "rating": 4,
+     "reviews": 685,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "حي الصفا الصفا, Abha 62581",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": "https://addresscafe.sa/",
+     "phone": "9200 31993",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfwUt679341gVRpK3kmJFaQrQXgeqU1TjBNcwtB96z-TVX6zgW9h0tMHDcPvNBAEWJPZzjhJq3x__hXrj2h1NvJWYps9iPWpzX2b6Yuo4Q8svxln8HRtfrRJrJ5P6b3PIcAlUc=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Steps cafe",
+     "place_id": "ChIJnwVk_tRV4xURiDAiCPBk3ts",
+     "data_id": "0x15e355d4fe64059f:0xdbde64f008223088",
+     "latlng": [
+      18.213293699999998,
+      42.514515599999996
+     ],
+     "rating": 4.8,
+     "reviews": 627,
+     "price": null,
+     "type": "مقهى",
+     "address": "شارع الاندلس, النزهة, أبها 62521",
+     "hours": {
+      "الخميس": "٧:٠٠ص–٣:٠٠ص",
+      "الجمعة": "١:٠٠م–٣:٠٠ص",
+      "السبت": "١:٠٠م–٣:٠٠ص",
+      "الأحد": "٧:٠٠ص–١٢:٣٠ص",
+      "الاثنين": "٧:٠٠ص–١٢:٣٠ص",
+      "الثلاثاء": "٧:٠٠ص–١٢:٣٠ص",
+      "الأربعاء": "٧:٠٠ص–١٢:٣٠ص"
+     },
+     "open_state": "مغلق · يفتح عند الساعة ٧ ص",
+     "website": null,
+     "phone": "055 808 8422",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfn3O519vg2sFgnAE1Cu-HnQZXvPEJVXX2HnqAyIGZ_V_qcRnqZRooO28GFGTSnV4QQlhCLIdFwr2OmSBvSn3nMBzCQrgIxf8FN5kTdT-IZTC50AiJrLNjPUkmMO0fED0zQMS8F=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "مقهى مَثل",
+     "place_id": "ChIJ1_fcWwBV4xUR0Cuk_vfaTSo",
+     "data_id": "0x15e355005bdcf7d7:0x2a4ddaf7fea42bd0",
+     "latlng": [
+      18.2193817,
+      42.5132905
+     ],
+     "rating": 4.4,
+     "reviews": 616,
+     "price": null,
+     "type": "كافيه",
+     "address": "6G97+P7X, النصب, أبها 62521",
+     "hours": {
+      "الخميس": "٧:٠٠ص–١:٠٠ص",
+      "الجمعة": "١:٠٠م–١:٠٠ص",
+      "السبت": "٧:٠٠ص–١:٠٠ص",
+      "الأحد": "٧:٠٠ص–١:٠٠ص",
+      "الاثنين": "٧:٠٠ص–١:٠٠ص",
+      "الثلاثاء": "٧:٠٠ص–١:٠٠ص",
+      "الأربعاء": "٧:٠٠ص–١:٠٠ص"
+     },
+     "open_state": "مغلق · يفتح عند الساعة ٧ ص",
+     "website": "https://www.instagram.com/mathl.sa?igsh=MTJpczl3dWQ3ZTMxMg==&utm_source=qr",
+     "phone": "054 586 4464",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLflBzj7ClqRnLqrtLjfHE5aDcy-JH59v5RbPUpdB1-F02Zxqzyvu2kDCvtjqhF3EeOzi4rBZdydWDr_6cJgtgLihGpTh0gM3jQ52dUozYh0hmZ2S-IYDb1ZRflttVCoAeKJ8w2CikBKfpUZ=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Bevanda Abha",
+     "place_id": "ChIJpRmsfOVT4xURkWbAWiQ44no",
+     "data_id": "0x15e353e57cac19a5:0x7ae238245ac06691",
+     "latlng": [
+      18.2002704,
+      42.4964217
+     ],
+     "rating": 4,
+     "reviews": 560,
+     "price": null,
+     "type": "Cafe",
+     "address": "ABAA4907, 9037 King Abdul Aziz Rd, حي السروات, 4907, Abha 62511",
+     "hours": {
+      "thursday": "6 AM–2 AM",
+      "friday": "1:30 PM–2 AM",
+      "saturday": "6 AM–2 AM",
+      "sunday": "6 AM–2 AM",
+      "monday": "6 AM–2 AM",
+      "tuesday": "6 AM–2 AM",
+      "wednesday": "6 AM–2 AM"
+     },
+     "open_state": "Closed · Opens 6 AM",
+     "website": null,
+     "phone": "059 144 4849",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdbKI0ZjV8mq2WleucHKmHPwehtFmkrGylu_pYojecnO4nxap8V-e1THsx7fLpCfcGjoqxvP3A20BdamjXWa8_vEN2OFNWLQRcveNuu4TizsQ5dWiWb7lwZXQommBVYZL7K93uCWw=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "دازال",
+     "place_id": "ChIJsf-FRTJT4xURiNGvDPeQMGk",
+     "data_id": "0x15e353324585ffb1:0x693090f70cafd188",
+     "latlng": [
+      18.202039199999998,
+      42.5155112
+     ],
+     "rating": 4.1,
+     "reviews": 480,
+     "price": null,
+     "type": "مقهى",
+     "address": "9122 التلفزيون, الضباب, أبها 62522",
+     "hours": {
+      "الخميس": "٧:٠٠ص–٢:٠٠ص",
+      "الجمعة": "١:٠٠م–٢:٠٠ص",
+      "السبت": "٧:٠٠ص–١:٠٠ص",
+      "الأحد": "٧:٠٠ص–١:٠٠ص",
+      "الاثنين": "٧:٠٠ص–١:٠٠ص",
+      "الثلاثاء": "٧:٠٠ص–١:٠٠ص",
+      "الأربعاء": "٧:٠٠ص–١:٠٠ص"
+     },
+     "open_state": "مغلق · يفتح عند الساعة ٧ ص",
+     "website": "https://www.instagram.com/dazal.sa",
+     "phone": "059 599 3024",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeDMU-j6IWMI-TiT18PntyHe3QwfgobnK8XPC3Zxc3YmAU2hRe9oZoBWNSfIOugWFZAPmO12WEVXFSKio2e_eBPOM1xMVoopoKfCNFu9KFjW6Xxo7dCb3dqrnukp7ZqNQKgODZ5I_b71xc=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Jadelah Coffee",
+     "place_id": "ChIJ5-VUdzpT4xUR6NUGSLxLs9Y",
+     "data_id": "0x15e3533a7754e5e7:0xd6b34bbc4806d5e8",
+     "latlng": [
+      18.211800099999998,
+      42.496203799999996
+     ],
+     "rating": 4.4,
+     "reviews": 453,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "2940 الملك سعود، المفتاحة، أبها 62521 7364",
+     "hours": {
+      "thursday": "7 AM–1 AM",
+      "friday": "12:30 PM–1 AM",
+      "saturday": "7 AM–1 AM",
+      "sunday": "7 AM–1 AM",
+      "monday": "7 AM–1 AM",
+      "tuesday": "7 AM–1 AM",
+      "wednesday": "7 AM–1 AM"
+     },
+     "open_state": "Closed · Opens 7 AM",
+     "website": "https://instagram.com/jadelah.sa?r=nametag",
+     "phone": "055 046 1115",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcBo0ZMWEYrEDmWNL1jh7KWPtZN8Y3PZ5pfBizbq0xirDbetOObhNhPPyJvuGziYlBIbSl68kq9GBgJyTF473She5VknGqT9EH3-XQGsem3dzk2fedych5taerIhKy_376rp4PN=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Archi Abha | ارتشي أبها",
+     "place_id": "ChIJUWYLYABV4xURgyqIGibHi0E",
+     "data_id": "0x15e35500600b6651:0x418bc7261a882a83",
+     "latlng": [
+      18.233212599999998,
+      42.5128177
+     ],
+     "rating": 4.3,
+     "reviews": 431,
+     "price": null,
+     "type": "Cafe",
+     "address": "6GM7+74V, 4761 King Abdul Aziz Rd, Shamasan, Abha 62521",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": "https://www.instagram.com/archi.saudi?igsh=MTh2aDF5Y2NvNWF3OA==",
+     "phone": "9200 26440",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfZSR_5-Z7YJFk3oILzXtXw8RfrnQ2mAk6HL2BXQ38cwWOgG-tQEYG4flMiXmyi4RO-ndA6yLZLUiLMbzkfVrwIPO3ag-3SSG2EVyDVL-0x5Af0c5JXNmex9BYDqmocFQE-7PRqJFthhg9D=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Abha Coffee Land",
+     "place_id": "ChIJCWtcScZV4xUR68GNXcuobL8",
+     "data_id": "0x15e355c6495c6b09:0xbf6ca8cb5d8dc1eb",
+     "latlng": [
+      18.2312168,
+      42.492809099999995
+     ],
+     "rating": 4.5,
+     "reviews": 430,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "6FJV+F4M, Alqura, Abha 62541",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcLiZxcOMxdRis6rSI33jGQgNcmrB2KasyPzj0Iw0g0edGYIinbcLgAUa3OOBuhKNPr2XxY8v_fRZMcAkzwvTYD5pewsAGH87p_8MMDLH7AQu3tDY4oDB83ymeVZ2GTX--BqjTM=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "8oz coffee",
+     "place_id": "ChIJf1s30KGr_BURH_6XZsEADts",
+     "data_id": "0x15fcaba1d0375b7f:0xdb0e00c16697fe1f",
+     "latlng": [
+      18.2366499,
+      42.5795767
+     ],
+     "rating": 4.2,
+     "reviews": 425,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "الراشد مول, Abha",
+     "hours": {
+      "thursday": "9 AM–12 AM",
+      "friday": "9 AM–12 AM",
+      "saturday": "9 AM–12 AM",
+      "sunday": "9 AM–12 AM",
+      "monday": "9 AM–12 AM",
+      "tuesday": "4 AM–12 AM",
+      "wednesday": "9 AM–12 AM"
+     },
+     "open_state": "Closed · Opens 9 AM",
+     "website": null,
+     "phone": "053 666 3749",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcTraWMLEbJYpi7Tp1hjAh5_SaMk62V_JoLOHs6v_OKtO60UPpGDhXM1WCKvLs039x8_y7nJi_vOFlJwTCHtoHADZxeprZAGEiQnZc1G3grCA7s4xGSAg_CVoiElBXFXhvhXlTY=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "SKW Cafe",
+     "place_id": "ChIJa4K5Rt5V4xURSyrIm467gGg",
+     "data_id": "0x15e355de46b9826b:0x6880bb8e9bc82a4b",
+     "latlng": [
+      18.2276575,
+      42.5100817
+     ],
+     "rating": 4.7,
+     "reviews": 409,
+     "price": null,
+     "type": "Cafe",
+     "address": "شارع إبراهيم الحديثي, Shamasan, Abha 12321",
+     "hours": {
+      "thursday": "7 AM–2 AM",
+      "friday": "12:30 PM–2 AM",
+      "saturday": "7 AM–2 AM",
+      "sunday": "7 AM–2 AM",
+      "monday": "7 AM–2 AM",
+      "tuesday": "7 AM–2 AM",
+      "wednesday": "7 AM–2 AM"
+     },
+     "open_state": "Closed · Opens 7 AM",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc_Dm4j2bGeM8JjNkoF-tvxAalzd_BFFMmmiSSqwOYQuUeJH1jp-BqcE4k6CocboY5cxUDGYcqse_s1nt8uMrmL9s67r8tZJ2FPIHl0CQ0UQBCUxXGcT7GV1f_1W8PAtqidRpN0BtSSCJSP=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Late Lounge ليت لاونج",
+     "place_id": "ChIJkxgdewBT4xUR2fd2EfYfp2o",
+     "data_id": "0x15e353007b1d1893:0x6aa71ff61176f7d9",
+     "latlng": [
+      18.2002329,
+      42.496212
+     ],
+     "rating": 4.2,
+     "reviews": 398,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "high city, As Sarawat, Abha 62511",
+     "hours": {
+      "wednesday": "7 AM–4 AM",
+      "thursday": "7 AM–4 AM",
+      "friday": "1 PM–4 AM",
+      "saturday": "7 AM–4 AM",
+      "sunday": "7 AM–4 AM",
+      "monday": "7 AM–4 AM",
+      "tuesday": "7 AM–4 AM"
+     },
+     "open_state": "Closes soon · 4 AM · Reopens 7 AM",
+     "website": null,
+     "phone": "056 293 0954",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeQPwHuVVcx2SriX-lDCfF4aiutV3pIaXexWJ0a7qKtMQqmRMapsl-O-Yp4QJQPod6Q89mJ65FIDHJgf-McALKfNgi98Uc8p0G3fBvG2txGW_MlPzrzCd6WAXOn8UJYXOyokTNhujfqo9Ic=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Options Cafe أوبشنز كافيه",
+     "place_id": "ChIJ0Y8LAn5T4xURXOgnIPQHWHQ",
+     "data_id": "0x15e3537e020b8fd1:0x745807f42027e85c",
+     "latlng": [
+      18.1915698,
+      42.5305063
+     ],
+     "rating": 4,
+     "reviews": 389,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "5GRJ+J6C, Al Rabwah, Abha 62523",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": "055 490 3413",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfJSRJiGaPvpd89Fy0VRSbhyih7IeYz0byBdyMPkJytYkeP4L91N9UC_AI6yisrsZ_mwYXrxfm-e2NN1v-6MqJIjtIwk1LMXcRksf3FSXLidmouGnjm_ss2tN8ks9q7MpqNbz34PA=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "ICONS Café",
+     "place_id": "ChIJVSuKQ79T4xUREbMR6w94pI8",
+     "data_id": "0x15e353bf438a2b55:0x8fa4780feb11b311",
+     "latlng": [
+      18.2044593,
+      42.492412099999996
+     ],
+     "rating": 4.1,
+     "reviews": 388,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "2592 King Abdul Aziz Rd, As Sarawat, Abha 62521",
+     "hours": {
+      "thursday": "5 PM–2:30 AM",
+      "friday": "5 PM–2:30 AM",
+      "saturday": "5 PM–2:30 AM",
+      "sunday": "5 PM–2:30 AM",
+      "monday": "5 PM–2:30 AM",
+      "tuesday": "5 PM–2:30 AM",
+      "wednesday": "5 PM–2:30 AM"
+     },
+     "open_state": "Closed · Opens 5 PM",
+     "website": "https://l.instagram.com/?u=http%3A%2F%2Fmeeticons.com%2F%3Ffbclid%3DPAAabMPtxbAG4QLqKc6CMjN7wZRaBswsJkKmqlzjW_aSdhclrfGlkJ1oYB8oI_aem_ARdTN-zhbw6RxrtXdG24_-xKYooxOtvHfZTU-Pnu_auQG6xY7G3iEfFJwyamY2ZL3UU&e=AT0pAgjFjdHjmfC7Y_r4-Wl4_dsNpfETkSVMZKX-tQLgKOHPzHeVQnHTTeE61ojXCwKvqRm8r97JfQuK1cEwtVB7puqBwyS8NTTmvMA",
+     "phone": "053 751 5520",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfPf7q7oWlLTSOXr1QNz33rPl_VvmVUbcs8DVcz7o_WhyuiutjhejxSU4uafpMsBslk4zYOiOb64bxGad4GgUtYm-DaRlq06Spd1SZmkg949ZdOoELfjoQrPT173tNMDqVPLdMguw=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "LOCO لوكو",
+     "place_id": "ChIJXb8hipar_BUR6dNVwJDhkL4",
+     "data_id": "0x15fcab968a21bf5d:0xbe90e190c055d3e9",
+     "latlng": [
+      18.2067576,
+      42.5590329
+     ],
+     "rating": 4.2,
+     "reviews": 364,
+     "price": null,
+     "type": "Cafe",
+     "address": "40, Abha Almoruj",
+     "hours": {
+      "thursday": "6 AM–2:30 AM",
+      "friday": "1 PM–2:30 AM",
+      "saturday": "6 AM–2:30 AM",
+      "sunday": "6 AM–2:30 AM",
+      "monday": "6 AM–2:30 AM",
+      "tuesday": "6 AM–2:30 AM",
+      "wednesday": "6 AM–2:30 AM"
+     },
+     "open_state": "Closed · Opens 6 AM",
+     "website": null,
+     "phone": "050 432 4549",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeiqAsbWsDxOp8U_pnZnJVNXi6RU9nIe74yveAr2Tqhn5-abgzyJ6LW21VY8FmKmFncpQA4P2nk5LpP5ltF9vcCSyZhapqCK1KHMzCDElGLVQNBLlshHVCdYK42AMUIV5z0AoLt70SLUJXL=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Flag Cafe - فلاق كافيه",
+     "place_id": "ChIJOy-WReOp_BURP4p2GzY4nXs",
+     "data_id": "0x15fca9e345962f3b:0x7b9d38361b768a3f",
+     "latlng": [
+      18.2104626,
+      42.6565078
+     ],
+     "rating": 4.1,
+     "reviews": 318,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "Airport road, Abha 62439",
+     "hours": {
+      "thursday": "6 AM–12 AM",
+      "friday": "6 AM–12 AM",
+      "saturday": "6 AM–12 AM",
+      "sunday": "6 AM–12 AM",
+      "monday": "6 AM–12 AM",
+      "tuesday": "6 AM–12 AM",
+      "wednesday": "6 AM–12 AM"
+     },
+     "open_state": "Closed · Opens 6 AM",
+     "website": "https://fans.link/FLAGCAFE",
+     "phone": "053 181 6697",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdmPYGldv3IOwF0WaucIlMXCjSeVvk90-CtkquRjS4EAzzS6DDsWGkbyu3DJlLdqY5aeycWOlS7TLsTV3geuoKwwB3nkSxSsNac5xnFE0tJSbU6aIiqTk6tA8jYqYhRbY7_9xa9x73RmHRf=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "البيت الجديد للشوكولاته New House For Chocolate",
+     "place_id": "ChIJG2EKFINT4xURIhEUFSvEyLY",
+     "data_id": "0x15e35383140a611b:0xb6c8c42b15141122",
+     "latlng": [
+      18.2224687,
+      42.5538905
+     ],
+     "rating": 4.8,
+     "reviews": 299,
+     "price": null,
+     "type": "Chocolate shop",
+     "address": "Ring Road, Abha 62527",
+     "hours": {
+      "thursday": "9:30 AM–12 AM",
+      "friday": "1 PM–12 AM",
+      "saturday": "9:30 AM–12 AM",
+      "sunday": "9:30 AM–12 AM",
+      "monday": "9:30 AM–12 AM",
+      "tuesday": "9:30 AM–12 AM",
+      "wednesday": "9:30 AM–12 AM"
+     },
+     "open_state": "Closed · Opens 9:30 AM",
+     "website": null,
+     "phone": "050 180 0404",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeBGTmbZicfmO1Vnj16uTI-n6NQQecqbTx7MWHSLAqsjgF10Rgvvi9I8pOFisRHU3M-osPeszn8K2E-kqUxhsrpU7PuB83aAO2TZ0rqDQM0Lgu4CpxjCc2KrRzJXNfN0o7RftmR=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "كوفي داركم",
+     "place_id": "ChIJL5YORABV4xURrCVA7XPsUGU",
+     "data_id": "0x15e35500440e962f:0x6550ec73ed4025ac",
+     "latlng": [
+      18.229826799999998,
+      42.4824367
+     ],
+     "rating": 4.6,
+     "reviews": 292,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "3655 طريق صرد بن عبداللة الأزدي, حي الوصايف, ABJC7283، 7283, Abha 62541",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLep37eqkhT7bW-2zD88djDv_twt4yHSaL4-HaO_4kVzF7s988ae6QesFlQbn2DpcbazcuuHgtj1bKWWtQSayDDunXuvWQiWa4SQWUKfx7ElfIosKrNxLWcOOKWKqkoRxGPzi0t7jpeLxKM=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "End point Cafe",
+     "place_id": "ChIJ5_g_XaFV-xURG08LhVyyzz0",
+     "data_id": "0x15fb55a15d3ff8e7:0x3dcfb25c850b4f1b",
+     "latlng": [
+      18.2856706,
+      42.603000099999996
+     ],
+     "rating": 4.6,
+     "reviews": 287,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "Al mahala, Almahalah, Abha 62564",
+     "hours": {
+      "thursday": "6 AM–12 AM",
+      "friday": "12 PM–12 AM",
+      "saturday": "12 PM–12 AM",
+      "sunday": "6 AM–12 AM",
+      "monday": "6 AM–12 AM",
+      "tuesday": "6 AM–12 AM",
+      "wednesday": "6 AM–12 AM"
+     },
+     "open_state": "Closed · Opens 6 AM",
+     "website": "https://eproastery.com/",
+     "phone": "055 699 1048",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLesdVj1LIGTO2PxCzgozbZ-NGRvUslmDFU2KBYq1itr0SH6OLD5RnmkGlhrd0pX35ZoPEtB2SdaFsZiIhF9StVJ7vw0BYURXZVlP2J_IXT5vsvokdppxIVJU5ARaoe-Tgpsej__EA=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Asal",
+     "place_id": "ChIJV1jqHNlV4xURGympFMKB-Xk",
+     "data_id": "0x15e355d91cea5857:0x79f981c214a9291b",
+     "latlng": [
+      18.2127765,
+      42.5212158
+     ],
+     "rating": 4,
+     "reviews": 280,
+     "price": null,
+     "type": "Cafe",
+     "address": "6G7C+2F8, Al Rabwah, Abha 62523",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "12–11:30 PM",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open · Closes 12 AM",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf_Uby9Xj2Kj5I40nulaFnrtpIpP2sjFVRjeUq7H7yRY7S6ynyYFNH_aly0fyB0nkQ9N85aMx10Ll7meuYLUxrbQg__07c_4gofnq2rObLc55QQEK47-6tiJ5YRjf0u5YAvOnSv=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "هايف كافي",
+     "place_id": "ChIJ62Rdex6r_BURXg9llGXpjdE",
+     "data_id": "0x15fcab1e7b5d64eb:0xd18de96594650f5e",
+     "latlng": [
+      18.2358555,
+      42.5572472
+     ],
+     "rating": 4,
+     "reviews": 239,
+     "price": null,
+     "type": "كافيه",
+     "address": "6HP4+8VX، behind New Civil Hospital, طريق الجامعة, العرين, أبها 62529",
+     "hours": {
+      "الخميس": "نعمل على مدار 24 ساعة",
+      "الجمعة": "نعمل على مدار 24 ساعة",
+      "السبت": "نعمل على مدار 24 ساعة",
+      "الأحد": "نعمل على مدار 24 ساعة",
+      "الاثنين": "نعمل على مدار 24 ساعة",
+      "الثلاثاء": "نعمل على مدار 24 ساعة",
+      "الأربعاء": "نعمل على مدار 24 ساعة"
+     },
+     "open_state": "مفتوح على مدار الساعة",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdiDGg2_crGkYAEUq10DGp3h3CFq3v3qVsC0Tjhu4yLYXLo_l0352zXbf9X1t-l5ABC3lUOwOrfth-sldJj8jEtrC25zKCIRidrdDlNc5hepLno4VKttuCCYKiZAXpzunS1bQi8=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "نورث كوفي North Coffee",
+     "place_id": "ChIJB2IDFWRV4xURcP4AvJA1mBs",
+     "data_id": "0x15e3556415036207:0x1b983590bc00fe70",
+     "latlng": [
+      18.217779,
+      42.490756
+     ],
+     "rating": 4.3,
+     "reviews": 200,
+     "price": null,
+     "type": "Cafe",
+     "address": "Al Bahrain, As Sadd, Abha 61411",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": "055 718 8187",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLffFMQCjS54Vpez744PGWeaswgOf0i7K6lyyX-20VPRxKAGVtQac9slVmUlJBL_d_ss1ZcBHZ9_mClDaaSo4lT8S6ZRfymAGRUBE6ISQ7l_ePyrVRxicA2drlGhJCSbfP9BL7c1wEkwmUc=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "ستلر ابها | stellar",
+     "place_id": "ChIJcQ3q4q2p_BURkG7mPsqBxUk",
+     "data_id": "0x15fca9ade2ea0d71:0x49c581ca3ee66e90",
+     "latlng": [
+      18.209388999999998,
+      42.655486599999996
+     ],
+     "rating": 4.5,
+     "reviews": 184,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "8321, Abha 62589",
+     "hours": {
+      "thursday": "7 AM–3 AM",
+      "friday": "7 AM–3 AM",
+      "saturday": "7 AM–3 AM",
+      "sunday": "7 AM–3 AM",
+      "monday": "7 AM–3 AM",
+      "tuesday": "7 AM–3 AM",
+      "wednesday": "7 AM–3 AM"
+     },
+     "open_state": "Closed · Opens 7 AM",
+     "website": "https://linktr.ee/stellar.ksa",
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd28pxWxnYTVhpMMRkwSHqtrIzUNuCLjV7sru24-4RxKQHYy-WROraCuwLaGcfd8FtAD1KK6YlOfgd5iOdU8aBFeidTDjMQ115CwgI1ZY8-8vpss5u8BhY9FpcXT14Z76CpozkWhTQHUXl6=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "نكهة المشروب - قهوة مختصة | أبها",
+     "place_id": "ChIJezJ8VwCr_BURg9fN5MTp4HY",
+     "data_id": "0x15fcab00577c327b:0x76e0e9c4e4cdd783",
+     "latlng": [
+      18.238987599999998,
+      42.581696099999995
+     ],
+     "rating": 4.5,
+     "reviews": 168,
+     "price": null,
+     "type": "كافيه",
+     "address": "طريق الملك فهد الفرعي حي النعمان مقابل الراشد مول, أبها 62521",
+     "hours": {
+      "الخميس": "٧:٠٠ص–١:٠٠ص",
+      "الجمعة": "١:٠٠م–١:٠٠ص",
+      "السبت": "٧:٠٠ص–١:٠٠ص",
+      "الأحد": "٧:٠٠ص–١:٠٠ص",
+      "الاثنين": "٧:٠٠ص–١:٠٠ص",
+      "الثلاثاء": "٧:٠٠ص–١:٠٠ص",
+      "الأربعاء": "٧:٠٠ص–١:٠٠ص"
+     },
+     "open_state": "مغلق · يفتح عند الساعة ٧ ص",
+     "website": null,
+     "phone": "057 399 6117",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeTnWcECHhRhuq2XMxyXOCucDYJhxqQyvCxdoLPGZvq4_9j-dxUyBhHVLC3822WEWo_odlE5t0jn8k-jkWqYvU_EKaaX8SzTYatui69Mp5GlRCG_HV4LGCMMfiEMoTZNkuRouu8GTRL4ds=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "JOE & THE JUICE",
+     "place_id": "ChIJY6yDSEqp_BURe6anu2DBsVM",
+     "data_id": "0x15fca94a4883ac63:0x53b1c160bba7a67b",
+     "latlng": [
+      18.237703,
+      42.643026299999995
+     ],
+     "rating": 4.5,
+     "reviews": 152,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "Airport Road, Sirr ad Ghalidh, Abha 62586",
+     "hours": {
+      "thursday": "2 PM–12 AM",
+      "friday": "4 PM–1 AM",
+      "saturday": "2 PM–12 AM",
+      "sunday": "4 PM–12 AM",
+      "monday": "4 PM–12 AM",
+      "tuesday": "4 PM–12 AM",
+      "wednesday": "4 PM–12 AM"
+     },
+     "open_state": "Closed · Opens 2 PM",
+     "website": "https://www.joejuice.com/",
+     "phone": "9200 24788",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcLenMJNQF986WfcImAeSmhAbdtE4aBa4rz2-pMgZ1DuvpeXxpTg1xmYr48kk0SnwOlVD-LHMPD_T5N9N5KMxme7MFhn55rph7XiXxF-s1DkS3RtUnWE2CXZmC1vS1i53hWB0fHlEJ7psLz=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "ROAD CUP",
+     "place_id": "ChIJAdO3VtFX-xUR-hSjaSYsslc",
+     "data_id": "0x15fb57d156b7d301:0x57b22c2669a314fa",
+     "latlng": [
+      18.2563309,
+      42.632623599999995
+     ],
+     "rating": 4.3,
+     "reviews": 148,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "2649 طريق الملك فهد، أبها 62437 7982،، أبها 62437،",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcT_guj6quNjiHwl0-K1xAmcnwhi3N7lT0-ZWApuiYNJ0MlZqA4B9xXacw3MmEf7N5m2ESSOhO5keHOmOTPeKHrJf4VM9SvwwY5Zf7ITyKBGOfbkHICR589strN_UL5vLRGIrQ=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "مقهى كل كوبك",
+     "place_id": "ChIJ8UvuDbBX-xURsT4PTSI8ZEQ",
+     "data_id": "0x15fb57b00dee4bf1:0x44643c224d0f3eb1",
+     "latlng": [
+      18.2566037,
+      42.6316588
+     ],
+     "rating": 4.4,
+     "reviews": 117,
+     "price": null,
+     "type": "كافيه",
+     "address": "7J4J+MM8, طريق الملك فهد, الفرعي،, أبها 62563",
+     "hours": {
+      "الخميس": "نعمل على مدار 24 ساعة",
+      "الجمعة": "نعمل على مدار 24 ساعة",
+      "السبت": "نعمل على مدار 24 ساعة",
+      "الأحد": "نعمل على مدار 24 ساعة",
+      "الاثنين": "نعمل على مدار 24 ساعة",
+      "الثلاثاء": "نعمل على مدار 24 ساعة",
+      "الأربعاء": "نعمل على مدار 24 ساعة"
+     },
+     "open_state": "مفتوح على مدار الساعة",
+     "website": null,
+     "phone": "054 316 3455",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeNonPqKrW8DnM1tjklQKRs0Z8o097PGMjdWQkXSBQJYkwhzGsnBoDRI6_T5SHwt1pPnyN6FDPZa_5-Eoh3aEx2CpehhDhwOVIZAi671RGvOWuUJ_AgSULAYd1Lbue2Zq719qauwg=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "treats and beans Abha",
+     "place_id": "ChIJ1-cVF3yr_BURDYAJYRAfbOM",
+     "data_id": "0x15fcab7c1715e7d7:0xe36c1f106109800d",
+     "latlng": [
+      18.244233599999998,
+      42.6150162
+     ],
+     "rating": 4.8,
+     "reviews": 116,
+     "price": null,
+     "type": "Pastry shop",
+     "address": "2323 King Fahd Rd, حي الروضة, Abha 62586",
+     "hours": {
+      "thursday": "3 PM–12 AM",
+      "friday": "3 PM–12 AM",
+      "saturday": "3 PM–12 AM",
+      "sunday": "3 PM–12 AM",
+      "monday": "3 PM–12 AM",
+      "tuesday": "3 PM–12 AM",
+      "wednesday": "3 PM–12 AM"
+     },
+     "open_state": "Closed · Opens 3 PM",
+     "website": "https://treatandbeansksa.com/",
+     "phone": "055 030 4644",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeQwPV6PMkaB2zRpfThFw9lTyjqDnZ8WS46ij1UN0pisbYFZKZ6kgg9q09s6r7Ac9lXOoEruO1ZuhsToHenTiftHdbhDIwmY0JbZPZwqkf2MFSZdzweV4m3ObJpnHGr189Og9y4fR6RX07N=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Nestretto Coffee | نستريتو كوفي",
+     "place_id": "ChIJseMBwXJT4xURR-ehKf1PK18",
+     "data_id": "0x15e35372c101e3b1:0x5f2b4ffd29a1e747",
+     "latlng": [
+      18.192017399999997,
+      42.5276869
+     ],
+     "rating": 4.3,
+     "reviews": 101,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "King Abdullah Rd, Al Rabwah, Abha 62523",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": "800 755 0022",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdT3IHGgBjvbt-8Fed9sXK3KiLskN3qyAEbkoQwfEU6Ns8y-Ces0XPw7cGkUQrbsTVZgFFlBOwgvtP4ck19YNrG24ANiCvCrn4l-5PApC82E3e4koBIjNWNom5iFxiM8rMZjT2q=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "كوفي سبيشس",
+     "place_id": "ChIJlXanHgBT4xURaWgGS6TwSgU",
+     "data_id": "0x15e353001ea77695:0x54af0a44b066869",
+     "latlng": [
+      18.2101723,
+      42.494282299999995
+     ],
+     "rating": 4.6,
+     "reviews": 97,
+     "price": null,
+     "type": "كافيه",
+     "address": "حي, الملك سعود عمر بن عبدالعزيز، المفتاحة, الدور الثاني, أبها 62521",
+     "hours": {
+      "الخميس": "٤:٠٠م–١٢:٠٠ص",
+      "الجمعة": "٤:٠٠م–١٢:٠٠ص",
+      "السبت": "٤:٠٠م–١٢:٠٠ص",
+      "الأحد": "٤:٠٠م–١٢:٠٠ص",
+      "الاثنين": "٤:٠٠م–١٢:٠٠ص",
+      "الثلاثاء": "٤:٠٠م–١٢:٠٠ص",
+      "الأربعاء": "٤:٠٠م–١٢:٠٠ص"
+     },
+     "open_state": "مغلق · يفتح عند الساعة ٤ م",
+     "website": "https://linktr.ee/spac1",
+     "phone": "055 905 0300",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe2QOQmMcDuMPSQtTOTOGR40ukjaE1zr1oX9I5LP07r539MA8rS4lFcJaSKfbViAaQ7HsBgQRM3B8XtSq3pyppEG_Ll7FNiao_hcjxd8Lo3aXx8fBGD85xYelXysWRuBxGoEzbD8FEegyk=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "LUSS CAFE - ABHA - لَــس كافية - أبها",
+     "place_id": "ChIJBUd6lbmp_BURYEd9Jb_y9WQ",
+     "data_id": "0x15fca9b9957a4705:0x64f5f2bf257d4760",
+     "latlng": [
+      18.208422,
+      42.655245799999996
+     ],
+     "rating": 4.3,
+     "reviews": 85,
+     "price": null,
+     "type": "Cafe",
+     "address": "طريق المطار, Sirr ad Ghalidh, Abha 62589",
+     "hours": {
+      "thursday": "4 PM–1 AM",
+      "friday": "4 PM–1 AM",
+      "saturday": "4 PM–1 AM",
+      "sunday": "4 PM–1 AM",
+      "monday": "4 PM–1 AM",
+      "tuesday": "4 PM–1 AM",
+      "wednesday": "4 PM–1 AM"
+     },
+     "open_state": "Closed · Opens 4 PM",
+     "website": null,
+     "phone": "055 056 6758",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdUz0Z-QmvctIZaGsHTA1TJoKgI-lw4GuWwlfT4tRFqtpqllWy4fPbjC0WDzmZAq_i0EP9qEs_cyIZxgEKkk1EN0-ozCExqtSjPWieTZD_x3k1OsVxJ7ze4q2Yk433LWvx66mkslvIvtqXB=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "SWAN Abha",
+     "place_id": "ChIJsy2pKwBV-xURSbRaFktl-WM",
+     "data_id": "0x15fb55002ba92db3:0x63f9654b165ab449",
+     "latlng": [
+      18.2769081,
+      42.6127488
+     ],
+     "rating": 4.6,
+     "reviews": 69,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "Almahalah, Abha 62564",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": "053 974 7126",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcOj2wbfWkxZmy9fPnbdG9xjhM4kJP9Lrkg5JJL5M4-ACrLpjoifuOh_JnADIEZGpfv25gwbGmGZPOLI3EoOosXJ7NiZtRp34ruP4MtY3mxVay-y6PS_kh9uZrhQEiiaPvyA5XUsFQqVW2g=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "park abha | ابها بارك",
+     "place_id": "ChIJdyXdCqap_BURZYN6lALKzgc",
+     "data_id": "0x15fca9a60add2577:0x7ceca02947a8365",
+     "latlng": [
+      18.2130848,
+      42.6556776
+     ],
+     "rating": 4.4,
+     "reviews": 63,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "طريق الميه, Abha 62561",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": "http://www.parkabha.com/",
+     "phone": "059 806 8684",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdHFNAzUwqMFXoW8CqkvCDBp-8LeGGZsd9GS898Gzst--elb_OaOgOlQFnsvBzxLZmHCFrLN1Iz-BrR8jLaDSx-4cG2WADsXWTFEQsNl7UEWkSzSlq5ZX8na5xDQ5TEBBezJHWC=w1000-h1000-c-n",
+     "permanently_closed": false
+    }
+   ]
+  },
+  "hotel": {
+   "ours": 7,
+   "google": 59,
+   "coverage_pct": {
+    "rating": 97,
+    "hours": 0,
+    "thumbnail": 98,
+    "website": 47
+   },
+   "matched": [
+    {
+     "ours": "abha-h01",
+     "ours_name": "فندق بريرا",
+     "score": null,
+     "by": "person",
+     "km": 16.1,
+     "google": {
+      "kind": "hotel",
+      "name": "فندق بريرا",
+      "place_id": "ChIJY74OfwBV4xURBZq-vBdGG-8",
+      "data_id": "0x15e355007f0ebe63:0xef1b4617bcbe9a05",
+      "latlng": [
+       18.2258343,
+       42.4887325
+      ],
+      "rating": 4.5,
+      "reviews": 1118,
+      "price": "$82",
+      "type": "Hotel",
+      "address": "6FGQ+78V, Al Khaledia, King Abdul Aziz Rd, Alkhalidiyah, Abha 62541",
+      "hours": null,
+      "open_state": null,
+      "website": "http://boudl.com/",
+      "phone": "017 222 7666",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfv3ZFgirGZQtRwcu-0fbSDagAyonZXjMc60uqxweS86wvoV0Sb3wQM2l9hpn9a8Tbo--8QZBNXD_R-dZ-1bPUS0hquO8Q6rgy4Bqq2R6OwmxsH-jiw7CaGJaszx0euxNavukNsU_3hAAk=w1000-h1000-c-n",
+      "permanently_closed": false
+     }
+    },
+    {
+     "ours": "abha-h04",
+     "ours_name": "W Suites hotel",
+     "score": null,
+     "by": "person",
+     "km": 0.01,
+     "google": {
+      "kind": "hotel",
+      "name": "دبليو سويتس ـ شقق فندقية - طريق السودة",
+      "place_id": "ChIJizMxgShX4xURIhFkjKrcpQk",
+      "data_id": "0x15e357288131338b:0x9a5dcaa8c641122",
+      "latlng": [
+       18.2237033,
+       42.4716532
+      ],
+      "rating": 4.7,
+      "reviews": 932,
+      "price": "$41",
+      "type": "Hotel",
+      "address": "بداية, Al Soudah Rd, Abha Al Jadidah, Abha 62512",
+      "hours": null,
+      "open_state": null,
+      "website": "https://w.suites1.com/",
+      "phone": "050 020 0580",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf395GL4qCtrmm1uawBq2wsjtMQNE1qaIRPuCs-t_CZzdSKmboj9IKxFNkcO9bJwblM5botAYOFmhXmvu7rVxuyq8jnMCT3PBxR5usmHSbuTYsqhEFzmPSc3kCIvWsMpynN0zg3=w1000-h1000-c-n",
+      "permanently_closed": false
+     }
+    }
+   ],
+   "closed": [],
+   "pin_conflicts": [
+    {
+     "ours": "abha-h03",
+     "ours_name": "فندق قصر أبها",
+     "google_name": "Saraya Palace",
+     "km": 1.7,
+     "ours_latlng": [
+      18.210342,
+      42.483403
+     ],
+     "google_latlng": [
+      18.2007354,
+      42.4956752
+     ]
+    },
+    {
+     "ours": "abha-h03",
+     "ours_name": "فندق قصر أبها",
+     "google_name": "Shada Palace",
+     "km": 2.0,
+     "ours_latlng": [
+      18.210342,
+      42.483403
+     ],
+     "google_latlng": [
+      18.216653,
+      42.5009272
+     ]
+    },
+    {
+     "ours": "abha-h06",
+     "ours_name": "SAHAB",
+     "google_name": "Al Sahab Park",
+     "km": 10.9,
+     "ours_latlng": [
+      18.225066,
+      42.499836
+     ],
+     "google_latlng": [
+      18.218462499999998,
+      42.3965781
+     ]
+    }
+   ],
+   "near_check": [
+    {
+     "ours": "abha-h03",
+     "ours_name": "فندق قصر أبها",
+     "google_name": "Nahran Restaurant",
+     "m": 35,
+     "score": 0.33
+    },
+    {
+     "ours": "abha-h03",
+     "ours_name": "فندق قصر أبها",
+     "google_name": "New Abha Cable Car",
+     "m": 133,
+     "score": 0.32
+    },
+    {
+     "ours": "abha-h06",
+     "ours_name": "SAHAB",
+     "google_name": "Tikka Plus Indian Restaurant",
+     "m": 7,
+     "score": 0.18
+    }
+   ],
+   "unmatched_ours": [
+    "abha-h02",
+    "abha-h03",
+    "abha-h05",
+    "abha-h06",
+    "abha-h07"
+   ],
+   "new": [
+    {
+     "kind": "hotel",
+     "name": "Citadines Abha",
+     "place_id": "ChIJZ6OkEpyr_BURcO-QILdM78c",
+     "data_id": "0x15fcab9c12a4a367:0xc7ef4cb72090ef70",
+     "latlng": [
+      18.2408552,
+      42.6071496
+     ],
+     "rating": 4.4,
+     "reviews": 2525,
+     "price": "$114",
+     "type": "Hotel",
+     "address": "King Fahd Rd, Al-Mozvin, Abha 62583",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.discoverasr.com/en/citadines/saudi-arabia/citadines-abha?utm_source=google&utm_medium=maps&utm_campaign=hq-google-maps-alwayson--all-en-meati-sa-citadinesabha--gbp&--&cid=map::gg::hq:ind:::all:en:meati:sa:citadinesabha:0:gbp:0:::",
+     "phone": "017 238 9810",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfJ6a2kUKjM1fGP0_Pv8MnqHpJSVfOHKyBJgfp_ZbsHj5gsxfHs02e88UHmqiYswnM2dI-JXHzxFudrOen0VPT8Gh2kaG6-c9W0ai2ozLj2R7QWGH1m50sEoWbmMWyAUxngwQJg=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Msharef Al Moden Suites",
+     "place_id": "ChIJpfyeyRip_BURLiAYNPG5rqI",
+     "data_id": "0x15fca918c99efca5:0xa2aeb9f13418202e",
+     "latlng": [
+      18.1875964,
+      42.663275899999995
+     ],
+     "rating": 4.1,
+     "reviews": 2524,
+     "price": "RUB 3,660",
+     "type": "Hotel",
+     "address": "King Abdullah Rd, Abha 62224",
+     "hours": null,
+     "open_state": null,
+     "website": "https://msharefalmoden.com.sa/AboutUs#",
+     "phone": "055 428 4283",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLclGmdisoNevEattiMp8uYNFV2bhyx3ZgM57N7J3JImc-z3G_yQLVSE9YT79y6-pE2ds0YM4K4-rVYYr_eyqj53izEy3X4scQEm-HltV85pMBa3jUXAi-6pOucTNe98cY6bQKyW=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Boudl Abha",
+     "place_id": "ChIJt3vGUmJU4xURCQOGmSmaZ6Q",
+     "data_id": "0x15e3546252c67bb7:0xa4679a2999860309",
+     "latlng": [
+      18.233790499999998,
+      42.5057447
+     ],
+     "rating": 4.1,
+     "reviews": 2250,
+     "price": "$70",
+     "type": "Serviced apartment",
+     "address": "6455 King Abdul Aziz Rd, As Sharafiyah, Abha 62542",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": "011 829 5900",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeHLdErICDy5fFnCVYvRydWTGab4qhnPyacMlr7ZlYx4f68WhVdi2A8MXoEa4hANWlzqZM3NgVHn4-_4ao-yokqdQeJB9veunIPk0flaoNR0Zsw3UbNt0htbiTuLqLtJNDijsvUGg=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Aber Abha Hotel ( فندق عابر ابها )",
+     "place_id": "ChIJMbujPo1V4xURiH-Wa7FZANc",
+     "data_id": "0x15e3558d3ea3bb31:0xd70059b16b967f88",
+     "latlng": [
+      18.2300444,
+      42.5088418
+     ],
+     "rating": 4.3,
+     "reviews": 1406,
+     "price": "$54",
+     "type": "Hotel",
+     "address": "شارع إبراهيم الحديثي, ABDF9346 4300, Abha 62521",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": "011 829 5900",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdDqshulJ3F908IaGdCLl3t30BEgQ_iz26KkVC30fL3pIgnHjcOlIV0Yimh1Yxs72ZKr4ehxaxIxNs4zj3QZ6j8MyPgtNxv7Ey5tGl3AyTo68UndM0W8fm2BhbP-TMfJB5EZPg=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "STwin hotel",
+     "place_id": "ChIJ6deMDkOr_BUR2dJQ8v4jSuk",
+     "data_id": "0x15fcab430e8cd7e9:0xe94a23fef250d2d9",
+     "latlng": [
+      18.2511711,
+      42.627613499999995
+     ],
+     "rating": 4.1,
+     "reviews": 1025,
+     "price": "$73",
+     "type": "Hotel",
+     "address": "airport road, Sirr ad Ghalidh, Abha 62586",
+     "hours": null,
+     "open_state": null,
+     "website": "http://stwinhotel.sa/",
+     "phone": "017 221 1116",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcMqHGk4ynRrM0QABLLOGINp_lNeiZi8Q07zzcAfH-nuxcAoSPGqS3mGL0qn6qvvIh--gXyTrDvo0Yf0OHP0HGczFuFzIfBdo2t86etwfSE5YgIzig1sLqLEeEw2JjtqdmxY0ZlXTFu-YbK=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "June hotel",
+     "place_id": "ChIJJatx4IdV4xURgxjeTl22Vtw",
+     "data_id": "0x15e35587e071ab25:0xdc56b65d4ede1883",
+     "latlng": [
+      18.2183046,
+      42.490493099999995
+     ],
+     "rating": 4.7,
+     "reviews": 891,
+     "price": "$46",
+     "type": "Extended stay hotel",
+     "address": "King Abdul Aziz Rd, As Sadd, Abha 62521",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": "055 614 4421",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf4-jJEOGE-RzjMfRbyGOGwnYFvtsh0sOgB605tj5C3C7XpdzuarXOvepKd1YJ74ozvdPpAarUBIKmhhAwQWPI9n21PnpaS9pYG0CWKKEKCrWWFT7s0oPrRlAskGI9bFIkwAYf8ofnfsdo6=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Eva Inn Hotel - Downtown Abha",
+     "place_id": "ChIJ5ewS3TBT4xURuspOFRajhME",
+     "data_id": "0x15e35330dd12ece5:0xc184a316154ecaba",
+     "latlng": [
+      18.211078999999998,
+      42.4960023
+     ],
+     "rating": 4.4,
+     "reviews": 804,
+     "price": "$71",
+     "type": "Hotel",
+     "address": "6F6W+F9X, 7251, Al Shifa, 2875 الملك سعود، الشفاء، أبها 62521 7251،, Abha 62521",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": "017 222 3322",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfeFe8yN9qcA9xjZ1rLV3dwYiGFQg1h4RJOgCGBTM8-bMFp5xOe-eS1Zz1pwuvj9KMb_s1F3zp3NmSoKpMbrXthERYn20prpGFoZxfoGM29gr_0b8PGhtn-SzsmdQuPzz7nfJjw=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "EWAA EXPRESS HOTEL",
+     "place_id": "ChIJG3CELQBV4xURAJi5eMQqqYs",
+     "data_id": "0x15e355002d84701b:0x8ba92ac478b99800",
+     "latlng": [
+      18.2212164,
+      42.476324399999996
+     ],
+     "rating": 4.4,
+     "reviews": 766,
+     "price": "$74",
+     "type": "Hotel",
+     "address": "Khaled Al Faisal, Alkhalidiyah, Abha 62541",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.ewaahotels.com/en",
+     "phone": "9200 00004",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc5ABY4dji7K983_0qEVJ1y_YJTQfHlhZTmSd4A38CwQUco2LX_8GjsFrN3djdOB5-7xld-1SsLejM-ExbjdLeOv4oMyR9LB7ZVYsRgI9RLkG9p_fWi93_Qr2n8AkSrKcKSiIc0Xg=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "فندق فصل الصيف امان - المنسك",
+     "place_id": "ChIJKZCJaFur_BURl5uiNr7Acxo",
+     "data_id": "0x15fcab5b68899029:0x1a73c0be36a29b97",
+     "latlng": [
+      18.218284399999998,
+      42.5618858
+     ],
+     "rating": 4.3,
+     "reviews": 662,
+     "price": "$53",
+     "type": "Hotel",
+     "address": "Abu Huraira Rd, Abha 62527",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": "056 795 6091",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdxsS7X9tDydpYNv9szPx4z8fL2QPtLjRYLHROyQN980HJEkz2ZgXDvjJGOYA8vqR_GKGnaw4SzoKC6fs2fcOXEpFBfwXawPLf1KgqFCGqxiFOyf_e85TP0d_EqfAfGzCO9yTVAlO8kwE7u=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "فندق بيرلي Pearly Hotel",
+     "place_id": "ChIJG0MGuoZT4xURstLONMbV0D4",
+     "data_id": "0x15e35386ba06431b:0x3ed0d5c634ced2b2",
+     "latlng": [
+      18.193796799999998,
+      42.524122999999996
+     ],
+     "rating": 4.2,
+     "reviews": 660,
+     "price": "$49",
+     "type": "Hotel",
+     "address": "King Abdullah Rd, Abha 62522",
+     "hours": null,
+     "open_state": null,
+     "website": "https://wa.me/966541899070?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7",
+     "phone": "054 189 9070",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLewAHn8N-sq66H2GsiIht0G7msJ-Z-z6wCSr5-JMj4X0eOtyPCxRGC8DiX7GmsFFjr31HTdNEdUtn9GpOgDcLth3GlQ_mF8RqcYOEavflz2IjA1ASjFfZrnfvc7SjxijItL_Vis=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "فندق جاردن ميلينيوم - أبها",
+     "place_id": "ChIJw18ecNpV4xURcdqXu9eOsZc",
+     "data_id": "0x15e355da701e5fc3:0x97b18ed7bb97da71",
+     "latlng": [
+      18.2262177,
+      42.4879998
+     ],
+     "rating": 4.4,
+     "reviews": 632,
+     "price": "$59",
+     "type": "Hotel",
+     "address": "6960 طريق الملك عبدالعزيز، حي الوصايف، ابها 62541 4246, Abha 62114",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.alqasrhotels.com/",
+     "phone": "9200 15605",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc0nPqrAe18ZpcBzWKBHZPU63PEyQ0V6TNjLG5VMDuOuKzcNg0t7QmcYPPe2IAGJmKb8JWTeHjeXsu4CXST39b7FlnVDI50nL4VHx1CPMC3rlggkLCKO9rv2TcF_T3qiVezeEDMiXcPyUkY=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "فندق امان ابها - المعالي",
+     "place_id": "ChIJV3MseiKr_BURZ-BDp4Felu8",
+     "data_id": "0x15fcab227a2c7357:0xef965e81a743e067",
+     "latlng": [
+      18.2430882,
+      42.5852359
+     ],
+     "rating": 4.3,
+     "reviews": 607,
+     "price": "$53",
+     "type": "Hotel",
+     "address": "الخمسين, Abha 62527",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.booking.com/Share-acIre9L",
+     "phone": "055 185 7555",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcd6eQ1Kc8G12w0XexRGhV-JReYO2g9Fi83rz0rP2vnH1qU0y0hnHcdDm1P-fkhTSn-bkR7iRol_BXt52VgxRfS0aHXbDOG8qRKO_O3b_bxo9fKN-WXMEyJb52EeV7_MpWr6uNUrvRFLDSN=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "فربيون للشقق الفندقية ابها - Ferbion hotel apartment Abha",
+     "place_id": "ChIJa3Wc9QFU4xURlLfIj7W2Bhc",
+     "data_id": "0x15e35401f59c756b:0x1706b6b58fc8b794",
+     "latlng": [
+      18.2236369,
+      42.473637599999996
+     ],
+     "rating": 4.2,
+     "reviews": 599,
+     "price": "RUB 3,103",
+     "type": "Extended stay hotel",
+     "address": "Al Soudah Rd, Alkhalidiyah, Abha 62541",
+     "hours": null,
+     "open_state": null,
+     "website": "https://ferbionhotelapartmentabha.bookmystay.io/?utm_source=gmb&utm_campaign=website_buttton",
+     "phone": "053 966 8878",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLem9KLhlpf8oIcKaTre8yKP7q0d6YW95zSVeosjroZx5-3sEvnVcTR3rYSAxWa3WNBKLMvV7FvJzoVgZjt05AottCHHp_EE_lQZEr2vZviRRGRGEOxXFTv4DUClfUlVG6zyH7gU6rmOe1fB=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "فندق جولدن بلكون - Golden Balcony Hotel",
+     "place_id": "ChIJh4siWgBT4xURwG5DV5z0CXw",
+     "data_id": "0x15e353005a228b87:0x7c09f49c57436ec0",
+     "latlng": [
+      18.1994898,
+      42.5012702
+     ],
+     "rating": 4,
+     "reviews": 568,
+     "price": "$62",
+     "type": "Hotel",
+     "address": "8895 King Abdul Aziz Rd, Al Dabab, Abha 62511",
+     "hours": null,
+     "open_state": null,
+     "website": "https://golden-new.com/hotel/golden-balcony-hotel/",
+     "phone": "056 307 1565",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd7r1vQOc-zmQPCBirn1JvpNpa3GvLlpcNEla7ySUr_bI8WGUOV27-dG3rPvP4ybY0yzabprPd2xxB8iaUKbDWJ_aBlfAN_UcrExlcCZhiNba7-DFB4OchK-2HCgw6qHAXgDTisQw4_mgBv=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Rhenium Hotel - Abha",
+     "place_id": "ChIJuWHkHgCr_BURBEzx7ZGBZiY",
+     "data_id": "0x15fcab001ee461b9:0x26668191edf14c04",
+     "latlng": [
+      18.2493373,
+      42.618651
+     ],
+     "rating": 4.4,
+     "reviews": 487,
+     "price": "$61",
+     "type": "Hotel",
+     "address": "King Fahd Rd, Almahalah, Abha 62586",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.alqasrhotels.com/",
+     "phone": "9200 15605",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLej4TSjYuZs9-wb_XoYlS8SJ8EpMGzsFaQ3J8iLeJpVSbT002uBQwprrrIEY4o5QgOVFXHelbKgvRfc-T2jqtCm2io8_aojjobu-IsCoKrq4a33t12UJcRawK74tpvJuHeVDkxYSQcJlpaK=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "الحياة إن للشقق الفندقية",
+     "place_id": "ChIJWUw11oBT4xURBXGrVnldfR4",
+     "data_id": "0x15e35380d6354c59:0x1e7d5d7956ab7105",
+     "latlng": [
+      18.1925524,
+      42.532118
+     ],
+     "rating": 4.1,
+     "reviews": 479,
+     "price": "RUB 4,529",
+     "type": "Lodge",
+     "address": "طريق الملك عبدالله، بجانب مستشفى عسير المركزي، طريق الملك عبدالله، الربوة،، أبها 62523،, Abha 62523",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": "017 222 3333",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdd3QmpBg6I-XId5szKTXzQkRE7VMHBKaol7b45D0lmj9x2-KQ4UoumzTAwUlbrPQZ9dg2ujpKlokTgNbtuuRSRm3ui2Lv5tTpWmQOIR6q6_Ino5FrqtRv-6vD29FfXiuyWtxI=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Garden In Hotel Suites",
+     "place_id": "ChIJ3b8jb-BV4xURbKaTHariGzk",
+     "data_id": "0x15e355e06f23bfdd:0x391be2aa1d93a66c",
+     "latlng": [
+      18.2308038,
+      42.4817202
+     ],
+     "rating": 4.6,
+     "reviews": 359,
+     "price": "$43",
+     "type": "Extended stay hotel",
+     "address": "طريق ال يوسف, Al Wasayif, Abha 62541",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": "017 250 0007",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfHrpuDR8sxFtQYE_jhgfFEkH4b1fS8GX0Oi6mRI2tZSX2aEvw7-4q5ZAMnJK-vbP2uSs_DpuHaF5GZ_4oWt0BhA4YtGqtbDyVd3fpbWq9xhkUwxq4I7P0MTx2V3NyqOdN7zE3v=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "فندق دبليو سويتس - سما أبها",
+     "place_id": "ChIJk3gd0NZV4xUR9pXRR4m0V1A",
+     "data_id": "0x15e355d6d01d7893:0x5057b48947d195f6",
+     "latlng": [
+      18.2489869,
+      42.4901145
+     ],
+     "rating": 4.8,
+     "reviews": 343,
+     "price": "$36",
+     "type": "Hotel",
+     "address": "شارع سما, والبيك, Abha 62541",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": "050 060 0435",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeMuVSQ4Slim0CkO2-jdhr_j-F1SAdIJcEDzK7m0DXDGMUpLPF5ftByb0mIT88lsFb1-TjluEMsV4gvuaHCnId5NTUlvt75CtZlqXjfzk3IcI4H3SZ4hH2GR-_W4onrpbRAs4T16hbZ5sde=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Al Qasar",
+     "place_id": "ChIJK32oxu1T4xURyN_hZX7aEfw",
+     "data_id": "0x15e353edc6a87d2b:0xfc11da7e65e1dfc8",
+     "latlng": [
+      18.2038083,
+      42.5267856
+     ],
+     "rating": 4.5,
+     "reviews": 315,
+     "price": "RUB 4,704",
+     "type": "Hotel",
+     "address": "6G3G+GP7, حي, Al Rabwah, Abha 62523",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.alqasrhotels.com/",
+     "phone": "9200 15605",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd_vSZWmjBgMH-0MfDeXcyO4Txvc_u7oUZ6vERyuXhbk1C9sn3VFxBHl7Yqg6rbgjYHA5vLCrOFoEjvhZ5uP79DuigXxEsAypqpGLRPonLpw0Vdr5iRVzLu8SFBMDB23ECvq2kwik189EU5=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "فندق ريف سويت للاجنحة الفندقية",
+     "place_id": "ChIJqXWNNyVV4xURcZWV8vqYwUE",
+     "data_id": "0x15e35525378d75a9:0x41c198faf2959571",
+     "latlng": [
+      18.2420023,
+      42.4863194
+     ],
+     "rating": 4.6,
+     "reviews": 288,
+     "price": "RUB 6,090",
+     "type": "Hotel",
+     "address": "المشهد, Alqura, Abha 62541",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": "050 998 2288",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcePTUsS0PdW7YU4YAMP5HZ8_dzwJFz03iCuamWcUANHTTqjRTpZi5XXR8vbMkeCrhldEaOUWl4JPfI1le4E0u4M2VHAlhWV_oofw7zOvZtCWf9Wlu2HvIbXHnV3fe-XW3eHzDL=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "فندق دار التلال",
+     "place_id": "ChIJvUlRp7RT4xUR4Qs0OSg4NOw",
+     "data_id": "0x15e353b4a75149bd:0xec34382839340be1",
+     "latlng": [
+      18.201539399999998,
+      42.502398899999996
+     ],
+     "rating": 4.1,
+     "reviews": 285,
+     "price": "RUB 3,757",
+     "type": "Hotel",
+     "address": "حى, Al Shifa, Abha 62521",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": "017 228 0088",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcapZD_5dMKBEKmFxmcAMJMaX7lIHUrhNw-Hao7IehwexTRl1262u-zcD6BF_mLORXeEx5_qVnb1J6Dd-vzFECT761rSoGq9i55-btWkkZ0POVyXabLQvNM9y8FjK8rPyN2eCnVQRPosmM=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "فندق نجمة روز للشقق المخدومة",
+     "place_id": "ChIJmZ-3l9RV4xUR-Fct1FinISg",
+     "data_id": "0x15e355d497b79f99:0x2821a758d42d57f8",
+     "latlng": [
+      18.2130875,
+      42.521423899999995
+     ],
+     "rating": 4,
+     "reviews": 284,
+     "price": "$20",
+     "type": "Hotel",
+     "address": "طريق الحزام الدائري, حي الربوة, Abha 61321",
+     "hours": null,
+     "open_state": null,
+     "website": "https://wa.me/966547226680",
+     "phone": "054 722 6680",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd--1twuNLoN-AFd-4iT6brXMk9mroLPoMZEXKkPIyC05cR3hENywlDRRfP2YJRTDsS9-qxPbLvRTS8he8x5G-bH88G98NVaHvl6aPzGPkrq0fuO5_f7DpuQlEARy6ir5VxsdBngBoQBuZp=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "فندق كيان بارك أبها",
+     "place_id": "ChIJbVf3MCqr_BURnz_3nW1CSrg",
+     "data_id": "0x15fcab2a30f7576d:0xb84a426d9df73f9f",
+     "latlng": [
+      18.2309379,
+      42.5965067
+     ],
+     "rating": 4.4,
+     "reviews": 263,
+     "price": "RUB 2,787",
+     "type": "Extended stay hotel",
+     "address": "7136 شارع موسى بن عقبة, Al-Mozvin, ABUC3008، 3008, Abha 62583",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": "055 544 5767",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeGvYRdqVjx8avq-oCYb5bx9nq57Q5s3HamOiN1fC6daQ9C9cGp00U1RN3N1wfX5iNKy_6YNRW6jetNNnxdT6GSG3sEWH-znOZKNnx_R6f1tDFoSKsLdLCcnPhXaBz3d7I4HxTx=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "فندق جولدن نيو سمارت لاكجري - Golden New Smart Hotel Luxury",
+     "place_id": "ChIJ5ZjNh2FV4xURekxUxZVNevM",
+     "data_id": "0x15e3556187cd98e5:0xf37a4d95c5544c7a",
+     "latlng": [
+      18.2248207,
+      42.4882103
+     ],
+     "rating": 4.2,
+     "reviews": 253,
+     "price": "$57",
+     "type": "Hotel",
+     "address": "King Abdul Aziz Rd, Alkhalidiyah, Abha 62541",
+     "hours": null,
+     "open_state": null,
+     "website": "https://golden-new.com/hotel/golden-new-smart/",
+     "phone": "017 512 0097",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd00KWcohcVCU24v_313oXt-HGJi8NKaGWUd5DOm7yqvkps8tg_tEtvSa4fMAwWSJkomS9WlJ3t6hqQZKMx265yZTneNLf1pz3slK_euDQ2aEiKK5Y3gJGSqKgkPKPw22mAOFoRdycCJK3y=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "كلاسيك بالاس للشقق الفندقية",
+     "place_id": "ChIJd3KqkM9V4xUR9tKGCIvYmaY",
+     "data_id": "0x15e355cf90aa7277:0xa699d88b0886d2f6",
+     "latlng": [
+      18.232546199999998,
+      42.4793496
+     ],
+     "rating": 4.6,
+     "reviews": 221,
+     "price": "$114",
+     "type": "Extended stay hotel",
+     "address": "طريق ال يوسف, Alkhalidiyah, Abha 45278",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": "053 662 5588",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeh0kdJN2_eH1TvqWxdAavc314zglRqvRroW0xMJ2LcSmJcr9Lt4ZwcjeauGiod7P1dlwOMB7mDQrn-Ct8U5pj_ImBPfTJsRxnrdK2aODzK3yTaxLUZIwmZdCIWwblTtM3OXKP-1kO_CdhH=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Grand Iva Hotel Abha - فندق جراند ايفا ابها",
+     "place_id": "ChIJy39XCgCr_BURfl6XzENonHU",
+     "data_id": "0x15fcab000a577fcb:0x759c6843cc975e7e",
+     "latlng": [
+      18.2135262,
+      42.5626894
+     ],
+     "rating": 4.6,
+     "reviews": 198,
+     "price": "$48",
+     "type": "Hotel",
+     "address": "7118, 5429, Abha 62527",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.grandivahotelabha.com/",
+     "phone": "017 285 9996",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdNEzUawZTsEG3vxXz1hmgbVGQKpH1PEWBVJWp2ANdtFTUzPotuGLdmC99jxMwhh3z0oqY_BBK97PvSyP-RRD2yQpQWi9SbFi8rGaE9OmiXBIte6jmLiJwY733_yyFa5Jole0JiEDVKe96P=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "فندق بوابة ابها",
+     "place_id": "ChIJ2aebMABX-xURiSz7-wbk8Uk",
+     "data_id": "0x15fb5700309ba7d9:0x49f1e406fbfb2c89",
+     "latlng": [
+      18.283765199999998,
+      42.6665523
+     ],
+     "rating": 4.8,
+     "reviews": 189,
+     "price": "RUB 4,442",
+     "type": "Hotel",
+     "address": "7645 عبدالله العبسي, حي المصيف, AKME3911، 3911, Khamis Mushait 62451",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": "017 238 0617",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLft-8Xy_n8f9SIH2m43TR209duLnF3HJ9WUwen18DipVQQJWP2dMc0Lwnqbf3ftPXPzAusicAGa0-51YmFLySwzEh_n2HNZxP4aDKbs9gBAoL5vzypvSml9dfog0BeBG934nDmsqZSiY7GH=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "مروج الماس الفندقية",
+     "place_id": "ChIJ1Ys5ZgCr_BUR-6W7RcP9fEw",
+     "data_id": "0x15fcab0066398bd5:0x4c7cfdc345bba5fb",
+     "latlng": [
+      18.2374206,
+      42.5598102
+     ],
+     "rating": 4.4,
+     "reviews": 163,
+     "price": "RUB 5,009",
+     "type": "Hotel",
+     "address": "Almahalah, ABDE3477، 3477 الشيخ عبدالعزيز ال الشيخ، 6530, Abha 62529",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": "017 226 4800",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcfvOKsW1yEcIvnS-iuKAUIeve55OJAjuheEm-5ia0Y5B1a0_vqFP55tze_6iGZCJKz-H06ZNdKGColVpwalfjFyVM6khc8pBWgMeKJ65ZspTdJXLqYP4xCSuZEirSz4FUDxEfEvV6jWmo=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "MIDPOINT HOTEL | فندق ميدبوينت",
+     "place_id": "ChIJWxWyWodV4xURdkkSFquHPMU",
+     "data_id": "0x15e355875ab2155b:0xc53c87ab16124976",
+     "latlng": [
+      18.2172061,
+      42.5130644
+     ],
+     "rating": 4.6,
+     "reviews": 159,
+     "price": "$106",
+     "type": "Hotel",
+     "address": "King Fahad Rd, Al Nuzhah, Abha 62521",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": "800 430 0070",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfIL5NO0OR-TWRNfgNOtjBkZO7WR2hS0jMrtfuuz2yN5YDWVJEQFa0_RnTEBI9zJ5XQw7SCPyHmJlhLkhf9VXYz8znHesEbT2IcE-OnWUvv-bwS48RtUGyfpVnsHkQWkVJEDn_mzAHvWuRg=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Aber hotel (Khamis Mushait)",
+     "place_id": "ChIJ1zl2BABX-xUR2-X4k3oUHIw",
+     "data_id": "0x15fb5700047639d7:0x8c1c147a93f8e5db",
+     "latlng": [
+      18.2649242,
+      42.6412875
+     ],
+     "rating": 4.1,
+     "reviews": 152,
+     "price": "RUB 6,639",
+     "type": "Hotel",
+     "address": "7224 King Fahd Rd, Almahalah, ABPB4246, 4246, Abha 62563",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": "9200 00666",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfP06aTsv1s_IkjLq2YyS7fy064IihSi4cqs4MhhdnEXmRTQYNn_V1mcGTogDaOLD084HqFVgP3NLMIxpmZNGsBq-FyDk_4QVWF74BAE-pJAoUaULawjfG_THqr1uVpSlrdX9as1VdBpJE1=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Golden New Hotel",
+     "place_id": "ChIJW6VWMABT4xURspP4_mtrty8",
+     "data_id": "0x15e353003056a55b:0x2fb76b6bfef893b2",
+     "latlng": [
+      18.2084907,
+      42.4925523
+     ],
+     "rating": 4.2,
+     "reviews": 119,
+     "price": "$38",
+     "type": "Hotel",
+     "address": "حي, 2542 الملك سعود, Al Muftaha, Abha 62775",
+     "hours": null,
+     "open_state": null,
+     "website": "https://golden-new.com/hotel/golden-new-hotel/",
+     "phone": "056 794 1010",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeQXWRma8wfEgcLezWv7mskAvnn49SyYGjllhSEujMJEAdOts6aOdFK-s9flbKuU6C4c5E01HESuB7ianX4VVqbg3Y5TlvAgXsmCrg05w4I69_-_6iFnIomxSsOQrkXwirF070ybqf9tKo=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "فندق لوسكا",
+     "place_id": "ChIJvatOfD9V4xURLS4Dn2K4bDE",
+     "data_id": "0x15e3553f7c4eabbd:0x316cb8629f032e2d",
+     "latlng": [
+      18.2283275,
+      42.5403725
+     ],
+     "rating": 4.3,
+     "reviews": 98,
+     "price": "RUB 4,057",
+     "type": "Hotel",
+     "address": "ثروات, Alarin, Abha 62524",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": "053 766 4090",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf7TvgJFLdr_cYz2bHPsiGcf98kkWaISE0WJ7R7Do2rAnz9pX6FMQp-Mz5Jbw-BNSQv3nnkk7BGtaOK_9xth4YTI7PzlT2cBfzXLUHvOl4mZZYQcCeqOekbEAE_E9-g56_-UYQXvle4Sw=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "فلل المدينة العالية الجديدة High City Villa VIP",
+     "place_id": "ChIJ0ecrvdFT4xURUgopGFaYwgw",
+     "data_id": "0x15e353d1bd2be7d1:0xcc2985618290a52",
+     "latlng": [
+      18.199902299999998,
+      42.4955609
+     ],
+     "rating": 4.3,
+     "reviews": 98,
+     "price": "RUB 41,353",
+     "type": "Hotel",
+     "address": "4820 King Abdul Aziz Rd, As Sarawat, Abha 62511",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": "050 361 3636",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfaXyK95EFdkEtoRckKAUpjvGe-ETfK7mueDI4i1WirKpzTL5G_boRcP5dPkOZ4l6tng_2lMlCgnVQeGp0cPWlj2_dHexGNkh6vbtAXaAG4XZrx0AltqDMWrI5ZFRk119X36lWAXg=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "فندق دبليو سويتس - دوار المنسك",
+     "place_id": "ChIJRTo30dur_BURiTOtD51-RcU",
+     "data_id": "0x15fcabdbd1373a45:0xc5457e9d0fad3389",
+     "latlng": [
+      18.2373795,
+      42.5596102
+     ],
+     "rating": 4.9,
+     "reviews": 74,
+     "price": "$41",
+     "type": "Hotel",
+     "address": "دوار المنسك, Guraiger, Abha 62529",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": "050 030 0975",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcfVcePyYblHCVu2OKBeZvqa2NuKN1LtrkSsVlXygkPeb06grxXVO-WpLGwfTOybpKn737ncOqn--X5zzgH54L5S2bxlbydLXp_8sb-FNMjIBrwqyli5ANbBDS9KAGIUdFVYKBSuQ0nha_s=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "فندق كي اتش لاميزون",
+     "place_id": "ChIJN81YV8Cr_BURO1opv9loIGg",
+     "data_id": "0x15fcabc05758cd37:0x682068d9bf295a3b",
+     "latlng": [
+      18.2168159,
+      42.5827774
+     ],
+     "rating": 4.7,
+     "reviews": 67,
+     "price": "$67",
+     "type": "Hotel",
+     "address": "Muhammad Qutub, البديع, Abha 62581",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": "055 258 5599",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLds-Mk4FIFtew4t6vf8vzLMKRJyZqGRyVX-s-kuMla5ZPhN1vgTK9Cr9Zs0Dy248gGFchVFl14lAz2nqCOUdB8rw92H6K9XkDQvyjormIS6xMP_KztOTijQbKo2YRmS9Nni3k76pPDMSyjK=w1000-h1000-c-n",
+     "permanently_closed": false
+    }
+   ]
+  },
+  "attraction": {
+   "ours": 13,
+   "google": 18,
+   "coverage_pct": {
+    "rating": 100,
+    "hours": 67,
+    "thumbnail": 100,
+    "website": 0
+   },
+   "matched": [
+    {
+     "ours": "abh-art-street",
+     "ours_name": "شارع الفن",
+     "score": 1.0,
+     "km": 0.0,
+     "google": {
+      "kind": "attraction",
+      "name": "The Art Street",
+      "place_id": "ChIJBWMtMWNV4xURoV8xJXKv9oM",
+      "data_id": "0x15e35563312d6305:0x83f6af7225315fa1",
+      "latlng": [
+       18.2147279,
+       42.4936054
+      ],
+      "rating": 4.1,
+      "reviews": 18933,
+      "price": null,
+      "type": "Park",
+      "address": "6F7V+VCX, King Khalid Rd, Al Muftaha, Abha 62521",
+      "hours": {
+       "thursday": "Open 24 hours",
+       "friday": "Open 24 hours",
+       "saturday": "Open 24 hours",
+       "sunday": "Open 24 hours",
+       "monday": "Open 24 hours",
+       "tuesday": "Open 24 hours",
+       "wednesday": "Open 24 hours"
+      },
+      "open_state": "Open 24 hours",
+      "website": null,
+      "phone": null,
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcluDbWvhrbksM0iNLNhzWDW2PNtA9O3qTXB2jADY8TgoNOX7tZ0ALdPoGNqF9fffMHVEJvrQaVF2ypWX6gtcCeYdzyjR6gfCRLLktpx8nATGtJrkO6DHIcu-_i9GzjK_38XiWk=w1000-h1000-c-n",
+      "permanently_closed": false
+     }
+    }
+   ],
+   "closed": [],
+   "pin_conflicts": [
+    {
+     "ours": "abh-viewpoint",
+     "ours_name": "مطلّ أبها",
+     "google_name": "View point 3 from abha",
+     "km": 3.6,
+     "ours_latlng": [
+      18.187665,
+      42.538803
+     ],
+     "google_latlng": [
+      18.1903207,
+      42.504943499999996
+     ]
+    },
+    {
+     "ours": "abh-viewpoint",
+     "ours_name": "مطلّ أبها",
+     "google_name": "Valley View Point",
+     "km": 11.0,
+     "ours_latlng": [
+      18.187665,
+      42.538803
+     ],
+     "google_latlng": [
+      18.2349556,
+      42.4472622
+     ]
+    },
+    {
+     "ours": "abh-viewpoint",
+     "ours_name": "مطلّ أبها",
+     "google_name": "Eastern Point View",
+     "km": 9.3,
+     "ours_latlng": [
+      18.187665,
+      42.538803
+     ],
+     "google_latlng": [
+      18.2322597,
+      42.4648532
+     ]
+    }
+   ],
+   "near_check": [
+    {
+     "ours": "abh-muftaha",
+     "ours_name": "قرية المفتاحة",
+     "google_name": "Jacaranda Season",
+     "m": 46,
+     "score": 0.26
+    },
+    {
+     "ours": "abh-rashid-mall",
+     "ours_name": "الراشد مول",
+     "google_name": "La-Scene",
+     "m": 122,
+     "score": 0.21
+    },
+    {
+     "ours": "abh-rashid-mall",
+     "ours_name": "الراشد مول",
+     "google_name": "PAUL Bakery & Restaurant",
+     "m": 23,
+     "score": 0.1
+    },
+    {
+     "ours": "abh-rashid-mall",
+     "ours_name": "الراشد مول",
+     "google_name": "ماما بنز كافيه | Mamma Bunz Cafe‏",
+     "m": 66,
+     "score": 0.21
+    }
+   ],
+   "unmatched_ours": [
+    "abh-muftaha",
+    "abh-thulatha",
+    "abh-raqdi-museum",
+    "abh-qatt-museum",
+    "abh-viewpoint",
+    "abh-aryash",
+    "abh-rashid-mall",
+    "abh-rijal",
+    "abh-rijal-center",
+    "abh-sammaa",
+    "abh-mushait-palaces",
+    "abh-khamis-boulevard"
+   ],
+   "new": [
+    {
+     "kind": "attraction",
+     "name": "Al Sahab Park",
+     "place_id": "ChIJQUNED5lQ4xURpMjBrXUmJJY",
+     "data_id": "0x15e350990f444341:0x96242675adc1c8a4",
+     "latlng": [
+      18.218462499999998,
+      42.3965781
+     ],
+     "rating": 4.3,
+     "reviews": 13545,
+     "price": null,
+     "type": "Tourist attraction",
+     "address": "Al Soudah, 63479",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd8VkGS7Hf6-FEYqXXXRJXuTmb8RIxhvCpywmWsD8cdVb5vk-2U2WXu8_3q0kQYbYmUPTpSswVLAtCA4kSvtHA7n3ceJ0D71T5pge2q5nRkK6eCaoZz1PCKsTDVPNZrV9Z1_svRUA=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "Shamsan Castle",
+     "place_id": "ChIJ_zP0dGZU4xURDmlhSC-k_Gk",
+     "data_id": "0x15e3546674f433ff:0x69fca42f4861690e",
+     "latlng": [
+      18.2252866,
+      42.503598
+     ],
+     "rating": 4.2,
+     "reviews": 3327,
+     "price": null,
+     "type": "Historical landmark",
+     "address": "6GF3+2Q9, 3738 حي - 8826, Shamasan, Abha 62521",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdztBKWW30AeYPLBT7hosYL3elMkfQu-KA-MNomCeqYpdo01PmOFsMSidR0zJl3ZFqB81bBF2ZPy5MJxy7MGrfRxXL6ud2QxAszg8rwKNH9ApgqjhbIxXNGG-MItgZ8eU0rp055bNsmVTA=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "Abu Khayal Park",
+     "place_id": "ChIJ4bm4MTpT4xURUA0mwzEZNRQ",
+     "data_id": "0x15e3533a31b8b9e1:0x14351931c3260d50",
+     "latlng": [
+      18.199878899999998,
+      42.4996863
+     ],
+     "rating": 4.2,
+     "reviews": 1991,
+     "price": null,
+     "type": "Park",
+     "address": "3730 طريق الإمام عبدالرحمن بن فيصل بن تركي، ذرة، أبها 62521 6142،",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeUxepjTUha5MwxAEtwDPe2C-L52WKl4F_x3exGXQop7WIok6Rhc_TUAWINy1i7FyuYTZKzhB7NghqtbyR5sgjF_iwv6XxXlbXavsXbUV3qlxoo7YdWscXJuQE40pM0mtmLT_fZe7yBXUYe=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "Eastern Point View",
+     "place_id": "ChIJaT8yzgRX4xURtSitTsjYlHI",
+     "data_id": "0x15e35704ce323f69:0x7294d8c84ead28b5",
+     "latlng": [
+      18.2322597,
+      42.4648532
+     ],
+     "rating": 4.5,
+     "reviews": 1562,
+     "price": null,
+     "type": "Tourist attraction",
+     "address": "Al Soudah Rd, Abha 62514",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfWUO0_ByrqtgTrf388U4C7WAxxrVaDa5JlcyOMUpGtqZEPb3zxF6VFECQZHhvIw2yxqlNuEAQHwchkp5nxaR1tlUKwyN21v30-5AsMx6RsAVVJf7hbg7Qq3mYj2iwYNk_QJFCq=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "New Abha Cable Car",
+     "place_id": "ChIJiZzzKFNT4xURUmRvEkeEGgg",
+     "data_id": "0x15e3535328f39c89:0x81a8447126f6452",
+     "latlng": [
+      18.210207699999998,
+      42.484658599999996
+     ],
+     "rating": 4,
+     "reviews": 526,
+     "price": null,
+     "type": "Tourist attraction",
+     "address": "Abha Al Jadidah, 3876، أبها الجديدة، أبها 62512 6540،، 3876, Abha 62512",
+     "hours": {
+      "thursday": "12–7 PM",
+      "friday": "12–7 PM",
+      "saturday": "12–7 PM",
+      "sunday": "12–7 PM",
+      "monday": "12–7 PM",
+      "tuesday": "12–7 PM",
+      "wednesday": "12–7 PM"
+     },
+     "open_state": "Closed · Opens 12 PM",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc8tX3LCt8cH9oI3ZLGLL2lMGOT2yD_0Roi4r-v-PL9fgYzUkv14GZ4DY-X5j9_o1juG69S7fN5t5rL1VS9DnGL3rFNSM0-a_VzIcD7iIg_Z1ZSIYuGuaxFjYgitPYfsc8VClIA=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "Abha City Landscape",
+     "place_id": "ChIJm3yrYMpT4xURg3JMa6Cw0UI",
+     "data_id": "0x15e353ca60ab7c9b:0x42d1b0a06b4c7283",
+     "latlng": [
+      18.1933121,
+      42.4777361
+     ],
+     "rating": 4.4,
+     "reviews": 473,
+     "price": null,
+     "type": "Museum",
+     "address": "5FVH+83H, Abha 62511",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcFI5ZOYa4b-oDA5-gEs-HHrQRWKKknKaPW4WnwL8JdmdfMJ0xJUMmLCh7Cu-lgJJMvQwdAuEMLkn9Chs16wyU4wQF_AndZ9s5pSSLlD8-8bp9FN5jhVqAQ-fmxFHIDZ5WR-qEU=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "Jacaranda Season",
+     "place_id": "ChIJuTS0SgBV4xURagCUOkIQI78",
+     "data_id": "0x15e355004ab434b9:0xbf2310423a94006a",
+     "latlng": [
+      18.213286699999998,
+      42.49555
+     ],
+     "rating": 4.1,
+     "reviews": 404,
+     "price": null,
+     "type": "Tourist attraction",
+     "address": "7509 الاثار, حي المفتاحة, ABDA2861، 2861, Abha 62521",
+     "hours": {
+      "thursday": "7 AM–12 PM, 5–11 PM",
+      "friday": "7 AM–12 PM, 5–11 PM",
+      "saturday": "7 AM–12 PM, 5–11 PM",
+      "sunday": "7 AM–12 PM, 5–11 PM",
+      "monday": "7 AM–12 PM, 5–11 PM",
+      "tuesday": "7 AM–12 PM, 5–11 PM",
+      "wednesday": "7 AM–12 PM, 5–11 PM"
+     },
+     "open_state": "Closed · Opens 7 AM",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd9nz4UCndTUcroEST-WPZXgvDoOsLCZfGAW-JcrqotKllnkCs0VXVaD6Vd7EgTNZ-GoLSVm8mTbGze-fVazEZtni1ftRwkYdPHBhmYnVPnk0Mvb0hiGVqkg-zk7Oe6BJXxni45=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "Abha Flower Park",
+     "place_id": "ChIJ5zJ-RXVU4xURNdeHroRX83s",
+     "data_id": "0x15e35475457e32e7:0x7bf35784ae87d735",
+     "latlng": [
+      18.214423999999998,
+      42.4927109
+     ],
+     "rating": 4.3,
+     "reviews": 236,
+     "price": null,
+     "type": "Park",
+     "address": "6F7V+Q38, As Sadd, Abha 62521",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcG8clUQ9rv7eWybdyDrb40yH7TsP90968NTPZIHYC40y2E5D-F_QOCvdGJaAJmSpMZyPlJJRMu13hcXJWCoDFcln8cp-Mc4B89XO5uQWkpehH2eqZcxCkBmoDnxu5oUgbVcVHt5Q=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "High city",
+     "place_id": "ChIJ2-rLHQBT4xURyxbPxdC8eco",
+     "data_id": "0x15e353001dcbeadb:0xca79bcd0c5cf16cb",
+     "latlng": [
+      18.200513,
+      42.495520899999995
+     ],
+     "rating": 4.4,
+     "reviews": 131,
+     "price": null,
+     "type": "Tourist attraction",
+     "address": "4819 King Abdul Aziz Rd, حي الضباب, ABAA9066, 9066, Abha 62511",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfS55-bYL0SDu4w-vZ2zlsLycfJg4C8U1WWfTFtA_L1DeEZfTrhTeBux3xA2-_Vig4n2BCxquPiES7nyISZ3mJv2qmWS34yACR5EF6HqsvyWixgtIYwo3BHLGxCnlqsQYzV8aGke_c18n02=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "View point 3 from abha",
+     "place_id": "ChIJOQ6u6PdT4xURdUg_r3ChTm4",
+     "data_id": "0x15e353f7e8ae0e39:0x6e4ea170af3f4875",
+     "latlng": [
+      18.1903207,
+      42.504943499999996
+     ],
+     "rating": 4.4,
+     "reviews": 121,
+     "price": null,
+     "type": "Tourist attraction",
+     "address": "5GR3+4XG, 10, Abha 62522",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfK_MkJfOtalOpx4iOBc3hJuTQ1T86A9uxWu7N1EFoQV5tOS1g4Kp_EAlT11FLeFDIQ8axyhLJQDBvt5bgTpenj6W8xrVE-zlQm6C2Wp359gdZ8ayOtnQT3GvN6Xt7xvnkaG3stzLxJqGhk=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "Abha’s 16 Hills Viewpoint",
+     "place_id": "ChIJ_4kKmAVT4xURRhS0mZYDtk0",
+     "data_id": "0x15e35305980a89ff:0x4db6039699b41446",
+     "latlng": [
+      18.2063591,
+      42.482831
+     ],
+     "rating": 4.3,
+     "reviews": 85,
+     "price": null,
+     "type": "Tourist attraction",
+     "address": "ABAA3718, 6117 طريق الأمير فيصل بن خالد، حي البحيره, 3718, Abha 62512",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfM1WnmJmNVlRvf0ZSMxpMWHV-7THGOoROgWFyptDZNoDCEoaaok6JWxx8tEBQ5syhsBuRHLcXw_lH2f2WrsbccdqQaYFTBHQ5eYygaXZkb92x7uaRIx7AZQ9UCCQlI2Em0QZuhFaQmaeGX=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "Valley View Point",
+     "place_id": "ChIJ_3_P4KFX4xURzvkVZUaEqyI",
+     "data_id": "0x15e357a1e0cf7fff:0x22ab84466515f9ce",
+     "latlng": [
+      18.2349556,
+      42.4472622
+     ],
+     "rating": 4.4,
+     "reviews": 64,
+     "price": null,
+     "type": "Tourist attraction",
+     "address": "6CMW+XWJ, 214, Abha 62515",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfYRFL3rHTiOa2MANE4Azc6F6Udt7o7HNeUV-JzozEciUgdzZyK4W4tvxF8Fgs49HMvfXsjgxzAr2cantjGqmF6QIydRmvV467KiaUw0FqxDWibPuWrCraNj3YXsgdLC8lYhwvU=w1000-h1000-c-n",
+     "permanently_closed": false
+    }
+   ]
+  }
+ },
+ "searches_used_now": 0
+}

@@ -16,11 +16,11 @@ BOUNDARY = RAW / "jeddah_boundary.geojson"
 
 ATTR_FIELDS = ["id", "city", "name_ar", "name", "type_ar", "area_id", "entry_fee", "fee_is_estimate", "duration_min",
                "slots", "tags", "desc_ar", "why_ar", "hours_ar", "family", "indoor", "lat", "lng", "location_note",
-               "rating", "photo_ref", "maps_url", "source_name", "source_url"]
+               "rating", "rating_count", "photo_ref", "maps_url", "source_name", "source_url"]
 HOTEL_FIELDS = ["id", "city", "name", "name_ar", "tier", "stars", "price_per_night", "price_source", "area_id", "lat",
-                "lng", "website", "rating", "photo_ref", "location_note"]
+                "lng", "website", "rating", "rating_count", "maps_url", "photo_ref", "location_note", "source"]
 REST_FIELDS = ["id", "city", "name", "name_ar", "kind", "cuisine", "cuisine_ar", "price_level", "avg_cost", "price_source", "tags",
-               "hours", "area_id", "lat", "lng", "rating", "photo_ref", "location_note"]
+               "hours", "area_id", "lat", "lng", "rating", "rating_count", "maps_url", "photo_ref", "location_note", "source"]
 CITY_FIELDS = ["slug", "name_ar", "name_en", "region_ar", "center", "bbox", "coord_ar", "headline_ar", "lede_ar",
                "map_alt_ar", "map_cap_ar", "areas_note_ar", "sea_label_ar", "sea_side", "words", "hint_words", "default_interests",
                "examples", "curated", "plan_placeholder_ar", "data_note_ar",
@@ -74,6 +74,15 @@ def photos():
             for k, v in json.loads(f.read_text("utf-8")).items()}
 
 
+def google_photos():
+    """Google Maps photos (via SerpApi, collect/google_maps_serp.py): shown from Google's own link with credit."""
+    f = RAW / "google_maps_enrich.json"
+    if not f.exists():
+        return {}
+    return {k: {"photo_url": v["photo_url"], "photo_src": "google", "photo_page": v.get("maps_url")}
+            for k, v in json.loads(f.read_text("utf-8")).items() if v.get("photo_url")}
+
+
 def english(slug):
     f = ROOT / "data" / "seed" / slug / "en.json"
     return json.loads(f.read_text("utf-8")) if f.exists() else {"areas": {}, "attractions": {}, "events": {}}
@@ -83,6 +92,7 @@ def main():
     s = Store()
     en = {slug: english(slug) for slug in s.cities}
     pics = photos()
+    gpics = google_photos()
     cities = []
     for slug, c in s.cities.items():
         v = s.for_city(slug)
@@ -95,11 +105,11 @@ def main():
                    "lede_ar": a["lede_ar"], "lat": a["lat"], "lng": a["lng"], "order": a["sort"],
                    "words": a["words"], "plan_word": a["plan_word"],
                    "lede_en": en[a["city"]]["areas"].get(a["area_id"])} for a in s.areas.values()],
-        "attractions": [{**pick(a, ATTR_FIELDS), **pics.get(a["id"], {}),
+        "attractions": [{**pick(a, ATTR_FIELDS), **(pics.get(a["id"]) or gpics.get(a["id"], {})),
                          **{f"{k}_en": v for k, v in en[a["city"]]["attractions"].get(a["id"], {}).items()}}
                         for a in s.attractions],
-        "hotels": [pick(h, HOTEL_FIELDS) for h in s.hotels],
-        "restaurants": [pick(r, REST_FIELDS) for r in s.restaurants],
+        "hotels": [{**pick(h, HOTEL_FIELDS), **gpics.get(h["id"][2:], {})} for h in s.hotels],
+        "restaurants": [{**pick(r, REST_FIELDS), **gpics.get(r["id"][2:], {})} for r in s.restaurants],
         "events": [{"id": e["event_id"], "city": e["city"],
                     **{k: e[k] for k in ("name_ar", "name_en", "season_ar", "months", "venue_ar", "desc_ar", "area_id")},
                     **pick(e, EVENT_FIELDS),

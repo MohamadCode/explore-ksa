@@ -1,0 +1,6 @@
+{"runs": [
+  {"city": "abha", "pages": 3, "arabic_pages": 1, "kinds": ["restaurant", "cafe", "hotel"]},
+  {"city": "abha", "pages": 1, "kinds": ["attraction"]},
+  {"city": "taif", "pages": 3, "arabic_pages": 1, "kinds": ["restaurant", "cafe", "hotel"]},
+  {"city": "taif", "pages": 1, "kinds": ["attraction"]}
+]}

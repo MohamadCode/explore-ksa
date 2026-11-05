@@ -1,0 +1,4379 @@
+{
+ "city": "taif",
+ "kinds": {
+  "restaurant": {
+   "ours": 11,
+   "google": 62,
+   "coverage_pct": {
+    "rating": 100,
+    "hours": 95,
+    "thumbnail": 100,
+    "website": 45
+   },
+   "matched": [
+    {
+     "ours": "taif-r08",
+     "ours_name": "أهلا و سهلا",
+     "score": 1.0,
+     "km": 0.01,
+     "google": {
+      "kind": "restaurant",
+      "name": "Ahlan Wasahlan",
+      "place_id": "ChIJ9-bkjjeJ6RURtc3U3S6ao9s",
+      "data_id": "0x15e989378ee4e6f7:0xdba39a2eddd4cdb5",
+      "latlng": [
+       21.279491399999998,
+       40.4125941
+      ],
+      "rating": 3.8,
+      "reviews": 8388,
+      "price": null,
+      "type": "Restaurant",
+      "address": "7CH7+Q2X, Shubra, Taif 26564",
+      "hours": {
+       "thursday": "12:30–1 AM, 6:30 AM–12 AM",
+       "friday": "12:30–1 AM, 1 PM–1 AM",
+       "saturday": "6:30 AM–12 AM",
+       "sunday": "12:30–1 AM, 6:30 AM–12 AM",
+       "monday": "12:30–1 AM, 6:30 AM–12 AM",
+       "tuesday": "12:30–1 AM, 6:30 AM–12 AM",
+       "wednesday": "12:30–1 AM, 6:30 AM–12 AM"
+      },
+      "open_state": "Closed · Opens 6:30 AM",
+      "website": "https://ahlans.com/",
+      "phone": "053 554 4799",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc6GjQ9K-JQKSIp-CxxuLUSuqYxF7B4NNjuRkux31GiqsI_LpqJpDFGRnt3rVpCTLoFD-UUpCOjd003bSJ2GqGsd4I6QXQM6MtQWGkAQLUPlk1mBf_-TQy73RKNsjqSZJklJH2X=w1000-h1000-c-n",
+      "permanently_closed": false
+     }
+    },
+    {
+     "ours": "taif-r09",
+     "ours_name": "مطاعم كندة",
+     "score": null,
+     "by": "person",
+     "km": 0.04,
+     "google": {
+      "kind": "restaurant",
+      "name": "Restaurant Kinda",
+      "place_id": "ChIJ-yMe8jyJ6RURnAvcgm3xXd0",
+      "data_id": "0x15e9893cf21e23fb:0xdd5df16d82dc0b9c",
+      "latlng": [
+       21.2845793,
+       40.4192436
+      ],
+      "rating": 4,
+      "reviews": 7731,
+      "price": null,
+      "type": "Meat dish restaurant",
+      "address": "Oukaz, Al Rayyan, Taif 26523",
+      "hours": {
+       "thursday": "11 AM–1 AM",
+       "friday": "12:30 PM–1 AM",
+       "saturday": "11 AM–1 AM",
+       "sunday": "11 AM–1 AM",
+       "monday": "11 AM–1 AM",
+       "tuesday": "11 AM–1 AM",
+       "wednesday": "11 AM–1 AM"
+      },
+      "open_state": "Closed · Opens 11 AM",
+      "website": "https://restaurantkinda.shop/",
+      "phone": "9200 20296",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfqdhEEWife1d_wYEyUcS7WTkMoG1u_rFFJTNNDB4ognL68XS06-lf8kKLFgmk9M27h8dWNG6W2g_6WQckkp9OyZqOkr2GFPQE07ILE5KTUVy5xDYchqlge8rKTsVwtBQmHXd-j=w1000-h1000-c-n",
+      "permanently_closed": false
+     }
+    },
+    {
+     "ours": "taif-r10",
+     "ours_name": "مطاعم و مطابخ و حلواني الطائف القديم",
+     "score": 1.0,
+     "km": 0.02,
+     "google": {
+      "kind": "restaurant",
+      "name": "Old Taif's kitchen",
+      "place_id": "ChIJF228XjiJ6RURx1IMhY73MKY",
+      "data_id": "0x15e989385ebc6d17:0xa630f78e850c52c7",
+      "latlng": [
+       21.2820028,
+       40.4124085
+      ],
+      "rating": 4.5,
+      "reviews": 7180,
+      "price": null,
+      "type": "Restaurant",
+      "address": "سكة الشركة السعودية للخطوط الحديدية, Al Aziziyyah, Taif 26522",
+      "hours": {
+       "thursday": "8:30 AM–12 AM",
+       "friday": "8:30 AM–12 AM",
+       "saturday": "8:30 AM–12 AM",
+       "sunday": "8:30 AM–12 AM",
+       "monday": "8:30 AM–12 AM",
+       "tuesday": "8:30 AM–12 AM",
+       "wednesday": "8:30 AM–12 AM"
+      },
+      "open_state": "Closed · Opens 8:30 AM",
+      "website": null,
+      "phone": "055 570 1799",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeYS3vu2FC7OiIRfI8kNoR6wbkbIxVBFcPjvV7zko2IWGHa5EjU7MpdOh0KR8OIDNIGWpo_CeeTKp1Nw55XmIvsntmWvUU9KNA1ZCb827Zsd9m4-anynt5II7qqF1MpTJsTjkUm=w1000-h1000-c-n",
+      "permanently_closed": false
+     }
+    }
+   ],
+   "closed": [],
+   "pin_conflicts": [],
+   "near_check": [
+    {
+     "ours": "taif-r01",
+     "ours_name": "مطعم بيتنا القديم",
+     "google_name": "Sufra Jabaliyah Lebanese Restaurant | مطعم سفرة جبلية للمأكولات اللبنانية",
+     "m": 14,
+     "score": 0.21
+    },
+    {
+     "ours": "taif-r02",
+     "ours_name": "أجابي لاونج",
+     "google_name": "Meshraq Restaurant",
+     "m": 91,
+     "score": 0.11
+    },
+    {
+     "ours": "taif-r02",
+     "ours_name": "أجابي لاونج",
+     "google_name": "مطعم خيال",
+     "m": 72,
+     "score": 0.27
+    },
+    {
+     "ours": "taif-r02",
+     "ours_name": "أجابي لاونج",
+     "google_name": "8Oz Cafe",
+     "m": 104,
+     "score": 0.13
+    },
+    {
+     "ours": "taif-r02",
+     "ours_name": "أجابي لاونج",
+     "google_name": "Osla Cafe",
+     "m": 125,
+     "score": 0.12
+    },
+    {
+     "ours": "taif-r02",
+     "ours_name": "أجابي لاونج",
+     "google_name": "Ever cafe",
+     "m": 137,
+     "score": 0.25
+    },
+    {
+     "ours": "taif-r02",
+     "ours_name": "أجابي لاونج",
+     "google_name": "فندق الودق البيعة",
+     "m": 73,
+     "score": 0.35
+    },
+    {
+     "ours": "taif-r03",
+     "ours_name": "مطعم ومقهى مله",
+     "google_name": "Ever cafe",
+     "m": 119,
+     "score": 0.0
+    },
+    {
+     "ours": "taif-r04",
+     "ours_name": "مطعم النخيل – غيوم الهدا",
+     "google_name": "Hada clouds",
+     "m": 12,
+     "score": 0.28
+    },
+    {
+     "ours": "taif-r11",
+     "ours_name": "فلافل ابو عنتر",
+     "google_name": "Cuprary",
+     "m": 69,
+     "score": 0.17
+    }
+   ],
+   "unmatched_ours": [
+    "taif-r01",
+    "taif-r02",
+    "taif-r03",
+    "taif-r04",
+    "taif-r11",
+    "taif-r12",
+    "taif-r13",
+    "taif-r14"
+   ],
+   "new": [
+    {
+     "kind": "restaurant",
+     "name": "Zahra Restaurant",
+     "place_id": "ChIJdbrv2R-J6RURTRm-0QiesTI",
+     "data_id": "0x15e9891fd9efba75:0x32b19e08d1be194d",
+     "latlng": [
+      21.3052286,
+      40.43118
+     ],
+     "rating": 4.5,
+     "reviews": 13224,
+     "price": null,
+     "type": "Fine dining restaurant",
+     "address": "8C4J+3FR، امام مستشفى الامير منصور, Airport Rd, Jubrah, Taif 26524",
+     "hours": {
+      "thursday": "6 AM–12 AM",
+      "friday": "6 AM–12 AM",
+      "saturday": "6 AM–12 AM",
+      "sunday": "6 AM–12 AM",
+      "monday": "6 AM–12 AM",
+      "tuesday": "6 AM–12 AM",
+      "wednesday": "6 AM–12 AM"
+     },
+     "open_state": "Closed · Opens 6 AM",
+     "website": "https://www.instagram.com/zahra.restaurant?igsh=MzRlODBiNWFlZA==",
+     "phone": "050 807 5222",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLff21lCD1bmWL0en3xaKHJLc1s8UB7W4LzRyJU1rJQGdqI4KP575_kSL8YZQyPjmOkRwcMUA46E3qFBIdYQUPaXtA8L6JJZv00S-xx_bwXnODeTYWAOwqVL8Trs6VFtmXpbUifF=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Mabshoor Altaif",
+     "place_id": "ChIJ3yIeZRiJ6RURjTACbcgLSRQ",
+     "data_id": "0x15e98918651e22df:0x14490bc86d02308d",
+     "latlng": [
+      21.287325,
+      40.4230628
+     ],
+     "rating": 4,
+     "reviews": 13070,
+     "price": null,
+     "type": "Barbecue restaurant",
+     "address": "Airport Rd, Al Rayyan, Taif 26523",
+     "hours": {
+      "thursday": "5:30 AM–2 AM",
+      "friday": "5:30 AM–2 AM",
+      "saturday": "5:30 AM–2 AM",
+      "sunday": "5:30 AM–2 AM",
+      "monday": "5:30 AM–2 AM",
+      "tuesday": "5:30 AM–2 AM",
+      "wednesday": "5:30 AM–2 AM"
+     },
+     "open_state": "Closed · Opens 5:30 AM",
+     "website": null,
+     "phone": "012 737 7776",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfanxA7BZ5LZyYouMmWBioAq12QKxb0oNKKpFB_ChWgVzuHzrvFtpcbSCRGVEESCalEX-Tznarnyt3lWkIPOtMg_nqgyCfd9Mh7_tYn77QHXPSHvLw6sWWjLtOrCfCuCQ4J5sAL=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "مطعم خيال",
+     "place_id": "ChIJzzj88suO6RURourMMKrzNZg",
+     "data_id": "0x15e98ecbf2fc38cf:0x9835f3aa30cceaa2",
+     "latlng": [
+      21.2803552,
+      40.4458304
+     ],
+     "rating": 4.1,
+     "reviews": 12928,
+     "price": null,
+     "type": "Barbecue restaurant",
+     "address": "Tera Mall, Aljal, Taif 26523",
+     "hours": {
+      "thursday": "7–11:30 AM, 12:30 PM–1 AM",
+      "friday": "7–11:30 AM, 1 PM–1 AM",
+      "saturday": "7–11:30 AM, 12:30 PM–12 AM",
+      "sunday": "7–11:30 AM, 12:30 PM–12 AM",
+      "monday": "7–11:30 AM, 12:30 PM–12 AM",
+      "tuesday": "7–11:30 AM, 12:30 PM–12 AM",
+      "wednesday": "7–11:30 AM, 12:30 PM–12 AM"
+     },
+     "open_state": "Closed · Opens 7 AM",
+     "website": "http://www.khayalrest.com/",
+     "phone": "9200 02223",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd1vomMVprswAybtKxFjT-0D4_uSvjeKjwAvsUk2J_i3VM5FjpqPoYHz9QYfU3Yyq_vtfSWiiNVKf6Hr-DPkx_FpcImswxj8bLttlUTcdFFSNUWzuMYCYaCVeuOmLBR1pcwNiM=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Marella",
+     "place_id": "ChIJvyn2idGJ6RUR_7nnfOEQzqw",
+     "data_id": "0x15e989d189f629bf:0xacce10e17ce7b9ff",
+     "latlng": [
+      21.2877835,
+      40.4161454
+     ],
+     "rating": 4.7,
+     "reviews": 12819,
+     "price": null,
+     "type": "Continental restaurant",
+     "address": "طريق الجيش, تقاطع شارع شبرا, Taif",
+     "hours": {
+      "thursday": "7 AM–3 AM",
+      "friday": "1 PM–3 AM",
+      "saturday": "7 AM–2 AM",
+      "sunday": "7 AM–2 AM",
+      "monday": "7 AM–2 AM",
+      "tuesday": "7 AM–2 AM",
+      "wednesday": "7 AM–2 AM"
+     },
+     "open_state": "Closed · Opens 7 AM",
+     "website": "https://sadeemalfajer.com/",
+     "phone": "050 651 5566",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfUHPHf_bMeT3ewVp67Gwvvn7mJZ8VGyt-0BRcKbgNCIDOfRRcuv8uYNGAGPq017oKxOBgbeXxeZ8-S2d-UZocExLJkRZS2V5AhdiT0bGRWDe1Mf3_-wERL7Iw_1jVZM3uBqaA2=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Asal Mabshoor Rice & Grills Restaurant",
+     "place_id": "ChIJUYkX0kqJ6RURzXE0CmsEwVU",
+     "data_id": "0x15e9894ad2178951:0x55c1046b0a3471cd",
+     "latlng": [
+      21.271273,
+      40.4088226
+     ],
+     "rating": 4.7,
+     "reviews": 12644,
+     "price": null,
+     "type": "Restaurant",
+     "address": "شارع البريد / حي",
+     "hours": {
+      "thursday": "1 PM–2 AM",
+      "friday": "1 PM–2 AM",
+      "saturday": "1 PM–2 AM",
+      "sunday": "1 PM–2 AM",
+      "monday": "1 PM–2 AM",
+      "tuesday": "1 PM–2 AM",
+      "wednesday": "1 PM–2 AM"
+     },
+     "open_state": "Closed · Opens 1 PM",
+     "website": "https://linkfly.to/amt97sa",
+     "phone": "050 050 1319",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeOKoj-NgSu-PrqzMdVwm6zKFWuun3SFqHIVRJwVSDvKfhrIIw_R3rVussMc3Njzt_ynlHt-iHyOd9jHrUbstO2YHRXCJOooAVaF5Ad9ZfXNEmIVeKJk0ycR4B8UGcCcE9Z_l-l=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Kinara Indian Restaurant",
+     "place_id": "ChIJNZ3vrb-O6RURYPiAPcYcNl0",
+     "data_id": "0x15e98ebfadef9d35:0x5d361cc63d80f860",
+     "latlng": [
+      21.2536147,
+      40.4086603
+     ],
+     "rating": 4.4,
+     "reviews": 9609,
+     "price": null,
+     "type": "Family restaurant",
+     "address": "بجوار شركة الكهرباء, ط الشفا, حي, Taif",
+     "hours": {
+      "thursday": "12 PM–2 AM",
+      "friday": "1 PM–2 AM",
+      "saturday": "12 PM–1 AM",
+      "sunday": "12 PM–1 AM",
+      "monday": "12 PM–1 AM",
+      "tuesday": "12 PM–1 AM",
+      "wednesday": "12 PM–1 AM"
+     },
+     "open_state": "Closed · Opens 12 PM",
+     "website": null,
+     "phone": "056 260 5683",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcpgLjmZK9UsyNjBQXiWr_uEMBWvRqrRIaUXCykEKaHeKb975bLO9PdbYiaDSkUEwfbnmfTkQsmEAhmyf__P-4kRlZjsUJLLGafiqV23FlIneeQO7OU2rqMpaXSJcIZlQBD5lwc=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Aylul Lebanon Restaurant",
+     "place_id": "ChIJJ8a_pxOJ6RURhPNmsn9_o4M",
+     "data_id": "0x15e98913a7bfc627:0x83a37f7fb266f384",
+     "latlng": [
+      21.2832088,
+      40.4456175
+     ],
+     "rating": 4.3,
+     "reviews": 9601,
+     "price": null,
+     "type": "Lebanese restaurant",
+     "address": "King Khalid Rd, Al Sarur, Taif 26524",
+     "hours": {
+      "thursday": "6:30 AM–12:30 AM",
+      "friday": "6:30 AM–12:30 AM",
+      "saturday": "6:30 AM–12:30 AM",
+      "sunday": "6:30 AM–12:30 AM",
+      "monday": "6:30 AM–12:30 AM",
+      "tuesday": "6:30 AM–12:30 AM",
+      "wednesday": "6:30 AM–12:30 AM"
+     },
+     "open_state": "Closed · Opens 6:30 AM",
+     "website": "https://easymenu.site/restaurants/Aylullubnan",
+     "phone": "012 742 1000",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfwszjLNxMjuaHm8LuYpvdxMf0MBkB4w3LApmsrWEPmzCt6l7Bp5592ksWROPhCZfysG1SorZFyeIJ1zGfFExQeESMGwWOfRc5AH3YpzlsarOHCPF8XMAQY_X004dbWHkIXdA5OkQ=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Meshraq Restaurant",
+     "place_id": "ChIJ8wM3lYaJ6RURQ8OGfHIoJQo",
+     "data_id": "0x15e98986953703f3:0xa2528727c86c343",
+     "latlng": [
+      21.2803048,
+      40.4452139
+     ],
+     "rating": 4.5,
+     "reviews": 7328,
+     "price": null,
+     "type": "Restaurant",
+     "address": "تيرا مول, King Khalid Rd, Aljal, Taif 26523",
+     "hours": {
+      "thursday": "5:30 AM–12 AM",
+      "friday": "5:30 AM–12 AM",
+      "saturday": "5:30 AM–12 AM",
+      "sunday": "5:30 AM–12 AM",
+      "monday": "5:30 AM–12 AM",
+      "tuesday": "5:30 AM–12 AM",
+      "wednesday": "5:30 AM–12 AM"
+     },
+     "open_state": "Closed · Opens 5:30 AM",
+     "website": null,
+     "phone": "056 527 4692",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfgAEtagctt_TG8SLQWYSCF25TcMc3ZS5yd7p61MfkorwkMiDQQGdkiPeKGGh3Y1b_dbIOarEqE1C4WcmHlggZSbNkrbeJy_DonHLseYSIap-gS7WGqekZ_SocueJmIVneqgfcr=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Althuaibi Restaurant",
+     "place_id": "ChIJSTyk98yO6RURClVMGFuzE0U",
+     "data_id": "0x15e98eccf7a43c49:0x4513b35b184c550a",
+     "latlng": [
+      21.266092,
+      40.4178581
+     ],
+     "rating": 4.1,
+     "reviews": 6135,
+     "price": null,
+     "type": "Breakfast restaurant",
+     "address": "20, Ashuhada Ashamaliyyah, Taif 26513",
+     "hours": {
+      "thursday": "5 AM–3 PM, 6–11 PM",
+      "friday": "5 AM–3 PM, 6–11 PM",
+      "saturday": "5 AM–3 PM, 6–11 PM",
+      "sunday": "5 AM–3 PM, 6–11 PM",
+      "monday": "5 AM–3 PM, 6–11 PM",
+      "tuesday": "5 AM–3 PM, 6–11 PM",
+      "wednesday": "5 AM–3 PM, 6–11 PM"
+     },
+     "open_state": "Closed · Opens 5 AM",
+     "website": "https://www.rest-cafes-mecca-jeddah.com/2020/12/blog-post_14.html",
+     "phone": "050 622 2511",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLelnMJU3WmJmd-AyQz82wChemhogw-ImgPSUlB1TlbeCmWwfZnWeWZ8ZG8W4R27dINyyCcSUM5lW9jWDHgX3D225vDNv83nHqiDAkcK_DgSJW4Cf_hK9Y3LXwyPxxMgX6vLZ74=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "HASKRAL Restaurant and Speciality Cafe",
+     "place_id": "ChIJfZhJMOWP6RURJhdFlroHh3w",
+     "data_id": "0x15e98fe53049987d:0x7c8707ba96451726",
+     "latlng": [
+      21.234126,
+      40.416674799999996
+     ],
+     "rating": 4.5,
+     "reviews": 5422,
+     "price": null,
+     "type": "Turkish restaurant",
+     "address": "Qouraish, Al Sadad, Taif 26514",
+     "hours": {
+      "thursday": "12:30 PM–1 AM",
+      "friday": "12:30 PM–1 AM",
+      "saturday": "12:30 PM–1 AM",
+      "sunday": "12:30 PM–1 AM",
+      "monday": "12:30 PM–1 AM",
+      "tuesday": "12:30 PM–1 AM",
+      "wednesday": "12:30 PM–1 AM"
+     },
+     "open_state": "Closed · Opens 12:30 PM",
+     "website": null,
+     "phone": "055 571 1849",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc5MOSw0R-t3zNQ27SFV0g0a6J4M0LN3kUfzjX4-6Tdvu7Pr5vIqTH1GrgPJg4d3AgGMU_J4JEgYKsSD585LhVVfu00gs72D8-sNEKPLLL58FW_DKLCAy0lI0Hb4Qn6X2POw6kMUw=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Baytoti | بيتوتي",
+     "place_id": "ChIJW90bQNKJ6RURAkfxQrLaYdA",
+     "data_id": "0x15e989d2401bdd5b:0xd061dab242f14702",
+     "latlng": [
+      21.279203,
+      40.445591
+     ],
+     "rating": 4.6,
+     "reviews": 5137,
+     "price": null,
+     "type": "Chinese restaurant",
+     "address": "تيرا مول بجانب بوابة 6, شارع الخمسين, Aljal, Taif 26523",
+     "hours": {
+      "thursday": "11 AM–3 AM",
+      "friday": "12:45 PM–3 AM",
+      "saturday": "12:45 PM–3 AM",
+      "sunday": "11 AM–3 AM",
+      "monday": "11 AM–3 AM",
+      "tuesday": "11 AM–3 AM",
+      "wednesday": "11 AM–3 AM"
+     },
+     "open_state": "Closed · Opens 11 AM",
+     "website": "https://baytoti.com/",
+     "phone": "9200 07741",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe9tyEIHxphPbQLNyC02NVzuXm3NbAQ6D3jFboLc1vi0iI0ihrjoGdzHaajQ6OixUU0PLNxwA2jkRtAlbgLFIAOAPJw3SYbdOVJAXDiaqVUpjbZMclJrkMoumMo38-F0H4tViU=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Al Nadeg - الناضج",
+     "place_id": "ChIJ0T2FfXSJ6RURhKKYVU_4Wao",
+     "data_id": "0x15e989747d853dd1:0xaa59f84f5598a284",
+     "latlng": [
+      21.2853304,
+      40.444123999999995
+     ],
+     "rating": 4.2,
+     "reviews": 4966,
+     "price": null,
+     "type": "Restaurant",
+     "address": "طريق الملك خالد, بالقرب من دوار السحيلي, Taif",
+     "hours": {
+      "thursday": "11 AM–12:30 AM",
+      "friday": "11 AM–12:30 AM",
+      "saturday": "11 AM–12:30 AM",
+      "sunday": "11 AM–12:30 AM",
+      "monday": "11 AM–12:30 AM",
+      "tuesday": "11 AM–12:30 AM",
+      "wednesday": "11 AM–12:30 AM"
+     },
+     "open_state": "Closed · Opens 11 AM",
+     "website": "https://www.alnadeg.com.sa/",
+     "phone": "9200 02337",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcwNS1szR-UoyOdG6JXbHEX3Hb5TAn1tknUOoRhTUkAJI48wCyrtVWOI9xjm5TgR3Bqbv53MhXceSFeVjyqan4bXw08xTJN3qkQF_PV1XfP0qis4kkmWWwyAy8fheVdMoO9Bpaf=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "مطعم جست، الطائف",
+     "place_id": "ChIJncPNaH-P6RUR-wgwNDVJ70c",
+     "data_id": "0x15e98f7f68cdc39d:0x47ef4935343008fb",
+     "latlng": [
+      21.217687899999998,
+      40.4137882
+     ],
+     "rating": 4.6,
+     "reviews": 4955,
+     "price": null,
+     "type": "Italian restaurant",
+     "address": "Meral Oasis Hotel Villas, Al Ruddaf, Taif 26515",
+     "hours": {
+      "thursday": "1 PM–12 AM",
+      "friday": "1 PM–12 AM",
+      "saturday": "1 PM–12 AM",
+      "sunday": "1 PM–12 AM",
+      "monday": "1 PM–12 AM",
+      "tuesday": "1 PM–12 AM",
+      "wednesday": "1 PM–12 AM"
+     },
+     "open_state": "Closed · Opens 1 PM",
+     "website": "https://instagram.com/just_resturant?igshid=MzRlODBiNWFlZA==",
+     "phone": "050 609 7222",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfutkFLPbnIBca56mDTyxdd7EYaR9n9JjDlSnMVgX8lZTki4TwHjvaCGVMNFLdWk4eznv-N1GOijdkIwrEnF7sjaG0WuFAMEOXr9R8ITtJyC95hM_iBVMeI0HEye-SA6BA_SOI8VH5QAQ83=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "مطعم وكافيه روشن",
+     "place_id": "ChIJT5zNYgCJ6RUR0wAKaGXUsf8",
+     "data_id": "0x15e9890062cd9c4f:0xffb1d465680a00d3",
+     "latlng": [
+      21.309545099999998,
+      40.4324328
+     ],
+     "rating": 4.6,
+     "reviews": 4872,
+     "price": null,
+     "type": "مطعم",
+     "address": "طريق المطار, جبره, الطائف 26525",
+     "hours": {
+      "الأربعاء": "١٢:٠٠م–٥:٠٠ص",
+      "الخميس": "١٢:٠٠م–٥:٠٠ص",
+      "الجمعة": "١٢:٠٠م–٥:٠٠ص",
+      "السبت": "١٢:٠٠م–٥:٠٠ص",
+      "الأحد": "١٢:٠٠م–٥:٠٠ص",
+      "الاثنين": "١٢:٠٠م–٥:٠٠ص",
+      "الثلاثاء": "١٢:٠٠م–٥:٠٠ص"
+     },
+     "open_state": "مفتوح · يغلق عند الساعة ٥ ص · يعيد فتح أبوابه في الساعة ١٢ م",
+     "website": "https://app.iwaiter.net/Roshnrzq75i/waiting?lang=ar",
+     "phone": "9200 18528",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe6ahD_BSvemmVjuNl-KrkLwUemVLMF45oV1wnFAVYV_CO32AplA62sT9rIoXD8sPXnfSavocGammorLJwwq51GGw6Jk0yMz4c1W-F_602wfACki6lHjZb_EU-I8SfhSoxWzskuqFkXNKO2=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "ZULU",
+     "place_id": "ChIJ9ZHa3RaP6RUReu5SK6lBo-k",
+     "data_id": "0x15e98f16ddda91f5:0xe9a341a92b52ee7a",
+     "latlng": [
+      21.2473438,
+      40.4152365
+     ],
+     "rating": 4.3,
+     "reviews": 4487,
+     "price": null,
+     "type": "Fine dining restaurant",
+     "address": "6513 2723 شهار، الطائف 26513, Taif 26311",
+     "hours": {
+      "thursday": "7 AM–2 AM",
+      "friday": "7–11 AM, 1 PM–2 AM",
+      "saturday": "7 AM–2 AM",
+      "sunday": "7 AM–2 AM",
+      "monday": "7 AM–2 AM",
+      "tuesday": "7 AM–2 AM",
+      "wednesday": "7 AM–2 AM"
+     },
+     "open_state": "Closed · Opens 7 AM",
+     "website": "https://zulu.com.sa/",
+     "phone": "056 334 6583",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdgFwSRE1u7_oW2m4OeZXLuEtVIEAlT-7oWret46-OlhM6SdmjE_jmulue0y3g0NAKCAsknsdhHPMxMJltfFHp8-pKdJRnBPzHcbr47_Iz2z1nsLpkMzgJN5YutyO0WzSc-osB2rg=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "دار بيروت",
+     "place_id": "ChIJfQxGXACJ6RUROC4SHQ3Z-RE",
+     "data_id": "0x15e989005c460c7d:0x11f9d90d1d122e38",
+     "latlng": [
+      21.2800084,
+      40.4417316
+     ],
+     "rating": 4.4,
+     "reviews": 4242,
+     "price": null,
+     "type": "Lebanese restaurant",
+     "address": "4994 ابي مالك الاشجعي, Aljal, TADA6806، 6806, Taif 26523",
+     "hours": {
+      "thursday": "7 AM–1:30 AM",
+      "friday": "7 AM–1:30 AM",
+      "saturday": "7 AM–1:30 AM",
+      "sunday": "7 AM–1:30 AM",
+      "monday": "7 AM–1:30 AM",
+      "tuesday": "7 AM–1:30 AM",
+      "wednesday": "7 AM–1:30 AM"
+     },
+     "open_state": "Closed · Opens 7 AM",
+     "website": null,
+     "phone": "054 443 7360",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdBojBCzsoHEmZOxjFsXIxKNB3WVhgEvf7FLsKmJW8olnW7dOv-DL3fWVPwBG0qEGmoyGJ0seMKYS9H5zi2XBHR5BhROEW_GmQ-49In5WPmhXmjl8apIsoTLrQ5QFijQtdguTA9KTdEnX5y=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "مطعم الروشة اللبناني",
+     "place_id": "ChIJKdpR8cOP6RURsXd302FLzBE",
+     "data_id": "0x15e98fc3f151da29:0x11cc4b61d37777b1",
+     "latlng": [
+      21.2441787,
+      40.4125976
+     ],
+     "rating": 4.2,
+     "reviews": 3255,
+     "price": null,
+     "type": "Lebanese restaurant",
+     "address": "Al Sadad, Taif 26514",
+     "hours": {
+      "thursday": "6 AM–2 AM",
+      "friday": "6–11 AM, 1 PM–2 AM",
+      "saturday": "6 AM–1 AM",
+      "sunday": "6 AM–1 AM",
+      "monday": "6 AM–1 AM",
+      "tuesday": "6 AM–1 AM",
+      "wednesday": "6 AM–1 AM"
+     },
+     "open_state": "Closed · Opens 6 AM",
+     "website": "https://alrosha.tryorder.net/",
+     "phone": "012 732 0939",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfm1gLlG_d2s28a2_8kc17-cZOCifGLzmbFRsODD4JUe0tHlUJ-rvDjKVkiQHfJFiuiLrEAaZ8fBdO5UEaTByOhdzX3eJkglSMlhIbc6x9HezmAHwGiGi8BMxvpsSWHe3ynHrYD=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Bajila Restaurants",
+     "place_id": "ChIJ3S8pAQCP6RURRDRVZGp10pE",
+     "data_id": "0x15e98f0001292fdd:0x91d2756a64553444",
+     "latlng": [
+      21.251128899999998,
+      40.409367599999996
+     ],
+     "rating": 4.5,
+     "reviews": 3134,
+     "price": null,
+     "type": "Arab restaurant",
+     "address": "5896 حي, Ummal 'Arad, 7600 طريق الشفاء, Taif 26511",
+     "hours": {
+      "thursday": "6 AM–1:30 AM",
+      "friday": "12 PM–1 AM",
+      "saturday": "6 AM–1 AM",
+      "sunday": "6 AM–1 AM",
+      "monday": "6 AM–1 AM",
+      "tuesday": "6 AM–1 AM",
+      "wednesday": "6 AM–1 AM"
+     },
+     "open_state": "Closed · Opens 6 AM",
+     "website": "https://bajila.sa/",
+     "phone": "050 305 5959",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcWxLHTJTBwU0oetGyBmsoSEF15YPFyGc0D6o12Jeg-ZMVkYHRXgGJ_KULu0VOGp1jeJUcE7p7yPjbNEsT3oQ-qJ8NNSy_hYYnIsSx7Wad9lkx_gFL3QtOa8WT4DnRwMAkaqk7ttgRaSCqR=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "THE HAT",
+     "place_id": "ChIJPxCzqjuJ6RURb-FSPAibmzg",
+     "data_id": "0x15e9893baab3103f:0x389b9b083c52e16f",
+     "latlng": [
+      21.2792873,
+      40.4183678
+     ],
+     "rating": 4.4,
+     "reviews": 3103,
+     "price": null,
+     "type": "Restaurant",
+     "address": "Oukaz, Al Sharqiyyah, Taif 26523",
+     "hours": {
+      "wednesday": "6:30 AM–5:30 AM",
+      "thursday": "6:30 AM–5:30 AM",
+      "friday": "6:30 AM–5:30 AM",
+      "saturday": "6:30 AM–5:30 AM",
+      "sunday": "6:30 AM–5:30 AM",
+      "monday": "6:30 AM–5:30 AM",
+      "tuesday": "6:30 AM–5:30 AM"
+     },
+     "open_state": "Open · Closes 5:30 AM · Reopens 6:30 AM",
+     "website": null,
+     "phone": "055 711 2421",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeyFjZoeuVhl92Iwlrx6DYrdsPTAbn_Q7MnCg4qQflhxC_J2mUlf0tDL-RVUGm7X1llfJ5RL5uMqS4soW2R5_uAKmTqMQKUDXivogaeqLpkXbGYWN0a7YmRsPYjPRdlt0F4Mzw=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Moataz Restaurant & Grills",
+     "place_id": "ChIJvZlrU5yP6RURNTJMbM9MJ2U",
+     "data_id": "0x15e98f9c536b99bd:0x65274ccf6c4c3235",
+     "latlng": [
+      21.2684875,
+      40.400235599999995
+     ],
+     "rating": 4,
+     "reviews": 2884,
+     "price": null,
+     "type": "Fine dining restaurant",
+     "address": "Al Salamah, Taif 26523",
+     "hours": {
+      "thursday": "6–11 AM, 12:30 PM–1:30 AM",
+      "friday": "6–11 AM, 12:30 PM–1:30 AM",
+      "saturday": "6–11 AM, 12:30 PM–1:30 AM",
+      "sunday": "6–11 AM, 12:30 PM–1:30 AM",
+      "monday": "6–11 AM, 12:30 PM–1:30 AM",
+      "tuesday": "6–11 AM, 12:30 PM–1:30 AM",
+      "wednesday": "6–11 AM, 12:30 PM–1:30 AM"
+     },
+     "open_state": "Closed · Opens 6 AM",
+     "website": "http://motazrest.com/",
+     "phone": "9200 35147",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdfTlyza15H1V8naT27F89KQTrot6OdfQJlwSSyM4fa2uJP4-f3Zl8OKV6Q9IavcSwUKvIb_regx21_WPs03uOra_jkihNcF-zXbHn7VGVcJOT1s1B61mjW9BfFAPE8GPpAwiQ2RA=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "كبيسات | Kabisat",
+     "place_id": "ChIJCfHgezIn6hURfAsAnDImk9s",
+     "data_id": "0x15ea27327be0f109:0xdb9326329c000b7c",
+     "latlng": [
+      21.341809299999998,
+      40.448368099999996
+     ],
+     "rating": 4.6,
+     "reviews": 2628,
+     "price": null,
+     "type": "Restaurant",
+     "address": "Sulaiman Alrajhi Rd, Alsiana, Taif 26551",
+     "hours": {
+      "thursday": "11:30 AM–2 AM",
+      "friday": "12:30 PM–1:30 AM",
+      "saturday": "11:30 AM–1 AM",
+      "sunday": "11:30 AM–1 AM",
+      "monday": "11:30 AM–1 AM",
+      "tuesday": "11:30 AM–1 AM",
+      "wednesday": "11:30 AM–1 AM"
+     },
+     "open_state": "Closed · Opens 11:30 AM",
+     "website": "https://kabiast.foodics.online/menu/-155156",
+     "phone": "055 658 6066",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfatwXRE8gzy__KRUBwzrN_y52X1LF2N8uUmGUp4a-TiNi9UPXxWN7DyZATtmsnTCNpunMpjjxE-PGna1NysZtq_VQn6AwoX7rj5_n2WjwsK4t9qDc-o0I1XOvFbmur3EohoEtRvLZPmm6D=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Ozone Restaurant",
+     "place_id": "ChIJl1Nok--O6RURwPvlFqkTbyQ",
+     "data_id": "0x15e98eef93685397:0x246f13a916e5fbc0",
+     "latlng": [
+      21.2396079,
+      40.4200757
+     ],
+     "rating": 4,
+     "reviews": 2556,
+     "price": null,
+     "type": "Seafood restaurant",
+     "address": "Shehar, Al Sadad, Taif 26514",
+     "hours": {
+      "thursday": "12 PM–2 AM",
+      "friday": "12:30 PM–2 AM",
+      "saturday": "12 PM–2 AM",
+      "sunday": "12 PM–1 AM",
+      "monday": "12 PM–1 AM",
+      "tuesday": "12 PM–1 AM",
+      "wednesday": "12 PM–1 AM"
+     },
+     "open_state": "Closed · Opens 12 PM",
+     "website": null,
+     "phone": "012 732 0513",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLekJryhX2Gu_6ZXGE1h39NMDjSmtX_bz_pKzxPh6ZlbfQ85jQqS3HjUN4KqLkdnh_qLwpdbum6HhQs-n1y_Nb9SAd1kvxnAnRLpLmESr5jTPNde2FrPycv4cjimnyoitSEnlYd5=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "مطعم التعتيمة الحجازية بالطائف",
+     "place_id": "ChIJdfAu-x2J6RURc84_q1fLQTQ",
+     "data_id": "0x15e9891dfb2ef075:0x3441cb57ab3fce73",
+     "latlng": [
+      21.271703799999997,
+      40.4119276
+     ],
+     "rating": 4.5,
+     "reviews": 2056,
+     "price": null,
+     "type": "مطعم",
+     "address": "شارع الملك سعود, بجوار شاورما عبدالرؤوف, الطائف 26511",
+     "hours": null,
+     "open_state": null,
+     "website": "https://altatimah-alhijazia.menus-sa.com/ar",
+     "phone": "055 055 5391",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd2nyTaayubThEx5e-Mw4Gqjihkih5QfPO569Sr7aVME7qnslVzGbnaDON3B0_LUoIovzhx7f4SUrXsmBYF_PlhGbt8rKHYC8cvxYMCbKzi2WGrCbQAwesx995BSNlU2wtTKQZUoGFWZu4=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Sufra Jabaliyah Lebanese Restaurant | مطعم سفرة جبلية للمأكولات اللبنانية",
+     "place_id": "ChIJNRnHNgCP6RURkLXsrZaqdSU",
+     "data_id": "0x15e98f0036c71935:0x2575aa96adecb590",
+     "latlng": [
+      21.2738156,
+      40.3980294
+     ],
+     "rating": 4.3,
+     "reviews": 1990,
+     "price": null,
+     "type": "Lebanese restaurant",
+     "address": "5298 شجاع بن وهب, Qurwa, Taif 26521",
+     "hours": {
+      "thursday": "8 AM–3 AM",
+      "friday": "1 PM–3 AM",
+      "saturday": "8 AM–2 AM",
+      "sunday": "8 AM–2 AM",
+      "monday": "8 AM–2 AM",
+      "tuesday": "8 AM–2 AM",
+      "wednesday": "8 AM–2 AM"
+     },
+     "open_state": "Closed · Opens 8 AM",
+     "website": "https://linktr.ee/sufra.jabliyah",
+     "phone": "050 850 9220",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdjeAiMfJmbYri90J1E4yXE9NeiZRr5GbyadqIhccAfhKb60OhRKaQobYGhCXQocn4TSD5W6SkKIJQ8oL7j9zAFJKF35EeI5aWVoWU-64A3z2uGrri4mnem2LDPUa85HJay6m4EH55tqDwh=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Deep Fries",
+     "place_id": "ChIJBS6cfQCP6RURh0pFqGH9f4k",
+     "data_id": "0x15e98f007d9c2e05:0x897ffd61a8454a87",
+     "latlng": [
+      21.2390011,
+      40.4113429
+     ],
+     "rating": 4.7,
+     "reviews": 1953,
+     "price": null,
+     "type": "Fast food restaurant",
+     "address": "6CQ6+JGW, Al Sadad, Taif 26514",
+     "hours": {
+      "wednesday": "11 AM–4 AM",
+      "thursday": "11 AM–4 AM",
+      "friday": "1 PM–4 AM",
+      "saturday": "11 AM–4 AM",
+      "sunday": "11 AM–4 AM",
+      "monday": "11 AM–4 AM",
+      "tuesday": "11 AM–4 AM"
+     },
+     "open_state": "Closes soon · 4 AM · Reopens 11 AM",
+     "website": "https://deepfries.my.taker.io/",
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfEr9Ak3HT-Xjlm0Mf0rmVE9k8LBM9uEO-M8JbvTehq_CkKosn2OfftJy_ZF96qpzbHApmgmerBo7pCH7x7toyn4wX8o5JDOBEKYTyCbHG0mKZ4tHmDZwzNIPSWFK1zIlxdMmkU=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "مطعم واحة فندر ( فندر أواسيس) | Vender Oasis Restaurant",
+     "place_id": "ChIJUXrFLACJ6RURFrhHwCDXcQM",
+     "data_id": "0x15e989002cc57a51:0x371d720c047b816",
+     "latlng": [
+      21.278043399999998,
+      40.4403734
+     ],
+     "rating": 4.7,
+     "reviews": 1286,
+     "price": null,
+     "type": "Fine dining restaurant",
+     "address": "شارع الخمسين, Aljal, Taif 26523",
+     "hours": {
+      "thursday": "7 AM–1 AM",
+      "friday": "7 AM–1 AM",
+      "saturday": "7 AM–1 AM",
+      "sunday": "7 AM–1 AM",
+      "monday": "7 AM–1 AM",
+      "tuesday": "7 AM–1 AM",
+      "wednesday": "7 AM–1 AM"
+     },
+     "open_state": "Closed · Opens 7 AM",
+     "website": "https://linktr.ee/venderoasis",
+     "phone": "057 077 6673",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeuILaghaM_ey4U3MpV8kJ2HzIM9oSI_MIYi3ANDRFKrtHsvsPQJGuEyGkQRTBzoIIt3owPAi8m4wGPVeyPMuzbPez5SHoqkl9vtAvv0gKYSBjMkK5BD_tW2_DNaXZhxI796XW5=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Harman Restaurant",
+     "place_id": "ChIJ49VjYraP6RURQ6BxpjBQP-s",
+     "data_id": "0x15e98fb66263d5e3:0xeb3f5030a671a043",
+     "latlng": [
+      21.2688038,
+      40.4019049
+     ],
+     "rating": 4,
+     "reviews": 1219,
+     "price": null,
+     "type": "Arab restaurant",
+     "address": "5110, Al Salamah, 9560 الطائف SA, Taif 26511",
+     "hours": {
+      "thursday": "11 AM–12 AM",
+      "friday": "1 PM–12 AM",
+      "saturday": "11 AM–12 AM",
+      "sunday": "11 AM–12 AM",
+      "monday": "11 AM–12 AM",
+      "tuesday": "11 AM–12 AM",
+      "wednesday": "11 AM–12 AM"
+     },
+     "open_state": "Closed · Opens 11 AM",
+     "website": "https://linktr.ee/harmman",
+     "phone": "053 600 1968",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcX_ZbpPp219kwxJOQW3rUxmxrG4eQPmFbG6bGilXCC6ihXqleiijAgMuTBIYa0fGzRavO8kxDmGPZ88UjFilArU9gDSadg0IXFDKOBKq2YwQLmPVZCPrjKe-dSNBVbGQISgmaNsK355E8=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "مطاعم فيروز العرب الطائف",
+     "place_id": "ChIJE80dJdCJ6RUR-gkyzCXyPXM",
+     "data_id": "0x15e989d0251dcd13:0x733df225cc3209fa",
+     "latlng": [
+      21.2755902,
+      40.4335216
+     ],
+     "rating": 4.5,
+     "reviews": 1029,
+     "price": null,
+     "type": "مطعم عربي",
+     "address": "شارع القمرية, حي الجال, الطائف 26523",
+     "hours": {
+      "الخميس": "١١:٣٠ص–١:٣٠ص",
+      "الجمعة": "١١:٣٠ص–١:٣٠ص",
+      "السبت": "١١:٣٠ص–١:٣٠ص",
+      "الأحد": "١١:٣٠ص–١:٣٠ص",
+      "الاثنين": "١١:٣٠ص–١:٣٠ص",
+      "الثلاثاء": "١١:٣٠ص–١:٣٠ص",
+      "الأربعاء": "١١:٣٠ص–١:٣٠ص"
+     },
+     "open_state": "مغلق · يفتح عند الساعة ١١:٣٠ ص",
+     "website": null,
+     "phone": "055 805 4755",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfV0DIZO6igC1ubHRVRkBEtYW8STptmAtbSnoDL0XfF3RFudrwETucodtg9D60CG3GI9blTLwjeOM5qTluA_iLdj7522mwTfWsxq6VS38Ds8Z7nSwuenQMDNH37Z4N0Tls9yilXlEOKcQSo=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Mehran Restaurant",
+     "place_id": "ChIJI524azWP6RURW7hvX0Akob4",
+     "data_id": "0x15e98f356bb89d23:0xbea124405f6fb85b",
+     "latlng": [
+      21.2579542,
+      40.4503908
+     ],
+     "rating": 4.1,
+     "reviews": 958,
+     "price": null,
+     "type": "Pakistani restaurant",
+     "address": "7F52+55J, Nakhab, Taif 26516",
+     "hours": {
+      "thursday": "5:30 AM–3:40 PM, 7:20–11 PM",
+      "friday": "5:30 AM–3:40 PM, 7:20–11 PM",
+      "saturday": "5:30 AM–3:40 PM, 7:20–11 PM",
+      "sunday": "5:30 AM–3:40 PM, 7:20–11 PM",
+      "monday": "5:30 AM–3:40 PM, 7:20–11 PM",
+      "tuesday": "5:30 AM–3:40 PM, 7:20–11 PM",
+      "wednesday": "5:30 AM–3:40 PM, 7:20–11 PM"
+     },
+     "open_state": "Closed · Opens 5:30 AM",
+     "website": null,
+     "phone": "054 467 1453",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdYLebF_wZdgd3t0aM5Hx6saXijw9m9NoDc89BBKjZdkCivqxkUQrumq3NPdfGDTc8yBRKk7nXy-21hKT5gyDqurQ5I7_BxGjBNaEwwewoix4eYWBf9ABwOw9HRxMN9S8WWEj4=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "مطعم بنجاب Punjab Restaurant",
+     "place_id": "ChIJl9OEVRyP6RURMd8_iyanhy4",
+     "data_id": "0x15e98f1c5584d397:0x2e87a7268b3fdf31",
+     "latlng": [
+      21.2570625,
+      40.4345625
+     ],
+     "rating": 4.3,
+     "reviews": 887,
+     "price": null,
+     "type": "Pakistani restaurant",
+     "address": "7C4M+RR6, شارع حسان بن ثابت, Alma'arid, Taif 26516",
+     "hours": {
+      "thursday": "12–11:30 PM",
+      "friday": "12–11:30 PM",
+      "saturday": "12–11:30 PM",
+      "sunday": "12–11:30 PM",
+      "monday": "12–11:30 PM",
+      "tuesday": "12–11:30 PM",
+      "wednesday": "12–11:30 PM"
+     },
+     "open_state": "Closed · Opens 12 PM",
+     "website": null,
+     "phone": "057 572 8751",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcJkNuc293wV5wyppfhlTyHP3g12uRkPlfQIoudWTHL3C0-7gsJX2BAAWc2benCuPAH_wEFPybCMH0OezrHyEekaari8cU12EwmmABBi9I7ZYTUX37TQa2dQnf5E8DimQ5l-p0=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Ion Restaurant Al Taif | مطعم أيون الطائف",
+     "place_id": "ChIJ995q-keP6RUR03HFDLJfmXg",
+     "data_id": "0x15e98f47fa6adef7:0x78995fb20cc571d3",
+     "latlng": [
+      21.2389626,
+      40.4113464
+     ],
+     "rating": 4.3,
+     "reviews": 877,
+     "price": null,
+     "type": "Seafood restaurant",
+     "address": "ط الشفا, Al Sadad, Taif 21944",
+     "hours": {
+      "thursday": "1 PM–2 AM",
+      "friday": "1 PM–2 AM",
+      "saturday": "1 PM–2 AM",
+      "sunday": "1 PM–2 AM",
+      "monday": "1 PM–2 AM",
+      "tuesday": "1 PM–2 AM",
+      "wednesday": "1 PM–2 AM"
+     },
+     "open_state": "Closed · Opens 1 PM",
+     "website": null,
+     "phone": "059 080 5393",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc7mP7IxoqrKD5MpJ-HFJdmshHvc7jBG2b9a3E263O8rjrJ7NnNX1J9tEkrZgU5UawPIdIzWbTei6uG9_5fAYfP4TiBFxuFXeKBB7F29WdiXWifxQNX2W_bVBZxfEikF2MyBQa5Bz825OBZ=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Alanya",
+     "place_id": "ChIJH6TMrOyO6RURQACk5ytW55s",
+     "data_id": "0x15e98eecaccca41f:0x9be7562be7a40040",
+     "latlng": [
+      21.2455751,
+      40.410804
+     ],
+     "rating": 4.1,
+     "reviews": 827,
+     "price": null,
+     "type": "Turkish restaurant",
+     "address": "6338 ط الشفا, Shihar, Taif 26513",
+     "hours": {
+      "thursday": "4:30 PM–3 AM",
+      "friday": "4:30 PM–3 AM",
+      "saturday": "4:30 PM–3 AM",
+      "sunday": "4:30 PM–3 AM",
+      "monday": "4:30 PM–3 AM",
+      "tuesday": "4:30 PM–3 AM",
+      "wednesday": "4:30 PM–3 AM"
+     },
+     "open_state": "Closed · Opens 4:30 PM",
+     "website": "https://g.page/r/CUAApOcrVuebEB0/review",
+     "phone": "012 744 8066",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLflh9ktiTBut9WBd1a1Q7qu6mJ6MzBOAWEomaFivdB8cfjPgz_2Pmtg5-gIPqgIFX20p5fiCYgIb5C4SKKPXliZQ5yzyQg3cRtvFpcCAP8HVaCUlZR6pTnVcILsbLDLV1LccbroaQ=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Maki House | ماكي هاوس",
+     "place_id": "ChIJGY4a5seJ6RURvceF7AKhQx0",
+     "data_id": "0x15e989c7e61a8e19:0x1d43a102ec85c7bd",
+     "latlng": [
+      21.279235999999997,
+      40.445687
+     ],
+     "rating": 4.3,
+     "reviews": 674,
+     "price": null,
+     "type": "Japanese restaurant",
+     "address": "تيرا مول بجانب, شارع الخمسين, Aljal, Taif 26523",
+     "hours": {
+      "thursday": "11 AM–3 AM",
+      "friday": "12:45 PM–3 AM",
+      "saturday": "12:45 PM–2 AM",
+      "sunday": "11 AM–2 AM",
+      "monday": "11 AM–2 AM",
+      "tuesday": "11 AM–2 AM",
+      "wednesday": "11 AM–2 AM"
+     },
+     "open_state": "Closed · Opens 11 AM",
+     "website": "https://maki.sa/",
+     "phone": "9200 33371",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdUqz3lqAVxzy4w_nz9Q8KpExHmnPt2DF-suA1NFfRCc0c7KovX-3meTJ3KU1PIt7ThLsy1ucjQ_z7Zw57WPHY0rnuOnmStvZmcwuaQ5WOa0ZxYXM_yGiqiBGegQTFqoleuJRxzrg=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "YARIVAN REST&LOUNGE",
+     "place_id": "ChIJU4CScFmP6RURVdc-ZauW9aY",
+     "data_id": "0x15e98f5970928053:0xa6f596ab653ed755",
+     "latlng": [
+      21.2612719,
+      40.3946811
+     ],
+     "rating": 4.3,
+     "reviews": 661,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "Al Mathnah, Taif 26511",
+     "hours": {
+      "wednesday": "7 AM–4 AM",
+      "thursday": "7 AM–4 AM",
+      "friday": "5 PM–4 AM",
+      "saturday": "7 AM–4 AM",
+      "sunday": "7 AM–4 AM",
+      "monday": "7 AM–4 AM",
+      "tuesday": "7 AM–4 AM"
+     },
+     "open_state": "Closes soon · 4 AM · Reopens 7 AM",
+     "website": "https://linktr.ee/yarivan.taif",
+     "phone": "058 277 5666",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdRXT3VuB6qIE3wwSPa8xHa-WgdDwb6UIPD_dgtIXfeIZJgirFqLiD9fhR_5-mqYKSIz1hmNf9CjAbXpV7DuDhzLgimGAkgtImtMTvDhpkiu_f6yxIK5eq1teRQHLrgTrOwV5DvU1LE7R0=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "مطعم رماج",
+     "place_id": "ChIJORXaK0aN6RURL24F1bMZAzY",
+     "data_id": "0x15e98d462bda1539:0x360319b3d5056e2f",
+     "latlng": [
+      21.2893723,
+      40.4284195
+     ],
+     "rating": 4.4,
+     "reviews": 616,
+     "price": null,
+     "type": "Restaurant",
+     "address": "Remaj Hotel, حارثة بن سراقة, Al Faisaliyyah, Taif 26513",
+     "hours": {
+      "thursday": "7:30 AM–12 AM",
+      "friday": "7:30 AM–12 AM",
+      "saturday": "7 AM–12 AM",
+      "sunday": "7:30 AM–12 AM",
+      "monday": "7 AM–12 AM",
+      "tuesday": "7 AM–12 AM",
+      "wednesday": "7:30 AM–12 AM"
+     },
+     "open_state": "Closed · Opens 7:30 AM",
+     "website": null,
+     "phone": "050 019 4426",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeyL8X6g3OP2WwdY1JamDxffjZgXeLdp5ZOjBaln-7Mqo0kyWuwrOXgoT57AERXC56D1AS2suKpEEMCkZOMnWV5SM5m15z-t6hmLw7T0E4ufZUz3lUUT_00OtF3uZZCz5Rn2Jo_Wg=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Lafina Restaurant Taif",
+     "place_id": "ChIJT245AvuJ6RURhSF_X1VzfJc",
+     "data_id": "0x15e989fb02396e4f:0x977c73555f7f2185",
+     "latlng": [
+      21.320075499999998,
+      40.433864199999995
+     ],
+     "rating": 4,
+     "reviews": 585,
+     "price": null,
+     "type": "Restaurant",
+     "address": "Airport Rd, Al Faisaliyyah, Taif 26526",
+     "hours": {
+      "thursday": "6 AM–2 AM",
+      "friday": "1 PM–2 AM",
+      "saturday": "6 AM–2 AM",
+      "sunday": "6 AM–2 AM",
+      "monday": "6 AM–2 AM",
+      "tuesday": "6 AM–2 AM",
+      "wednesday": "6 AM–2 AM"
+     },
+     "open_state": "Closed · Opens 6 AM",
+     "website": null,
+     "phone": "055 576 1839",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeKjUlYmK_BLJ8XYXTxShZ5HA1SZIaVY1DUtGoEixhLgwPUZSyqCoKPd-jHcnjXGVAd3uOxjCFvGD--Egjma4JVDS7Qk3UA7OpyxNPQn0oHvXby5cw7GYgJmZ7Ro9LCDXriTBcmmgmPJaY=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Oasis Restaurant cattle",
+     "place_id": "ChIJ90BtMtiO6RUR2giyU557jrs",
+     "data_id": "0x15e98ed8326d40f7:0xbb8e7b9e53b208da",
+     "latlng": [
+      21.2382453,
+      40.4621639
+     ],
+     "rating": 4.4,
+     "reviews": 406,
+     "price": null,
+     "type": "Barbecue restaurant",
+     "address": "حي العنود, ام السباع, Taif 26576",
+     "hours": {
+      "thursday": "4 PM–12 AM",
+      "friday": "4 PM–12 AM",
+      "saturday": "4 PM–12 AM",
+      "sunday": "4 PM–12 AM",
+      "monday": "4 PM–12 AM",
+      "tuesday": "4 PM–12 AM",
+      "wednesday": "4 PM–12 AM"
+     },
+     "open_state": "Closed · Opens 4 PM",
+     "website": "https://wahatalaneam.online/",
+     "phone": "059 169 6624",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeqaRI23BPP4VodM77qXe_lHNlx_YOIJFWwoi3WmS8APk1-G8ZFa3kvlvwJB-jZShINiJ0HjebTLPG2kXoQIFVp4aeiRhAZ2uVtBNX0GItGSFU1TyQoGGMXwCLZUpR27pjcYgalsw=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "مطعم الأرز الذهبي للمأكولات الهندية",
+     "place_id": "ChIJW3EwVgCN6RURis89VqvqHr4",
+     "data_id": "0x15e98d005630715b:0xbe1eeaab563dcf8a",
+     "latlng": [
+      21.2398731,
+      40.3741443
+     ],
+     "rating": 4.3,
+     "reviews": 269,
+     "price": null,
+     "type": "Indian restaurant",
+     "address": "69QF+WMR, Alqrahin, Taif 26511",
+     "hours": {
+      "thursday": "12:30 PM–1:30 AM",
+      "friday": "12:30 PM–1:30 AM",
+      "saturday": "12:30 PM–1 AM",
+      "sunday": "12:30 PM–1 AM",
+      "monday": "12:30 PM–1 AM",
+      "tuesday": "12:30 PM–1 AM",
+      "wednesday": "12:30 PM–1 AM"
+     },
+     "open_state": "Closed · Opens 12:30 PM",
+     "website": null,
+     "phone": "053 477 7209",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcNZmE4HCTv52qqQkffmSJoJzq0qXgtwKL_VJisFXmORH_kUhiCgQVyXKv8RfHtMiD2mYh6FPJw1a0fveOTtfzshi7l0ICbEnPFiBkrGKfiq1GpjxW4HOzj5b-Nsw8tPUwfDRFUrlz4bsws=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Restaurant Pakistani",
+     "place_id": "ChIJ_zbmukmJ6RURHS6ugiFPGqA",
+     "data_id": "0x15e98949bae636ff:0xa01a4f2182ae2e1d",
+     "latlng": [
+      21.277718099999998,
+      40.4091357
+     ],
+     "rating": 4.1,
+     "reviews": 257,
+     "price": null,
+     "type": "Restaurant",
+     "address": "برقاء الركبان, Al Aziziyyah, Taif 26522",
+     "hours": {
+      "thursday": "8:35 AM–12 AM",
+      "friday": "8:35 AM–12 AM",
+      "saturday": "Closed",
+      "sunday": "8:35 AM–12 AM",
+      "monday": "8:35 AM–12 AM",
+      "tuesday": "8:35 AM–12 AM",
+      "wednesday": "8:35 AM–12 AM"
+     },
+     "open_state": "Closed · Opens 8:35 AM",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdEOYGIhjZEJ79uQ-4m7EXkcWHSQl6zrqi84dUgpdRCnr8aFHkr62QJybQw7MMLi_5vF2erb_wEgbJTUMmWMa30MnxgG2CH9cVkbEGEQa1xgsaA_THGIRcE_TvwzFn7mTiJydCF=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "سلمون تش للمأكولات البحرية-Salmon Tshh",
+     "place_id": "ChIJdxUfcwCJ6RURylhs_u4D6Ig",
+     "data_id": "0x15e98900731f1577:0x88e803eefe6c58ca",
+     "latlng": [
+      21.277341,
+      40.4333826
+     ],
+     "rating": 4.7,
+     "reviews": 193,
+     "price": null,
+     "type": "Restaurant",
+     "address": "عند اشارة, 4097 شارع الخمسين، Al Qumariyyah, 6488 شارع القمرية, Taif 26523",
+     "hours": {
+      "thursday": "12:30 PM–12:30 AM",
+      "friday": "12:30 PM–1 AM",
+      "saturday": "12:30 PM–12:30 AM",
+      "sunday": "12:30 PM–12:30 AM",
+      "monday": "12:30 PM–12:30 AM",
+      "tuesday": "12:30 PM–12:30 AM",
+      "wednesday": "12:30 PM–12:30 AM"
+     },
+     "open_state": "Closed · Opens 12:30 PM",
+     "website": null,
+     "phone": "056 785 5115",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcRwhz88e-FGoBL4BbgBaLbiJ24YDk0c1a_CaUJKw63oyGBArktG3m_GbMyOWMK6dnDtd1Eu0-QtYlx17H-Guo8idCXfueGr4Zd0poQPKwP8Q63-oy2Vuuqu6g4wjgWLkSrIdyIz2P2vyWr=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "FAROOJ AL TAIF, WESSAM فروج الطائف،الوسام",
+     "place_id": "ChIJbyJqJgCN6RURkdZpMda9SxI",
+     "data_id": "0x15e98d00266a226f:0x124bbdd63169d691",
+     "latlng": [
+      21.2255705,
+      40.3825838
+     ],
+     "rating": 4.5,
+     "reviews": 137,
+     "price": null,
+     "type": "Restaurant",
+     "address": "King Fahad Ring Rd, Akhbab, Taif 26724",
+     "hours": {
+      "wednesday": "1 PM–4 AM",
+      "thursday": "1 PM–4 AM",
+      "friday": "1 PM–4 AM",
+      "saturday": "1 PM–4 AM",
+      "sunday": "1 PM–4 AM",
+      "monday": "1 PM–4 AM",
+      "tuesday": "1 PM–4 AM"
+     },
+     "open_state": "Closes soon · 4 AM · Reopens 1 PM",
+     "website": null,
+     "phone": "055 722 1739",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeWEUbgo905-fvcSCL3ZIPumqvtF4Kcua9CCIeMzztVDGZbM7R0-OZn418a_AlG8Ya5tawAonY4EwL-vnEmPQl_LGsMVm8jeHW3lgHOCeaDWz2cus8VYru_EUxILK4QDedWtitKUZk9oPQ=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "جنة الأنعام للمشويات و للحفلات الخارجية",
+     "place_id": "ChIJHxbn6BeP6RUR9FSoe7zdUcU",
+     "data_id": "0x15e98f17e8e7161f:0xc551ddbc7ba854f4",
+     "latlng": [
+      21.253169699999997,
+      40.432297999999996
+     ],
+     "rating": 4.5,
+     "reviews": 129,
+     "price": null,
+     "type": "Barbecue restaurant",
+     "address": "7189 Al Washaa, 4437, Taif 26513",
+     "hours": {
+      "thursday": "9 AM–11:56 PM",
+      "friday": "9 AM–11:56 PM",
+      "saturday": "9 AM–11:56 PM",
+      "sunday": "9 AM–11:56 PM",
+      "monday": "9 AM–11:56 PM",
+      "tuesday": "9 AM–11:56 PM",
+      "wednesday": "9 AM–11:56 PM"
+     },
+     "open_state": "Closed · Opens 9 AM",
+     "website": null,
+     "phone": "050 953 0986",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLclXLXuF2_3fvB-aqcjWSV-jdHIW9cH2TQFWUM2uIWAVnHMjekP46EG2UaquaHkwoo8wWzC4oseqLhG9jekIrFQM5VHBHIy6ve4RSJTQK8kH3F74RJmZNjjMvScxHBFbPh6BPMg=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "GUSTO RESTAURANT",
+     "place_id": "ChIJ-QXpJQCJ6RURXzaI4oiea24",
+     "data_id": "0x15e9890025e905f9:0x6e6b9e88e288365f",
+     "latlng": [
+      21.271264199999997,
+      40.4139684
+     ],
+     "rating": 4.6,
+     "reviews": 127,
+     "price": null,
+     "type": "Indian restaurant",
+     "address": "2572 أبحر, حي الشرقية, TAAI9164، 9164",
+     "hours": {
+      "thursday": "7 AM–12:02 AM",
+      "friday": "7 AM–12:02 AM",
+      "saturday": "7 AM–12:02 AM",
+      "sunday": "7 AM–12:02 AM",
+      "monday": "7 AM–12:02 AM",
+      "tuesday": "7 AM–12:02 AM",
+      "wednesday": "7 AM–12:02 AM"
+     },
+     "open_state": "Closed · Opens 7 AM",
+     "website": null,
+     "phone": "054 540 6792",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdS-GXeweAZe8JfqnCc0PQQM0437uPxH7sI6OGVsCFnN1GfIOGoUhMTq8Ci2GREiHXu9dlBA7IY_byNBP35Wfbe8Msshsl1H2um4kQ6Ltr_CZj3cO-bWx4-IQUYAOQOHZIlV0KNu2BudtXp=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Taif spicy",
+     "place_id": "ChIJtaFodhyJ6RURZpyoNfS-0AI",
+     "data_id": "0x15e9891c7668a1b5:0x2d0bef435a89c66",
+     "latlng": [
+      21.275154699999998,
+      40.4094197
+     ],
+     "rating": 4,
+     "reviews": 116,
+     "price": null,
+     "type": "Restaurant",
+     "address": "6574 King Faisal Rd, Al mantiqah, Al markaziya, Taif 26511",
+     "hours": {
+      "thursday": "6 AM–12 AM",
+      "friday": "6 AM–12 AM",
+      "saturday": "6 AM–12 AM",
+      "sunday": "6 AM–1:59 AM",
+      "monday": "6 AM–12 AM",
+      "tuesday": "6 AM–12 AM",
+      "wednesday": "6 AM–12 AM"
+     },
+     "open_state": "Closed · Opens 6 AM",
+     "website": null,
+     "phone": "056 611 9980",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcu8tkQ5poNaS0TkBudpfobmDZ2PnsH26GQsh7aEdNifG1u60Xvzn5Ig_DuaD-S9FX6igS5ffSSwnT0Xv6iZYWCECqRFCzH2k82dclq3dpCF97HglDzNItv5AO8szruYS6RPJx9GalqAdjW=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "ROLEX INDIAN RESTAURANT",
+     "place_id": "ChIJz6-HEgCJ6RURYnNME_erbSc",
+     "data_id": "0x15e989001287afcf:0x276dabf7134c7362",
+     "latlng": [
+      21.2704062,
+      40.413660199999995
+     ],
+     "rating": 4.6,
+     "reviews": 105,
+     "price": null,
+     "type": "Indian restaurant",
+     "address": "Al Sharqiyyah, 9104, 2517, Taif 26513",
+     "hours": {
+      "thursday": "7:30 AM–12:30 AM",
+      "friday": "7:30 AM–12:30 AM",
+      "saturday": "7:30 AM–12:30 AM",
+      "sunday": "7:30 AM–12:30 AM",
+      "monday": "7:30 AM–12:30 AM",
+      "tuesday": "7:30 AM–12:30 AM",
+      "wednesday": "7:30 AM–12:30 AM"
+     },
+     "open_state": "Closed · Opens 7:30 AM",
+     "website": null,
+     "phone": "055 389 0945",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeEm9oYposjCNNzFE60p9GtERb3PjfDXDC7Pa4yedTheUnfJBIoPUaOjpznMmmqHU2JIWa87URiT0N6qNQPDLmlHh6gHPWXp55xCUN42Ndqnt1YvQeqZiA0ncAFnMTxggTBxRGDFKrPW8n_=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Sikandar indian restaurant taif",
+     "place_id": "ChIJKRFuey-J6RUR_eSpyAN17Io",
+     "data_id": "0x15e9892f7b6e1129:0x8aec7503c8a9e4fd",
+     "latlng": [
+      21.27722,
+      40.409890399999995
+     ],
+     "rating": 4.2,
+     "reviews": 95,
+     "price": null,
+     "type": "Restaurant",
+     "address": "Sawala Hy Al aziziah, Taif 26522",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": "055 740 2820",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfVgSrpQmTF4gmH9cGCnxlb3uKA6OWF4wbnwbOVRzxExNXAWBUsac_qgfMhqH1foQ526apdFmobVynwdjii3EgMVNOs6LToeECsGSzytMQ9DH_OtaNqgmSENrqUNnVGSEeiFM1YVA=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "KARACHI RESTAURANT TAIF",
+     "place_id": "ChIJBwAt4UiJ6RURjzghemGRIwA",
+     "data_id": "0x15e98948e12d0007:0x2391617a21388f",
+     "latlng": [
+      21.261950499999998,
+      40.4543616
+     ],
+     "rating": 4.2,
+     "reviews": 82,
+     "price": null,
+     "type": "Restaurant",
+     "address": "Fahad Salim Muslim, Al Harthy, Taif 74500",
+     "hours": {
+      "thursday": "6:30 AM–11:30 PM",
+      "friday": "6:30 AM–11:30 PM",
+      "saturday": "6:30 AM–11:30 PM",
+      "sunday": "6:30 AM–11:30 PM",
+      "monday": "6:30 AM–11:30 PM",
+      "tuesday": "6:30 AM–11:30 PM",
+      "wednesday": "6:30 AM–11:30 PM"
+     },
+     "open_state": "Closed · Opens 6:30 AM",
+     "website": null,
+     "phone": "050 959 2283",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeG8H6CXS1BDs2wBWjw94_j3thVO4jz3m5sGAzgxGQgPo1PcJJmBTEyJ6RCgnu0Vd2bOawCe_qXtut5CBcenFRJz6eOsPqFSebdZnVw2wUdTWoC5yRr6MWqujOywdyuF6vWDzNgmyAO23g=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "KL14 RESTAURANT",
+     "place_id": "ChIJdeCYPQCJ6RURQCMSp7ovZdY",
+     "data_id": "0x15e989003d98e075:0xd6652fbaa7122340",
+     "latlng": [
+      21.2765883,
+      40.408695
+     ],
+     "rating": 4.6,
+     "reviews": 68,
+     "price": null,
+     "type": "Indian restaurant",
+     "address": "Azeeziyya, Taif 26522",
+     "hours": {
+      "thursday": "6 AM–12 AM",
+      "friday": "6–11 AM, 1 PM–12 AM",
+      "saturday": "6 AM–12 AM",
+      "sunday": "6 AM–12 AM",
+      "monday": "6 AM–12 AM",
+      "tuesday": "6 AM–12 AM",
+      "wednesday": "6 AM–12 AM"
+     },
+     "open_state": "Closed · Opens 6 AM",
+     "website": null,
+     "phone": "059 207 0885",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeVbJSDXRBe-GC7HebuKQPmZyGipZDoe91bmwqLaXbOax0kCBYXIQEkSOluFFGpGQwwhpVDCWtlWywq6nyWlr8uT4LeME2BRkkXQpuWk-orRRt0w73ujDRBGjyS1qogPiwFWUEs3nzQEt1l=w1000-h1000-c-n",
+     "permanently_closed": false
+    }
+   ]
+  },
+  "cafe": {
+   "ours": 3,
+   "google": 66,
+   "coverage_pct": {
+    "rating": 100,
+    "hours": 92,
+    "thumbnail": 98,
+    "website": 56
+   },
+   "matched": [],
+   "closed": [],
+   "pin_conflicts": [],
+   "near_check": [],
+   "unmatched_ours": [
+    "taif-r05",
+    "taif-r06",
+    "taif-r07"
+   ],
+   "new": [
+    {
+     "kind": "cafe",
+     "name": "OPTIONS CAFE",
+     "place_id": "ChIJRzv0PcqP6RURR2Oie1r82O8",
+     "data_id": "0x15e98fca3df43b47:0xefd8fc5a7ba26347",
+     "latlng": [
+      21.2407914,
+      40.4115166
+     ],
+     "rating": 4.7,
+     "reviews": 6380,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "Al Sadad, Taif 26514",
+     "hours": {
+      "thursday": "7 AM–2 AM",
+      "friday": "1 PM–2 AM",
+      "saturday": "7 AM–2 AM",
+      "sunday": "7 AM–2 AM",
+      "monday": "7 AM–2 AM",
+      "tuesday": "7 AM–2 AM",
+      "wednesday": "7 AM–2 AM"
+     },
+     "open_state": "Closed · Opens 7 AM",
+     "website": null,
+     "phone": "053 806 6645",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfUQM2JC_wCMXawuWQielnkr52dsW9z59EB4o35bpzQSXqkAtorj-9BKgOSnkVFJNIWx1HIM4rHBqG3JczrcLvOgWbbqN3aR9hEYfIaoyPUQHTpApZMkyUROVD9-fhpRILBc78=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "YAZ Cafe & Lounge",
+     "place_id": "ChIJ-bLqjbaJ6RURQ3-4t74z1ic",
+     "data_id": "0x15e989b68deab2f9:0x27d633beb7b87f43",
+     "latlng": [
+      21.2708451,
+      40.4577308
+     ],
+     "rating": 4.4,
+     "reviews": 5725,
+     "price": null,
+     "type": "Restaurant",
+     "address": "King Khalid Rd, Alnaseem, Taif 26524",
+     "hours": {
+      "wednesday": "4 PM–4 AM",
+      "thursday": "4 PM–4 AM",
+      "friday": "4 PM–4 AM",
+      "saturday": "4 PM–4 AM",
+      "sunday": "4 PM–4 AM",
+      "monday": "4 PM–4 AM",
+      "tuesday": "4 PM–4 AM"
+     },
+     "open_state": "Closes soon · 4 AM · Reopens 4 PM",
+     "website": "https://www.instagram.com/yaz_cafe_loung?igsh=MWVkc2Fhcm45cmppbw==",
+     "phone": "055 237 3888",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc_N_oZK-oPixkeOl0Di6X99gNhX-PpVHE7x4Hw5sQ2pqJZmMViWd9Maux7_5ai2uBwX05hunyvfgihXcijkV206sPFW3LNYyMoHVajfTtG3W2wglyWGP1cSFWVyJ4mf9iNsxpVvg=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Karaz Albun",
+     "place_id": "ChIJryr6zPSO6RURvkuHLVJAppU",
+     "data_id": "0x15e98ef4ccfa2aaf:0x95a640522d874bbe",
+     "latlng": [
+      21.2345741,
+      40.4114845
+     ],
+     "rating": 4.3,
+     "reviews": 3678,
+     "price": null,
+     "type": "Cafe",
+     "address": "Qouraish, حي, Taif",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": "http://home.karazalbun.com/",
+     "phone": "9200 31826",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdGsxUeGcaLQl6CW-us1bWETiTqg1gBIcSyczHrCcPPrPAkE_1hFT7qjZSK4S8BgM7CrcWuJJgrMq519n-j1lN6w6yd6_92By3TEGcGr4pY86LK4CluOidgZzUb4uqZQTtBRLfE=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "RATIO Speciality Coffee",
+     "place_id": "ChIJx56Jf3aJ6RUR8390ugx4tlc",
+     "data_id": "0x15e989767f899ec7:0x57b6780cba747ff3",
+     "latlng": [
+      21.2782342,
+      40.442154099999996
+     ],
+     "rating": 4.4,
+     "reviews": 3388,
+     "price": null,
+     "type": "Cafe",
+     "address": "50th St, Aljal, Taif 21985",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": "https://social.ratio.sa/",
+     "phone": "056 637 3727",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdY3bgTW009qDc6GB7dnItNa20DQm40WK2vKxNCUHbBQOwy-5o4MXZQNqZA3nKRHSvbWwEKDpRRavs1UG8gTershnI_9YCVbxVaU6zlM_jaHyZev99bobv0bmvUPo8AKbIRL7cQGQ=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Namq Cafe",
+     "place_id": "ChIJaReOSgaJ6RURHfwFHDYJIdI",
+     "data_id": "0x15e989064a8e1769:0xd22109361c05fc1d",
+     "latlng": [
+      21.280077799999997,
+      40.4418563
+     ],
+     "rating": 4.4,
+     "reviews": 2732,
+     "price": null,
+     "type": "Cafe",
+     "address": "سعدون بن سعد النفيعي, Aljal, Taif 26523",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": "http://www.namqcafe.com/",
+     "phone": "059 964 9105",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd74NOW-XGFjZlCALTkbEmIpBSgl4F_ej9MdXnqUAdg0HpZmWfJhr6V9cx7nwtnJh45h4LwL02cqoJvuoS1wnvLwE3ufvZ_3cygX24Muoyq6mIZK4KKX0TQ9oqdQqX-rFGWem4WG_ZR0YIs=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Le Reve Cafe & Restaurant",
+     "place_id": "ChIJQ16EtueP6RURrZn7toikG8M",
+     "data_id": "0x15e98fe7b6845e43:0xc31ba488b6fb99ad",
+     "latlng": [
+      21.2487326,
+      40.4134561
+     ],
+     "rating": 4.8,
+     "reviews": 2316,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "2528 حي, TAAA6678، 6678 شارع شهار, Taif 26513",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": "https://linktr.ee/lereve.hotel",
+     "phone": "055 538 8826",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeDYBBt6VyahJOIOERMKDtPCX35WSTEg3VJfqJb7DPbUby_OvKtf87WBAEPGiMuNhVDRs0t8goIPKZ2VdAs5xcNjJ42Uh115ew4S5E72LygKpRgv8YBT8tXhmoVX-6Mj9qKJ7g2xomPwFQ=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "MERLO CAFE",
+     "place_id": "ChIJGaO-sk6P6RURuWBRVG9GlEM",
+     "data_id": "0x15e98f4eb2bea319:0x4394466f545160b9",
+     "latlng": [
+      21.2994097,
+      40.4329825
+     ],
+     "rating": 4.1,
+     "reviews": 2126,
+     "price": null,
+     "type": "Cafe",
+     "address": "Dist, Yaala Plaza, Wadi Waj Rd, Jubrah, Unit No 12, 4056, Taif 26523",
+     "hours": {
+      "thursday": "3 PM–12 AM",
+      "friday": "3 PM–12 AM",
+      "saturday": "3 PM–12 AM",
+      "sunday": "3 PM–12 AM",
+      "monday": "3 PM–12 AM",
+      "tuesday": "3 PM–12 AM",
+      "wednesday": "3 PM–12 AM"
+     },
+     "open_state": "Closed · Opens 3 PM",
+     "website": "https://linktr.ee/merlocafe",
+     "phone": "055 252 6649",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfbfYFf3WjFba9c4PojaWtOUmu_BR5L8SH_RaQT8P4E_69Xz6lsqWtDNiqC8ClFt_aODvlYqalQloIzXGoW6oW8pl8SHqxFrkyGjJKbrc132fNU7On3Ca5qbj9NXGfisOTh2HGU=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "8Oz Cafe",
+     "place_id": "ChIJ4wuc6piJ6RURt9IHPMBFXLM",
+     "data_id": "0x15e98998ea9c0be3:0xb35c45c03c07d2b7",
+     "latlng": [
+      21.2803057,
+      40.4450189
+     ],
+     "rating": 4.2,
+     "reviews": 1955,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "طريق الملك خالد،, Aljal, Taif 26523",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": "050 129 1192",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdvgt-QUWWwlsaJms2YFDgh_Ogd0WTePr-TnvCzma1O1QESu3vzzeOqUEVnPOocJhE1fdja-rgAehPC9UVQQnTZHmpDvXuFZbE12VeXNuBMYHYjVp9GxH7-mKhblBaI2vJJ3iqB=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Osla Cafe",
+     "place_id": "ChIJyVNsnzuJ6RURvcjwWlT1oIc",
+     "data_id": "0x15e9893b9f6c53c9:0x87a0f5545af0c8bd",
+     "latlng": [
+      21.280229199999997,
+      40.444802599999996
+     ],
+     "rating": 4,
+     "reviews": 1747,
+     "price": null,
+     "type": "Cafe",
+     "address": "King Khalid Rd, Aljal, Taif 26523",
+     "hours": {
+      "thursday": "7:30 AM–3 AM",
+      "friday": "4 PM–3 AM",
+      "saturday": "7:30 AM–2 AM",
+      "sunday": "7:30 AM–2 AM",
+      "monday": "7:30 AM–2 AM",
+      "tuesday": "7:30 AM–2 AM",
+      "wednesday": "7:30 AM–2 AM"
+     },
+     "open_state": "Closed · Opens 7:30 AM",
+     "website": "http://oslacafesa.com/",
+     "phone": "059 219 5610",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeYxOo4PAOSN-36E8WqN8E2lU9MNEduqk4lJm0UvFLg5JdjaFq0Rj2z6jDO3FWz-mP13sACAgiOkHp9Sh-2zfwIti3sYkyezsQmMRFe2Dh0eyVf1alX9R1J88KhTO5AtNtfo9W-YA=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Rada cafe | رادا كافيه",
+     "place_id": "ChIJs_6gU96P6RURtsoYdQOdd28",
+     "data_id": "0x15e98fde53a0feb3:0x6f779d037518cab6",
+     "latlng": [
+      21.234638999999998,
+      40.417079199999996
+     ],
+     "rating": 4,
+     "reviews": 1655,
+     "price": null,
+     "type": "Cafe",
+     "address": "Qouraish, Al Sadad, Taif 26514",
+     "hours": {
+      "thursday": "3 PM–3 AM",
+      "friday": "3 PM–3 AM",
+      "saturday": "3 PM–3 AM",
+      "sunday": "3 PM–3 AM",
+      "monday": "3 PM–3 AM",
+      "tuesday": "3 PM–3 AM",
+      "wednesday": "3 PM–3 AM"
+     },
+     "open_state": "Closed · Opens 3 PM",
+     "website": "https://instagram.com/radacafe.sa?utm_medium=copy_link",
+     "phone": "050 118 3800",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfGKOa_Kkl68zfbdOr_yj4orm7jng9HEpt8LxUfGF-bz1uEwvzF2HjHfNKMHdKxjaamtkilucm-epfpr_t4xhTu3nh4agFJlZYadh2eGYRZsRGkCM0Z7sc9B53YKQiM2KaMLk0sBA=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "حكاية مقهى مختص ومحمصة",
+     "place_id": "ChIJU_4G3HiJ6RURP-ml17MOpoo",
+     "data_id": "0x15e98978dc06fe53:0x8aa60eb3d7a5e93f",
+     "latlng": [
+      21.336620699999997,
+      40.4388833
+     ],
+     "rating": 4.3,
+     "reviews": 1595,
+     "price": null,
+     "type": "مقهى إسبرسو",
+     "address": "الطالع قبل كبري الحلقة, طريق المطار, حي الصيانة, الطائف 26511",
+     "hours": {
+      "الخميس": "٧:٠٠ص–٣:٠٠ص",
+      "الجمعة": "٧:٠٠ص–٣:٠٠ص",
+      "السبت": "٧:٠٠ص–٢:٠٠ص",
+      "الأحد": "٧:٠٠ص–٢:٠٠ص",
+      "الاثنين": "٧:٠٠ص–٢:٠٠ص",
+      "الثلاثاء": "٧:٠٠ص–٢:٠٠ص",
+      "الأربعاء": "٧:٠٠ص–٢:٠٠ص"
+     },
+     "open_state": "مغلق · يفتح عند الساعة ٧ ص",
+     "website": "https://talecups.tryorder.online/emenu/branch/4",
+     "phone": "050 433 3018",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfjpSvhxRNadd-OkeFaudJbQOBDZKe1hvmAezj3ojdI8V7h2XJUb2G6uRj7uKH6ZvbbAdqhHASBdCMfv57H7LZAAI4xoqtCCpHOam0UDCtEG7zUcHVcSktKLdxGNXkHBuGcsZt2bPspErgG=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "بيرفكتو كوب perfecto cup | قهوة مختصة",
+     "place_id": "ChIJPYa7i8eJ6RURiDMA-XluJHE",
+     "data_id": "0x15e989c78bbb863d:0x71246e79f9003388",
+     "latlng": [
+      21.2909021,
+      40.4329505
+     ],
+     "rating": 4,
+     "reviews": 1567,
+     "price": null,
+     "type": "كافيه",
+     "address": "شارع جبل أبهر, حي الجفيجف, الطائف 26523",
+     "hours": {
+      "الخميس": "نعمل على مدار 24 ساعة",
+      "الجمعة": "نعمل على مدار 24 ساعة",
+      "السبت": "نعمل على مدار 24 ساعة",
+      "الأحد": "نعمل على مدار 24 ساعة",
+      "الاثنين": "نعمل على مدار 24 ساعة",
+      "الثلاثاء": "نعمل على مدار 24 ساعة",
+      "الأربعاء": "نعمل على مدار 24 ساعة"
+     },
+     "open_state": "مفتوح على مدار الساعة",
+     "website": "http://www.perfectocup.com/",
+     "phone": "054 323 0366",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc9C1fuacnTLSS6JVA5AzkK5_1SIAXAo8iViHUKuQZS4QtdDg2oin-DTZlYe_i7H1dX8lVALIynQ26V8lhQ0YxPCgUvKcn0WkK527wmDTVIanPuced9Mt_UGtRPTwycHPnfSpsHJQ=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Sun Ray",
+     "place_id": "ChIJR0ELXAAn6hURNG4zu70BdbM",
+     "data_id": "0x15ea27005c0b4147:0xb37501bdbb336e34",
+     "latlng": [
+      21.342514899999998,
+      40.4401308
+     ],
+     "rating": 4.3,
+     "reviews": 1537,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "TAPA4116, 8701 Airport Rd, 4116, Taif 26561",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "12–11 AM, 1 PM–12 AM",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": "https://sunray.sa/",
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfa84P8Y-qKYEBTNSvRH7GxnOAsOjzl8WwiJsv5mUx7gmThdrAvJmfUtzc37TCKfdXq8Cwu4mNMPxvBqEYLu6-edD9qZ6IWO7G5-t3tP0A8IkAwqZ7ZdcuDqrMlogn185mIH3aSpw=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "North Cafe",
+     "place_id": "ChIJF-wRi8-J6RURsiHxluuy0QM",
+     "data_id": "0x15e989cf8b11ec17:0x3d1b2eb96f121b2",
+     "latlng": [
+      21.2785707,
+      40.443130599999996
+     ],
+     "rating": 4,
+     "reviews": 1471,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "شارع الخمسين, Aljal, Taif 26561",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": "056 024 3439",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeOjoBA_BmFt9_FviZvBlU6Nz9B1fAA1NVeV28_yA9h2t4BoL4QvXWOttOqPnysZZc4WlpwGLcQDYlLoOhspnK56x3mvWVhmDhxfalYewNPuikwq4ed-qz-ajmQ_FcGZzOBnFD1cqYSGBM=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Chemistry Coffee",
+     "place_id": "ChIJabcO4z-P6RUR59aDg8ghsAU",
+     "data_id": "0x15e98f3fe30eb769:0x5b021c88383d6e7",
+     "latlng": [
+      21.2342084,
+      40.4118577
+     ],
+     "rating": 4.3,
+     "reviews": 1295,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "6CM6+MPQ, Qouraish, Al Sadad, Taif 26514",
+     "hours": {
+      "thursday": "7 AM–2 AM",
+      "friday": "7 AM–2 AM",
+      "saturday": "7 AM–1 AM",
+      "sunday": "7 AM–1 AM",
+      "monday": "7 AM–1 AM",
+      "tuesday": "7 AM–1 AM",
+      "wednesday": "7 AM–1 AM"
+     },
+     "open_state": "Closed · Opens 7 AM",
+     "website": "http://www.chemistrycoffeesa.com/",
+     "phone": "055 171 0289",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe7zBIeehatn0QLGx96f0ZYR1f2hFA84O_NHJWUPiU9FMGNUcl9CS7fKH_mBemZ3FNdYhxtdx3kA3wIasyWITQQgPv8RMr_2OMT3dDozOSBJJUTsL1Rx1SQGqdIRS7qf7-7HD-1xTZGmayX=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Etoile Cafe",
+     "place_id": "ChIJh-BHEcCO6RURT-qLDrfJAW4",
+     "data_id": "0x15e98ec01147e087:0x6e01c9b70e8bea4f",
+     "latlng": [
+      21.251615899999997,
+      40.411761299999995
+     ],
+     "rating": 4.1,
+     "reviews": 1291,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "Shehar, العام, Taif 26513",
+     "hours": {
+      "thursday": "8 AM–2 AM",
+      "friday": "1 PM–2 AM",
+      "saturday": "8 AM–2 AM",
+      "sunday": "8 AM–2 AM",
+      "monday": "8 AM–2 AM",
+      "tuesday": "8 AM–2 AM",
+      "wednesday": "8 AM–2 AM"
+     },
+     "open_state": "Closed · Opens 8 AM",
+     "website": "https://linkfly.to/50820scpvWF",
+     "phone": "056 888 8146",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcDP_FP_OYTE8hEIwB8qf2K7kxNOUMOKLOQVuwnmgtlb8rzdbE7sOjpTUlDTC6gs83sMRpZplPcYof6N1JO-KizClPdalWmERG8D27X-Owpmc8z5yiXKDofg4La4FW4H8Vhk9B3=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Cuprary",
+     "place_id": "ChIJq4GLw5GJ6RURdcwdIGqcvF8",
+     "data_id": "0x15e98991c38b81ab:0x5fbc9c6a201dcc75",
+     "latlng": [
+      21.2829204,
+      40.3973344
+     ],
+     "rating": 4.2,
+     "reviews": 1134,
+     "price": null,
+     "type": "مقهى",
+     "address": "معشي, الطائف 26522",
+     "hours": {
+      "الخميس": "٧:٠٠ص–٢:٠٠ص",
+      "الجمعة": "١:٠٠م–٢:٠٠ص",
+      "السبت": "٧:٠٠ص–٢:٠٠ص",
+      "الأحد": "٧:٠٠ص–٢:٠٠ص",
+      "الاثنين": "٧:٠٠ص–٢:٠٠ص",
+      "الثلاثاء": "٧:٠٠ص–٢:٠٠ص",
+      "الأربعاء": "٧:٠٠ص–٢:٠٠ص"
+     },
+     "open_state": "مغلق · يفتح عند الساعة ٧ ص",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdd-IFxfQvUkz-X5bMylhjUk5toj3XIQer2h8TojC9CEKxJC3RMbcHOYJCuxuCkVwEwEtCXWPqph-UulZcsHXzqQ3EmWiFhU972JRXz2Pz4KoKvTyVlofnED_sl_LtKNhdRJul1Wg=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Fandeer Coffee‏",
+     "place_id": "ChIJPbtWu0aP6RUR-rMZKez9vt0",
+     "data_id": "0x15e98f46bb56bb3d:0xddbefdec2919b3fa",
+     "latlng": [
+      21.2430868,
+      40.417566099999995
+     ],
+     "rating": 4.2,
+     "reviews": 1127,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "Shehar, AR Ruddaf, Taif 26514",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": "https://fandeercoffee.com/",
+     "phone": "055 555 3390",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcNbf7_jLzh_DnY7yRyxGnM8fmcSRv0Kvm6JNJ4wfDpytkt3W9QdB2WaLEueGh0hfvym0AC6wShOk3EJU-CDITJ7hWxzxmvrCHKuc4-Hp595cBHLzT8I0ZFa0Y3VSeSuvh1r39G=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "كوفي بولي فارد الطائف Boulevard Cafe",
+     "place_id": "ChIJNb6rsgiP6RURQSICRESMMOc",
+     "data_id": "0x15e98f08b2abbe35:0xe7308c4444022241",
+     "latlng": [
+      21.2659757,
+      40.4140267
+     ],
+     "rating": 4.2,
+     "reviews": 890,
+     "price": null,
+     "type": "Cafe",
+     "address": "Huwayaash Shamaliyyah, Taif 26513",
+     "hours": {
+      "wednesday": "7 AM–4:30 AM",
+      "thursday": "7 AM–4:30 AM",
+      "friday": "7 AM–4:30 AM",
+      "saturday": "7 AM–4:30 AM",
+      "sunday": "7 AM–4:30 AM",
+      "monday": "7 AM–4:30 AM",
+      "tuesday": "7 AM–4:30 AM"
+     },
+     "open_state": "Closes soon · 4:30 AM · Reopens 7 AM",
+     "website": "https://linktr.ee/boulevardcoffee",
+     "phone": "050 087 7768",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfwegpXuaCpagW65unow_4oqrF-LcYor6Fr0Hpa0_BY7_HLbyk17Xpp_2bW6lKJt3LIz_Y1cgasqJLUei_5AHnNcY5d4tGWI6DOK6fNg2RzulZmP1HRfSAG8N2rJAmeRnOryocWmA=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "PULSE",
+     "place_id": "ChIJx-lnAQCP6RUR04DD_U4OyWk",
+     "data_id": "0x15e98f000167e9c7:0x69c90e4efdc380d3",
+     "latlng": [
+      21.2388674,
+      40.4113536
+     ],
+     "rating": 4.6,
+     "reviews": 847,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "ط الشفا, Al Sadad, Taif 26514",
+     "hours": null,
+     "open_state": null,
+     "website": "https://linktr.ee/pulsecafe",
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe3waZVYUgYUlEItTh4gen_UhqgEV6s6BCZYbRSe3V_r8mgMr5tFGLz97iSb6Ac668eh7v4sDceHi0Hqz6VOL-PYdCzRVhdWkbIpqaAr4Xpagk2HbGmwKKj_j9B51xoerGUslMp6Q=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "القهوة المختارة selected coffee",
+     "place_id": "ChIJ96xY5aOJ6RURrS0ib2LSOow",
+     "data_id": "0x15e989a3e558acf7:0x8c3ad2626f222dad",
+     "latlng": [
+      21.2883861,
+      40.4160453
+     ],
+     "rating": 4.3,
+     "reviews": 822,
+     "price": null,
+     "type": "Cafe",
+     "address": "طريق الجيش, تقاطع شارع شبرا, Taif",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": "http://www.selectedcoffee.sa/",
+     "phone": "055 677 1875",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfwh46_r0KrlsCs0x6TNtY_12fsTLQ-_I2uXM4xEZ-oCI3NmEKcW-wbTF4a0F5tLSNK0FhGwNDgDUeOADvjk95uYBE8M6tHPEfiIRJ7RxQV26fHQYM4Yt3YoxtUW_naBY8tFms=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "3DOTS Cafe",
+     "place_id": "ChIJRe5B9xMn6hURrvLsXhhocJE",
+     "data_id": "0x15ea2713f741ee45:0x917068185eecf2ae",
+     "latlng": [
+      21.3410114,
+      40.450806799999995
+     ],
+     "rating": 4.1,
+     "reviews": 778,
+     "price": null,
+     "type": "Cafe",
+     "address": "Sulaiman Alrajhi Rd, Alhalqa Al Sharqiyyah, Taif 26553",
+     "hours": {
+      "thursday": "6:30 AM–2 AM",
+      "friday": "6:30 AM–2 AM",
+      "saturday": "6:30 AM–2 AM",
+      "sunday": "6:30 AM–2 AM",
+      "monday": "6:30 AM–2 AM",
+      "tuesday": "6:30 AM–2 AM",
+      "wednesday": "6:30 AM–2 AM"
+     },
+     "open_state": "Closed · Opens 6:30 AM",
+     "website": "https://instagram.com/3dots.sa?igshid=YmMyMTA2M2Y=",
+     "phone": "050 411 5258",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeuCfDRfOnltejipOqxAoK8clsoyTsktAnokgHSrSnOrWCz7OjLUE8BSAY5XAQceF-K0iywZ5xcprvc4e2a61VBfcWNUESQBYQT8C3Cjkqj4drTbqWkjeswHhEGdFNIxRWYGR6mMX0ZFe9J=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Ever cafe",
+     "place_id": "ChIJj0dg3AWJ6RUREF3t_1nUkl0",
+     "data_id": "0x15e98905dc60478f:0x5d92d459ffed5d10",
+     "latlng": [
+      21.280509499999997,
+      40.446916699999996
+     ],
+     "rating": 4.4,
+     "reviews": 666,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "TADA7933 2356 King Khalid Rd, Al Sarur, Taif 26524",
+     "hours": {
+      "thursday": "4 PM–2 AM",
+      "friday": "4 PM–2 AM",
+      "saturday": "4 PM–12 AM",
+      "sunday": "4 PM–12 AM",
+      "monday": "4 PM–12 AM",
+      "tuesday": "4 PM–12 AM",
+      "wednesday": "4 PM–12 AM"
+     },
+     "open_state": "Closed · Opens 4 PM",
+     "website": null,
+     "phone": "053 301 4664",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfqF2Cc2h8sVh4NEewD8510o1No95j2CSOg5vDm63GlXcRZwYKWXOri7TWhPrYF7HqtEJW4czTenRU8Ti3_E10gpfMPhoMG2FEyQClGP40-Esl8YPZnVQ0W9JF8O85cgkGtxKo=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "24Cafe",
+     "place_id": "ChIJ5cjy8G6J6RURAQ1f4Hyzqu8",
+     "data_id": "0x15e9896ef0f2c8e5:0xefaab37ce05f0d01",
+     "latlng": [
+      21.2798397,
+      40.442423
+     ],
+     "rating": 4.2,
+     "reviews": 645,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "شارع الخمسين, Aljal, Taif 26523",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": "https://www.24-cafe.com/",
+     "phone": "9200 33926",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf8Q01B9SBygVGIexHLTW2Vf6MKVVjR3_A_38BtOE5QJ5pVkydvv8cZWroGFsEYi7fx0MxTSBEC4IvG_o7xun8DOCn5tGWmz4SZcDy6JluLsaQ2pejdMyXsLf92d4mYlkBH4Ji2=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Sky cafe",
+     "place_id": "ChIJE3ZoO3eJ6RURX2eEAg2zg2w",
+     "data_id": "0x15e989773b687613:0x6c83b30d0284675f",
+     "latlng": [
+      21.2642682,
+      40.4551774
+     ],
+     "rating": 4.1,
+     "reviews": 543,
+     "price": null,
+     "type": "Espresso bar",
+     "address": "4179، الوشحاء، الطائف 26516 8496،, Taif 25199",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": "050 570 6669",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfrVCsMnJOUaUV2gO79VXlghkO9Gn-21Wm44kNXWTPq9aZ0npVqMGASxlXvQWkAwZ2FXei0Lv_xcR4TBh2wTd2xFVvx6Vnda-oz9sQxZ1wYR4mVQ4Z6KdHAEqUx9ll4u68NIRRY=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Windmillz Roastery - محمصة ويندميلز",
+     "place_id": "ChIJS81ofhWJ6RURW_zitrp4aug",
+     "data_id": "0x15e989157e68cd4b:0xe86a78bab6e2fc5b",
+     "latlng": [
+      21.2800633,
+      40.399979099999996
+     ],
+     "rating": 4.4,
+     "reviews": 470,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "King Faisal Rd, street, شارع الملك فيصل الفرعي, Taif 26522",
+     "hours": {
+      "thursday": "7 AM–2 AM",
+      "friday": "1 PM–2 AM",
+      "saturday": "3 PM–2 AM",
+      "sunday": "7 AM–2 AM",
+      "monday": "7 AM–2 AM",
+      "tuesday": "7 AM–2 AM",
+      "wednesday": "7 AM–2 AM"
+     },
+     "open_state": "Closed · Opens 7 AM",
+     "website": "https://windmillz-sa.com/",
+     "phone": "059 139 3314",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeoF2N-rh1rDmpJJwQTSRCPL53YBlQG05vo8jQc1KMcTeEvkxdT4ebky_u5_998he2DsJolciXNWlAw3HzdI8YcZaEqrbNSruQWVJcDKnkZ2lS-vu-MI0OOlArgqSZUVT_huH8=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Above Coffee",
+     "place_id": "ChIJNRn0lPyI6RURqXW2GX9qvEE",
+     "data_id": "0x15e988fc94f41935:0x41bc6a7f19b675a9",
+     "latlng": [
+      21.2982192,
+      40.4281432
+     ],
+     "rating": 4.5,
+     "reviews": 455,
+     "price": null,
+     "type": "Cafe",
+     "address": "البهاء, شارع الود - شارع, Taif 26523",
+     "hours": {
+      "thursday": "12 PM–2 AM",
+      "friday": "4 PM–2 AM",
+      "saturday": "12 PM–1 AM",
+      "sunday": "12 PM–1 AM",
+      "monday": "12 PM–1 AM",
+      "tuesday": "12 PM–1:30 AM",
+      "wednesday": "4 PM–1 AM"
+     },
+     "open_state": "Closed · Opens 12 PM",
+     "website": null,
+     "phone": "055 336 6349",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe9dA4TVfJ_-00XEMQDy8hG85X26r2ax0tiJaPv3uEQuhsnlaRzX8T0cochQVTGM1Y1DpJwxl9R3lgWqKnlb7_eAEnHCDluj7CM0sAv8EpL4cXx7e1Ti8gSlyH3fbrqAZg1pv2hCg=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "8oz Coffee | ايت اوز كوفي",
+     "place_id": "ChIJt8Tu1tIn6hUR64EAKFmdGQQ",
+     "data_id": "0x15ea27d2d6eec4b7:0x4199d59280081eb",
+     "latlng": [
+      21.3558774,
+      40.4494943
+     ],
+     "rating": 4.5,
+     "reviews": 429,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "Airport Rd, Alhalqa Al Sharqiyyah, Taif 26653",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": "053 591 8904",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdjzZ4DNBs61sMM6oOmQKDg4y_ZARZ39DhPbn6aCh1SJMemfF7jLHgVqmobaVK1DuwW3bQM7lc1pubxKHexLO6kOV2toxEBGMC8JAInEgBVhU34Mh5EymDTby_1brMzUkKQvB-J=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "ELIZA Coffee",
+     "place_id": "ChIJ1ZdajtyJ6RURntpvk-Vcr80",
+     "data_id": "0x15e989dc8e5a97d5:0xcdaf5ce5936fda9e",
+     "latlng": [
+      21.2716437,
+      40.4321426
+     ],
+     "rating": 4.1,
+     "reviews": 419,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "سوق الطائف الدولي مقابل بوابه7، الربيع، الطائف 26513،, Taif",
+     "hours": {
+      "wednesday": "8 AM–5 AM",
+      "thursday": "8 AM–5 AM",
+      "friday": "2 PM–5 AM",
+      "saturday": "8 AM–5 AM",
+      "sunday": "8 AM–5 AM",
+      "monday": "8 AM–5 AM",
+      "tuesday": "8 AM–5 AM"
+     },
+     "open_state": "Open · Closes 5 AM · Reopens 8 AM",
+     "website": "https://6lb.menu/Eliza_Coffee",
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc8HKeubrZ3hZL3l1gjSOYo_5U9vCTZqBppieMjM9h-3qJIfHYpNU8XC9JRqIM-qsMt_sCwd8uWVFlY7Nu3O8HzIsbWRKbmDseXqUD2w-qLcJpNbSWhtzSRSghdQYdIOHYnvDJMQw=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "North Cafe",
+     "place_id": "ChIJbSIgNhOJ6RUREFTPA6ytIjg",
+     "data_id": "0x15e989133620226d:0x3822adac03cf5410",
+     "latlng": [
+      21.2956896,
+      40.425751999999996
+     ],
+     "rating": 4.6,
+     "reviews": 388,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "4483 Airport Rd, حي الفيصلية, TADA6802، 6802, Taif 26526",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": "050 582 7777",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeVpFejgVButwu-6OeE8nOjofuYrxPOcQn_fJqdp-LC7LCsCsl9lCwVg--iJuQowHRrZrxgWHYOruw2iVKDIiOnO0wNldX2X5E1QnVNk6QFMnUnxmz2B9HwmZ4lB8Z2WXIgn4RnyrOAgQlF=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "برولاب كافيه - الطائف BrewLab Cafe",
+     "place_id": "ChIJO1hgYFOJ6RURAoeq4zKe6aA",
+     "data_id": "0x15e989536060583b:0xa0e99e32e3aa8702",
+     "latlng": [
+      21.3033428,
+      40.4307838
+     ],
+     "rating": 4.5,
+     "reviews": 374,
+     "price": null,
+     "type": "كافيه",
+     "address": "طريق الملك خالد, جبره, الطائف 26523",
+     "hours": {
+      "الخميس": "٦:٠٠ص–٣:٠٠ص",
+      "الجمعة": "١:٠٠م–٣:٠٠ص",
+      "السبت": "٦:٠٠ص–٣:٠٠ص",
+      "الأحد": "٦:٠٠ص–٣:٠٠ص",
+      "الاثنين": "٦:٠٠ص–٣:٠٠ص",
+      "الثلاثاء": "٦:٠٠ص–٣:٠٠ص",
+      "الأربعاء": "٦:٠٠ص–٣:٠٠ص"
+     },
+     "open_state": "مغلق · يفتح عند الساعة ٦ ص",
+     "website": "https://www.instagram.com/brewlab.ksa/",
+     "phone": "050 232 7170",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeP8WonMuYyyridWdokKkEmLj_aYsFazEFoNw-_hRUokKiiMyZvo-wRMkd_qIHIPTOt0mF-iiNJu_c88blfEfrIBiCVNJEa9UNF7QrFkcL8k7XgMK7RbYIZlTqQw45RKjur3J67=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "رواء كافيه",
+     "place_id": "ChIJE7ZZ0hSP6RURzpRCAmOMtOk",
+     "data_id": "0x15e98f14d259b613:0xe9b48c63024294ce",
+     "latlng": [
+      21.2609615,
+      40.4126057
+     ],
+     "rating": 4.3,
+     "reviews": 370,
+     "price": null,
+     "type": "كافيه",
+     "address": "7C36+C9, الشهداء الجنوبية, الطائف 26513",
+     "hours": {
+      "الأربعاء": "٢:٠٠م–٥:٠٠ص",
+      "الخميس": "٢:٠٠م–٥:٠٠ص",
+      "الجمعة": "٣:٠٠م–٥:٠٠ص",
+      "السبت": "٢:٠٠م–٥:٠٠ص",
+      "الأحد": "٢:٠٠م–٥:٠٠ص",
+      "الاثنين": "٢:٠٠م–٥:٠٠ص",
+      "الثلاثاء": "٢:٠٠م–٥:٠٠ص"
+     },
+     "open_state": "مفتوح · يغلق عند الساعة ٥ ص · يعيد فتح أبوابه في الساعة ٢ م",
+     "website": "https://instagram.com/ruaacoff?utm_medium=copy_link",
+     "phone": "059 330 1208",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLex-kcX4CPnyVebRQyJYjaTXxrcGe9WCnTCl6Rmzr61RxaeDtsa7KOiGaoA3ZcACYW7vk-pD5mT8Yb5w1JAGRicwoRBIZ5XV4ZsJxoAzhuaW5qO0AnK_UqdhpWkpyKyBooONrCvrw=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Equip | Specialty Coffee",
+     "place_id": "ChIJc0YuQI-P6RURB1nobhnY9jI",
+     "data_id": "0x15e98f8f402e4673:0x32f6d8196ee85907",
+     "latlng": [
+      21.261903099999998,
+      40.401029799999996
+     ],
+     "rating": 4.5,
+     "reviews": 366,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "Wadi Waj Rd, Awdah, Taif 26511",
+     "hours": {
+      "thursday": "7:30 AM–1 AM",
+      "friday": "1:30 PM–1 AM",
+      "saturday": "1:30 PM–1 AM",
+      "sunday": "7:30 AM–1 AM",
+      "monday": "7:30 AM–1 AM",
+      "tuesday": "7:30 AM–1 AM",
+      "wednesday": "7:30 AM–1 AM"
+     },
+     "open_state": "Closed · Opens 7:30 AM",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeHCLo7ZuBv11K4Tkv_Fol0MdTyr_EMZiAFQk94ex2HlgyfccJk-EtXaz0ANNqiBzizdxRvs43sGMGbcpGOQm1I7VN9V7jPCu2_v8slXFT8hzpnEzSvjr9pjKxsvOL4zfKlERFO=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "3DOTS Cafe",
+     "place_id": "ChIJwbRiTgCJ6RURJsgvuAR0MhE",
+     "data_id": "0x15e989004e62b4c1:0x11327404b82fc826",
+     "latlng": [
+      21.334118999999998,
+      40.4379085
+     ],
+     "rating": 4.3,
+     "reviews": 365,
+     "price": null,
+     "type": "Coffee stand",
+     "address": "8CMQ+J55, Airport Rd, Alsiana, Taif 26551",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd-iVG0VsJeWK7JTnyhitRMgTzyMocYaoPNbxvOAnlyfv0k4q1IwBuT5itYTgM3r9uZHbQcNnpiLOZ6fUwxGfaueCj9IHFHQVs6e0nFV2lFjdDdU_sx4EVfvzN3SEP2uCWFL4oRiZsyMK7L=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "DEER Cafe",
+     "place_id": "ChIJ3WYwzAqP6RURAPtSBNPgqjk",
+     "data_id": "0x15e98f0acc3066dd:0x39aae0d30452fb00",
+     "latlng": [
+      21.2318855,
+      40.423217699999995
+     ],
+     "rating": 4.4,
+     "reviews": 350,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "6838, Al Sadad, 3260, Saudi Arabia, Taif 26514",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": "https://instagram.com/ar_deer?igshid=vc9qn35sdwro",
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfqZsQdJV6qY9jUGshNPidDpErWum7G_cpOZDIyNO7ouykhyRZHfhi_HeECunZLyetmrlG84-ggL4leKi8oL9vkxCxegV5Ktpc2xBpanc1e1EhpowD3vs_IzRPlefMuRV9ElLRW=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "OOF! COFFEE",
+     "place_id": "ChIJmVoeAwCP6RURTi3Ie77QXUo",
+     "data_id": "0x15e98f00031e5a99:0x4a5dd0be7bc82d4e",
+     "latlng": [
+      21.244172,
+      40.4167744
+     ],
+     "rating": 4.2,
+     "reviews": 340,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "Al Sadad, Taif 26514",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": "https://linktr.ee/oof1",
+     "phone": "056 670 3777",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf_Plh8TIfWm_D8VwO7U6lfMJn7Riy9teXIOOuL4ANugSyYsPfDxcabPtffdMDQVOGiQNDHuJCA9E3goyFzdJRqaQfYFs98AQtfQWzzibXj4fhk70w0B-jKUUDg3wHkbcdL0HLQ=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Coffee Address | عنوان القهوة",
+     "place_id": "ChIJi2BVRvCJ6RURt19fryk8izY",
+     "data_id": "0x15e989f04655608b:0x368b3c29af5f5fb7",
+     "latlng": [
+      21.2895654,
+      40.4164368
+     ],
+     "rating": 4.2,
+     "reviews": 301,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "7CQ8+RHQ, Al Sail Rd, Al Faisaliyyah, Taif 26526",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": "https://addresscafe.sa/",
+     "phone": "9200 31993",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcBh_At2FSUzEpkqdJfyKV5qjJZNgZzBJdLnVrMW-55DhYmEAy4mCOpPpRPAk5_m-0sYVnZ2KCA69MmXxsIbWSezdEN9Vlun7lOP32QWW4qu-kX4noJ-1UGsf7eb6URAC1VTg0Ie6cWh3g=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "زيكا كافيه ZEEKA CAFE",
+     "place_id": "ChIJ8wTpwFKJ6RURILisY8FpA_k",
+     "data_id": "0x15e98952c0e904f3:0xf90369c163acb820",
+     "latlng": [
+      21.327222199999998,
+      40.4354775
+     ],
+     "rating": 4.6,
+     "reviews": 284,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "Airport Rd, Alqayam Al Aala, Taif 25651",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfSf5O5xev4-ZsxWtaKw-zWYYvQM91Y_-wAIhQQqQOchhyUnpZsJKxp0D58iVrmty2A_0LYwgxzB0pSit6OQorQzqHm5OEw5b06eIXw15FnMjiCHn6Ojqn6TO8hWWPo8NV49ZYJgYpR7mS7=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Fandeer Coffee",
+     "place_id": "ChIJB6R3NeiJ6RURgJ_fZCOzSWQ",
+     "data_id": "0x15e989e83577a407:0x6449b32364df9f80",
+     "latlng": [
+      21.2948619,
+      40.425906
+     ],
+     "rating": 4.3,
+     "reviews": 251,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "حي, Airport Rd, Al Faisaliyyah, Taif 26523",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": "https://fandeercoffee.com/",
+     "phone": "055 555 3390",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeAnalBmONXU5gbAEENAAb8Y7iwYvFFfJXDeTO4gTGqXgpmLdTXWv8cpENkhpioAP1bnoEksQ1x8Y0d_xUzxGsf94FrfUvINWzKChUdOSQv5Httf_fHFWpNCONyM77zPA-ojpY2Ow=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "سكتة شاي",
+     "place_id": "ChIJe-eno7qP6RURk3arzit7sBE",
+     "data_id": "0x15e98fbaa3a7e77b:0x11b07b2bceab7693",
+     "latlng": [
+      21.2215277,
+      40.411257299999995
+     ],
+     "rating": 4.6,
+     "reviews": 236,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "city, Taif 26579",
+     "hours": null,
+     "open_state": null,
+     "website": "https://qr.me-qr.com/ar/8Acr2Glu",
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe8Lfp_Agptp09s9v60Wk4Coa4UlBmrypsGAYmt28pkLGgKb3krlgzNI26YKI0c4NXlM3AW4qroUohXQzWL_QR_DFyjT9PFmwpwlOweCf_yo8MR5PvKd6C66pCLgxb4AxdMu_QyOYd2ZJJK=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "95 Celsius Al-Rudaf",
+     "place_id": "ChIJLzuu-MOP6RURVEtjuecyD4Y",
+     "data_id": "0x15e98fc3f8ae3b2f:0x860f32e7b9634b54",
+     "latlng": [
+      21.234125,
+      40.4199197
+     ],
+     "rating": 4.4,
+     "reviews": 210,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "Qouraish, Al Sadad, Taif 26514",
+     "hours": {
+      "thursday": "9 AM–2 AM",
+      "friday": "9 AM–2 AM",
+      "saturday": "9 AM–2 AM",
+      "sunday": "9 AM–2 AM",
+      "monday": "9 AM–2 AM",
+      "tuesday": "9 AM–2 AM",
+      "wednesday": "9 AM–2 AM"
+     },
+     "open_state": "Closed · Opens 9 AM",
+     "website": "https://linktr.ee/95celsius.cafe",
+     "phone": "056 181 7361",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe4cYHRHARWiui_g0Ys5dgo1zL6ORRUS3s4_mfuMustHZ5eI50ExLGAUYk2VgB42ZVZUoJ0W0amn2G_PG5WOTOe2s8JsDR-2lWnD2GLz_O9bs0DoqQUiYp0JQ8b7d6x4jPRj8KAQQvyfksi=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "زيكا",
+     "place_id": "ChIJoWBTYXmL6RURrKK6seMlpkw",
+     "data_id": "0x15e98b79615360a1:0x4ca625e3b1baa2ac",
+     "latlng": [
+      21.3089853,
+      40.3682166
+     ],
+     "rating": 4.7,
+     "reviews": 193,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "Meccah - Al Taif, Alghumayr, Taif 26528",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc0bO4RdGzujKP-T0eskyUdkpzHzKAkLW_vaXDMzZSYbaLFwfGzvsPYPFWy8EpHRlqzqxFPvrAMPk1omoscXeZbABcqMXOBz9OGZA3f7q34sbtzV1GeJt_mgek4WspUcUWdc7uAl4bfSJ4_=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Hey specialty cafe / فرع شهار",
+     "place_id": "ChIJ1RKhDXCP6RUR40PqiKlqGK4",
+     "data_id": "0x15e98f700da112d5:0xae186aa988ea43e3",
+     "latlng": [
+      21.2424838,
+      40.4180774
+     ],
+     "rating": 4.3,
+     "reviews": 168,
+     "price": null,
+     "type": "Cafe",
+     "address": "Shehar, Al Sadad, Taif 26514",
+     "hours": {
+      "thursday": "7 AM–3 AM",
+      "friday": "1 PM–3 AM",
+      "saturday": "7 AM–3 AM",
+      "sunday": "7 AM–3 AM",
+      "monday": "7 AM–3 AM",
+      "tuesday": "7 AM–3 AM",
+      "wednesday": "7 AM–3 AM"
+     },
+     "open_state": "Closed · Opens 7 AM",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe9dvCvJZwIRPH-Q0bZZmm3D7gU7ZNgZJuSFEWx9UOsQWWKbgkm2qeexbma-A6GjpMmPHFe75oqa_2qyheTYduiMvgxbqsI-qncJlZObt4AKSq1sctQpW6beJovJEM9yr3vXmSX0PwZ0q4=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "8oz coffee",
+     "place_id": "ChIJY1GnDH6N6RURqRBgfjRcgDE",
+     "data_id": "0x15e98d7e0ca75163:0x31805c347e6010a9",
+     "latlng": [
+      21.2278643,
+      40.3794438
+     ],
+     "rating": 4.4,
+     "reviews": 162,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "رضي الله عنه, Akhbab, شارع عمر بن الخطاب, Taif 26725",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": "053 979 2471",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLePuYlzudyQe0DH6AcqhYy4svcz7Uvjpv2wbw7n2yl_1udJQNxjk0SLrPdw5O9LiDzNH4SHjQ-ePvSNO6T_sO24QjJWmIXGgJxzWjtC4BzjlX3s8kz-yI1NCwbrETLqxvMwau5c0g=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "لاروكا كافيه | الوسام",
+     "place_id": "ChIJARfp0DON6RURzJ_eRNNisDo",
+     "data_id": "0x15e98d33d0e91701:0x3ab062d344de9fcc",
+     "latlng": [
+      21.2214115,
+      40.3659709
+     ],
+     "rating": 4.7,
+     "reviews": 156,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "شارع عمر بن الخطاب, Akhbab, Taif 26711",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": "059 797 2131",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfxH5a-I89XJ3-x1I-gCaHRySYmzTOolaUqGv0X8lhNB2H89cyPnak1GeQYVqM7XcQ29qgkl7WvK4jrQS3vzKi72CA6eBZIqrGZk9WYtmOaD0qJghsQKwV19x_H9Yct6LmU7bQlZfsGTgWO=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "فندير كافيه | Fandeer Coffee‏",
+     "place_id": "ChIJSwN35--N6RURMKfhUz7uTkw",
+     "data_id": "0x15e98defe777034b:0x4c4eee3e53e1a730",
+     "latlng": [
+      21.2231441,
+      40.3894951
+     ],
+     "rating": 4.1,
+     "reviews": 130,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "King Fahad Ring Rd, Alqrahin, Taif 26512",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": "https://fandeercoffee.com/",
+     "phone": "055 555 3390",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdQ9p8k2onzPOeAeUGpMPtk5r_s6PfcNzjjNL3Hk70wP_FGNJDahMa1kypjGMwR7vjPO2iLY5nf4-9EnygSHehIOKVOmCZoQAITyU6E_YBdigTVEQejs-h1j4HNILwJLNavQ0YRLAzwtos=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "ضو كافيه - Daw Cafe",
+     "place_id": "ChIJlwgOH3mJ6RURdObFVCq8JmI",
+     "data_id": "0x15e989791f0e0897:0x6226bc2a54c5e674",
+     "latlng": [
+      21.2935758,
+      40.4236138
+     ],
+     "rating": 4.6,
+     "reviews": 129,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "almatar, Taif 26526",
+     "hours": {
+      "thursday": "7 AM–1 AM",
+      "friday": "1:30 PM–1 AM",
+      "saturday": "7 AM–1 AM",
+      "sunday": "7 AM–1 AM",
+      "monday": "7 AM–1 AM",
+      "tuesday": "7 AM–1 AM",
+      "wednesday": "7 AM–1 AM"
+     },
+     "open_state": "Closed · Opens 7 AM",
+     "website": "https://www.instagram.com/daw.cafe/",
+     "phone": "053 447 1071",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeoNUKFatMz1VdT-SOfSsMPlepVdoFwCiStacZ5KZR37fckY8-T3KupFuiRZTAy5jIW1N-d4ML4hq2D7DhJAD-OgSJHmUXMnerhaNUO0BK1eaW5BAJ_JmAZNYMFnBeA4hcNFnAn_P-Sryg=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Sketch Drive Thru / سكتش",
+     "place_id": "ChIJg3UYD82J6RURXljNFMvZhR8",
+     "data_id": "0x15e989cd0f187583:0x1f85d9cb14cd585e",
+     "latlng": [
+      21.289382399999997,
+      40.4295948
+     ],
+     "rating": 4.7,
+     "reviews": 123,
+     "price": null,
+     "type": "Cafe",
+     "address": "Aljal, Taif 26523",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfa-YzeRE8uP-d6_VpZMdaY3TkGFNzy4kUDduVLy0mg1Cbq4m7cd_lSdbQCam7R86AkxOLPpaY0ql_njqaGBjd9J5fzVdZLZ7PVFQHN7eUeTv0-vHXhWD-gcbDRUvKwg0TcAflOCmeFFgKI=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Brown Mug Coffee",
+     "place_id": "ChIJYaAQMZGJ6RURBdMZocuFNiI",
+     "data_id": "0x15e989913110a061:0x223685cba119d305",
+     "latlng": [
+      21.277856399999997,
+      40.4412397
+     ],
+     "rating": 4,
+     "reviews": 103,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "شارع الخمسين،, حي الجال،, Taif 26523",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfk2DmUDz2xPTax8GTdQIQwfrHx6HBulwS0vzKGORDViT2z51UMZdwsoxYwR5lxzzjWiQAt9zCNIpsTXUIGPHT6t55JSn_mC_ObBDBPqtik8u_ZMQg84fWKbm0gWsD5u3cAh98n=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "بيرفكتو كوب perfecto cup | قهوة مختصة",
+     "place_id": "ChIJUS31GQCL6RURF4BleRfAjZI",
+     "data_id": "0x15e98b0019f52d51:0x928dc01779658017",
+     "latlng": [
+      21.302094,
+      40.379173099999996
+     ],
+     "rating": 4.5,
+     "reviews": 90,
+     "price": null,
+     "type": "Cafe",
+     "address": "6404 طريق الهدا, حي الغمير, TADA3204، 3204, Taif 26528",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfyE1gX6TZjo30CQK7_J4yjs0quQ3oHvkoviLLq3CF1wmMXhpNt9p_z7S4RcJXYsIgck-UpNTyPN_hkseAenKgdlOfk0IY1EyjJxdEvuJ_w3bL3UZET9B-OHf5e8f1jTqoqny0JXhYqvX9b=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "مقهى برود broad Cafe",
+     "place_id": "ChIJzWY7-GmJ6RUReyITeU1X1xM",
+     "data_id": "0x15e98969f83b66cd:0x13d7574d7913227b",
+     "latlng": [
+      21.2826056,
+      40.413803699999995
+     ],
+     "rating": 4.4,
+     "reviews": 88,
+     "price": null,
+     "type": "Espresso bar",
+     "address": "Shubra, Taif 26525",
+     "hours": {
+      "thursday": "8 AM–12 AM",
+      "friday": "8 AM–12 AM",
+      "saturday": "8 AM–12 AM",
+      "sunday": "8 AM–12 AM",
+      "monday": "8 AM–12 AM",
+      "tuesday": "8 AM–12 AM",
+      "wednesday": "8 AM–12 AM"
+     },
+     "open_state": "Closed · Opens 8 AM",
+     "website": "https://www.instagram.com/broad_lounge/",
+     "phone": "054 154 2445",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeSnbtBNJnfBvzcGENJsr6iJ5JI8QtrZBHsAmnN_9DcgYQYZvK9Z4j2PjXZSO-76bmkwGVKJuKD_O90mXdDT-_eTJ47GqjKQ-VUkPz8E0KmCn1eUDXVvbKior9WPxQfGsEpBOrE=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Fandeer Coffee‏",
+     "place_id": "ChIJ20u22byP6RURT2NreGoQOTc",
+     "data_id": "0x15e98fbcd9b64bdb:0x3739106a786b634f",
+     "latlng": [
+      21.233253899999998,
+      40.423645799999996
+     ],
+     "rating": 4.4,
+     "reviews": 87,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "Al Ruddaf, Taif 26514",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": "https://fandeercoffee.com/",
+     "phone": "055 555 3390",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeoIAxK5K2t3O-K3wyM3GxkEgpUDXzxarnlzaHPbN-W5ANW8Jig7zCi6WE-s1qPvXQjMiL_G2VwDa9fDpF-uYNP10M726sykL7EqA_jO2_F-z-adKkvzGC0DEzO_Z9pfbKU1kfv=w1000-h1000-c-n",
+     "permanently_closed": false
+    }
+   ]
+  },
+  "hotel": {
+   "ours": 7,
+   "google": 56,
+   "coverage_pct": {
+    "rating": 100,
+    "hours": 0,
+    "thumbnail": 100,
+    "website": 55
+   },
+   "matched": [
+    {
+     "ours": "taif-h01",
+     "ours_name": "فندق ورويك الطائف",
+     "score": 1.0,
+     "km": 0.01,
+     "google": {
+      "kind": "hotel",
+      "name": "Warwick Taif Hotel",
+      "place_id": "ChIJUdBCNwCJ6RURe1acYgVDGaI",
+      "data_id": "0x15e989003742d051:0xa2194305629c567b",
+      "latlng": [
+       21.330049799999998,
+       40.4359761
+      ],
+      "rating": 4.7,
+      "reviews": 3920,
+      "price": "$80",
+      "type": "Hotel",
+      "address": "8CHP+WCF, Airport Rd, Alqayam Al Aala, Taif 26561",
+      "hours": null,
+      "open_state": null,
+      "website": "https://www.warwickhotels.com/",
+      "phone": "012 578 1880",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfNNZAgwywXQ-gBTf3QdfYUcCoboPvUuEQIaht5JdjZ881wPcuy3cDjP1htc5c-S7apjwIsvz3usy6hL7hRkhqa_jcwWrEO85ozGTNDtVHu2Ohy7-Mq_swTbt_Ezq2awc59v__Z=w1000-h1000-c-n",
+      "permanently_closed": false
+     }
+    },
+    {
+     "ours": "taif-h05",
+     "ours_name": "فندق رماج",
+     "score": null,
+     "by": "person",
+     "km": 0.02,
+     "google": {
+      "kind": "hotel",
+      "name": "Remaj Hotel",
+      "place_id": "ChIJ3aVrUdiJ6RURxMG2Ox21MSE",
+      "data_id": "0x15e989d8516ba5dd:0x2131b51d3bb6c1c4",
+      "latlng": [
+       21.289449899999997,
+       40.428582999999996
+      ],
+      "rating": 4.1,
+      "reviews": 2686,
+      "price": "$48",
+      "type": "Hotel",
+      "address": "حى, حارثة بن سراقة, Jubrah, Taif 26523",
+      "hours": null,
+      "open_state": null,
+      "website": "http://www.remajhotel.com/",
+      "phone": "055 400 5542",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLciE8h3awFpe-Zz7AGGj2GREfUdz8JG5JDJsgaNyK8Sn9aUSeHxbHQsho1c8pqwmEJWxwhkvc5hH1Bd_cGBD_Hg2hcDBFL6CRmOTHM6TUQGc2jeGv1i_q5bOOgHFKGN7MOJ7eCGuhXM4Vf0=w1000-h1000-c-n",
+      "permanently_closed": false
+     }
+    },
+    {
+     "ours": "taif-h07",
+     "ours_name": "فندق ايرس بوتيك قلب الطائف",
+     "score": 0.96,
+     "km": 0.02,
+     "google": {
+      "kind": "hotel",
+      "name": "Iris boutiqe hotel",
+      "place_id": "ChIJa55btsWJ6RURHl9NRH8jfi8",
+      "data_id": "0x15e989c5b65b9e6b:0x2f7e237f444d5f1e",
+      "latlng": [
+       21.285967,
+       40.4159746
+      ],
+      "rating": 4.4,
+      "reviews": 1627,
+      "price": "RON 290",
+      "type": "Hotel",
+      "address": "Shubra, Taif 26522",
+      "hours": null,
+      "open_state": null,
+      "website": "http://www.iris-hotels.com/",
+      "phone": "012 737 1000",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfChBWZq8GSZB5091FegAG-kgeLJN2iox8LzSJUe5DZOFuLGU1VVBB2YBW-cyrdxLCRERdPjnMT6PO8wzHJkqbkZRSCDkSiqP7JlCPR3N_aUTwuIYj0c6-WcK9nYkdWEkQJlI5p3g=w1000-h1000-c-n",
+      "permanently_closed": false
+     }
+    }
+   ],
+   "closed": [],
+   "pin_conflicts": [],
+   "near_check": [
+    {
+     "ours": "taif-h04",
+     "ours_name": "Ramada Al Hada",
+     "google_name": "The Telefric - Al-Hada, Taif City",
+     "m": 38,
+     "score": 0.41
+    }
+   ],
+   "unmatched_ours": [
+    "taif-h02",
+    "taif-h03",
+    "taif-h04",
+    "taif-h06"
+   ],
+   "new": [
+    {
+     "kind": "hotel",
+     "name": "InterContinental Taif by IHG",
+     "place_id": "ChIJF9TEdDOJ6RURp446OHQRY64",
+     "data_id": "0x15e9893374c4d417:0xae631174383a8ea7",
+     "latlng": [
+      21.3707429,
+      40.4626586
+     ],
+     "rating": 4.5,
+     "reviews": 7840,
+     "price": "$155",
+     "type": "Hotel",
+     "address": "Airport Rd, Alqayam Al Asfal, Taif 26565",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.ihg.com/intercontinental/hotels/gb/en/taif/tifha/hoteldetail?cm_mmc=GoogleMaps-_-IC-_-SA-_-TIFHA",
+     "phone": "012 738 7720",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcGmnnkY4IZ9MRPvp76HacQVQbGAGoTbgKDMpxyQApV6cmfbRPATmovaVhd2PZy0Khpju1GZ5Qy_ivnx72ip3O9WnhWC8oW-SxedCRoPMYsxD4pOpiGK3nDeXl0lzU4Bxt-dMEZMQ=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Le Reve hotel",
+     "place_id": "ChIJH5pHDyCP6RURQC7mWdOEQkY",
+     "data_id": "0x15e98f200f479a1f:0x464284d359e62e40",
+     "latlng": [
+      21.248545399999998,
+      40.413826199999995
+     ],
+     "rating": 4.8,
+     "reviews": 5304,
+     "price": "$110",
+     "type": "Hotel",
+     "address": "2528 Shehar, 6678, Taif 26513",
+     "hours": null,
+     "open_state": null,
+     "website": "https://lorevehotels.com.sa/",
+     "phone": "055 538 8826",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeqGpKCYNIBIf4qHYDYnWldy_Pb4m5KMmkb64XmNRo1jIiwXIZgBJqZTwrt0eUp_5wL4c1cDrUSlazS11NtzKXk25d8W7XzMmBK85dpgG-zmxJidTFl0riR4ef-E0s6jlZ59RT_1w=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Boudl Al Taif",
+     "place_id": "ChIJ8f0b0_SO6RURD9PNMC6akpc",
+     "data_id": "0x15e98ef4d31bfdf1:0x97929a2e30cdd30f",
+     "latlng": [
+      21.2339375,
+      40.4111875
+     ],
+     "rating": 4,
+     "reviews": 4425,
+     "price": "$56",
+     "type": "Hotel",
+     "address": "6CM6+HF, 2047 ط الشفا، Al Sadad, 7045, Taif 26514",
+     "hours": null,
+     "open_state": null,
+     "website": "http://boudl.com/ar",
+     "phone": "011 829 5900",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeoPHMmNSB5BwIYD0Ofg-iUOv61OrMX59n-aocRnw15FQ0wDGQ1LLMJytP4Li6jHEA1X1pQ-V8633ec76ss_hkbOhLPh73Rc-g8XCjA4zr-yLEbXMp5TEYlZ5wN2DBej0NlR_5OgQ=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Awaliv International Hotel",
+     "place_id": "ChIJZcqBjj2J6RURtIdKX6HbrTs",
+     "data_id": "0x15e9893d8e81ca65:0x3baddba15f4a87b4",
+     "latlng": [
+      21.2880735,
+      40.4194123
+     ],
+     "rating": 4.1,
+     "reviews": 3299,
+     "price": "$77",
+     "type": "Hotel",
+     "address": "Abu Bakr Al Seddiq, Shubra, Taif 26523",
+     "hours": null,
+     "open_state": null,
+     "website": "http://hand.sa/",
+     "phone": "012 737 5555",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW2HALFtLUFKTl4QTi2YRjxUEN6ZgcPai2OcAIo1FEVfxIViUdipTpUUEaNwcDL-QQcVHnLlrX1X1jIcGHOvqko_ADzVHE4ETx-pw2TZbxX8zHRSGtbJGYy5oFh_jgnUP63YjOa_LpwtDjAovw8gIy1xNMmLB6ZiMydbYecwCrvQXI8M7ejx78gp=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Meral Oasis Hotel Villas",
+     "place_id": "ChIJs48srkOO6RURBomTV7-WgUY",
+     "data_id": "0x15e98e43ae2c8fb3:0x468196bf57938906",
+     "latlng": [
+      21.217435599999998,
+      40.4131375
+     ],
+     "rating": 4.3,
+     "reviews": 2735,
+     "price": "$193",
+     "type": "Hotel",
+     "address": "Alneqaa District , Alshifa Raod, Taif",
+     "hours": null,
+     "open_state": null,
+     "website": "http://www.meraloasis.com/",
+     "phone": "9200 20855",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLetvaj8uc32d4C7O5IWCm7m1sIJ-tqUpM36GxSAzWYKiLCuXyabqUVQ75154zT-fmzVLQMZRWB-h2QZAbooPISv1pezYoqExv9XzAoJhO2cQtpADwtYUDTjSx5xsc9U5CGiu0cJvoW9dQNL=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Sudfah Hotel",
+     "place_id": "ChIJ79GvEgWL6RURFZ4faddSaaM",
+     "data_id": "0x15e98b0512afd1ef:0xa36952d7691f9e15",
+     "latlng": [
+      21.3040286,
+      40.3726973
+     ],
+     "rating": 4.3,
+     "reviews": 2310,
+     "price": "$138",
+     "type": "Hotel",
+     "address": "5050, Taif",
+     "hours": null,
+     "open_state": null,
+     "website": "https://sudfa.online/?nocache=1",
+     "phone": "054 654 4444",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfgb2CzHYlvMe3Nmbyz-AegxFzi8L4W4zgk9udFlRiCOdd4ImRmAZY5nNbWo9wZP7Eqr6vl3WArGFTo6OXHTw0UGmajt2nsdHSzJL2GJFCUB0PENSfRHw_Zb-FvvM53n95qTGHv=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Taif Iridium Hotel",
+     "place_id": "ChIJTUZizROP6RURoKUA1lZoVNk",
+     "data_id": "0x15e98f13cd62464d:0xd9546856d600a5a0",
+     "latlng": [
+      21.264917,
+      40.4147034
+     ],
+     "rating": 4.3,
+     "reviews": 2033,
+     "price": "$159",
+     "type": "Hotel",
+     "address": "Valley Center, Wadi Waj Rd, Ashuhada Aljanubiyyah, Taif 26513",
+     "hours": null,
+     "open_state": null,
+     "website": "http://www.iridium-hotel.com/",
+     "phone": "053 331 4181",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLekq-zN0vbXWjEIKyAJ0B8EhJBeMAnmTx4OHl-6PJ20CCcegDloaaW5nwithJePG0Tb63E747TtLuT6YBObL2y1nR45OG65To6gBcSEhvzuxNjoy8VxUCSGyPrZKQFWdnOrGfOVuA=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "فندق بلفيو بارك الخمسين",
+     "place_id": "ChIJW3uaFUWJ6RURiyCcVDiwxuQ",
+     "data_id": "0x15e98945159a7b5b:0xe4c6b038549c208b",
+     "latlng": [
+      21.2778289,
+      40.440951299999995
+     ],
+     "rating": 4.6,
+     "reviews": 1874,
+     "price": "$91",
+     "type": "Hotel",
+     "address": "50th St, Aljal, Taif 21944",
+     "hours": null,
+     "open_state": null,
+     "website": "https://maenhotels.com/",
+     "phone": "050 206 0999",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd2BS-PqX7NgaWGFVOjeTAmlkqHah4Izlh4zemPapuhdQ8zJaa8zUU4PrHtOpbU7ojqzgJ4kExMmGpJ65cu-DCv3zx5T3WfDkngvwjwOirjtkIBEFSgH52BXqtcokC1InOToH0wFbclphAe=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Seven Garden Hotel",
+     "place_id": "ChIJvwXbNb2J6RURl7Rjb5tq3vM",
+     "data_id": "0x15e989bd35db05bf:0xf3de6a9b6f63b497",
+     "latlng": [
+      21.284342499999998,
+      40.4451623
+     ],
+     "rating": 4.4,
+     "reviews": 1796,
+     "price": "$60",
+     "type": "Hotel",
+     "address": "King Khalid Rd, Al Sarur, Taif 26511",
+     "hours": null,
+     "open_state": null,
+     "website": "http://www.sevengardens.com.sa/",
+     "phone": "055 351 5005",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe3y1QJD_8LyNwSj2WSanWwW2vYh8umdxcBWf3hbEGGqubmjPwgikqGRL5hXNK6du2M8giWkpO32On2OXn0SI__cIXxoT5tpTq9iL7sWHWwW0wsoFswXzYyDpoqdV3sP_2JU_Tu=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "فندق ذكرى",
+     "place_id": "ChIJ-faF0jOJ6RUR1mqWpXmxKUA",
+     "data_id": "0x15e98933d285f6f9:0x4029b179a5966ad6",
+     "latlng": [
+      21.3309705,
+      40.437109199999995
+     ],
+     "rating": 4.1,
+     "reviews": 1593,
+     "price": "‏٢٦٣ R$",
+     "type": "فندق",
+     "address": "بجانب المذاق المغربي, طريق المطار, حي الصيانة, الطائف 26551",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": "050 162 9900",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdJfOUqDSoyJtQ37LmZSBiFM9QtmB8tIybtK-f_PQYzozv1h78MKHA2d-RlXQzzbRGfwqJsar-pgBWjpSInV1iiakk89tcMIaKRAE5jq7rHC9yTVEN9uTVTHVIp2wDFzO90U-mP=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "سفن جاردنز - وادي وج",
+     "place_id": "ChIJAyAfOPSP6RUR6gOY4a6UAyo",
+     "data_id": "0x15e98ff4381f2003:0x2a0394aee19803ea",
+     "latlng": [
+      21.2683653,
+      40.4180458
+     ],
+     "rating": 4.5,
+     "reviews": 1392,
+     "price": "$46",
+     "type": "Hotel",
+     "address": "Ashuhada Ashamaliyyah, Taif 12345",
+     "hours": null,
+     "open_state": null,
+     "website": "http://www.sevengardens.com.sa/",
+     "phone": "050 701 5005",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdeD0IouM9suYp4IQwpPFKUIsAYzqaFrvAHPXVznnNaVvowR-e-HqoKtj56idOwf3egQ3gZrUOuzdzElUNtw1ODt4OoTf8ajt8cCsfFOIAcJ8k1pGztxZxfBCUsZvpO9LuZW9luVg=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "فندق ارمادا ريزيدنس Armada Residence Hotel",
+     "place_id": "ChIJRbxQddaP6RURgiy0funXnrQ",
+     "data_id": "0x15e98fd67550bc45:0xb49ed7e97eb42c82",
+     "latlng": [
+      21.2281685,
+      40.4112004
+     ],
+     "rating": 4.4,
+     "reviews": 1348,
+     "price": "RON 220",
+     "type": "Hotel",
+     "address": "ط الشفا, الستين, Taif 26514",
+     "hours": null,
+     "open_state": null,
+     "website": "https://armadaresidence.com/",
+     "phone": "053 666 3030",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeBy47kLjJjGoV2_m-7SEWxHH_2GObe4sHdLTZZ36QHpnUiVjPJ7yTMjVVN0oLMh2XI2i0Xhh0dQQS8TlRZ7RWHCWU5SA7BArv_AJERI18JgS9WNs6m8GdyN7RPTv6l-Xun4_OOr2xKBTPe=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "فندق فندر | Vender Hotel",
+     "place_id": "ChIJiyb3SwCJ6RURzQoAjvhN0BY",
+     "data_id": "0x15e989004bf7268b:0x16d04df88e000acd",
+     "latlng": [
+      21.2776806,
+      40.4404921
+     ],
+     "rating": 4.6,
+     "reviews": 1325,
+     "price": "$66",
+     "type": "Hotel",
+     "address": "شارع الخمسين, Aljal, Taif 26523",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": "012 744 8888",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdZvbqDgf-Ub4JAzRY3TvjZesnZ4Nd_R_cQvGJ74zfmxS0Nh-iVg2Lqe-WgeBEjDPMSjn6lx47o1FqEhMFEIw_WHGV9uLAcDiWT2qMbcTFOGyTN-Q4Wb0sBIeF9N86CtLlvvK2fWi6zk4-E=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "فندق كيان الطائف",
+     "place_id": "ChIJb3gFPY6J6RUROAX3ajTnhVk",
+     "data_id": "0x15e9898e3d05786f:0x5985e7346af70538",
+     "latlng": [
+      21.2944004,
+      40.4350932
+     ],
+     "rating": 4.3,
+     "reviews": 1121,
+     "price": "$43",
+     "type": "Hotel",
+     "address": "Aljafijif, 4220, Taif",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": "050 065 9383",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfYAq6qC9P6h63q_exhCEJSkjL_AlV-acq7hJ919VAnWvnbFzKoV2SfF_5hLMOY8M7Iesm5L2UoRqdk1KEVP3iiUBhROi6kqirGMWBxWYzlfHUnHUKT7IMDE13SBAEyEbc7aftE=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "فندق سفن جاردن",
+     "place_id": "ChIJcQ8wgk-P6RURGUwPve9KVD0",
+     "data_id": "0x15e98f4f82300f71:0x3d544aefbd0f4c19",
+     "latlng": [
+      21.264000499999998,
+      40.4095777
+     ],
+     "rating": 4.2,
+     "reviews": 1064,
+     "price": "$48",
+     "type": "Hotel",
+     "address": "9038 5914 Shehar, Ummal 'Arad, Taif 26511",
+     "hours": null,
+     "open_state": null,
+     "website": "http://www.sevengardens.com.sa/",
+     "phone": "053 920 0501",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfRpsgxKPhoqlaO3Gf4WfR2TRKVzeXZGALefc6O01NM7xgSBkHrdJGyLNzetk_onmwOSNtckMrw4mosIjRQVLESRpPzP5oTXgPG19FjJ_yjZPxGef0V6flkJnRQIZBPRURAdV3qGQ=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Swiss International Taif - Hotel",
+     "place_id": "ChIJ84hG3SaN6RURtbal8QwUf1A",
+     "data_id": "0x15e98d26dd4688f3:0x507f140cf1a5b6b5",
+     "latlng": [
+      21.2306706,
+      40.378641099999996
+     ],
+     "rating": 4.4,
+     "reviews": 1028,
+     "price": "$78",
+     "type": "Hotel",
+     "address": "King Fahad Ring Rd, Akhbab, Taif 26711",
+     "hours": null,
+     "open_state": null,
+     "website": "http://www.swissinternationalhotels.com/",
+     "phone": "012 725 3866",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeXmBX-fveaRTfpxV9L5j4_UwSfMzdAOVggnLuEyEu7a6KgqrKzOYyJuBls_CbjIUeD-9bqkUqXzGjZ8YRmwGblQ8EKpn-DBn0LfTq6ewvP5MEv-HUue9AeoRFPhwnrE0O5-sVHZfuPc9tZ=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "فندق ياز",
+     "place_id": "ChIJUTwN4uWJ6RURLvAXxpQkth8",
+     "data_id": "0x15e989e5e20d3c51:0x1fb62494c617f02e",
+     "latlng": [
+      21.286030399999998,
+      40.443766499999995
+     ],
+     "rating": 4.1,
+     "reviews": 922,
+     "price": "RON 285",
+     "type": "Hotel",
+     "address": "TADE7492, 5173 King Khalid Rd, 7492, Taif 26523",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.booking.com/Share-ph2VEm",
+     "phone": "012 744 4030",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfNhPF-gWZoNWBxvNK7PQUSXb79vAlCCCQBx7_8IsUwWBsSBhkUdXoqWAN3XFXBCRfVFirETXIO_uTqk3lL-0D8Ni5L_rJAksYCzxTYovy48EPvrdTSLSGdsM46qSj_zgAzoRHaEA=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "نسيم الشفا للشقق الفندقية Naseem Al Shafa Hotel",
+     "place_id": "ChIJu_3U3_2P6RUR95-Qx0ZqJGg",
+     "data_id": "0x15e98ffddfd4fdbb:0x68246a46c7909ff7",
+     "latlng": [
+      21.2301277,
+      40.410987999999996
+     ],
+     "rating": 4.5,
+     "reviews": 790,
+     "price": "$42",
+     "type": "Extended stay hotel",
+     "address": "TAAE6627, 2045 ط الشفا, 6627, Taif 26514",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.naseem-alshafa.ct.ws/",
+     "phone": "056 831 2777",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfjFCSdLaeFJMRKazHVMy0ElJ2jV4Z6jdHja0Fp-l7kqrbz7mp4-UaaUalnyW44pTkS7d9oj1NfFppbg8igmfuTQe8dbXIrFUvS3tu2j2r_gjC1Zz7ikVmkHCtVcT4KpUWewsM=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Royal Diamond Hotel",
+     "place_id": "ChIJ95XjjYmJ6RUR-kOfjWoEAAk",
+     "data_id": "0x15e989898de395f7:0x900046a8d9f43fa",
+     "latlng": [
+      21.3215573,
+      40.4342191
+     ],
+     "rating": 4.6,
+     "reviews": 710,
+     "price": "$56",
+     "type": "Hotel",
+     "address": "Airport Rd, Alqayam Al Aala, Taif 26561",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": "055 248 9555",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeMQJER9Xedzq4rGlq5IbV0IbuSmV_lprgFgvyoVo9KJ2kLNkb4h_Fc_xpnHbCHWr1iXnoqSETbZNJXyNEMCKG3NiKUx9oGjAg6hUv2a8JbU6d33YJT2MQsTZRLphdM4tJpxaeNGoF8U18=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Luxury Suites Hotel",
+     "place_id": "ChIJuV-4BgCJ6RURCXGCZIADdQU",
+     "data_id": "0x15e9890006b85fb9:0x575038064827109",
+     "latlng": [
+      21.287005,
+      40.419698
+     ],
+     "rating": 4.8,
+     "reviews": 674,
+     "price": "RON 252",
+     "type": "Extended stay hotel",
+     "address": "Oukaz, Al Rayyan, Taif 26523",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": "055 883 7555",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc6RZSUrrpGhr7FQqrEDYH7B3OZD6Jy_Lzz1DmL53vpcoiHhizFaOXlgQM9rcELBmPc_jruCcfO2xJ6faluwMxcRLVjD6MJN0RQGme64FSs1TrXbadlBjYjpN5GzYTp8yAQSr5Z6MjjdLA=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Wissam Garden",
+     "place_id": "ChIJScYRRr2N6RUR1IanvnS1RC4",
+     "data_id": "0x15e98dbd4611c649:0x2e44b574bea786d4",
+     "latlng": [
+      21.227033,
+      40.3606173
+     ],
+     "rating": 4,
+     "reviews": 652,
+     "price": "$120",
+     "type": "Chalet",
+     "address": "شارع عمر بن الخطاب, Akhbab, Taif 26711",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": "053 551 1180",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcy3LpFWBhvNC34kL5jGDXRhxRhswQMsnSF901MafNqyFm8YH7K6V9Re34ySRB6Pf1Hq6M7Syp4g2F52t65ggKk2LIsHRv2baMFdoUB_cLzSALaZRdPdDdXOQAnMal3x4JrA44EL4TgoWM=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "شقق ارمادا ريزيدنس الفندقية Armada Residence Hotel Apartments",
+     "place_id": "ChIJz619uNaJ6RUR432RI3R5_Kw",
+     "data_id": "0x15e989d6b87dadcf:0xacfc797423917de3",
+     "latlng": [
+      21.3372733,
+      40.4384265
+     ],
+     "rating": 4.6,
+     "reviews": 579,
+     "price": "$45",
+     "type": "Extended stay hotel",
+     "address": "Airport Rd, Alqayam Al Aala, Taif 26561",
+     "hours": null,
+     "open_state": null,
+     "website": "https://armadaresidence.com/",
+     "phone": "053 662 2277",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfw_HaeVI6XsKaBdDSqlhf8RptsMU-AqobM0XShTbChnphkxeXet_roU4VmUotGo-4vXOiPeIfQkbfg-gAzLOaZVtCtV4BM9MKcui9A6h6y2R9QWcpOyvL3EySJVoH4IDsKflOOln_NeENW=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "فندق فيوري المطار",
+     "place_id": "ChIJPfJRQQeJ6RURWWuYpC-GPa0",
+     "data_id": "0x15e989074151f23d:0xad3d862fa4986b59",
+     "latlng": [
+      21.3103446,
+      40.4325742
+     ],
+     "rating": 4.6,
+     "reviews": 553,
+     "price": "$53",
+     "type": "Hotel",
+     "address": "8C6M+52J, Jubrah, Taif 26525",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.sevengardens.com.sa/",
+     "phone": "050 370 9888",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd0NRogsxy-H_UIUEjzQlhFhXUib2TZr_Bpo1jL5zidJjKSd0mqbpkmYqVZc70kF99igK3GO-LLZwSsBuD0wqZ4RGP14WeYHl7s9y7ez1llXsFnIoUGqCaPY9fdFmEFk_cd0PpHUSP_io0M=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "فندق سفن جاردنز - المطار",
+     "place_id": "ChIJTxdZ4S2J6RURXo6GEnj79IE",
+     "data_id": "0x15e9892de159174f:0x81f4fb7812868e5e",
+     "latlng": [
+      21.3074559,
+      40.4318178
+     ],
+     "rating": 4.6,
+     "reviews": 510,
+     "price": "RON 270",
+     "type": "Hotel",
+     "address": "8C4J+XPR, Jubrah, Taif 26525",
+     "hours": null,
+     "open_state": null,
+     "website": "https://sevengardens.com.sa/",
+     "phone": "055 501 5075",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfL5v-J_yBsuQxKf34BGe5OW7IEPIZVR8qCd4na9y4S95ENb9ah24Ye9r9omjszW3i2M_Qbi4r-eI2SEz2qjDS0JgQSi7-N9Q63JT22SCKD2qiF0deKP2lO8dGJ-zb5itXL8uxKz8BfYDqD=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Dana Plaza Furnished Villas",
+     "place_id": "ChIJs7l4nmeO6RURednFMNIXXOk",
+     "data_id": "0x15e98e679e78b9b3:0xe95c17d230c5d979",
+     "latlng": [
+      21.2237346,
+      40.409819
+     ],
+     "rating": 4.2,
+     "reviews": 445,
+     "price": null,
+     "type": "Villa",
+     "address": "ط الشفا, Ummal 'Arad, Taif 26512",
+     "hours": null,
+     "open_state": null,
+     "website": "https://aldanh.wordpress.com/",
+     "phone": "055 570 8820",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeQHOtM-9exFpzv1T1a7c6uMsb8TRHWqqf8S0O5mN1buxQzPZFNeZkh-Utu_DTxkKONUwoI7jUx2JvPjrhLsMhw4DnKuVlfVNQPJluml069Rs_5apIx4HUXgTKedT4IMEYedP04Vw=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "فندق بلفيو بارك رويال Bellevue Park Royal Hotel",
+     "place_id": "ChIJr3-yFgCJ6RUR96FrArtkg4I",
+     "data_id": "0x15e9890016b27faf:0x828364bb026ba1f7",
+     "latlng": [
+      21.2792109,
+      40.447177499999995
+     ],
+     "rating": 4.7,
+     "reviews": 409,
+     "price": "$83",
+     "type": "Hotel",
+     "address": "King Khalid Rd, Al Sarur, Taif 26524",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.maenhotels.com/",
+     "phone": "055 157 0874",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfapgbVPiVdr-jh3XPRQuN79rbHKDEdQjRJW4bpc-GNN_QdxtPypmhJfEB4B7UiIHZa2k20QawPFXFa19YsmBEO-cOqIeflEsMffMgqEje95EZWP1je9EZWkxwr4boyUlCsGjsmwRTxQpGZ=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "شاليهات بلنسية الاندلس",
+     "place_id": "ChIJl8mUHwCP6RUR-a9oeAqw898",
+     "data_id": "0x15e98f001f94c997:0xdff3b00a7868aff9",
+     "latlng": [
+      21.2091177,
+      40.4076217
+     ],
+     "rating": 4.1,
+     "reviews": 354,
+     "price": "$106",
+     "type": "Chalet",
+     "address": "King Fahad Ring Rd, Taif 26723",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": "050 095 6565",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLemm7MQ84oJqZ2CeL8VI0wjbywng87sxtfnbSbX0XqXG9S4ZhY5437g5x_EoBhSuvgS1gs2S33fWSBjfDnHARVh73qxWaVmGS873TIr6S8Sci1fVqs-NnUyU1RsRArC_OZYm2OX=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "فندق منسي Monsi Hotel",
+     "place_id": "ChIJgUKZbSCJ6RUR85B-TViVVFc",
+     "data_id": "0x15e989206d994281:0x575495584d7e90f3",
+     "latlng": [
+      21.2859317,
+      40.4445072
+     ],
+     "rating": 4.7,
+     "reviews": 197,
+     "price": "RON 249",
+     "type": "Hotel",
+     "address": "King Khalid Rd, Al Sarur, Taif 26524",
+     "hours": null,
+     "open_state": null,
+     "website": "https://monsihotel.com/",
+     "phone": "012 724 4447",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfIv5tMGl5l5iossLZ0H-6WTiXp72wPiNtRfXN8LRAZI0ULv82SNrH9z5KfpzdSNs-dl3d5Phym60g5Fg7HTFGKwHZol5Gezwk9n1dpL3tey7kmeWT1IhK-euoczM6DyjsCXT3wATVPLxY2=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "سديم الفخر ٢ للشقق الفندقية",
+     "place_id": "ChIJm45BZgCJ6RUR_uSKB-W4XHI",
+     "data_id": "0x15e9890066418e9b:0x725cb8e5078ae4fe",
+     "latlng": [
+      21.2786488,
+      40.433155899999996
+     ],
+     "rating": 4.6,
+     "reviews": 172,
+     "price": "RON 190",
+     "type": "Extended stay hotel",
+     "address": "حي, 6656 4084 Al Qamariah, TADD6656, Taif 26523",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": "055 079 1488",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfwTqDOexC-6M3APU3LSHlinV-E3bizpZIO0avaAg05LIT3PcrNNCcEaLxIy43WxLOvKwkElpeUhZXBJdnVvvkcsv4J3GxD2FB4TMwrPoIkTe-Hn-11da-Fd6Kofa2m9nSAgWzGTa-BRh0=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "فندق الودق البيعة",
+     "place_id": "ChIJb-pxrnmJ6RUR1CSt4txAJcM",
+     "data_id": "0x15e98979ae71ea6f:0xc32540dce2ad24d4",
+     "latlng": [
+      21.2815223,
+      40.4452752
+     ],
+     "rating": 4.8,
+     "reviews": 130,
+     "price": "$75",
+     "type": "Hotel",
+     "address": "King Khalid Rd, Aljal, Taif 26523",
+     "hours": null,
+     "open_state": null,
+     "website": "https://alwadaqhotel.baab.com/",
+     "phone": "012 742 0423",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeyhMFgiNGJEnoY94UPRpqUnP3I4QtNDSn4s2OsF4tzYk_Ik9spTWhyvzviqWztNoe5l2wSPt1ouGVa1ofU1VW1IepY0R4jqSoy2F9-vuPIQSE6pibFtnN3KWooSD5Cz9d0IhHjGWEsCTQ=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Hotel H.SAM",
+     "place_id": "ChIJa0hcltIn6hURNim0jHmnrls",
+     "data_id": "0x15ea27d2965c486b:0x5baea7798cb42936",
+     "latlng": [
+      21.343166,
+      40.446249699999996
+     ],
+     "rating": 4.4,
+     "reviews": 129,
+     "price": "RON 194",
+     "type": "Hotel",
+     "address": "شارع سليمان الراجحي, Alsiana, Taif 26551",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": "059 353 5131",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLegy_Fy_TQ9uYb5TeerzIDkv2wgQfjHrOhHN9oW_yYctV5owEw_Y8aY0rhLaxiHVbq40GkzNHvME7qL0gzaPljXKijQGWBDHLChZFb3JYHuYru9xHJxfLz0ZdnQFYviKyvO1tkhJFqWIPkl=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "فندق بيات سيتي",
+     "place_id": "ChIJFcMFiEyJ6RUR2ehDJkSMzsM",
+     "data_id": "0x15e9894c8805c315:0xc3ce8c442643e8d9",
+     "latlng": [
+      21.2899797,
+      40.4228873
+     ],
+     "rating": 4.5,
+     "reviews": 128,
+     "price": "RON 380",
+     "type": "Hotel",
+     "address": "Airport Rd, Al Faisaliyyah, Taif 26526",
+     "hours": null,
+     "open_state": null,
+     "website": "https://bayatcity.com/",
+     "phone": "056 565 0642",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdpGnoIwapXvHA8t48KsQXcHtvh4XfjKTyzFOy5Kq37GJdUDbQ1ZfofSGip07qA74LWvAq5-PaOsrDwsCnaPr5kgmMiQaND4Zi-9EHaja582xy_oDPXlz7gD7yGmg-vy7xDnzZW-mJAb6Q=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "الوسام إن الفاخرة ( عائلات فقط )⭐️⭐️⭐️⭐️",
+     "place_id": "ChIJZYJ_aNKN6RURfBf09D0N9kk",
+     "data_id": "0x15e98dd2687f8265:0x49f60d3df4f4177c",
+     "latlng": [
+      21.2301437,
+      40.3755731
+     ],
+     "rating": 4.8,
+     "reviews": 112,
+     "price": "RON 217",
+     "type": "Hotel",
+     "address": "العباس بن زيد, Akhbab, Taif 26711",
+     "hours": null,
+     "open_state": null,
+     "website": "https://gathern.co/r/FLxIjE",
+     "phone": "059 000 4813",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcO2n40MvLRiku3QyMFpYovKKk2d--jRFivy8wZdA29DJmQvgNhHUYEKfVXrSXGrvRCD81O6XCKmUd_CVavM7lbvDEdP8Kz-a6qE-p9oWx9CTB_3jAYhnJOn3CWD8ngZdn4csjXmzgpyG-5=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "شقق احلى ليلة الفندقية",
+     "place_id": "ChIJeZR9T5-J6RURl3S07706C-0",
+     "data_id": "0x15e9899f4f7d9479:0xed0b3abdefb47497",
+     "latlng": [
+      21.285469799999998,
+      40.432069399999996
+     ],
+     "rating": 4.3,
+     "reviews": 106,
+     "price": "$53",
+     "type": "Extended stay hotel",
+     "address": "Al Qamariah, Alqutbiyyah, Taif 26523",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": "012 733 3337",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcgVYwrWjPdtWG0P_RYUXocl0tm6loBCs37TkU7Gnhj9hEndeiaEL3HO2MZV5DpXn_fN1YIOSqbrXt3yFbeYoykFVVOeu2eG2rso8htosViFrPZwuzKpVWL-_cRBrHED6ihIbXg_pQ7EXDG=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "منتجعات واكواخ رسيل",
+     "place_id": "ChIJ-82zGwCN6RURn3oSRnfqN7Y",
+     "data_id": "0x15e98d001bb3cdfb:0xb637ea7746127a9f",
+     "latlng": [
+      21.245611099999998,
+      40.3677778
+     ],
+     "rating": 4.6,
+     "reviews": 84,
+     "price": null,
+     "type": "Villa",
+     "address": "4551 حرب ابن الحرث, حي ج1, TIAB9464، 9464, Taif 26711",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcXobmX3mnl9G5f-GFPiOfYienjaz6hIV51aCsmsF1KPF4JnpaSyC6NdBWA171zw_5S2uKSOSmTlMrZ-zhRCQlwXVyxB6g9L6IrtzumZ2W19PISXlJBvV82ry-o2dg3WEOMoJkrr2ypVb6s=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "أكواخ القرية - الوسام - VILLAGE HUTs",
+     "place_id": "ChIJxxSJiAaN6RURj7Ztuc6zLaA",
+     "data_id": "0x15e98d06888914c7:0xa02db3ceb96db68f",
+     "latlng": [
+      21.2595879,
+      40.3639471
+     ],
+     "rating": 4.8,
+     "reviews": 62,
+     "price": "$346",
+     "type": "Chalet",
+     "address": "الشارع العام, C1, Taif 21944",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": "053 338 1915",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfJGa-O0AHLXvwFIshbmfjPFr9t9UbX0dQaCudwyZobupAHVF4C7V1OM8Ru5gw4ShHY61iwA_S6rhk85iC30Eq40H_89ZOnA72SMy_JbdaKrEKD0pO5ymubQcOT6lLLK7DtW5_tvhhAU80=w1000-h1000-c-n",
+     "permanently_closed": false
+    }
+   ]
+  },
+  "attraction": {
+   "ours": 12,
+   "google": 20,
+   "coverage_pct": {
+    "rating": 100,
+    "hours": 75,
+    "thumbnail": 100,
+    "website": 5
+   },
+   "matched": [
+    {
+     "ours": "tif-kaaki",
+     "ours_name": "قصر الكعكي",
+     "score": 0.96,
+     "km": 0.0,
+     "google": {
+      "kind": "attraction",
+      "name": "Kaki Palace",
+      "place_id": "ChIJ5b_IfrOO6RUR52F5nR5u8hM",
+      "data_id": "0x15e98eb37ec8bfe5:0x13f26e1e9d7961e7",
+      "latlng": [
+       21.269807,
+       40.4054967
+      ],
+      "rating": 4.1,
+      "reviews": 238,
+      "price": null,
+      "type": "Tourist attraction",
+      "address": "7C94+W5H, Al Salamah, Taif 26522",
+      "hours": {
+       "thursday": "Open 24 hours",
+       "friday": "Open 24 hours",
+       "saturday": "Open 24 hours",
+       "sunday": "Open 24 hours",
+       "monday": "Open 24 hours",
+       "tuesday": "Open 24 hours",
+       "wednesday": "Open 24 hours"
+      },
+      "open_state": "Open 24 hours",
+      "website": null,
+      "phone": null,
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfgBZ0NwVLzm2iGImZrDq1Wyd-eLXRyOv12yfYy2bID1HYh7_0LUxdYm5RKhpPqxY3IzaM2u0mSdNhq2acsb1qS5kK5QLIY3sVnFltZbj2-RI62xAYqEkslaN2LF_4uBW_hxsR_=w1000-h1000-c-n",
+      "permanently_closed": false
+     }
+    },
+    {
+     "ours": "tif-shareef-museum",
+     "ours_name": "متحف الشريف",
+     "score": 1.0,
+     "km": 0.04,
+     "google": {
+      "kind": "attraction",
+      "name": "Al Shareef Museum",
+      "place_id": "ChIJq8Ax6z6P6RUR3qN3RSVMDmc",
+      "data_id": "0x15e98f3eeb31c0ab:0x670e4c254577a3de",
+      "latlng": [
+       21.243297,
+       40.447171
+      ],
+      "rating": 4.5,
+      "reviews": 2382,
+      "price": null,
+      "type": "Tourist attraction",
+      "address": "السداد, Taif 26517",
+      "hours": {
+       "thursday": "3–10 PM",
+       "friday": "3–10 PM",
+       "saturday": "3–10 PM",
+       "sunday": "3–10 PM",
+       "monday": "3–10 PM",
+       "tuesday": "3–10 PM",
+       "wednesday": "3–10 PM"
+      },
+      "open_state": "Closed · Opens 3 PM",
+      "website": "https://g.page/r/Cd6jd0UlTA5nEAo",
+      "phone": "055 570 0008",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfpG1Ui5ch1ylWDySWByXqRfFN6XsYlXk473OU9KQ2s110a3C3q4OlououPvlGEhwRfVOD0gH87HzyAmfwBpByjlse9L5nM1QGSj4fDFrY-fT8GYKu43IcPYC1I7sKsWLrN6tjs=w1000-h1000-c-n",
+      "permanently_closed": false
+     }
+    },
+    {
+     "ours": "tif-ruddaf",
+     "ours_name": "حديقة الردف",
+     "score": 0.88,
+     "km": 0.03,
+     "google": {
+      "kind": "attraction",
+      "name": "Ruddaf Park",
+      "place_id": "ChIJRdZczf6O6RURkH5Rd621T9I",
+      "data_id": "0x15e98efecd5cd645:0xd24fb5ad77517e90",
+      "latlng": [
+       21.2291806,
+       40.4252563
+      ],
+      "rating": 4.4,
+      "reviews": 56842,
+      "price": null,
+      "type": "Tourist attraction",
+      "address": "ابو طالب, Al Ruddaf, Taif 26514",
+      "hours": {
+       "thursday": "4 PM–1 AM",
+       "friday": "4 PM–1 AM",
+       "saturday": "4 PM–1 AM",
+       "sunday": "Closed",
+       "monday": "4 PM–1 AM",
+       "tuesday": "4 PM–1 AM",
+       "wednesday": "4 PM–1 AM"
+      },
+      "open_state": "Closed · Opens 4 PM",
+      "website": null,
+      "phone": null,
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdQNtQKXj7-7CICSR-34aOH1CIsC30O2MNx05w5aI5cGTJdaL827FiHOMCHU55JwnSp9mdXK3ghiC_7Wme0v-jWbmp_Ipnpr_Sh-S4OV9QQMNWXE4R4jUzY5XldZcO5zkHyKro7yw=w1000-h1000-c-n",
+      "permanently_closed": false
+     }
+    },
+    {
+     "ours": "tif-city-walk",
+     "ours_name": "سيتي ووك الطائف",
+     "score": 1.0,
+     "km": 0.02,
+     "google": {
+      "kind": "cafe",
+      "name": "Taif City Walk",
+      "place_id": "ChIJqymttEuJ6RUR7hPUpvHGo00",
+      "data_id": "0x15e9894bb4ad29ab:0x4da3c6f1a6d413ee",
+      "latlng": [
+       21.2906637,
+       40.433828999999996
+      ],
+      "rating": 4.2,
+      "reviews": 3633,
+      "price": null,
+      "type": "Shopping mall",
+      "address": "8004, Taif 26523",
+      "hours": {
+       "thursday": "Open 24 hours",
+       "friday": "Open 24 hours",
+       "saturday": "Open 24 hours",
+       "sunday": "Open 24 hours",
+       "monday": "Open 24 hours",
+       "tuesday": "Open 24 hours",
+       "wednesday": "Open 24 hours"
+      },
+      "open_state": "Open 24 hours",
+      "website": "http://www.taifcitywalk.com/",
+      "phone": null,
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdcm9H7OKRelh5a9d6ScCATsUevWYSkA47PxgEpC4j1nQOCpnkYvQlocDuqmOKFWB7YW8H52KDLIGEgOH2ZytZoloFzKfBG0EiqSHNxUDmbetqI0WooJ8oxFjEyGOj4SHINeFyaVg=w1000-h1000-c-n",
+      "permanently_closed": false
+     }
+    }
+   ],
+   "closed": [],
+   "pin_conflicts": [
+    {
+     "ours": "tif-hada-mountain",
+     "ours_name": "جبل الهدا",
+     "google_name": "Al Hada mountain road",
+     "km": 10.2,
+     "ours_latlng": [
+      21.37161,
+      40.258134
+     ],
+     "google_latlng": [
+      21.334223299999998,
+      40.3480376
+     ]
+    }
+   ],
+   "near_check": [
+    {
+     "ours": "tif-earus-museum",
+     "ours_name": "متحف عروس المصايف",
+     "google_name": "YAZ Cafe & Lounge",
+     "m": 58,
+     "score": 0.07
+    }
+   ],
+   "unmatched_ours": [
+    "tif-balad",
+    "tif-earus-museum",
+    "tif-hada-mountain",
+    "tif-rose-farm",
+    "tif-rose-factories",
+    "tif-berry-village",
+    "tif-shafa-mountain",
+    "tif-sufyani-roses"
+   ],
+   "new": [
+    {
+     "kind": "attraction",
+     "name": "King Abdullah Park",
+     "place_id": "ChIJiQqh_riI6RUR1-HgAEM2EKw",
+     "data_id": "0x15e988b8fea10a89:0xac10364300e0e1d7",
+     "latlng": [
+      21.2746569,
+      40.4547708
+     ],
+     "rating": 4.4,
+     "reviews": 11686,
+     "price": null,
+     "type": "Park",
+     "address": "3032 طريق الملك خالد، النسيم، الطائف 26524 6938 King Khalid Rd, 6938, Alnaseem, Taif 26524",
+     "hours": {
+      "thursday": "4 PM–1 AM",
+      "friday": "4 PM–1 AM",
+      "saturday": "4 PM–12 AM",
+      "sunday": "4 PM–12 AM",
+      "monday": "4 PM–12 AM",
+      "tuesday": "4 PM–12 AM",
+      "wednesday": "4 PM–12 AM"
+     },
+     "open_state": "Closed · Opens 4 PM",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfxeEcYKVSBD5t8RiwzIsWkc7YDgfYDHQX3NoWNeh8cctHIiLwgD1qJBO1E2W2xKl01BCrPs7cwSa3v66ZAcVc0rEodaa94V6cCCUh7NIBuK5kk7II4AzwdsWETO1ZJ7bdH2lje=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "Alanoud Park",
+     "place_id": "ChIJ1cnwLLeO6RURWwlpzcQ0tZ0",
+     "data_id": "0x15e98eb72cf0c9d5:0x9db534c4cd69095b",
+     "latlng": [
+      21.264379299999998,
+      40.4069534
+     ],
+     "rating": 4,
+     "reviews": 11258,
+     "price": null,
+     "type": "Garden",
+     "address": "5566, Wadi Waj Rd, 9015, Ummal 'Arad, Taif 26511",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdcPuIZ-2HtomTAXkCQW8U6a2GbNeIuoohaWRXbxiibxGi5BHsxmbAYfFj5gKnKI2ad7JNkmNPkA710BL13BXGg4PhEyQl-OpHUxkryTU9wIpIjZmGaELnHrBzWF1I7K_xbQfyF=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "Masarrah Park",
+     "place_id": "ChIJ40Bi496L6RURE9PHmCAPNwU",
+     "data_id": "0x15e98bdee36240e3:0x5370f2098c7d313",
+     "latlng": [
+      21.2998424,
+      40.3875162
+     ],
+     "rating": 4,
+     "reviews": 3143,
+     "price": null,
+     "type": "Tourist attraction",
+     "address": "4068 طريق المؤتمرات, Masarrah, Taif 26528",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc9FM5MTeQgLmE4y-gFhCXwGs5a-rwe-DQWk8InhPwnFwDsz3vw59q4y7V0SCeSOoS0tx93yJVXRd6ZfaCf4UcHonqNCMGAFeD0XQg81PfZ3a-loKLB7Cdyd5JOs_LyQlMOAM59=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "Shubra Palace",
+     "place_id": "ChIJMQiKmXaJ6RURt5Sgs1_UvFE",
+     "data_id": "0x15e98976998a0831:0x51bcd45fb3a094b7",
+     "latlng": [
+      21.286222199999997,
+      40.4150467
+     ],
+     "rating": 4.5,
+     "reviews": 801,
+     "price": null,
+     "type": "Museum",
+     "address": "العزيزية،، شبرا، الطائف 26522،",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLciU0buCc9VJfwl0qJ2DGyvgUJCrt64PB7h9oRjurWslh2V8WzdttmMKJZOK-v0GE27U_JIIl2krWqNMCpB6eolch8H12jz7hZrYdPK-C0BLxqdFlZsuN3v4H5Dmu4l4HYRSvyp=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "The Oldest Tree in Saudi Arabia",
+     "place_id": "ChIJp-g6iU-T6RURjdZ5vWlVKag",
+     "data_id": "0x15e9934f893ae8a7:0xa8295569bd79d68d",
+     "latlng": [
+      21.1927259,
+      40.3442256
+     ],
+     "rating": 4.2,
+     "reviews": 360,
+     "price": null,
+     "type": "Tourist attraction",
+     "address": "طريق الوهط والوهيط السياحي, Taif 26781",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": "053 756 6334",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf1ZmiryHZLj_dqTICMDuRM7DXWNL6G5DKImelIRLbmdUCFyQtmMRAjXYOYP2_2Aob5gkQXUUoQoo551Tsdc2U4QC3wqpEokuRg5bWFcXVwPr5PrN56ZgmYL6Z0aDnQjj2eB-UG=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "Al Hada Waterfall,Taif - شلال الهدا الطائف",
+     "place_id": "ChIJUanHaAD16RUR1sAkzseadOU",
+     "data_id": "0x15e9f50068c7a951:0xe5749ac7ce24c0d6",
+     "latlng": [
+      21.3681515,
+      40.30874
+     ],
+     "rating": 4.2,
+     "reviews": 350,
+     "price": null,
+     "type": "Tourist attraction",
+     "address": "Alhada Rd, Taif 26582",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdDzB_c_BrfPHOLCGm2CBtEpoXkM9nbOqe_mS2Zp1ek09pFD5wWVsNCEd2nXMQKweRIDVAcyJvvodEr9Tl3EHavq7Z8elG1tVhbFAHu9h3gNEAdRMY3IKXabVtAf4j3MSRi25GFvA=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "The Telefric - Al-Hada, Taif City",
+     "place_id": "ChIJS0R_Gqj16RURRw2YRIebCfc",
+     "data_id": "0x15e9f5a81a7f444b:0xf7099b8744980d47",
+     "latlng": [
+      21.3642523,
+      40.2678034
+     ],
+     "rating": 4.5,
+     "reviews": 232,
+     "price": null,
+     "type": "Tourist attraction",
+     "address": "9779+P43, Alhada Rd, Taif 26794",
+     "hours": {
+      "thursday": "9 AM–7 PM",
+      "friday": "1:30–7 PM",
+      "saturday": "9 AM–7 PM",
+      "sunday": "9 AM–7 PM",
+      "monday": "9 AM–7 PM",
+      "tuesday": "9 AM–7 PM",
+      "wednesday": "9 AM–7 PM"
+     },
+     "open_state": "Closed · Opens 9 AM",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf4cPooNvxjOTsjtkhOmBDBbSRed9EgqSp4xRj5LP7Ob1_jrHZ7a-inypR79nvKNp70IGMRaP5jM5xZgkAqVGR4VF652me7Xz3PrBPRm2eRe2ZaPjskKokAYJgDv0dFTHPNz40bMmjDGVnc=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "دوار الردف",
+     "place_id": "ChIJPWgEyq2P6RUROHAtbglqMjw",
+     "data_id": "0x15e98fadca04683d:0x3c326a096e2d7038",
+     "latlng": [
+      21.2343558,
+      40.423895
+     ],
+     "rating": 4.2,
+     "reviews": 114,
+     "price": null,
+     "type": "Tourist attraction",
+     "address": "6CMF+PHR, Al Sadad, Taif 26514",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeDoFWVkpqESwJib27V6bMtcGwxx2W1ptqwwbtLoWg1CY5qSn9QbcolfiYtbNjNFEjgy2lKkQXKyO9ScsZ4ZJohYooWLczx2pLA9cZ1b-NX4HUXc34u5KUmpEhywslfXE--izs=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "Al Hada mountain road",
+     "place_id": "ChIJY1mUMwCL6RURRSLvzpli1Tw",
+     "data_id": "0x15e98b0033945963:0x3cd56299ceef2245",
+     "latlng": [
+      21.334223299999998,
+      40.3480376
+     ],
+     "rating": 4.7,
+     "reviews": 81,
+     "price": null,
+     "type": "Tourist attraction",
+     "address": "89F3+Q9M, Alhada Rd, C44, Taif 26719",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe0RzitdgOlz0NwjhDq-zvPxZ5TIx4JV1Gjh9XoSdGFDnot0zhkSPzB5IqWgRAkamRI4MWaGw2f_PIc12Ml6ZlAcb-1f8SrNG9vPFTqAFsWQ9JyqGNIVnNJ7yIzolnDQ29tDLHn-A=w1000-h1000-c-n",
+     "permanently_closed": false
+    }
+   ]
+  }
+ },
+ "searches_used_now": 0
+}

@@ -505,3 +505,45 @@ class TestDataConnectors(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestGoogleMaps(unittest.TestCase):
+    """Google Maps via SerpApi (collect/google_maps_serp.py): names, kinds, hours, matching. No network."""
+
+    def setUp(self):
+        from collect import google_maps_serp
+        self.g = google_maps_serp
+
+    def test_split_name(self):
+        self.assertEqual(self.g.split_name("Olive Garden Abha-مطعم أوليف جاردن أبها"), ("Olive Garden Abha", "مطعم أوليف جاردن أبها"))
+        self.assertEqual(self.g.split_name("بنباستك برجر bunbastic burger"), ("bunbastic burger", "بنباستك برجر"))
+        self.assertEqual(self.g.split_name("Al-Hada Hotel"), ("Al-Hada Hotel", None))
+        self.assertEqual(self.g.split_name("فندق دبليو سويتس - سما أبها"), (None, "فندق دبليو سويتس - سما أبها"))
+
+    def test_kind_and_hours(self):
+        self.assertEqual(self.g.kind_of({"type": "Coffee shop"}), "cafe")
+        self.assertEqual(self.g.kind_of({"type": "شقق فندقية"}), "hotel")
+        self.assertEqual(self.g.kind_of({"type": "Indian restaurant"}), "restaurant")
+        self.assertIsNone(self.g.kind_of({"type": "Chalet"}))
+        same = {d: "9 AM–1 AM" for d in self.g.DAYS}
+        self.assertEqual(self.g.hours_text(same), "Daily 9 AM–1 AM")
+        self.assertTrue(self.g.hours_text({**same, "friday": "1 PM–1 AM"}).endswith("Fri 1 PM–1 AM"))
+
+    def test_generic_words_do_not_match(self):
+        self.assertLess(self.g.score(["Fog Coffee", "قهوة الضباب"], "8oz Coffee"), 0.6)
+        self.assertGreaterEqual(self.g.score(["Zurna", "زورنا"], "ZURNA - زورنا"), 0.6)
+
+    def test_reviewed_data_is_inside_its_city(self):
+        import json
+        from pathlib import Path
+        root = Path(__file__).resolve().parent.parent
+        cities = {c["slug"]: c for c in json.loads((root / "data/seed/cities.json").read_text("utf-8"))}
+        for slug, c in cities.items():
+            f = root / "data/seed" / slug / "places_google.json"
+            if not f.exists():
+                continue
+            (s, w), (n, e) = c["bbox"]
+            for p in json.loads(f.read_text("utf-8"))["places"]:
+                self.assertTrue(s <= p["latlng"][0] <= n and w <= p["latlng"][1] <= e, p["id"])
+                self.assertEqual(p["source_name"], "Google Maps")
+                self.assertIn(p["kind"], ("restaurant", "cafe", "hotel"))
