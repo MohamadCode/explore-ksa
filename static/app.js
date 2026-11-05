@@ -109,7 +109,7 @@
   let serverOK = window.EJ_MODE !== "static";
   let health = null;
   async function agent(payload) {
-    payload = { city: state.city, ...payload };
+    payload = { city: state.city, lang: EN() ? "en" : "ar", ...payload };
     if (serverOK) {
       try {
         const r = await fetch("/api/agent", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(payload) });
@@ -719,7 +719,7 @@
     const P = state.plan; P.resp = r; P.intent = r.intent; P.isReplan = relabel ? P.isReplan : isReplan;
     setBusy(false);
     // T6: when the server sends a reply Claude wrote from this plan (checked against the plan's data), show it.
-    const ai = r.reply_source === "claude" && r.reply_ai;
+    const ai = r.reply_source === "claude" && r.reply_lang === (EN() ? "en" : "ar") && r.reply_ai;
     $("#reply").textContent = ai || replyText(r);
     $("#reply-src").hidden = !ai; $("#reply-src").textContent = ai ? T().aiNote : "";
     const chips = chipsOf(r.intent);

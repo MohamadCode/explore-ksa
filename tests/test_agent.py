@@ -563,3 +563,64 @@ class TestClaudeInstructions(unittest.TestCase):
         import os
         with mock.patch.dict(os.environ, {"ANTHROPIC_API_KEY": "  sk-ant-x\n"}):
             self.assertEqual(llm.api_key(), "sk-ant-x")
+
+
+class TestReplyWriter(unittest.TestCase):
+    """T6: Claude writes the reply from the plan; anything not in the plan sends it back to the template.
+    Claude is simulated (fetch=...), so no key and no credit are needed."""
+
+    def setUp(self):
+        from agent import writer
+        from agent.core import handle
+        self.w = writer
+        self.store = get_store()
+        self.resp = handle("أبغى يومين في أبها أنا وزوجتي نحب الطبيعة ميزانيتنا 2500", city="abha")
+        self.it = Intent(**{k: v for k, v in self.resp["intent"].items() if k in Intent.__dataclass_fields__})
+
+    def run_with(self, text, lang="ar"):
+        r = dict(self.resp)
+        return self.w.write(self.it, r, self.store, lang, fetch=lambda body: text)
+
+    def facts(self, lang="ar"):
+        return self.w.plan_facts(self.it, self.resp["plan"], self.store, lang)
+
+    def test_good_reply_gets_real_names(self):
+        facts, names = self.facts()
+        total = facts["total_sar"]
+        r = self.run_with(f"تبدأ رحلتكما في [[P1]] ثم الغداء في [[P2]]. التكلفة {total:,} ريال من ميزانية 2,500 ريال.")
+        self.assertEqual(r["reply_source"], "claude")
+        self.assertIn(names["P1"], r["reply_ai"])
+        self.assertNotIn("[[", r["reply_ai"])
+
+    def test_invented_number_is_rejected(self):
+        r = self.run_with("تبدأ رحلتكما في [[P1]]. التكلفة 1,234 ريال فقط.")
+        self.assertNotIn("reply_ai", r)
+        self.assertEqual(r["reply_check"], "rejected")
+
+    def test_unknown_reference_is_rejected(self):
+        self.assertNotIn("reply_ai", self.run_with("تبدأ في [[P1]] ثم [[P99]]."))
+
+    def test_other_place_name_is_rejected(self):
+        facts, names = self.facts()
+        other = next(a["name_ar"] for a in self.store.attractions if a["city"] == "abha" and a["name_ar"] not in names.values()
+                     and len(a["name_ar"]) >= 5)
+        self.assertNotIn("reply_ai", self.run_with(f"تبدأ في [[P1]] ثم زوروا {other}."))
+
+    def test_api_failure_keeps_the_template(self):
+        def boom(body):
+            raise TimeoutError
+        r = self.w.write(self.it, dict(self.resp), self.store, "ar", fetch=boom)
+        self.assertNotIn("reply_ai", r)
+        self.assertTrue(r["reply_ar"])
+
+    def test_english_uses_english_names(self):
+        facts, names = self.facts("en")
+        r = self.run_with(f"Your trip starts at [[P1]]. The total is {facts['total_sar']:,} SAR.", lang="en")
+        self.assertEqual(r["reply_lang"], "en")
+        self.assertTrue(all(ord(c) < 0x600 for c in names["P1"]), names["P1"])
+
+    def test_no_key_means_no_call(self):
+        import os
+        with mock.patch.dict(os.environ, {"ANTHROPIC_API_KEY": ""}):
+            r = self.w.write(self.it, dict(self.resp), self.store, "ar")
+        self.assertNotIn("reply_ai", r)

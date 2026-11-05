@@ -71,7 +71,8 @@ def agent():
         return jsonify({"error": "اكتب طلبك أولًا"}), 400
     try:
         return jsonify(handle(message, adjustments=body.get("adjustments"), previous=body.get("previous"),
-                              intent=body.get("intent"), city=body.get("city")))
+                              intent=body.get("intent"), city=body.get("city"),
+                              lang=body.get("lang") or "ar"))
     except Exception as e:  # NFR: a failure must show a friendly message, never a crash page
         app.logger.exception(e)
         return jsonify({"error": "حدث خلل مؤقت في المساعد. حاول مرة أخرى بعد لحظات."}), 500

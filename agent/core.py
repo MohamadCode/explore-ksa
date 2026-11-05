@@ -6,7 +6,7 @@ from __future__ import annotations
 
 import time
 
-from agent import llm
+from agent import llm, writer
 from agent.data import DEFAULT_CITY, get_store, haversine_km
 from agent.intent import CITY_SLUGS, Intent, describe, rule_parse
 from agent.planner import INTEREST_TAG_WEIGHTS, Planner
@@ -80,8 +80,9 @@ def recommend(it: Intent, store, limit=6):
 
 
 def handle(message: str = "", adjustments: dict | None = None, previous: dict | None = None,
-           intent: dict | None = None, city: str | None = None) -> dict:
-    """city = the city open in the interface; a city named in the message overrides it."""
+           intent: dict | None = None, city: str | None = None, lang: str = "ar") -> dict:
+    """city = the city open in the interface; a city named in the message overrides it.
+    lang = the interface language; Claude's reply (T6) is written in it."""
     t0 = time.time()
     store = get_store()
     default_city = city if city in CITY_SLUGS else DEFAULT_CITY
@@ -107,5 +108,7 @@ def handle(message: str = "", adjustments: dict | None = None, previous: dict | 
         plan = Planner(view).build(it, locks=locks, previous=previous)
         resp["plan"] = plan
         resp["reply_ar"] = plan_reply(it, plan, locks)
+    if message and not intent:  # a new request (not a slider re-plan) → Claude writes the reply, checked
+        writer.write(it, resp, store, "en" if lang == "en" else "ar")
     resp["elapsed_ms"] = round((time.time() - t0) * 1000)
     return resp
