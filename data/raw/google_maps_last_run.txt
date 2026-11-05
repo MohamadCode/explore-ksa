@@ -1,10 +1,6 @@
-jeddah: 12 new searches used
-  restaurant ours 136 | google  63 | matched   6 | new (>= 4.0, >= 50 reviews)  56 | closed 0 | pin conflicts 2 | nearby to check 73 | fields % {'rating': 100, 'hours': 100, 'thumbnail': 100, 'website': 86}
-  cafe       ours  99 | google  61 | matched   3 | new (>= 4.0, >= 50 reviews)  54 | closed 0 | pin conflicts 4 | nearby to check 54 | fields % {'rating': 100, 'hours': 97, 'thumbnail': 100, 'website': 69}
-  hotel      ours  50 | google  56 | matched  13 | new (>= 4.0, >= 50 reviews)  37 | closed 0 | pin conflicts 0 | nearby to check 10 | fields % {'rating': 100, 'hours': 0, 'thumbnail': 100, 'website': 89}
+attractions {'searches_used_now': 54, 'with_photo_now': 42, 'targets': 54}
 
 exit 0
-jeddah: 1 new searches used
-  attraction ours  18 | google  20 | matched   4 | new (>= 4.0, >= 50 reviews)  14 | closed 0 | pin conflicts 0 | nearby to check 1 | fields % {'rating': 100, 'hours': 80, 'thumbnail': 100, 'website': 15}
+hotels {'searches_used_now': 46, 'with_photo_now': 27, 'targets': 46}
 
 exit 0
