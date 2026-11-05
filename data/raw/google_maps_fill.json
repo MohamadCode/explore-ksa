@@ -1,0 +1,3430 @@
+{
+ "att-alawi": {
+  "city": "jeddah",
+  "kind": "attraction",
+  "ours_name": "سوق العلوي",
+  "query": "Souq Al-Alawi Jeddah",
+  "score": 1.0,
+  "km": 0.02,
+  "google": {
+   "kind": "attraction",
+   "name": "Souq Al Alawi",
+   "place_id": "ChIJ5w2oUxrPwxURyIAitLNo0ZM",
+   "data_id": "0x15c3cf1a53a80de7:0x93d168b3b42280c8",
+   "latlng": [
+    21.4845445,
+    39.188098499999995
+   ],
+   "rating": null,
+   "reviews": null,
+   "price": null,
+   "type": null,
+   "address": "Historic Jeddah, Jeddah 22236",
+   "hours": null,
+   "open_state": null,
+   "website": null,
+   "phone": null,
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcvyDRgirXIeZVOTv_9xE2WGGxKF_bWE_vxqQKE2HxliXhp8VbscRBPC9scrN8UPOIgFBKC-UgnlhEo0PiVI45UtRhDEKcKBHmwk36JaviH0UBDDtYUoAs7-HszvFsbXl7KPsla=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "att-shafii": {
+  "city": "jeddah",
+  "kind": "attraction",
+  "ours_name": "مسجد الشافعي",
+  "query": "Al-Shafi'i Mosque Jeddah",
+  "score": 0.81,
+  "km": 0.01,
+  "google": {
+   "kind": "attraction",
+   "name": "Al Shafee Mosque",
+   "place_id": "ChIJdbQ68BrPwxURXPbE10urBcQ",
+   "data_id": "0x15c3cf1af03ab475:0xc405ab4bd7c4f65c",
+   "latlng": [
+    21.4861476,
+    39.1874695
+   ],
+   "rating": 4.8,
+   "reviews": 548,
+   "price": null,
+   "type": "Mosque",
+   "address": "3214 Suq Al Jami, Historic Jeddah, 7054, Jeddah 22236",
+   "hours": null,
+   "open_state": null,
+   "website": null,
+   "phone": "012 642 3715",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdOB37bts-FzU4ihXbr7tT8cZMfNfRdaxTlUCYO6D_JgChVbFBAT_Q77a1nMZgjK9-JHpjo0Ribk1wAx4Ys6BEQEu7MkM-l8jnXqUBP3kI6xGIEnc-qhBm9IoyHdRABPP7PxAQdvQ=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "att-bab-makkah": {
+  "city": "jeddah",
+  "kind": "attraction",
+  "ours_name": "باب مكة",
+  "query": "Bab Makkah Jeddah",
+  "score": 1.0,
+  "km": 0.0,
+  "google": {
+   "kind": "attraction",
+   "name": "Bab Makkah",
+   "place_id": "ChIJiTnErRzPwxURK2sEoKMfvBw",
+   "data_id": "0x15c3cf1cadc43989:0x1cbc1fa3a0046b2b",
+   "latlng": [
+    21.4852599,
+    39.1926923
+   ],
+   "rating": 4.5,
+   "reviews": 6241,
+   "price": null,
+   "type": [
+    "Historical landmark"
+   ],
+   "address": "7117 Old Mecca Al Moukarramah Rd, Historic Jeddah, Jeddah 22237",
+   "hours": [
+    {
+     "thursday": "8:30 AM–10:30 PM"
+    },
+    {
+     "friday": "4–10:30 PM"
+    },
+    {
+     "saturday": "8:30 AM–10:30 PM"
+    },
+    {
+     "sunday": "8:30 AM–10:30 PM"
+    },
+    {
+     "monday": "8:30 AM–10:30 PM"
+    },
+    {
+     "tuesday": "8:30 AM–10:30 PM"
+    },
+    {
+     "wednesday": "8:30 AM–10:30 PM"
+    }
+   ],
+   "open_state": "Closed · Opens 8:30 AM",
+   "website": null,
+   "phone": null,
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcB7XVvjUtJnO4EArK78E1GPf9GykEr4Y8-HmJr6M9uNgqwGrNaasbkg6QSlS9WiHxseUif4ITkakqjBOf3xegpKUII51KUd7lu5DBbQd7Q3I9KDhmWAAIPkym2FQkJwGrq1WOo-7AQIxH_=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "att-flagpole": {
+  "city": "jeddah",
+  "kind": "attraction",
+  "ours_name": "سارية العلم وساحة الملك عبدالله",
+  "query": "Jeddah Flagpole Jeddah",
+  "score": 0.95,
+  "km": 0.03,
+  "google": {
+   "kind": "attraction",
+   "name": "Jeddah Flagpole Square",
+   "place_id": "ChIJucqOxrzPwxUROIzb5ZV2B9w",
+   "data_id": "0x15c3cfbcc68ecab9:0xdc077695e5db8c38",
+   "latlng": [
+    21.5080582,
+    39.169643
+   ],
+   "rating": 4.7,
+   "reviews": 2730,
+   "price": null,
+   "type": [
+    "Cultural landmark"
+   ],
+   "address": "G559+6V, Al-Ruwais, Jeddah 23213",
+   "hours": null,
+   "open_state": null,
+   "website": null,
+   "phone": null,
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfQIZ7oQw0YJKh_yojP5E-r0Pb8StMY0h1X10OJcCoAL7Vsipl2ahZoJziVzaX_vkgE7Y2-JMjJO3GPcNwVcuonG2dBPf_f-3zPb4ele1GEVRswxBcCAZjEHyXuvJNmpyvZRHgJBw=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "att-redsea-mall": {
+  "city": "jeddah",
+  "kind": "attraction",
+  "ours_name": "رد سي مول",
+  "query": "Red Sea Mall Jeddah",
+  "score": 1.0,
+  "km": 0.11,
+  "google": {
+   "kind": "attraction",
+   "name": "Red Sea Mall",
+   "place_id": "ChIJb42zwjLawxURpcZPYzSM_uc",
+   "data_id": "0x15c3da32c2b38d6f:0xe7fe8c34634fc6a5",
+   "latlng": [
+    21.628656799999998,
+    39.1118495
+   ],
+   "rating": 4.5,
+   "reviews": 75761,
+   "price": null,
+   "type": [
+    "Shopping mall"
+   ],
+   "address": "طريق الملك عبدالعزيز،, Ash Shati, Jeddah 21146",
+   "hours": [
+    {
+     "thursday": "9 AM–12 AM"
+    },
+    {
+     "friday": "1 PM–12 AM"
+    },
+    {
+     "saturday": "9 AM–12 AM"
+    },
+    {
+     "sunday": "9 AM–12 AM"
+    },
+    {
+     "monday": "9 AM–12 AM"
+    },
+    {
+     "tuesday": "9 AM–12 AM"
+    },
+    {
+     "wednesday": "9 AM–12 AM"
+    }
+   ],
+   "open_state": "Closed · Opens 9 AM",
+   "website": "https://redseamall.com/",
+   "phone": null,
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdEbbBdIjPag5BP01GJxvYcX0ulkDbssQZbRreXhZOC5lYm9QLvhK7VkERcz-kQFEc_gXtA_IFIn9FtYFkYdFs60wUnKCq1FcHXNZ-DbZUD7Oy3BEu0MjQHXZee2c6MSJA2iM7LopZ-arM=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "att-mall-arabia": {
+  "city": "jeddah",
+  "kind": "attraction",
+  "ours_name": "مول العرب",
+  "query": "Mall of Arabia Jeddah",
+  "score": 0.95,
+  "km": 0.02,
+  "google": {
+   "kind": "attraction",
+   "name": "Cenomi Mall of Arabia",
+   "place_id": "ChIJ3VysUVbXwxURO-s5qQyc8bE",
+   "data_id": "0x15c3d75651ac5cdd:0xb1f19c0ca939eb3b",
+   "latlng": [
+    21.632517,
+    39.156161
+   ],
+   "rating": 4.4,
+   "reviews": 59385,
+   "price": null,
+   "type": [
+    "Shopping mall"
+   ],
+   "address": "Al-Madinah Al-Munawarah Rd, An Nuzhah, Jeddah 23532",
+   "hours": [
+    {
+     "thursday": "10 AM–11 PM"
+    },
+    {
+     "friday": "2–11:30 PM"
+    },
+    {
+     "saturday": "10 AM–11 PM"
+    },
+    {
+     "sunday": "10 AM–11 PM"
+    },
+    {
+     "monday": "10 AM–11 PM"
+    },
+    {
+     "tuesday": "10 AM–11 PM"
+    },
+    {
+     "wednesday": "10 AM–11 PM"
+    }
+   ],
+   "open_state": "Closed · Opens 10 AM",
+   "website": "https://mall.cenomicenters.com/en/malls/mall-of-arabia",
+   "phone": "9200 00262",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfLNQ1RiuKNz1S8ZzzdYRWD-jY1GoZsH3tsgNJ8sEvhISAC4wEXjpRbUwdPUYLv7PxBulbukDCfSBHeRT-ykaOXp6yfIaEMg7LXazq8GIHxpsC6tAbWHXcIsJVeFy55xaqzHNNph_fjg-wI=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "att-obhur-beach": {
+  "city": "jeddah",
+  "kind": "attraction",
+  "ours_name": "شواطئ أبحر",
+  "query": "Obhur beaches Jeddah",
+  "score": 0.92,
+  "km": 2.09,
+  "google": {
+   "kind": "attraction",
+   "name": "Obhur Beach",
+   "place_id": "ChIJO1hTO8JjwRURYHO5nxXD6Bw",
+   "data_id": "0x15c163c23b53583b:0x1ce8c3159fb97360",
+   "latlng": [
+    21.7441577,
+    39.107529199999995
+   ],
+   "rating": 4.2,
+   "reviews": 360,
+   "price": null,
+   "type": "Beach",
+   "address": "Obhur Al-Shamaliyah, Jeddah 23815",
+   "hours": null,
+   "open_state": null,
+   "website": null,
+   "phone": null,
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeRl-p05yqoG-IX-UYSKk2BIaWaIKPfuW3q-IB4rCZ-yDmz0AsIES2Ej8VjWhxwpotpiuN7yCSQxlTmXzb7MdFJk81CK8Cbh55m1QelsvhRzy6d3rg005Db42W1tZPA10dTKSah=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "att-matbouli": {
+  "city": "jeddah",
+  "kind": "attraction",
+  "ours_name": "بيت المتبولي",
+  "query": "Matbouli House Museum Jeddah",
+  "found": false
+ },
+ "att-sharbatly": {
+  "city": "jeddah",
+  "kind": "attraction",
+  "ours_name": "بيت الشربتلي",
+  "query": "Sharbatly House Jeddah",
+  "score": 0.62,
+  "km": 0.0,
+  "google": {
+   "kind": "attraction",
+   "name": "Bayt Al-Sharbatly",
+   "place_id": "ChIJh91MXVbPwxUR2UWznoltIl4",
+   "data_id": "0x15c3cf565d4cdd87:0x5e226d899eb345d9",
+   "latlng": [
+    21.4890382,
+    39.1871094
+   ],
+   "rating": 4.5,
+   "reviews": 154,
+   "price": null,
+   "type": "Cultural center",
+   "address": "Al-Matt'haf Ln, Al Balad District, Jeddah 22236",
+   "hours": {
+    "thursday": "9 AM–6 PM",
+    "friday": "Closed",
+    "saturday": "Closed",
+    "sunday": "9 AM–6 PM",
+    "monday": "9 AM–6 PM",
+    "tuesday": "9 AM–6 PM",
+    "wednesday": "9 AM–6 PM"
+   },
+   "open_state": "Closed · Opens 9 AM",
+   "website": "https://instagram.com/beitalsharbatly?igshid=MzRlODBiNWFlZA==",
+   "phone": "056 988 0566",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeOKmfpSNUAd6l7zg6vYQ2qikn1ilVFsc-FyAnGpKMjJxP6D9OdnH-TE2bJ6lSn2fMka1zLnri54rqob3rxLUlkDnS0N_LCEu3oTGk2jQZYz-KBPjdcvbiobiuhJjaBzd1npsnu=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "att-yacht-club": {
+  "city": "jeddah",
+  "kind": "attraction",
+  "ours_name": "نادي جدة لليخوت",
+  "query": "Jeddah Yacht Club & Marina Jeddah",
+  "score": 1.0,
+  "km": 0.19,
+  "google": {
+   "kind": "attraction",
+   "name": "Jeddah Yacht Club & Marina",
+   "place_id": "ChIJy70mjcHZwxURnrFZVMUNnNI",
+   "data_id": "0x15c3d9c18d26bdcb:0xd29c0dc55459b19e",
+   "latlng": [
+    21.654255,
+    39.102754999999995
+   ],
+   "rating": 4.5,
+   "reviews": 25443,
+   "price": null,
+   "type": "Yacht club",
+   "address": "Al Kurnaysh Br Rd, Ash Shati, Jeddah 23613",
+   "hours": {
+    "thursday": "6 AM–3 AM",
+    "friday": "6 AM–3 AM",
+    "saturday": "6 AM–3 AM",
+    "sunday": "6 AM–3 AM",
+    "monday": "6 AM–3 AM",
+    "tuesday": "6 AM–3 AM",
+    "wednesday": "6 AM–3 AM"
+   },
+   "open_state": "Closed · Opens 6 AM",
+   "website": "http://jeddahyc.com/",
+   "phone": "9200 16134",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd-b-GAW3iLwXICdHFQlmStYRJf56_vew8WpUr6-PtBozlkNbqx0G4CeUvq9O9PnrzRUe4xBRlnCuv1IliBuLfMv43jHZQ7ZY227SA_Bsa3U_Q_e437fs8N1uZvXhFic0599U98=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "att-stars-avenue": {
+  "city": "jeddah",
+  "kind": "attraction",
+  "ours_name": "ستارز أفنيو مول",
+  "query": "Stars Avenue Mall Jeddah",
+  "score": 0.83,
+  "km": 0.14,
+  "google": {
+   "kind": "attraction",
+   "name": "Stars Avenue",
+   "place_id": "ChIJs8EQ-sHawxURzAsTGS5SLfw",
+   "data_id": "0x15c3dac1fa10c1b3:0xfc2d522e19130bcc",
+   "latlng": [
+    21.5727255,
+    39.1285135
+   ],
+   "rating": 4,
+   "reviews": 11465,
+   "price": null,
+   "type": [
+    "Shopping mall"
+   ],
+   "address": "King Abdul Aziz Rd, Al Zahra, Jeddah 23424",
+   "hours": [
+    {
+     "thursday": "10 AM–12 AM"
+    },
+    {
+     "friday": "1 PM–12 AM"
+    },
+    {
+     "saturday": "10 AM–12 AM"
+    },
+    {
+     "sunday": "10 AM–12 AM"
+    },
+    {
+     "monday": "10 AM–12 AM"
+    },
+    {
+     "tuesday": "10 AM–12 AM"
+    },
+    {
+     "wednesday": "10 AM–12 AM"
+    }
+   ],
+   "open_state": "Closed · Opens 10 AM",
+   "website": "https://m.facebook.com/StarsAvenueMall/",
+   "phone": "012 275 4562",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcq4VSqOkDAfTdIdBqIPgkNIM_At637frjEmjI131j1Op_Ai8pjGx9uHkDdKJ8AcMudLbZo0D3NKzCSuNmZNPIMhpVaaf3-zLxFaZL4MY9-VvkEWCXd0Y5CIfiF_ga4s2Ox2Ye_=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "att-andalus-mall": {
+  "city": "jeddah",
+  "kind": "attraction",
+  "ours_name": "الأندلس مول",
+  "query": "Al Andalus Mall Jeddah",
+  "score": 1.0,
+  "km": 0.03,
+  "google": {
+   "kind": "attraction",
+   "name": "Al Andalus Mall",
+   "place_id": "ChIJ90-182rOwxURYcoNOZ3EX0g",
+   "data_id": "0x15c3ce6af3b54ff7:0x485fc49d390dca61",
+   "latlng": [
+    21.507107599999998,
+    39.2178928
+   ],
+   "rating": 4.4,
+   "reviews": 47997,
+   "price": null,
+   "type": [
+    "Shopping mall"
+   ],
+   "address": "حي، طريق الأمير ماجد, Al Fayha, Jeddah 22245",
+   "hours": [
+    {
+     "thursday": "9 AM–12 AM"
+    },
+    {
+     "friday": "1 PM–12 AM"
+    },
+    {
+     "saturday": "9 AM–12 AM"
+    },
+    {
+     "sunday": "9 AM–12 AM"
+    },
+    {
+     "monday": "9 AM–12 AM"
+    },
+    {
+     "tuesday": "9 AM–12 AM"
+    },
+    {
+     "wednesday": "9 AM–12 AM"
+    }
+   ],
+   "open_state": "Closed · Opens 9 AM",
+   "website": "http://www.alandalus-mall.com/",
+   "phone": "800 111 1771",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf1-CdhMholsiOUVcGdk66CPbEMknWgQN3wZN9zOgjZ6mYZCRhaXgyapMmJe_9TTDqPW1yYlTDxYfAm_csz8NxHR_uyj-nti5uH7fwVYxapsYKahGmgTj0oYVFd-CG96fZK1kZbMvr1bg8h=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "ruh-bujairi": {
+  "city": "riyadh",
+  "kind": "attraction",
+  "ours_name": "مطل البجيري",
+  "query": "Bujairi Terrace Riyadh",
+  "score": 1.0,
+  "km": 0.08,
+  "google": {
+   "kind": "attraction",
+   "name": "Bujairi Terrace",
+   "place_id": "ChIJfXlA_4LhLj4RqHwcZGELY-g",
+   "data_id": "0x3e2ee182ff40797d:0xe8630b61641c7ca8",
+   "latlng": [
+    24.7373233,
+    46.5747979
+   ],
+   "rating": 4.7,
+   "reviews": 15695,
+   "price": null,
+   "type": [
+    "Tourist attraction",
+    "Fine dining restaurant"
+   ],
+   "address": "7295 King Faisal Rd، 3205, Riyadh 13711",
+   "hours": [
+    {
+     "thursday": "9 AM–12 AM"
+    },
+    {
+     "friday": "9 AM–1 AM"
+    },
+    {
+     "saturday": "9 AM–1 AM"
+    },
+    {
+     "sunday": "9 AM–12 AM"
+    },
+    {
+     "monday": "9 AM–12 AM"
+    },
+    {
+     "tuesday": "9 AM–12 AM"
+    },
+    {
+     "wednesday": "9 AM–12 AM"
+    }
+   ],
+   "open_state": "Closed · Opens 9 AM",
+   "website": "https://www.diriyah.sa/en/dine",
+   "phone": "9200 21727",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeQ9qCd_M4_8n12kIB_J3AlOGaFk_U_-oqJ2Rroqy8X0ULgWH5ktq8EPkn9eDA16GgTtDcEhlxeOz-3HTAvr6_kqWFihV1YxaC5sMHojFREpdDm9-9ZNUW1e97tVTTwJdf1cHxB=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "ruh-souq-zal": {
+  "city": "riyadh",
+  "kind": "attraction",
+  "ours_name": "سوق الزل",
+  "query": "Souq Al-Zal Riyadh",
+  "score": 0.88,
+  "km": 0.01,
+  "google": {
+   "kind": "attraction",
+   "name": "Souk Al Zal",
+   "place_id": "ChIJ0-asNKEFLz4R5VqQnFzn-ik",
+   "data_id": "0x3e2f05a134ace6d3:0x29fae75c9c905ae5",
+   "latlng": [
+    24.6289429,
+    46.712191499999996
+   ],
+   "rating": 4.3,
+   "reviews": 8129,
+   "price": null,
+   "type": [
+    "Market"
+   ],
+   "address": "Al Cheikh Muhammad Ibn Ibrahim, Ad Dirah, Riyadh 12634",
+   "hours": [
+    {
+     "thursday": "3:30–10:30 PM"
+    },
+    {
+     "friday": "3:30–10:30 PM"
+    },
+    {
+     "saturday": "3:30–10:30 PM"
+    },
+    {
+     "sunday": "3:30–10:30 PM"
+    },
+    {
+     "monday": "3:30–10:30 PM"
+    },
+    {
+     "tuesday": "3:30–10:30 PM"
+    },
+    {
+     "wednesday": "3:30–10:30 PM"
+    }
+   ],
+   "open_state": "Closed · Opens 3:30 PM",
+   "website": null,
+   "phone": null,
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd5B3HIVbdpPNqevbWmGihoymW-s15cgrLSiXZvPNHPHkqkfKuLU3_hsW5ppQbS8_ckLyeYp1naFfvCRNlcCH7DcPjkGIHiUBZ73bsQzSXy6uL9au7uTG367oWiAAorTFAlBbljoHYHcoDU=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "ruh-justice-square": {
+  "city": "riyadh",
+  "kind": "attraction",
+  "ours_name": "ساحة العدل وقصر الحكم",
+  "query": "Justice Square & Qasr Al-Hukm Riyadh",
+  "found": false
+ },
+ "ruh-salam-park": {
+  "city": "riyadh",
+  "kind": "attraction",
+  "ours_name": "منتزه السلام",
+  "query": "Salam Park Riyadh",
+  "score": 1.0,
+  "km": 0.26,
+  "google": {
+   "kind": "attraction",
+   "name": "Salam Park",
+   "place_id": "ChIJq5kHSc4FLz4REmwRHRMBwUU",
+   "data_id": "0x3e2f05ce490799ab:0x45c101131d116c12",
+   "latlng": [
+    24.6218652,
+    46.7098861
+   ],
+   "rating": 4.4,
+   "reviews": 12563,
+   "price": null,
+   "type": "Park",
+   "address": "7808 سلام، 2369, Riyadh 12651",
+   "hours": {
+    "thursday": "4–11:55 PM",
+    "friday": "4–11:55 PM",
+    "saturday": "4–11:55 PM",
+    "sunday": "Closed",
+    "monday": "4–11:55 PM",
+    "tuesday": "4–11:55 PM",
+    "wednesday": "4–11:55 PM"
+   },
+   "open_state": "Closed · Opens 4 PM",
+   "website": null,
+   "phone": "050 466 9900",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLce3AnqaMQlH-9qwQjGxMIdJtxTx7Dwug5yCAsMbzCHIMa1GTv0lC8xNcMCqrEqKwgoSM629IGghuGUkIofzKwgpBIdhKe171W7e4ElPrXtpGv7AKgRM6z7sK4ry1EhCsEeac4l_SvXYXak=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "ruh-national-museum": {
+  "city": "riyadh",
+  "kind": "attraction",
+  "ours_name": "المتحف الوطني السعودي",
+  "query": "National Museum of Saudi Arabia Riyadh",
+  "score": 0.65,
+  "km": 0.11,
+  "google": {
+   "kind": "attraction",
+   "name": "The National Museum",
+   "place_id": "ChIJ4cV14VUELz4RBfhtCX8cffo",
+   "data_id": "0x3e2f0455e175c5e1:0xfa7d1c7f096df805",
+   "latlng": [
+    24.648098299999997,
+    46.710953599999996
+   ],
+   "rating": 4.6,
+   "reviews": 20188,
+   "price": null,
+   "type": [
+    "National museum",
+    "Museum"
+   ],
+   "address": "حي, King Saud Rd, Al Murabba, Riyadh 12631",
+   "hours": [
+    {
+     "thursday": "4–10 PM"
+    },
+    {
+     "friday": "4–10 PM"
+    },
+    {
+     "saturday": "4–10 PM"
+    },
+    {
+     "sunday": "Closed"
+    },
+    {
+     "monday": "Closed"
+    },
+    {
+     "tuesday": "10 AM–4 PM"
+    },
+    {
+     "wednesday": "10 AM–4 PM"
+    }
+   ],
+   "open_state": "Closed · Opens 4 PM",
+   "website": "https://engage.moc.gov.sa/national_museum/",
+   "phone": null,
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdCbZ24J4seCvTFErDkMZvHyQQRuBNGYTG5XWINRJ5jgUsWiT4TyJsyIeCdYv_zhOkmBFmfN1tkqfVPo6VI8kaipGlciDIbqWHUCgfbv4L-bXouERUoUDfKnCO-WanEzVNXn6Arcx3IBsdP=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "ruh-faisaliah": {
+  "city": "riyadh",
+  "kind": "attraction",
+  "ours_name": "برج الفيصلية",
+  "query": "Al Faisaliah Tower Riyadh",
+  "score": 1.0,
+  "km": 0.1,
+  "google": {
+   "kind": "attraction",
+   "name": "Al Faisaliah Tower",
+   "place_id": "ChIJu7NmXqoDLz4RXrYhuYUKl8o",
+   "data_id": "0x3e2f03aa5e66b3bb:0xca970a85b921b65e",
+   "latlng": [
+    24.690209799999998,
+    46.6851354
+   ],
+   "rating": 4.6,
+   "reviews": 6303,
+   "price": null,
+   "type": [
+    "Business park"
+   ],
+   "address": "King Fahd Rd, Al Olaya, Riyadh 30194",
+   "hours": null,
+   "open_state": null,
+   "website": null,
+   "phone": "055 664 0426",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcRwPaEY5sgb1o76DqKmuaxsbp7ZamxTnqlp9R6CVLY8EkoCVf7fI-50uiowvp4x5MqJ5W4wFgo7F7e_BnueGFcieGMIYb0cQcsQGAonJHin_1VCfuBhVMR6JQ1eRMpzwxZj94ISu5KAN7M=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "ruh-tahlia": {
+  "city": "riyadh",
+  "kind": "attraction",
+  "ours_name": "شارع التحلية",
+  "query": "Tahlia Street Riyadh",
+  "score": 0.75,
+  "km": 0.44,
+  "google": {
+   "kind": "attraction",
+   "name": "Tahliah St",
+   "place_id": "ChIJnfJsdjwDLz4RrSy39OnjJIk",
+   "data_id": "0x3e2f033c766cf29d:0x8924e3e9f4b72cad",
+   "latlng": [
+    24.694858,
+    46.6797495
+   ],
+   "rating": null,
+   "reviews": null,
+   "price": null,
+   "type": null,
+   "address": "Riyadh",
+   "hours": null,
+   "open_state": null,
+   "website": null,
+   "phone": null,
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc7Chxt78khmsV1Gs4TMpuw1kSeB9emBsW-5Zb7qcF4nwhNItvoVlHgAUC7wndHfEjG8NVZ0H6yqSGHtm_zNPX45J5mxMS7m2pjEH30AE3ehoVgOCmgPjatACF2vRRK4_Jg6pp6=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "ruh-kafd": {
+  "city": "riyadh",
+  "kind": "attraction",
+  "ours_name": "مركز الملك عبدالله المالي",
+  "query": "King Abdullah Financial District (KAFD) Riyadh",
+  "score": 1.0,
+  "km": 0.45,
+  "google": {
+   "kind": "attraction",
+   "name": "King Abdullah Financial District - KAFD",
+   "place_id": "ChIJOd0CLiPjLj4R5LH0sQpu6OE",
+   "data_id": "0x3e2ee3232e02dd39:0xe1e86e0ab1f4b1e4",
+   "latlng": [
+    24.7637553,
+    46.6409362
+   ],
+   "rating": 4.8,
+   "reviews": 466,
+   "price": null,
+   "type": "Insurance agency",
+   "address": "QJ7R+G93, Al Aqiq, Riyadh 13519",
+   "hours": null,
+   "open_state": null,
+   "website": null,
+   "phone": null,
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcw51mdCvRMuB8FQd7TXnJ3g4aUt4Z2LSCVBbFjuzlkY3ksnB5Fp-8DaDFJmYBDVQ3h3Q_sVThInu-rM3DnBgGnZZo35GD_9BnMMfFm3auoeHwooGAxLgkH7Z6hRB0QGuQ60ak=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "mak-jinn": {
+  "city": "makkah",
+  "kind": "attraction",
+  "ours_name": "مسجد الجن",
+  "query": "Masjid al-Jinn Makkah",
+  "found": false
+ },
+ "mak-mina": {
+  "city": "makkah",
+  "kind": "attraction",
+  "ours_name": "منى ومسجد الخيف",
+  "query": "Mina & Al-Khayf Mosque Makkah",
+  "score": 0.76,
+  "km": 0.04,
+  "google": {
+   "kind": "attraction",
+   "name": "Al-Khaif Mosque",
+   "place_id": "ChIJsx7o2XIEwhURzyvKs9ZFxzc",
+   "data_id": "0x15c20472d9e81eb3:0x37c745d6b3ca2bcf",
+   "latlng": [
+    21.4153959,
+    39.8783631
+   ],
+   "rating": 4.8,
+   "reviews": 3784,
+   "price": null,
+   "type": [
+    "Mosque"
+   ],
+   "address": "حي، 8210 شارع 108, Al Mashair، 4740, Makkah 24243",
+   "hours": [
+    {
+     "thursday": "Open 24 hours"
+    },
+    {
+     "friday": "Open 24 hours"
+    },
+    {
+     "saturday": "Open 24 hours"
+    },
+    {
+     "sunday": "Open 24 hours"
+    },
+    {
+     "monday": "Open 24 hours"
+    },
+    {
+     "tuesday": "Open 24 hours"
+    },
+    {
+     "wednesday": "Open 24 hours"
+    }
+   ],
+   "open_state": "Open 24 hours",
+   "website": null,
+   "phone": null,
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf67DgSn5VKbm8pcC313-6-SsE1RnDUUH2tmdp3xPCxPEAUPWIBEvg85lh_BetXiRJUx4HpRRqM2m2aFr9mVFvnyy85mFfh2ZkDIVR7B9XuW8dNaWgzS6ocl5cFIQBj4GNuJLUK=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "mak-kiswa": {
+  "city": "makkah",
+  "kind": "attraction",
+  "ours_name": "مجمع الملك عبدالعزيز لكسوة الكعبة المشرفة",
+  "query": "King Abdulaziz Complex for the Holy Kaaba Kiswa Makkah",
+  "found": false
+ },
+ "mad-seerah": {
+  "city": "madinah",
+  "kind": "attraction",
+  "ours_name": "المعرض الدولي والمتحف للسيرة النبوية",
+  "query": "International Fair & Museum of the Prophet's Biography Madinah",
+  "score": 0.95,
+  "km": 0.02,
+  "google": {
+   "kind": "attraction",
+   "name": "The International Fair and Museum of the Prophet's Biography and Islamic Civilization",
+   "place_id": "ChIJhbRH2yC_vRUR9JbcFou8vus",
+   "data_id": "0x15bdbf20db47b485:0xebbebc8b16dc96f4",
+   "latlng": [
+    24.4658057,
+    39.609353899999995
+   ],
+   "rating": 4.6,
+   "reviews": 6405,
+   "price": null,
+   "type": "Museum",
+   "address": "6295, 2722 أبو أيوب الأنصاري، الحرم, Madinah 42311",
+   "hours": {
+    "thursday": "8 AM–10:30 PM",
+    "friday": "1–10:30 PM",
+    "saturday": "4:30–11:30 PM",
+    "sunday": "8 AM–10:30 PM",
+    "monday": "8 AM–10:30 PM",
+    "tuesday": "8 AM–10:30 PM",
+    "wednesday": "8 AM–10:30 PM"
+   },
+   "open_state": "Closed · Opens 8 AM",
+   "website": "https://ethaf.com/",
+   "phone": "9200 08397",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcs7Z_-yB0-vTuZTF-PynxLQA4A3WuCDo2GLPfzG7-O2HIHwyLHEehb1tgC_8RCB8onDudWO6VNpM0Hy5fmHdEPYQlB1Dr3pYvR8funfAsiRVIYN02-wsrGXKt2N-s0vA8iNuXo=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "mad-quba-walk": {
+  "city": "madinah",
+  "kind": "attraction",
+  "ours_name": "طريق قباء للمشاة",
+  "query": "Quba Walkway Madinah",
+  "score": 1.0,
+  "km": 0.82,
+  "google": {
+   "kind": "attraction",
+   "name": "Quba walkway",
+   "place_id": "ChIJszaKqta_vRURGA4h3m9r9gE",
+   "data_id": "0x15bdbfd6aa8a36b3:0x1f66b6fde210e18",
+   "latlng": [
+    24.4595625,
+    39.6079375
+   ],
+   "rating": 4.7,
+   "reviews": 3909,
+   "price": null,
+   "type": "Hiking area",
+   "address": "طريق قباء، الدويمة،, Madinah 42316",
+   "hours": null,
+   "open_state": null,
+   "website": null,
+   "phone": null,
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf_DpIRcxqQNI940bxIF2mKvxkD4QnRy5JS6vCSpwOCLurDkDu6lBJzYbFIfcu9PrgDXWYAMyDJyB0w-Uv-UrnxX4xuJS5ZFl19di87Yw5YgSuehx4VBlXNpccSGHW9vvECzN8N=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "mad-uhud": {
+  "city": "madinah",
+  "kind": "attraction",
+  "ours_name": "جبل أحد ومقبرة شهداء أحد",
+  "query": "Mount Uhud & Martyrs' Cemetery Madinah",
+  "score": 0.62,
+  "km": 0.04,
+  "google": {
+   "kind": "attraction",
+   "name": "Shuhada Uhud Cemetery",
+   "place_id": "ChIJNV83dX2-vRUR2ohgbOv73t4",
+   "data_id": "0x15bdbe7d75375f35:0xdedefbeb6c6088da",
+   "latlng": [
+    24.5034082,
+    39.611759299999996
+   ],
+   "rating": 4.8,
+   "reviews": 1907,
+   "price": null,
+   "type": [
+    "Cemetery"
+   ],
+   "address": "3750، 6956 دوار سيد الشهداء سيد الشهداء المدينة المنورة 42321 3750",
+   "hours": [
+    {
+     "thursday": "Open 24 hours"
+    },
+    {
+     "friday": "Open 24 hours"
+    },
+    {
+     "saturday": "Open 24 hours"
+    },
+    {
+     "sunday": "Open 24 hours"
+    },
+    {
+     "monday": "Open 24 hours"
+    },
+    {
+     "tuesday": "Open 24 hours"
+    },
+    {
+     "wednesday": "Open 24 hours"
+    }
+   ],
+   "open_state": "Open 24 hours",
+   "website": null,
+   "phone": null,
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLejmCd21adY0UD-oJ6P9Jh2j07jrYQLXel8cfLCwblQKLYYKBHAswtUkuDaXCwRbycpa8ZbUnm4qYiZQQ8Gj7D0s-yrdYp6Zk3bafPq4Qc1Tpr7I11CR7tY-i5hKokNqnBIraY8uV1dawuw=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "mad-rumah": {
+  "city": "madinah",
+  "kind": "attraction",
+  "ours_name": "جبل الرماة",
+  "query": "Jabal al-Rumah (Archers' Hill) Madinah",
+  "score": 1.0,
+  "km": 0.01,
+  "google": {
+   "kind": "attraction",
+   "name": "جبل الرماة",
+   "place_id": "ChIJNzsfPH2-vRUR0lOO4Axgw4k",
+   "data_id": "0x15bdbe7d3c1f3b37:0x89c3600ce08e53d2",
+   "latlng": [
+    24.502219999999998,
+    39.6121852
+   ],
+   "rating": 4.9,
+   "reviews": 31507,
+   "price": null,
+   "type": [
+    "Historical place"
+   ],
+   "address": "GJ26+VVM, Nusaybah Ibn Kab, Sayyid al-Shuhada, Madinah 42321",
+   "hours": [
+    {
+     "thursday": "Open 24 hours"
+    },
+    {
+     "friday": "Open 24 hours"
+    },
+    {
+     "saturday": "Open 24 hours"
+    },
+    {
+     "sunday": "Open 24 hours"
+    },
+    {
+     "monday": "Open 24 hours"
+    },
+    {
+     "tuesday": "Open 24 hours"
+    },
+    {
+     "wednesday": "Open 24 hours"
+    }
+   ],
+   "open_state": "Open 24 hours",
+   "website": null,
+   "phone": null,
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdz4ArsCjyX6m7lAVH7E3jKy9P2Uq9kMBro-GXEtg9uJC8fPXtovS7r3fdWrk6wexZhiA8eR4WWM4n3ODLy_00Tb2pUkebQdksunM6u3WxGzSnJHn0ecZM8lJ4WvdS-aoLFzEho=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "dmm-marjan": {
+  "city": "dammam",
+  "kind": "attraction",
+  "ours_name": "جزيرة المرجان",
+  "query": "Marjan Island Dammam",
+  "score": 1.0,
+  "km": 0.04,
+  "google": {
+   "kind": "attraction",
+   "name": "جزيرة المرجان",
+   "place_id": "ChIJEW7qDVL5ST4RjyVHhDdlb3s",
+   "data_id": "0x3e49f9520dea6e11:0x7b6f65378447258f",
+   "latlng": [
+    26.4838494,
+    50.105062499999995
+   ],
+   "rating": 4.1,
+   "reviews": 856,
+   "price": null,
+   "type": "Island",
+   "address": "Al-Hamra'a, Dammam 32421",
+   "hours": null,
+   "open_state": null,
+   "website": null,
+   "phone": null,
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdcQ4qzLjxCp4QOIMRTgSsHBr8iIXSjYTkmlRV9V2UzmaX7p_mP7oZQ_INIRROvP_WZMsUvGGQmTnl0P5k16E490M7I1BLwbUgbw8DooOLyHXeztwVnWGOEgRLF5h3-dY3PvdOtBg=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "dmm-tarut-castle": {
+  "city": "dammam",
+  "kind": "attraction",
+  "ours_name": "قلعة تاروت",
+  "query": "Tarut Castle Dammam",
+  "score": 0.96,
+  "km": 0.01,
+  "google": {
+   "kind": "attraction",
+   "name": "Tarout Castle",
+   "place_id": "ChIJIQQrsvABSj4R6UF45eU3GYI",
+   "data_id": "0x3e4a01f0b22b0421:0x821937e5e57841e9",
+   "latlng": [
+    26.5692499,
+    50.0659991
+   ],
+   "rating": 4.4,
+   "reviews": 1776,
+   "price": null,
+   "type": [
+    "Fortress",
+    "Heritage building",
+    "Historical landmark"
+   ],
+   "address": "تَارِوت, شَمَالِيّ قَريَة الدِّيرَة، جَزِيرَةُ, Al Qatif 32615",
+   "hours": [
+    {
+     "thursday": "11 AM–3:30 AM"
+    },
+    {
+     "friday": "11 AM–3:30 AM"
+    },
+    {
+     "saturday": "11 AM–3:30 AM"
+    },
+    {
+     "sunday": "11 AM–3:30 AM"
+    },
+    {
+     "monday": "11 AM–3:30 AM"
+    },
+    {
+     "tuesday": "11 AM–3:30 AM"
+    },
+    {
+     "wednesday": "11 AM–3:30 AM"
+    }
+   ],
+   "open_state": "Closed · Opens 11 AM",
+   "website": null,
+   "phone": null,
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc_BDwyJX4WSsFUW1_waOLfJwu1No6Clu82ikZC9XxaE3LI2HeV93n-eWmgGYsV7wAbZJwkH5LDAEYb5SLydcKVpcA4Q-Xoiqkip_LvO6FEzJpiCUAO7-i02od5pBgFjE_H9Q4-=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "dmm-qatif-market": {
+  "city": "dammam",
+  "kind": "attraction",
+  "ours_name": "سوق الخميس بالقطيف",
+  "query": "Qatif Thursday Market Dammam",
+  "score": 0.79,
+  "km": 0.23,
+  "google": {
+   "kind": "attraction",
+   "name": "Qatif Bird Market",
+   "place_id": "ChIJDTFPLnX_NT4RKfyIuUxJYQc",
+   "data_id": "0x3e35ff752e4f310d:0x761494cb988fc29",
+   "latlng": [
+    26.558924299999997,
+    49.9986837
+   ],
+   "rating": 4,
+   "reviews": 539,
+   "price": null,
+   "type": "Bird shop",
+   "address": "7503 الملك فيصل بن عبد العزيز, Al Madani, Al Qatif 32637",
+   "hours": {
+    "thursday": "11 AM–8 PM",
+    "friday": "2–7:45 PM",
+    "saturday": "5 AM–8 PM",
+    "sunday": "11 AM–8 PM",
+    "monday": "11 AM–8 PM",
+    "tuesday": "11 AM–8 PM",
+    "wednesday": "11 AM–8 PM"
+   },
+   "open_state": "Closed · Opens 11 AM",
+   "website": null,
+   "phone": null,
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfSK5bQEnUmy0vZemvA0ysLP208A5YCF6MFaA0vVM0e5iuh2UezuPvR7OM05UxD0r0pZLICyp0-q6yuGOGOnGi8U3N2f4vMrgBl7cs0ZbW04HknymmzxJuPEiqG3FpXL-nPLOWc=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "khb-scitech": {
+  "city": "khobar",
+  "kind": "attraction",
+  "ours_name": "مركز سلطان بن عبدالعزيز للعلوم والتقنية (سايتك)",
+  "query": "Scitech Al Khobar",
+  "score": 0.95,
+  "km": 0.01,
+  "google": {
+   "kind": "attraction",
+   "name": "Scitech - Prince Sultan Science and Technology Center",
+   "place_id": "ChIJd5IflADpST4R8tpY13wjOFQ",
+   "data_id": "0x3e49e900941f9277:0x5438237cd758daf2",
+   "latlng": [
+    26.319249,
+    50.2279355
+   ],
+   "rating": 4.3,
+   "reviews": 8729,
+   "price": null,
+   "type": [
+    "Science museum",
+    "IMAX theater",
+    "Performing arts theater",
+    "Technology museum"
+   ],
+   "address": "6418 3618 Corniche Rd, Alkurnaish, Al Khobar 34412",
+   "hours": [
+    {
+     "thursday": "4–10 PM"
+    },
+    {
+     "friday": "4–10 PM"
+    },
+    {
+     "saturday": "9 AM–12 PM, 4–9 PM"
+    },
+    {
+     "sunday": "9 AM–12 PM, 4–9 PM"
+    },
+    {
+     "monday": "9 AM–12 PM, 4–9 PM"
+    },
+    {
+     "tuesday": "9 AM–12 PM, 4–9 PM"
+    },
+    {
+     "wednesday": "4–10 PM"
+    }
+   ],
+   "open_state": "Closed · Opens 4 PM",
+   "website": "https://scitech.sa/en/",
+   "phone": null,
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc_ATp797gKcJUuTGocg3PPTRAulFbp74mJkjbQfdy0AWxJwmm425uKmPMQfzI95xXTx03AJlE_E-DAWBZR08h4cjl6EmPNkKROtcru9TzSOZWZEjgCgZYiZ46tsrB2xCyzoees=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "khb-ajdan": {
+  "city": "khobar",
+  "kind": "attraction",
+  "ours_name": "ممشى أجدان",
+  "query": "Ajdan Walk Al Khobar",
+  "score": 1.0,
+  "km": 0.04,
+  "google": {
+   "kind": "attraction",
+   "name": "Ajdan Walk",
+   "place_id": "ChIJ0XDQ26jpST4RChDosGufh7E",
+   "data_id": "0x3e49e9a8dbd070d1:0xb1879f6bb0e8100a",
+   "latlng": [
+    26.283569099999998,
+    50.2195519
+   ],
+   "rating": 4.6,
+   "reviews": 29218,
+   "price": null,
+   "type": [
+    "Tourist attraction",
+    "Cultural landmark",
+    "Food court"
+   ],
+   "address": "Prince Turkey Street, Alkurnaish, Al Khobar 34446",
+   "hours": [
+    {
+     "thursday": "7 AM–2 AM"
+    },
+    {
+     "friday": "7 AM–2 AM"
+    },
+    {
+     "saturday": "7 AM–2 AM"
+    },
+    {
+     "sunday": "7 AM–2 AM"
+    },
+    {
+     "monday": "7 AM–2 AM"
+    },
+    {
+     "tuesday": "7 AM–2 AM"
+    },
+    {
+     "wednesday": "7 AM–2 AM"
+    }
+   ],
+   "open_state": "Closed · Opens 7 AM",
+   "website": "https://ajdan.com/space/ajdan-walk",
+   "phone": "9200 00658",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe15Xv3LTQzektAEp91n-kEGSKxM52npBzhJ0aYlUwVz8Rk0xJYwuJH4vJX1nws4leSC8fFGRmfFvKZU5zvyPftOQLTEn55rVrhe2jbH9NHmUM8dW1Ek_q7iOkq3WY8fyTTWrnW0A=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "khb-dhahran-mall": {
+  "city": "khobar",
+  "kind": "attraction",
+  "ours_name": "الظهران مول",
+  "query": "Mall of Dhahran Al Khobar",
+  "found": false
+ },
+ "khb-halfmoon": {
+  "city": "khobar",
+  "kind": "attraction",
+  "ours_name": "شاطئ نصف القمر",
+  "query": "Half Moon Beach Al Khobar",
+  "score": 1.0,
+  "km": 0.09,
+  "google": {
+   "kind": "attraction",
+   "name": "Half Moon Beach",
+   "place_id": "ChIJMUC47v_eST4R5-oYZHil_Z0",
+   "data_id": "0x3e49deffeeb84031:0x9dfda5786418eae7",
+   "latlng": [
+    26.183294399999998,
+    50.0607331
+   ],
+   "rating": 4.4,
+   "reviews": 1594,
+   "price": null,
+   "type": "Beach",
+   "address": "6638 King Fahd Road, Dhahran 34736",
+   "hours": null,
+   "open_state": null,
+   "website": null,
+   "phone": "054 071 7553",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfvBEArFWwr_MHl6ydyOljF7LG-O5lHWPaSILa-7gEixCNz0F6MJY-yPkT2u21YVuhEKTqw1bPa0ZwGVDDn47WgoveiHpDoIpfq5l5relVrV-3Or4gMoEBzquNs2GlRw_nsvfjj=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "abh-muftaha": {
+  "city": "abha",
+  "kind": "attraction",
+  "ours_name": "قرية المفتاحة",
+  "query": "Al-Muftaha Village Abha",
+  "score": 0.64,
+  "km": 0.24,
+  "google": {
+   "kind": "attraction",
+   "name": "Al Muftaha",
+   "place_id": "ChIJAx9Q-4pT4xURKt9wUaSMsx0",
+   "data_id": "0x15e3538afb501f03:0x1db38ca45170df2a",
+   "latlng": [
+    18.212732499999998,
+    42.493370399999996
+   ],
+   "rating": null,
+   "reviews": null,
+   "price": null,
+   "type": null,
+   "address": "Abha 62521",
+   "hours": null,
+   "open_state": null,
+   "website": null,
+   "phone": null,
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdgrlJ7fPpaf35fghAJpm7lx3UxveA6YDKTVRjqzlTIx-iGQRy9ASEhJK-5rKjn5SUDNNODtDhnX8PSQ5xW-whdJhXMBApmmH-oQfQqKmxRRfxfRJO7mBlofVOwtyjcssfZiE33=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "abh-thulatha": {
+  "city": "abha",
+  "kind": "attraction",
+  "ours_name": "سوق الثلاثاء الشعبي",
+  "query": "Souq Al-Thulatha (Tuesday Market) Abha",
+  "found": false
+ },
+ "abh-raqdi-museum": {
+  "city": "abha",
+  "kind": "attraction",
+  "ours_name": "متحف الراقدي",
+  "query": "Alraqdi Museum Abha",
+  "score": 0.92,
+  "km": 0.0,
+  "google": {
+   "kind": "attraction",
+   "name": "Al Raqdi Museum",
+   "place_id": "ChIJA3jORYRT4xURMKmVWzCPMTA",
+   "data_id": "0x15e3538445ce7803:0x30318f305b95a930",
+   "latlng": [
+    18.204373,
+    42.5050932
+   ],
+   "rating": 4.2,
+   "reviews": 546,
+   "price": null,
+   "type": "Heritage museum",
+   "address": "طريق الإمام عبدالرحمن بن فيصل بن تركي, Thirah, Abha 62521",
+   "hours": "Temporarily closed",
+   "open_state": "Temporarily closed",
+   "website": null,
+   "phone": "050 478 0817",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfP1lkwi3L_X3X_8_9lMbkal-0GKS3S5RlWW8lywNsL7OxpH8sQlzWGg8d1tgLNdm7I8idgSXPE41jffe8Zm4FK6QJx7nMlcy5ZnZNqV5G4mQKVmRHTwaIJYfbvgTGpiV62QrCt=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "abh-qatt-museum": {
+  "city": "abha",
+  "kind": "attraction",
+  "ours_name": "متحف القط العسيري (متحف فاطمة)",
+  "query": "Al-Qatt Al-Aseeri Museum (Fatimah Museum) Abha",
+  "score": 0.98,
+  "km": 0.04,
+  "google": {
+   "kind": "attraction",
+   "name": "Al-Qatt Al-Aseeri Museum (Fatima Museum)",
+   "place_id": "ChIJN2-PwlFT4xURBhMAfbHfIFo",
+   "data_id": "0x15e35351c28f6f37:0x5a20dfb17d001306",
+   "latlng": [
+    18.190758,
+    42.5446941
+   ],
+   "rating": 4.5,
+   "reviews": 780,
+   "price": null,
+   "type": [
+    "Museum",
+    "Gift shop"
+   ],
+   "address": "King Abdullah Rd, Abha 62523",
+   "hours": [
+    {
+     "thursday": "11 AM–7 PM"
+    },
+    {
+     "friday": "2:30–7 PM"
+    },
+    {
+     "saturday": "11 AM–7 PM"
+    },
+    {
+     "sunday": "11 AM–7 PM"
+    },
+    {
+     "monday": "11 AM–7 PM"
+    },
+    {
+     "tuesday": "11 AM–7 PM"
+    },
+    {
+     "wednesday": "11 AM–7 PM"
+    }
+   ],
+   "open_state": "Closed · Opens 11 AM",
+   "website": null,
+   "phone": "056 570 5623",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfOkGP-0OoX7JgNDBw8okRvaGWA01ZJPRtWsM6DAnou2sBuT9So_k1v47kZHQA9PecYuPGM6vwB7Ys58VBX0m-SIJL9_TAD9y-rTH7udEUjKaQcCK22P_EnOoFbwLYeGKu86mIkhg=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "abh-viewpoint": {
+  "city": "abha",
+  "kind": "attraction",
+  "ours_name": "مطلّ أبها",
+  "query": "Abha View Point Abha",
+  "found": false
+ },
+ "abh-aryash": {
+  "city": "abha",
+  "kind": "attraction",
+  "ours_name": "أرياش",
+  "query": "Aryash Abha",
+  "score": 0.95,
+  "km": 0.12,
+  "google": {
+   "kind": "attraction",
+   "name": "فعالية ارياش",
+   "place_id": "ChIJOVHWSACr_BUR8jlR63WPkzE",
+   "data_id": "0x15fcab0048d65139:0x31938f75eb5139f2",
+   "latlng": [
+    18.1984046,
+    42.5679449
+   ],
+   "rating": 3.2,
+   "reviews": 1401,
+   "price": null,
+   "type": "Festival",
+   "address": "6H29+46, البديع, Abha 62582",
+   "hours": {
+    "thursday": "4 PM–2 AM",
+    "friday": "4 PM–2 AM",
+    "saturday": "4 PM–2 AM",
+    "sunday": "4 PM–2 AM",
+    "monday": "4 PM–2 AM",
+    "tuesday": "4 PM–2 AM",
+    "wednesday": "4 PM–2 AM"
+   },
+   "open_state": "Closed · Opens 4 PM",
+   "website": "https://abha.platinumlist.net/ar/event-tickets/aryash?utm_source=google&utm_medium=cpc&utm_campaign=17918668685&utm_content=196852914694-815841712940&utm_term=%D8%A3%D8%B1%D9%8A%D8%A7%D8%B4%20%D8%A3%D8%A8%D9%87%D8%A7&deep_link=https%3A%2F%2Fabha.platinumlist.net%2Far%2Fevent-tickets%2Faryash%3Futm_source%3Dgoogle%26utm_medium%3Dcpc%26utm_campaign%3D17918668685%26utm_content%3D196852914694-815841712940%26utm_term%3D%25D8%25A3%25D8%25B1%25D9%258A%25D8%25A7%25D8%25B4%2520%25D8%25A3%25D8%25A8%25D9%2587%25D8%25A7&gad_source=1&gad_campaignid=17918668685&gbraid=0AAAAAoLbeQ8ttKoE9cnyEsD298FzLeSYa&gclid=Cj0KCQjw6_HSBhCpARIsANvVltbWfoOKg15WRy7Q55Y1aiefDGsm_dIK19pSbtHPy68XkUaLnvqUqHQaAop7EALw_wcB",
+   "phone": "9200 08640",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdufyucZoPr2gYhYXLOVtP2H7X38EuZth51qMcBPEuQKLqNmJBwkJ9QTv1LEljNj-yjTn1WOhjah7s-TL2p0C6eNcypI3hEd17CK4PA7gOOSx2kt7tjKU6DmJYfGngMfjqcStcEOFGhRWlE=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "abh-rashid-mall": {
+  "city": "abha",
+  "kind": "attraction",
+  "ours_name": "الراشد مول",
+  "query": "Al Rashid Mall Abha",
+  "score": 1.0,
+  "km": 0.08,
+  "google": {
+   "kind": "attraction",
+   "name": "Al Rashid Mall ABHA",
+   "place_id": "ChIJAwLBBab1-xURMMAh3ZmQSi4",
+   "data_id": "0x15fbf5a605c10203:0x2e4a9099dd21c030",
+   "latlng": [
+    18.236702299999997,
+    42.579298
+   ],
+   "rating": 4.3,
+   "reviews": 13088,
+   "price": null,
+   "type": [
+    "Shopping mall"
+   ],
+   "address": "King Fahd Rd, البديع، Abha 62581",
+   "hours": [
+    {
+     "thursday": "9 AM–11 PM"
+    },
+    {
+     "friday": "9 AM–11 PM"
+    },
+    {
+     "saturday": "9 AM–11 PM"
+    },
+    {
+     "sunday": "9 AM–11 PM"
+    },
+    {
+     "monday": "9 AM–11 PM"
+    },
+    {
+     "tuesday": "9 AM–11 PM"
+    },
+    {
+     "wednesday": "9 AM–11 PM"
+    }
+   ],
+   "open_state": "Closed · Opens 9 AM",
+   "website": "https://saudibonyan.com.sa/al-rashid-mall-abha/",
+   "phone": "053 024 6140",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfUKuimj0j9SHnxlOMndJXXs_4hwtGIAF7wiyeyELPVg54I4vkZQyy_XGH6fDOn6jCzRuqq9ioQchIakvU-verMeUWt_OeN-xZVVw_UGfQuhRyPyLnrWYnaBZW1SOQEUXqWEoKhC50hvQvD=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "abh-rijal": {
+  "city": "abha",
+  "kind": "attraction",
+  "ours_name": "قرية رجال ألمع التراثية",
+  "query": "Rijal Almaa Heritage Village Abha",
+  "found": false
+ },
+ "abh-rijal-center": {
+  "city": "abha",
+  "kind": "attraction",
+  "ours_name": "مركز زوار قرية رجال ألمع",
+  "query": "Rijal Almaa Visitor Center Abha",
+  "score": 1.0,
+  "km": 0.06,
+  "google": {
+   "kind": "attraction",
+   "name": "Rijal Almaa Visitor Center",
+   "place_id": "ChIJOUDoawBd4xUR-TDfwYUgR8o",
+   "data_id": "0x15e35d006be84039:0xca472085c1df30f9",
+   "latlng": [
+    18.211981899999998,
+    42.2732445
+   ],
+   "rating": 4.7,
+   "reviews": 6,
+   "price": null,
+   "type": [
+    "Visitor center"
+   ],
+   "address": "4883 احمد بن حنبل, ACPA8937، 8937, وطن الرجال 63468",
+   "hours": null,
+   "open_state": null,
+   "website": null,
+   "phone": null,
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfHZ6P_kDA-2WTnGJmZw6qBDq8hDK6FW1V2KPPq4LcjEohWKrVJ-PxiFYHOU6gZnjC0VDnE0RcTNFJVM2djqy5irok24RKpN9uG7ek6tpcBmTwHzbqRqbyD1-_D_Vo7dw6XhSbPxXXj-j8=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "abh-sammaa": {
+  "city": "abha",
+  "kind": "attraction",
+  "ours_name": "مطل عقبة الصماء",
+  "query": "Al-Sammaa Pass Viewpoint Abha",
+  "score": 0.75,
+  "km": 2.44,
+  "google": {
+   "kind": "attraction",
+   "name": "Soudah Mountain Pass Viewpoint",
+   "place_id": "ChIJi6gOzndZ4xURjQrN5hQJqN0",
+   "data_id": "0x15e35977ce0ea88b:0xdda80914e6cd0a8d",
+   "latlng": [
+    18.2956427,
+    42.354814499999996
+   ],
+   "rating": 4.5,
+   "reviews": 824,
+   "price": null,
+   "type": "Tourist attraction",
+   "address": "79W3+7W, Al Soudah, 63459",
+   "hours": null,
+   "open_state": null,
+   "website": null,
+   "phone": null,
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLefEv9rDnykomLb102bGiQxgVMl2YG-0uvdKpHpD3n9DKiDq_3z0SGbeq7KTuT9OscjYxwmhqeFfeA8sHz4FUoBt38-E42NCTy6KecCiZwNyMRe5dd5tn1Q92kw8MXaBZ5803WO=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "abh-mushait-palaces": {
+  "city": "abha",
+  "kind": "attraction",
+  "ours_name": "قصور آل مشيط",
+  "query": "Al-Mushait Palaces Abha",
+  "score": 0.74,
+  "km": 0.95,
+  "google": {
+   "kind": "attraction",
+   "name": "Al-Mushayt Historic Palace",
+   "place_id": "ChIJU8pma3BZ-xURlF2BDX58k60",
+   "data_id": "0x15fb59706b66ca53:0xad937c7e0d815d94",
+   "latlng": [
+    18.2765277,
+    42.742713599999995
+   ],
+   "rating": 4.4,
+   "reviews": 334,
+   "price": null,
+   "type": [
+    "Tourist attraction"
+   ],
+   "address": "3074، ذهبان، 7217،, Khamis Mushait 62465",
+   "hours": [
+    {
+     "thursday": "3:30–6:30 PM"
+    },
+    {
+     "friday": "3:30–6:30 PM"
+    },
+    {
+     "saturday": "3:30–6:30 PM"
+    },
+    {
+     "sunday": "3:30–6:30 PM"
+    },
+    {
+     "monday": "3:30–6:30 PM"
+    },
+    {
+     "tuesday": "3:30–6:30 PM"
+    },
+    {
+     "wednesday": "3:30–6:30 PM"
+    }
+   ],
+   "open_state": "Closed · Opens 3:30 PM",
+   "website": null,
+   "phone": "055 446 6958",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf2l8h8E2QkinzILe9TFH1jR2_bDMP4ipbpzcAyg5uJE3c6pPm88sq21hArKDCGgKGrK0uTh3dgrMEg1hLsc6PuCF4aNg03wXLjyYTbeMA7XJsMjvyx2MkzwjB90K9Nc2CW_dB_=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "abh-khamis-boulevard": {
+  "city": "abha",
+  "kind": "attraction",
+  "ours_name": "جادة خميس مشيط",
+  "query": "Khamis Mushait Boulevard Abha",
+  "score": 0.67,
+  "km": 0.04,
+  "google": {
+   "kind": "attraction",
+   "name": "KM Boulevard",
+   "place_id": "ChIJty3wfptZ-xUREtu7Z5ZJsu4",
+   "data_id": "0x15fb599b7ef02db7:0xeeb2499667bbdb12",
+   "latlng": [
+    18.274792599999998,
+    42.7194669
+   ],
+   "rating": 4.2,
+   "reviews": 2689,
+   "price": null,
+   "type": "Family restaurant",
+   "address": "7PF9+WW4, Al Shifa, Khamis Mushait 62433",
+   "hours": null,
+   "open_state": null,
+   "website": null,
+   "phone": null,
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeke_adYr5e2HoCc6Z4YaESltfgWKBBnreLeLRtxjunRFjJH7AlDouiA6potPR4GNk3s0c2MTe8b74MtV4uT5PxFG7chtWHfSjCD3aL25dGLXEKiq8dnrpYYhP2N5mG_zk0DmfY=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "tif-balad": {
+  "city": "taif",
+  "kind": "attraction",
+  "ours_name": "البلد – وسط الطائف التاريخي",
+  "query": "Al-Balad (Old Taif) Taif",
+  "score": 0.62,
+  "km": 0.37,
+  "google": {
+   "kind": "attraction",
+   "name": "Albalad Taif",
+   "place_id": "ChIJw8177SCJ6RURJT0DdgEPYIk",
+   "data_id": "0x15e98920ed7bcdc3:0x89600f0176033d25",
+   "latlng": [
+    21.2738543,
+    40.408699899999995
+   ],
+   "rating": 4.5,
+   "reviews": 5013,
+   "price": null,
+   "type": [
+    "Cultural landmark"
+   ],
+   "address": "6580-6578 شارع عكاظ، 2478, Al Sharqiyyah, Taif 26523",
+   "hours": [
+    {
+     "thursday": "8 AM–11 PM"
+    },
+    {
+     "friday": "8 AM–11 PM"
+    },
+    {
+     "saturday": "8 AM–11 PM"
+    },
+    {
+     "sunday": "8 AM–11 PM"
+    },
+    {
+     "monday": "8 AM–11 PM"
+    },
+    {
+     "tuesday": "8 AM–11 PM"
+    },
+    {
+     "wednesday": "8 AM–11 PM"
+    }
+   ],
+   "open_state": "Closed · Opens 8 AM",
+   "website": null,
+   "phone": null,
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcCo_0m22lkx78VKsDoxbvrBNRCGA4lGLxKIc_-uLGDmn-NsJBt9LqhkhDkt8UOcgoIVWC0orN4AYxIVTUSAOA7PQEmUEYq2XQx6bwyFq_KMZQD5qDf8ibVDKfCSBXdNg8F7ks5eFV0qUo=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "tif-earus-museum": {
+  "city": "taif",
+  "kind": "attraction",
+  "ours_name": "متحف عروس المصايف",
+  "query": "Earus Almasayif Museum Taif",
+  "score": 0.7,
+  "km": 0.03,
+  "google": {
+   "kind": "attraction",
+   "name": "Asalat Almadhi museum",
+   "place_id": "ChIJNRYkgYKJ6RUR30fywngBc9M",
+   "data_id": "0x15e9898281241635:0xd3730178c2f247df",
+   "latlng": [
+    21.2710838,
+    40.4575427
+   ],
+   "rating": 4.1,
+   "reviews": 83,
+   "price": null,
+   "type": [
+    "Museum"
+   ],
+   "address": "حي، TADC3469، 6913 King Khalid Rd, Alnaseem، 3469, Taif 26524",
+   "hours": [
+    {
+     "thursday": "8 AM–11:30 PM"
+    },
+    {
+     "friday": "4–11:30 PM"
+    },
+    {
+     "saturday": "8 AM–11:30 PM"
+    },
+    {
+     "sunday": "8 AM–11:30 PM"
+    },
+    {
+     "monday": "8 AM–11:30 PM"
+    },
+    {
+     "tuesday": "8 AM–11:30 PM"
+    },
+    {
+     "wednesday": "8 AM–11:30 PM"
+    }
+   ],
+   "open_state": "Closed · Opens 8 AM",
+   "website": null,
+   "phone": "053 603 0700",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfRHRdzpjPG5FcWzel-qUKHsfDIer0NTPuXbv02eDiavYPQymVVAiFt2FJK3hR6oGxUbvtcc1Swp_OXD3wjgC_Gd1jqd3uIPQr8yeBu-qCVF51hlP5mjloTF9OXr0j8d9NE-pZhRA=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "tif-hada-mountain": {
+  "city": "taif",
+  "kind": "attraction",
+  "ours_name": "جبل الهدا",
+  "query": "Al-Hada Mountain Taif",
+  "found": false
+ },
+ "tif-rose-farm": {
+  "city": "taif",
+  "kind": "attraction",
+  "ours_name": "مزرعة الورد",
+  "query": "Taif Rose Farm Taif",
+  "score": 1.0,
+  "km": 0.0,
+  "google": {
+   "kind": "attraction",
+   "name": "Taif Rose farm",
+   "place_id": "ChIJHzNqmfgh6hURuTqnlVAZeEs",
+   "data_id": "0x15ea21f8996a331f:0x4b78195095a73ab9",
+   "latlng": [
+    21.3826216,
+    40.3476084
+   ],
+   "rating": 4,
+   "reviews": 10,
+   "price": null,
+   "type": "Tourist attraction",
+   "address": "Road- mallah, Al Huda, Taif 26583",
+   "hours": {
+    "thursday": "6 AM–12 AM",
+    "friday": "6 AM–12 AM",
+    "saturday": "6 AM–12 AM",
+    "sunday": "6 AM–12 AM",
+    "monday": "6 AM–12 AM",
+    "tuesday": "6 AM–12 AM",
+    "wednesday": "6 AM–12 AM"
+   },
+   "open_state": "Closed · Opens 6 AM",
+   "website": null,
+   "phone": "056 632 6696",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeayo1t24p0d7Jw5hjR_9DHw6AQSgcHcK_tfdXcmTTpISyU0lMQR7_ODNnXMinAyRewVY8FtOMng5t4zjUVIXsR-dhZcSy7yuQNyZouXWoCJ5exQv4T3398FOVZsermsag2_dr_qME3P6E=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "tif-rose-factories": {
+  "city": "taif",
+  "kind": "attraction",
+  "ours_name": "مصانع منتجات الورد",
+  "query": "Rose Product Factories Taif",
+  "found": false
+ },
+ "tif-berry-village": {
+  "city": "taif",
+  "kind": "attraction",
+  "ours_name": "قرية التوت",
+  "query": "Berry Village Taif",
+  "score": 1.0,
+  "km": 0.02,
+  "google": {
+   "kind": "attraction",
+   "name": "قرية التوت",
+   "place_id": "ChIJi7RuGQD16RURi85W-Pm4CSk",
+   "data_id": "0x15e9f500196eb48b:0x2909b8f9f856ce8b",
+   "latlng": [
+    21.3554732,
+    40.271463
+   ],
+   "rating": 3.6,
+   "reviews": 2339,
+   "price": null,
+   "type": "Garden",
+   "address": "4286، 7875, Alhada 26794",
+   "hours": {
+    "thursday": "7:30 AM–6:30 PM",
+    "friday": "7:30–11 AM, 2–6:30 PM",
+    "saturday": "7:30 AM–6:30 PM",
+    "sunday": "7:30 AM–6:30 PM",
+    "monday": "7:30 AM–6:30 PM",
+    "tuesday": "7:30 AM–6:30 PM",
+    "wednesday": "7:30 AM–6:30 PM"
+   },
+   "open_state": "Closed · Opens 7:30 AM",
+   "website": "https://www.instagram.com/berryvillage.sa/?hl=ar",
+   "phone": "050 466 9900",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf_7WfJDFn5dfgNBODHUHzgOzI7-Y_qN2a6E32E3hJ2lQg9lBYqRLqNLUIXDyshGMEZwKhEv71NA0BuqO9o7aXR2yOy-67fyri55GgcNQJFAZC4dyEDr4hSBMmKXArH61oVlTibzQ=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "tif-shafa-mountain": {
+  "city": "taif",
+  "kind": "attraction",
+  "ours_name": "جبل الشفا",
+  "query": "Al-Shafa Mountain Taif",
+  "found": false
+ },
+ "tif-sufyani-roses": {
+  "city": "taif",
+  "kind": "attraction",
+  "ours_name": "مزرعة مشعل السفياني للورد",
+  "query": "Mishaal Al-Sufyani Rose Farm Taif",
+  "found": false
+ },
+ "node-4107817589": {
+  "city": "jeddah",
+  "kind": "hotel",
+  "ours_name": "Red Sea Palace Hotel",
+  "query": "Red Sea Palace Hotel Jeddah",
+  "score": 1.0,
+  "km": 0.04,
+  "google": {
+   "kind": "hotel",
+   "name": "Red Sea Palace Hotel",
+   "place_id": "ChIJY5P01A_PwxUR0u9Hpo44Thw",
+   "data_id": "0x15c3cf0fd4f49363:0x1c4e388ea647efd2",
+   "latlng": [
+    21.4894323,
+    39.183303699999996
+   ],
+   "rating": 4,
+   "reviews": 4043,
+   "price": null,
+   "type": [
+    "Hotel"
+   ],
+   "address": "Beside The National C. Bank M, King Abdulaziz Branch Rd, Historic Jeddah, Jeddah 22233",
+   "hours": null,
+   "open_state": null,
+   "website": null,
+   "phone": null,
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdGJp4erB2OSs0P4ek048NCpdirGk-zPe39msiPez_8eKRwmOE-LnPeMymtzSfl-g4n6ehR2anFChUHwEH_HZOMWqOqY1PQe4QTTQ3V9uvnR-oOWr17GsYofiTrcwSHnMk5lp_M5kawvUAY=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "node-13481347701": {
+  "city": "jeddah",
+  "kind": "hotel",
+  "ours_name": "فندق لحظات (البلد)",
+  "query": "فندق لحظات (البلد) Jeddah",
+  "score": 1.0,
+  "km": 0.01,
+  "google": {
+   "kind": "hotel",
+   "name": "لحظات البلد",
+   "place_id": "ChIJxRryX7fPwxURahMID0qZ_Z4",
+   "data_id": "0x15c3cfb75ff21ac5:0x9efd994a0f08136a",
+   "latlng": [
+    21.4778008,
+    39.1847715
+   ],
+   "rating": 4.1,
+   "reviews": 758,
+   "price": null,
+   "type": [
+    "فندق"
+   ],
+   "address": "6133 King Fahad Rd, Jeddah 23534",
+   "hours": null,
+   "open_state": null,
+   "website": "https://booking.zaaer.co/lahazat-albalad",
+   "phone": "050 811 6822",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeoIEwWN5qOR6ZdX_G6IciGbJqMwuNTVEHzLhzCStSbVpYvifkfRM1VMIvSpqqYKu1rlgZdyOpvxVCojJsOicMuCb9OwZ9lWzo1V16bRVnnYAo0a87SL-6KGPi8w7wjKOqpxZiIBfJVSdqk=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "node-6788927485": {
+  "city": "jeddah",
+  "kind": "hotel",
+  "ours_name": "فندق النصر",
+  "query": "فندق النصر Jeddah",
+  "score": 0.95,
+  "km": 0.12,
+  "google": {
+   "kind": "hotel",
+   "name": "Al Nassr Royal Hotel ️ ️ ️فندق النصر رويال",
+   "place_id": "ChIJAwoudBrPwxURceF4LwTgbVI",
+   "data_id": "0x15c3cf1a742e0a03:0x526de0042f78e171",
+   "latlng": [
+    21.4850978,
+    39.1857028
+   ],
+   "rating": 3.1,
+   "reviews": 220,
+   "price": null,
+   "type": [
+    "فندق"
+   ],
+   "address": "3020 Al Dhahab, Historic Jeddah, 6934, Jeddah 22233",
+   "hours": null,
+   "open_state": null,
+   "website": null,
+   "phone": "012 649 1766",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcMdXqMheeS25rTU0ziBsZX0__5JSoam4q98Og9D6B9oCDEsv8iu2QX1_fNZQFUATpsSPXl5p-xyMgvHQsTqOiVPAzpLDsP0XVgv4pt4v0I_ghc7kRrGo0U45eh7AAOGb_EqUzGLg=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "node-2666698416": {
+  "city": "jeddah",
+  "kind": "hotel",
+  "ours_name": "Wed Plaza Hotel Apartments",
+  "query": "Wed Plaza Hotel Apartments Jeddah",
+  "found": false
+ },
+ "way-1436794907": {
+  "city": "jeddah",
+  "kind": "hotel",
+  "ours_name": "Holiday Inn Jeddah Corniche by IHG",
+  "query": "Holiday Inn Jeddah Corniche by IHG Jeddah",
+  "score": 1.0,
+  "km": 0.04,
+  "google": {
+   "kind": "hotel",
+   "name": "Holiday Inn Jeddah Corniche by IHG",
+   "place_id": "ChIJJaqMyhTPwxURiDgXUTgQxAQ",
+   "data_id": "0x15c3cf14ca8caa25:0x4c4103851173888",
+   "latlng": [
+    21.506054,
+    39.165822
+   ],
+   "rating": 4.6,
+   "reviews": 1784,
+   "price": null,
+   "type": [
+    "Hotel",
+    "Business center",
+    "Fitness center",
+    "Inn",
+    "Swimming pool"
+   ],
+   "address": "8171 Al Jazirah, Al-Ruwais, District, 2748, Jeddah",
+   "hours": null,
+   "open_state": null,
+   "website": "https://www.ihg.com/holidayinn/hotels/gb/en/jeddah/jedjc/hoteldetail?cm_mmc=GoogleMaps-_-HI-_-SA-_-JEDJC",
+   "phone": "012 514 8777",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfXX1t4j8s7LAow9dV-JvdUOu16E1naV0VU870b7O5UXuIeEXvIUMfwxX4hbguu1BlqJPw0yae6Doyd6VnSl3k2Jcr01HiF-i1oEsUI151E5Vea_p3z29j2GvWBN6I93JwOzOIj=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "way-1220291030": {
+  "city": "jeddah",
+  "kind": "hotel",
+  "ours_name": "فندق برايم الحمراء جدة",
+  "query": "فندق برايم الحمراء جدة Jeddah",
+  "found": false
+ },
+ "way-1265759123": {
+  "city": "jeddah",
+  "kind": "hotel",
+  "ours_name": "فندق اليت الاندلس",
+  "query": "فندق اليت الاندلس Jeddah",
+  "found": false
+ },
+ "node-4869462321": {
+  "city": "jeddah",
+  "kind": "hotel",
+  "ours_name": "أوتاز للأجنحة الفندقية",
+  "query": "أوتاز للأجنحة الفندقية Jeddah",
+  "found": false
+ },
+ "node-11005590326": {
+  "city": "jeddah",
+  "kind": "hotel",
+  "ours_name": "فندق حور بارك",
+  "query": "فندق حور بارك Jeddah",
+  "found": false
+ },
+ "node-12946396501": {
+  "city": "jeddah",
+  "kind": "hotel",
+  "ours_name": "فندق وست لاند",
+  "query": "فندق وست لاند Jeddah",
+  "score": 0.95,
+  "km": 0.0,
+  "google": {
+   "kind": "hotel",
+   "name": "فندق وست لاند west land hotel",
+   "place_id": "ChIJkRFL-KvPwxURZNuaojzSNz0",
+   "data_id": "0x15c3cfabf84b1191:0x3d37d23ca29adb64",
+   "latlng": [
+    21.5180169,
+    39.1635689
+   ],
+   "rating": 4.5,
+   "reviews": 208,
+   "price": null,
+   "type": [
+    "فندق"
+   ],
+   "address": "Al-Hamra'a, Jeddah 23212",
+   "hours": null,
+   "open_state": null,
+   "website": "https://westland.sa/",
+   "phone": "055 506 7627",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcTOPVgRwKUVOwogaZGZ1MrHIZrzYAOl4IXFuYPzOUkJJ4kEVerYRRE7sQlcIeLJctV-SMlJ0NPbHMtgxtgvKFvyoBgmVPsBuK2UpD22Z2B6wgj7V9izhpE7L7iGMubd-LxnwY0=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "node-4318199344": {
+  "city": "jeddah",
+  "kind": "hotel",
+  "ours_name": "فندق اليت الكورنيش",
+  "query": "فندق اليت الكورنيش Jeddah",
+  "score": 0.95,
+  "km": 0.01,
+  "google": {
+   "kind": "hotel",
+   "name": "فندق اليت الحمراء - الكورنيش",
+   "place_id": "ChIJiw7aDH3PwxURGLGs6iP-wsA",
+   "data_id": "0x15c3cf7d0cda0e8b:0xc0c2fe23eaacb118",
+   "latlng": [
+    21.510997399999997,
+    39.1638904
+   ],
+   "rating": 4.5,
+   "reviews": 411,
+   "price": null,
+   "type": "شقة مخدومة",
+   "address": "3181 Al Jazirah, AR Ruwais District, 6521, Jeddah 23211",
+   "hours": null,
+   "open_state": null,
+   "website": "http://elt.sa/",
+   "phone": "012 607 6060",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLet6VQgTmP4QyK827rQuY7-SixYVLXj-DqLa9VjY1AEet0l1DC4fRLnNx9Wk0MLOHBMaC68ARAPdZe8kOnc22g5V59r1eirhEJFoNVy5K-uhE7XH2_zbGVgo407j3zNz6rp-b50Urt8PVk=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "way-1512783018": {
+  "city": "jeddah",
+  "kind": "hotel",
+  "ours_name": "Four Seasons Hotel",
+  "query": "Four Seasons Hotel Jeddah",
+  "found": false
+ },
+ "way-53201292": {
+  "city": "jeddah",
+  "kind": "hotel",
+  "ours_name": "Jeddah Westin",
+  "query": "Jeddah Westin Jeddah",
+  "found": false
+ },
+ "way-1258744123": {
+  "city": "jeddah",
+  "kind": "hotel",
+  "ours_name": "The Jeddah EDITION",
+  "query": "The Jeddah EDITION Jeddah",
+  "score": 1.0,
+  "km": 0.01,
+  "google": {
+   "kind": "hotel",
+   "name": "The Jeddah EDITION",
+   "place_id": "ChIJ33312JbZwxURG_tYbipO8Ug",
+   "data_id": "0x15c3d996d8f57ddf:0x48f14e2a6e58fb1b",
+   "latlng": [
+    21.650267,
+    39.1012762
+   ],
+   "rating": 4.2,
+   "reviews": 1484,
+   "price": null,
+   "type": [
+    "Hotel"
+   ],
+   "address": "7044 Al Kurnaysh Br Rd, Ash Shati, Jeddah 23613",
+   "hours": null,
+   "open_state": null,
+   "website": "https://www.marriott.com/en-us/hotels/jedeb-the-jeddah-edition/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
+   "phone": "012 514 0000",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLddJZlvx93wRcSC6JIwrG04MEN0CVZYm-YB1AOazkdOvPzTnNE9tWonrSKTG9aE0A5fAxAHBFsVzTNjIQxCNrtKCgxCUUFKnjMaR-miAm9miTtdn0WtjduEo03ekM0hbbKicSF2-7nv2n2c=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "node-13640345494": {
+  "city": "jeddah",
+  "kind": "hotel",
+  "ours_name": "سي فرونت",
+  "query": "Seafront Jeddah",
+  "score": 0.95,
+  "km": 0.02,
+  "google": {
+   "kind": "hotel",
+   "name": "Seafront - سي فرونت",
+   "place_id": "ChIJDVaoBsHbwxURW6o3Ts04Mug",
+   "data_id": "0x15c3dbc106a8560d:0xe83238cd4e37aa5b",
+   "latlng": [
+    21.5983186,
+    39.107457
+   ],
+   "rating": 4.1,
+   "reviews": 1618,
+   "price": "$138",
+   "type": "Hotel",
+   "address": "district, Corniche Road Ash Shati, Jeddah 23511",
+   "hours": null,
+   "open_state": null,
+   "website": "https://seafrontsuites.net/",
+   "phone": null,
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdl5jT7PY25uNr0SPKvTZiXLshzrRz417d_cyVaWIPM-frWYU9fIL6AR9AH5i5htaQCRbIm6zbmTFi6PqEgHrGTrKTnHFEmpegWb9VLG7pl4SDBTOBFC_Sd8L0igLZHP8e7sIwH=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "node-11371373969": {
+  "city": "jeddah",
+  "kind": "hotel",
+  "ours_name": "Hujra Hotel",
+  "query": "Hujra Hotel Jeddah",
+  "found": false
+ },
+ "node-4999673746": {
+  "city": "jeddah",
+  "kind": "hotel",
+  "ours_name": "Radisson Blu Royal Suite Hotel",
+  "query": "Radisson Blu Royal Suite Hotel Jeddah",
+  "found": false
+ },
+ "node-11371373570": {
+  "city": "jeddah",
+  "kind": "hotel",
+  "ours_name": "Ruve Hotel",
+  "query": "Ruve Hotel Jeddah",
+  "score": 1.0,
+  "km": 0.01,
+  "google": {
+   "kind": "hotel",
+   "name": "Ruve Hotel Jeddah",
+   "place_id": "ChIJXy581T7QwxURTYQsO_KVfD8",
+   "data_id": "0x15c3d03ed57c2e5f:0x3f7c95f23b2c844d",
+   "latlng": [
+    21.557309999999998,
+    39.180336
+   ],
+   "rating": 4,
+   "reviews": 1663,
+   "price": null,
+   "type": [
+    "Hotel"
+   ],
+   "address": "Alqndeel, Aziziyah, Jeddah 23334",
+   "hours": null,
+   "open_state": null,
+   "website": "https://www.ruvejeddah.com/",
+   "phone": "012 264 3755",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdm9Cotp74qnq6-n6FGujtUKpUoGC0ukeYQSAoZyMf-xMlyrwQnGVwIROSmhAI-VIiDtTIqeUQw3BTn1kEGhfbbMHvAZdzy-AS5-5kPwI62VcjYvx_X20abDstjTQClMMS902Yb9Fhw5aq4=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "node-11191584645": {
+  "city": "jeddah",
+  "kind": "hotel",
+  "ours_name": "Rose White Hotel",
+  "query": "Rose White Hotel Jeddah",
+  "score": 1.0,
+  "km": 0.01,
+  "google": {
+   "kind": "hotel",
+   "name": "ROSE WHITE HOTEL",
+   "place_id": "ChIJE5ZccnjQwxURvjl-y_1lnN8",
+   "data_id": "0x15c3d078725c9613:0xdf9c65fdcb7e39be",
+   "latlng": [
+    21.5779553,
+    39.155573499999996
+   ],
+   "rating": 3.8,
+   "reviews": 893,
+   "price": null,
+   "type": [
+    "Hotel"
+   ],
+   "address": "Sari Br Rd, Ar Rawdah, Jeddah 23435",
+   "hours": null,
+   "open_state": null,
+   "website": null,
+   "phone": "012 655 5553",
+   "thumbnail": "https://lh5.googleusercontent.com/G2iBumQoZaARqi8A7C1r0BcdLW_L3vyLjGMmSpoeG_2XJMugH81IV9XrPhcH0H2tjw=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "node-12193031403": {
+  "city": "jeddah",
+  "kind": "hotel",
+  "ours_name": "Three Points Hotel",
+  "query": "Three Points Hotel Jeddah",
+  "score": 1.0,
+  "km": 0.03,
+  "google": {
+   "kind": "hotel",
+   "name": "Three Points Hotel",
+   "place_id": "ChIJETeRZ27bwxURwZTe9bn_a7Y",
+   "data_id": "0x15c3db6e67913711:0xb66bffb9f5de94c1",
+   "latlng": [
+    21.5786268,
+    39.151378699999995
+   ],
+   "rating": 4.1,
+   "reviews": 935,
+   "price": null,
+   "type": [
+    "Hotel"
+   ],
+   "address": "6435 Suleiman Al Halabi, As Salamah, 2835، Jeddah 23436",
+   "hours": null,
+   "open_state": null,
+   "website": "https://www.rehlatna.com/en/hotels/three-points-al-salamah-hotel",
+   "phone": "012 654 7000",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLciUsKE9yPJsTHHotPDn7SXgIytZf3otc-GfDj0kMBs2JhfPymYELJqT6t_ocDlG4mys7gPNn7BZ4rcLXFyGXPB1pJTpYjQsG2SFrCTpvlhuoEDQ0lPYw5Z1N8lWaLvFe9nyMK4fjLyBrY=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "node-12415652101": {
+  "city": "jeddah",
+  "kind": "hotel",
+  "ours_name": "Savoye Hotel",
+  "query": "Savoye Hotel Jeddah",
+  "score": 0.95,
+  "km": 0.01,
+  "google": {
+   "kind": "hotel",
+   "name": "SAVOYE HOTEL فندق سافوي",
+   "place_id": "ChIJIyPLERzRwxURERJm-XWxoJs",
+   "data_id": "0x15c3d11c11cb2323:0x9ba0b175f9661211",
+   "latlng": [
+    21.5742431,
+    39.1750131
+   ],
+   "rating": 4.5,
+   "reviews": 458,
+   "price": null,
+   "type": [
+    "Hotel"
+   ],
+   "address": "Al Maahad Al Senai, حي الفيصلية, Jeddah 23442",
+   "hours": null,
+   "open_state": null,
+   "website": null,
+   "phone": "012 581 0090",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfH9CyaUXmwcOMItKH-RbRkZOxDaxkNbk3zbv7lshhcPvlC-vbDGy3kjMIjT5QIZgTypHO3AkSYq8tyMLNZJGf8NNrLsW6ufQCKVimxokT3WPT1loy61mzmDR79BVRG_lLyOAeD6NmXBLDZ=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "way-369374955": {
+  "city": "jeddah",
+  "kind": "hotel",
+  "ours_name": "Ramada Jeddah Corniche",
+  "query": "Ramada Jeddah Corniche Jeddah",
+  "found": false
+ },
+ "node-570068223": {
+  "city": "jeddah",
+  "kind": "hotel",
+  "ours_name": "Le Meridien",
+  "query": "Le Meridien Jeddah",
+  "score": 0.91,
+  "km": 0.03,
+  "google": {
+   "kind": "hotel",
+   "name": "Le Méridien Jeddah",
+   "place_id": "ChIJw1QJAS7PwxURH-e4lb0nFAI",
+   "data_id": "0x15c3cf2e010954c3:0x21427bd95b8e71f",
+   "latlng": [
+    21.5590096,
+    39.1721607
+   ],
+   "rating": 4,
+   "reviews": 3494,
+   "price": "CLOSED",
+   "type": "Hotel",
+   "address": "Al-Madinah Al-Munawarah Rd, Ar Rawdah, Jeddah 21463",
+   "hours": "Permanently closed",
+   "open_state": "Permanently closed",
+   "website": "https://www.marriott.com/en-us/hotels/jedmd-le-meridien-jeddah/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
+   "phone": "012 663 3333",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfQM_DyivxQsv1WDZOPSXrEYEMgIEQtP8E6Hu4WmFqJ9NNPSfkpc4hzVwJ3vHpTzpglTajNvMBhv6_wlNwBhkIs60tfCfxnmi9A9Ac9SZl_Z_XJ85dEdxU31pTmBl8RiGXaOXB2gg=w1000-h1000-c-n",
+   "permanently_closed": true
+  }
+ },
+ "node-12415671601": {
+  "city": "jeddah",
+  "kind": "hotel",
+  "ours_name": "Boudl Al Tahlia",
+  "query": "Boudl Al Tahlia Jeddah",
+  "score": 1.0,
+  "km": 0.02,
+  "google": {
+   "kind": "hotel",
+   "name": "Boudl Al Tahlia",
+   "place_id": "ChIJ4b5tJT_QwxURNhMTRXBrvCw",
+   "data_id": "0x15c3d03f256dbee1:0x2cbc6b7045131336",
+   "latlng": [
+    21.5580659,
+    39.1805989
+   ],
+   "rating": 4.2,
+   "reviews": 2314,
+   "price": null,
+   "type": [
+    "Serviced apartment"
+   ],
+   "address": "Prince Mohammed Bin Abdulaziz St, Al Faisaliyyah, Jeddah 23441",
+   "hours": null,
+   "open_state": null,
+   "website": "http://www.boudl.com/",
+   "phone": "011 829 5900",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeaPdx0pYMGRcSlc_L6JRC0JLJvjOG9-zpbUbgvyukNRF0-xcsESCUIuSLahUEl6ehopoHxib2oRubRsMsDCRhgP3UZld4ktwt2MTAb5ghGojsA440d-EJpS20eN7DdU2_-CiQp=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "node-4931505060": {
+  "city": "jeddah",
+  "kind": "hotel",
+  "ours_name": "ضيافة للوحدات الفندقية",
+  "query": "ضيافة للوحدات الفندقية Jeddah",
+  "found": false
+ },
+ "node-13500782766": {
+  "city": "jeddah",
+  "kind": "hotel",
+  "ours_name": "Labrador",
+  "query": "Labrador Jeddah",
+  "found": false
+ },
+ "node-4592356792": {
+  "city": "jeddah",
+  "kind": "hotel",
+  "ours_name": "ابو ذياب للشقق المفروشة",
+  "query": "ابو ذياب للشقق المفروشة Jeddah",
+  "found": false
+ },
+ "node-13500739206": {
+  "city": "jeddah",
+  "kind": "hotel",
+  "ours_name": "فندق كازا دي اورا",
+  "query": "فندق كازا دي اورا Jeddah",
+  "score": 0.95,
+  "km": 0.02,
+  "google": {
+   "kind": "hotel",
+   "name": "Sisia Spa Al Rawdah - Casa Diora Hotel Al Rawdah كازا دي اورا سبا - الروضة",
+   "place_id": "ChIJ5YUrGsDRwxURpurJhA4pjxI",
+   "data_id": "0x15c3d1c01a2b85e5:0x128f290e84c9eaa6",
+   "latlng": [
+    21.5758741,
+    39.1568913
+   ],
+   "rating": 4.1,
+   "reviews": 8,
+   "price": null,
+   "type": "فندق",
+   "address": "JERA9038, 9038 Hamad Al Jaser R Floor, Casa Diora Hotel Al Rawdah, 3481, Jeddah 23435",
+   "hours": null,
+   "open_state": null,
+   "website": "https://sisiaspaalrawdah.com/",
+   "phone": "050 008 4538",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcycf5Zv6VF3nvBxwnFuH8Oh0wC1Y_2z0nX5cxf1fTzf9YwDgYXMjYLOTHSvHDk4zouw79hbM1DHgc3lRaQHK_q2U4DkPPCJO5j65In5mTpyyNapj34Okd3Rhl0xxA9tOmcssYmKpv1QV_-=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "node-4208426089": {
+  "city": "jeddah",
+  "kind": "hotel",
+  "ours_name": "Annakheel Resort",
+  "query": "Annakheel Resort Jeddah",
+  "found": false
+ },
+ "node-2201165472": {
+  "city": "jeddah",
+  "kind": "hotel",
+  "ours_name": "Sheraton Red Sea Resort",
+  "query": "Sheraton Red Sea Resort Jeddah",
+  "found": false
+ },
+ "riyadh-h02": {
+  "city": "riyadh",
+  "kind": "hotel",
+  "ours_name": "فندق الفيصلية",
+  "query": "Al Faisaliah Hotel Riyadh",
+  "score": 0.95,
+  "km": 0.18,
+  "google": {
+   "kind": "hotel",
+   "name": "Mandarin Oriental Al Faisaliah, Riyadh ماندارين اورينتال الفيصلية، الرياض",
+   "place_id": "ChIJmZNIDYkDLz4R2uGrxo7CUFE",
+   "data_id": "0x3e2f03890d489399:0x5150c28ec6abe1da",
+   "latlng": [
+    24.6903668,
+    46.684112899999995
+   ],
+   "rating": 4.6,
+   "reviews": 7362,
+   "price": null,
+   "type": [
+    "Hotel"
+   ],
+   "address": "King Fahad Rd, Al Olaya, Riyadh 12212",
+   "hours": null,
+   "open_state": null,
+   "website": "https://www.mandarinoriental.com/en/riyadh/olaya?src=loc.yext.moryd.ggl",
+   "phone": "011 273 2000",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdKJ52R_TFntpVvqU-zzl6RZryqpwwbD_tNX1ryYHZyQojW0YRzVlzZ5j8M0cJRc72gFv2tyoNW-5mluSQX1YEY8K4-35bMxnoSfVXGzPy0Gw7RP32gHI6hm3vBMnc1QTr1iQmy=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "riyadh-h08": {
+  "city": "riyadh",
+  "kind": "hotel",
+  "ours_name": "إيبيس الرياض شارع العليا",
+  "query": "ibis Riyadh Olaya Street Riyadh",
+  "found": false
+ },
+ "makkah-h02": {
+  "city": "makkah",
+  "kind": "hotel",
+  "ours_name": "رافلز قصر مكة",
+  "query": "Raffles Makkah Palace Makkah",
+  "score": 1.0,
+  "km": 0.06,
+  "google": {
+   "kind": "hotel",
+   "name": "Raffles Makkah Palace",
+   "place_id": "ChIJF4qB7UwbwhURLIFJOKeOu6s",
+   "data_id": "0x15c21b4ced818a17:0xabbb8ea73849812c",
+   "latlng": [
+    21.4197046,
+    39.8251944
+   ],
+   "rating": 4.7,
+   "reviews": 7467,
+   "price": null,
+   "type": [
+    "Hotel",
+    "Restaurant"
+   ],
+   "address": "King Abdul Aziz - 38 Rd, Endowment, Makkah 24231",
+   "hours": null,
+   "open_state": null,
+   "website": "https://www.raffles.com/makkah/?goto=fiche_hotel&code_hotel=A5E4&merchantid=seo-maps-SA-A5E4&sourceid=aw-cen&utm_medium=seo%20maps&utm_source=google%20Maps&utm_campaign=seo%20maps",
+   "phone": "012 571 7800",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd87fnjA1ckF9Sj3_MtE6F0CJfCwM4YJlyH3r6BpGT35EskA7JyUdl09zyoFlPshj6-4C_8e2-Qz9hY1kvlZjaPWhvoC4_naRIrWUK4Gza7-gghYomyAbsT4V7aYar0j19UrRCspQ=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "makkah-h07": {
+  "city": "makkah",
+  "kind": "hotel",
+  "ours_name": "لو ميريديان مكة",
+  "query": "Le Méridien Makkah Makkah",
+  "score": 1.0,
+  "km": 0.02,
+  "google": {
+   "kind": "hotel",
+   "name": "Le Méridien Makkah",
+   "place_id": "ChIJHRDLD7wEwhURamxMM6GVLyc",
+   "data_id": "0x15c204bc0fcb101d:0x272f95a1334c6c6a",
+   "latlng": [
+    21.4204075,
+    39.8293037
+   ],
+   "rating": 4.3,
+   "reviews": 6432,
+   "price": "$178",
+   "type": "Hotel",
+   "address": "King Abdul Aziz - 38 Rd, Ajyad, Makkah 13700",
+   "hours": null,
+   "open_state": null,
+   "website": "https://www.marriott.com/en-us/hotels/jedmm-le-meridien-makkah/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
+   "phone": "012 575 1111",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdy6fx0Kpalt8DkHCRAlLUMXeGa-qomFZxVWotxeZQoQ7zW37Dg8D-9VrWXpFalcN1HgAH5CL7WQk9l4pbD9uPqCbbIMgMCdhwgS-TEBjGsqMPejorozQ3bjAaydgosFOETXcNAZronCKk=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "dammam-h06": {
+  "city": "dammam",
+  "kind": "hotel",
+  "ours_name": "وثير",
+  "query": "Watheer Dammam",
+  "score": 0.95,
+  "km": 0.03,
+  "google": {
+   "kind": "hotel",
+   "name": "Watheer Hotel Suite Dammam",
+   "place_id": "ChIJj7Yqpbz7ST4RdHYp88LGZGo",
+   "data_id": "0x3e49fbbca52ab68f:0x6a64c6c2f3297674",
+   "latlng": [
+    26.4530842,
+    50.125054299999995
+   ],
+   "rating": 3.7,
+   "reviews": 844,
+   "price": null,
+   "type": [
+    "Serviced apartment"
+   ],
+   "address": "Al Ashriah Street, Ash Shati Ash Sharqi, Dammam 32414",
+   "hours": null,
+   "open_state": null,
+   "website": "https://www.watheerhotelsuitesdammam.com/",
+   "phone": "013 809 7155",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdmTB-F7CTNGc9teV0FJdTb17lH8JyDZDSUqtNtEhiQAX0R2ixa-XDEqc5Hl_WI7A0-r8Yul8B6ycCXJWwf0BtWYnhixc4xZgVmeTgbOAXFqiw5kx0tcyXzKUMRAaEWFU8VMxmcSw=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "dammam-h07": {
+  "city": "dammam",
+  "kind": "hotel",
+  "ours_name": "Ramada by Wyndham",
+  "query": "Ramada by Wyndham Dammam",
+  "found": false
+ },
+ "dammam-h08": {
+  "city": "dammam",
+  "kind": "hotel",
+  "ours_name": "Dana Rayhaan by Rotana",
+  "query": "Dana Rayhaan by Rotana Dammam",
+  "found": false
+ },
+ "abha-h02": {
+  "city": "abha",
+  "kind": "hotel",
+  "ours_name": "فندق ميركيور",
+  "query": "Mercure Hotel Abha",
+  "score": 0.95,
+  "km": 0.17,
+  "google": {
+   "kind": "hotel",
+   "name": "Mercure Hotel Khamis Mushait",
+   "place_id": "ChIJFzvtBX5b-xUR9cXXzL8ZNRM",
+   "data_id": "0x15fb5b7e05ed3b17:0x133519bfccd7c5f5",
+   "latlng": [
+    18.3298183,
+    42.7607147
+   ],
+   "rating": 4.5,
+   "reviews": 776,
+   "price": "$65",
+   "type": "Hotel",
+   "address": "8592, 3148, Khamis Mushait",
+   "hours": null,
+   "open_state": null,
+   "website": "https://all.accor.com/lien_externe.svlt?goto=fiche_hotel&code_hotel=C2R3&merchantid=seo-maps-SA-C2R3&sourceid=aw-cen&utm_medium=seo%20maps&utm_source=google%20Maps&utm_campaign=seo%20maps",
+   "phone": "017 517 0444",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeXx7on4PwhB6JejJFFDTLG5ISptGz4L4xKhay-uM1nXKqjn_wEdGbJNUG52GYiSp5wL8DBVIc8IQCjB_tYIxxODmAi42juiWRAXMotABicnP3Tx5-ynYKRTq4ZCoB6C-VpwFC66-SMV4vs=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "abha-h03": {
+  "city": "abha",
+  "kind": "hotel",
+  "ours_name": "فندق قصر أبها",
+  "query": "ABHA PALACE Abha",
+  "score": 1.0,
+  "km": 0.04,
+  "google": {
+   "kind": "hotel",
+   "name": "Abha Palace Hotel",
+   "place_id": "ChIJddoowolU4xUR3iNVr0mS0mw",
+   "data_id": "0x15e35489c228da75:0x6cd29249af5523de",
+   "latlng": [
+    18.210219,
+    42.4830969
+   ],
+   "rating": 3.9,
+   "reviews": 6343,
+   "price": "CLOSED",
+   "type": "Hotel",
+   "address": "Abha Al Jadidah, 6497 - حي - 3731, Abha 62512",
+   "hours": "Permanently closed",
+   "open_state": "Permanently closed",
+   "website": "http://www.abhapalace.com.sa/",
+   "phone": "017 229 4444",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc26BllaXSB7BUH5tReL8g__vZNCvnD-hc9dIEHitIp1DVvIvk_n1dpeggTbndvkPHxJIgoq1A1iCWXZG6YLpDfuGQJ741_CSFHfh4uIGpyPuxU7bd-cQi4xIYBSscgwSfObQLOqw=w1000-h1000-c-n",
+   "permanently_closed": true
+  }
+ },
+ "abha-h05": {
+  "city": "abha",
+  "kind": "hotel",
+  "ours_name": "فندق المضياف",
+  "query": "فندق المضياف Abha",
+  "found": false
+ },
+ "abha-h06": {
+  "city": "abha",
+  "kind": "hotel",
+  "ours_name": "SAHAB",
+  "query": "SAHAB Abha",
+  "score": 0.95,
+  "km": 0.92,
+  "google": {
+   "kind": "hotel",
+   "name": "Sahab Physiotheraphy Centre",
+   "place_id": "ChIJnW9qSV5U4xURzu_reasFT0M",
+   "data_id": "0x15e3545e496a6f9d:0x434f05ab79ebefce",
+   "latlng": [
+    18.229188,
+    42.5074101
+   ],
+   "rating": 4.7,
+   "reviews": 826,
+   "price": null,
+   "type": "Physical therapy clinic",
+   "address": "رجاء بن حيوه, Shamasan, Abha 61321",
+   "hours": {
+    "thursday": "9 AM–12 PM, 4–9 PM",
+    "friday": "Closed",
+    "saturday": "9 AM–12 PM, 4–9 PM",
+    "sunday": "9 AM–12 PM, 4–9 PM",
+    "monday": "9 AM–12 PM, 4–9 PM",
+    "tuesday": "9 AM–12 PM, 4–9 PM",
+    "wednesday": "9 AM–12 PM, 4–9 PM"
+   },
+   "open_state": "Closed · Opens 9 AM",
+   "website": "http://sahabpt.com/",
+   "phone": "055 563 1231",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcSUau5xci1fjmBate7cKteZrvDV_tp2f2ytTmQqtIct_EfCF0h217ngizc5Rwk09aUXBmF1ckxfPkrfuDP3Ic_nkRyhsGveo11JpchugWoOj6dLwM6j-JbqFH1A5Jeh9I9j_2GcQMalbc=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "abha-h07": {
+  "city": "abha",
+  "kind": "hotel",
+  "ours_name": "ريحانة الورود للشقق المخدومة",
+  "query": "Rayhana Al Wood Serviced Apartments Abha",
+  "score": 0.77,
+  "km": 0.03,
+  "google": {
+   "kind": "hotel",
+   "name": "رفان للشقق المخدومة",
+   "place_id": "ChIJj7H5o7pb-xURtIJx7c2TGJs",
+   "data_id": "0x15fb5bbaa3f9b18f:0x9b1893cded7182b4",
+   "latlng": [
+    18.3016251,
+    42.751137299999996
+   ],
+   "rating": 4.7,
+   "reviews": 276,
+   "price": null,
+   "type": "Serviced apartment",
+   "address": "شارع مكة, An Nakhil, Khamis Mushait 62462",
+   "hours": null,
+   "open_state": null,
+   "website": null,
+   "phone": "055 995 0759",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe-lKoaMefNnF0dH663gSK4iq6vBADvBXvLBpu8kTAv9c8Y2HDeQhpD_GiCGa4OdwFg23EvosIimkek1QmSzN1CNvZXBTC_6VsMtxgSNiRW4HyYQV5sTO80z-2H8gUyYeR7M2-uZg=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "taif-h02": {
+  "city": "taif",
+  "kind": "hotel",
+  "ours_name": "منتجع الغزال",
+  "query": "Gazella Resort Taif",
+  "score": 0.93,
+  "km": 0.0,
+  "google": {
+   "kind": "hotel",
+   "name": "Gazelle Resort",
+   "place_id": "ChIJ7XgCJW2V6RURC-azn-UWQK8",
+   "data_id": "0x15e9956d250278ed:0xaf4016e59fb3e60b",
+   "latlng": [
+    21.0594358,
+    40.3367231
+   ],
+   "rating": 4.2,
+   "reviews": 5685,
+   "price": "$156",
+   "type": "Hotel",
+   "address": "طريق الشفا الدائري, Taif 26752",
+   "hours": null,
+   "open_state": null,
+   "website": "https://www.almosafer.com/ar/hotel/details/atg/%D9%81%D9%86%D8%AF%D9%82-%D8%BA%D8%B2%D8%A7%D9%84-%D8%A7%D9%84%D8%B4%D9%81%D8%A7-3221897?lang=ar",
+   "phone": "9200 32364",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeERy0mXCuXgKmXsOXuf3HLIeJOWfD3kl7iEZpTtSGMqaIobvz50ZMkZ1NAMIRSFF_Bcw9IpGV0yypCNuQa9f6V8fzpB_L9MS-P3bqbRz5ZicivcRbgByzUk5m6zYzn93_T8a-WTtn5RMw=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "taif-h03": {
+  "city": "taif",
+  "kind": "hotel",
+  "ours_name": "مريديان الهدا",
+  "query": "Le Meridien Al Hada Taif",
+  "score": 0.94,
+  "km": 0.0,
+  "google": {
+   "kind": "hotel",
+   "name": "Le Méridien Al Hada",
+   "place_id": "ChIJxS74ylmJ6RURsnjf6eFNIRQ",
+   "data_id": "0x15e98959caf82ec5:0x14214de1e9df78b2",
+   "latlng": [
+    21.359361,
+    40.2749525
+   ],
+   "rating": 3.6,
+   "reviews": 4238,
+   "price": null,
+   "type": [
+    "Hotel"
+   ],
+   "address": "Alhada Ring Rd, Taif 26794",
+   "hours": null,
+   "open_state": "Permanently closed",
+   "website": "https://www.marriott.com/en-us/hotels/tifmd-le-meridien-al-hada/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
+   "phone": "012 754 1400",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe3SV6wrE-EjgnC1UuOEJtmS5fh6ZYkC182_SzFYMGaZ-d8jzNMACz9bR9679hnXbq-ameeaLN1oY4uBCHNC_sIvt6MGUkbOIvugrH3H-3OScZtwMqufyZbpXqdFW9aKU__ER8Y=w1000-h1000-c-n",
+   "permanently_closed": true
+  }
+ },
+ "taif-h04": {
+  "city": "taif",
+  "kind": "hotel",
+  "ours_name": "Ramada Al Hada",
+  "query": "Ramada Al Hada Taif",
+  "score": 0.95,
+  "km": 0.04,
+  "google": {
+   "kind": "hotel",
+   "name": "Ramada by Wyndham Al Hada",
+   "place_id": "ChIJW2z-aKf16RURsxDnsDxhcpI",
+   "data_id": "0x15e9f5a768fe6c5b:0x9272613cb0e710b3",
+   "latlng": [
+    21.364233,
+    40.2678413
+   ],
+   "rating": 3.7,
+   "reviews": 3893,
+   "price": "CLOSED",
+   "type": "Hotel",
+   "address": "Taif 26794",
+   "hours": "Permanently closed",
+   "open_state": "Permanently closed",
+   "website": "https://www.wyndhamhotels.com/ramada/taif-saudi-arabia/ramada-al-hada-hotel-and-suites/overview?CID=LC:RA::GGL:RIO:National:16041&iata=00093796",
+   "phone": null,
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLei6zqA_-SURNGUk5pb5Q7Y-gN2trRaweZfroObFC2i6VH9dwo6fwHZONAy5mfE5wIlioTfS8LHJU2xzZ9xr3z0du2ZzVgwTphiVp5FOxYVp6Ub22Z1VAYa94y5_V3yJZWtUUl6=w1000-h1000-c-n",
+   "permanently_closed": true
+  }
+ },
+ "taif-h06": {
+  "city": "taif",
+  "kind": "hotel",
+  "ours_name": "فندق لافندر",
+  "query": "Lavender Hotel Taif",
+  "score": 0.95,
+  "km": 0.01,
+  "google": {
+   "kind": "hotel",
+   "name": "لافندر للشقق المخدومة",
+   "place_id": "ChIJF3pALRyJ6RURkpHQc_f_51U",
+   "data_id": "0x15e9891c2d407a17:0x55e7fff773d09192",
+   "latlng": [
+    21.2828125,
+    40.4403125
+   ],
+   "rating": 4,
+   "reviews": 1466,
+   "price": null,
+   "type": [
+    "Serviced apartment"
+   ],
+   "address": "Unnamed Road, Alqutbiyyah, Taif 26523",
+   "hours": null,
+   "open_state": null,
+   "website": "https://instagram.com/lvhotel1?igshid=w1gk0bxl9agc",
+   "phone": "012 732 7070",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcPB55OHEdet5mfwvXnujCNpNaC-BGLu5XMcLBOVqUUZUhckgTQ_VrUC835yl2WMlXwCY8oGGSFJy4PuPPsuCQ0Z4N8iUEa6sRY0m97DUs8MA9yUqU92dnSY9acSJj2DSgvwnxU=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "node-4125369689": {
+  "city": "jeddah",
+  "kind": "restaurant",
+  "ours_name": "Bakso Mang Oedin Indonesian Restaurant",
+  "query": "area search",
+  "score": 0.74,
+  "km": 0.15,
+  "google": {
+   "kind": "restaurant",
+   "name": "BAKSO MANG OEDIN",
+   "place_id": "ChIJZctjFRHPwxURPA5MMEj7hEU",
+   "data_id": "0x15c3cf111563cb65:0x4584fb48304c0e3c",
+   "latlng": [
+    21.4866666,
+    39.183098799999996
+   ],
+   "rating": 4.3,
+   "reviews": 2533,
+   "price": null,
+   "type": "Restaurant",
+   "address": "Corniche commercial center, Baishin, Historic Jeddah, Jeddah 22233",
+   "hours": {
+    "thursday": "10 AM–11 PM",
+    "friday": "10 AM–11 PM",
+    "saturday": "10 AM–11 PM",
+    "sunday": "10 AM–11 PM",
+    "monday": "10 AM–11 PM",
+    "tuesday": "10 AM–11 PM",
+    "wednesday": "10 AM–11 PM"
+   },
+   "open_state": "Closed · Opens 10 AM",
+   "website": null,
+   "phone": "053 489 7517",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcb2k7iDRg_iym4e1h4Y4BoR9YW9yYcK4ncrMLTzkuJ8An3ArXixxrSIe66nMcpQHeZo-3JLz0wr8hbStj1tTZWqJ4VA-2RiYZyluw3Cbj6gkwFxpmGiDesZ4QRCcwF5b7Fv0k=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "node-7273939888": {
+  "city": "jeddah",
+  "kind": "restaurant",
+  "ours_name": "Wong Solo (Indonesian Food)",
+  "query": "area search",
+  "score": 0.6,
+  "km": 0.12,
+  "google": {
+   "kind": "restaurant",
+   "name": "House Of Indonesia Jeddah Restaurant",
+   "place_id": "ChIJu6yWG_fPwxURmfF6xfpvQZg",
+   "data_id": "0x15c3cff71b96acbb:0x98416ffac57af199",
+   "latlng": [
+    21.4858287,
+    39.1819147
+   ],
+   "rating": 4.5,
+   "reviews": 64,
+   "price": null,
+   "type": "Restaurant",
+   "address": "Baishin Branch, Historic Jeddah, Corniche Comercial Center, Jeddah 22233",
+   "hours": {
+    "thursday": "11 AM–10 PM",
+    "friday": "11 AM–10 PM",
+    "saturday": "11 AM–10 PM",
+    "sunday": "11 AM–10 PM",
+    "monday": "11 AM–10 PM",
+    "tuesday": "11 AM–10 PM",
+    "wednesday": "11 AM–10 PM"
+   },
+   "open_state": "Closed · Opens 11 AM",
+   "website": null,
+   "phone": "057 591 6182",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfOit48gTYsRyJqIhGEOoEj8CG9AALCiq2ROXfRBlfaJCqkMaUac23wXTBG1BPT1tDVOKhzni2IQnH5dWCrYfJkZ2xs6ZcocG0VtNkLRj6VdfJRdp1HpJzEYAuYnwtvatye6rvPZTL7ybs=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "node-12820819301": {
+  "city": "jeddah",
+  "kind": "restaurant",
+  "ours_name": "باعشن للاسماك،جدة مطعم",
+  "query": "area search",
+  "score": 1.0,
+  "km": 0.01,
+  "google": {
+   "kind": "restaurant",
+   "name": "Ba’eshen Seafood",
+   "place_id": "ChIJgzFNWBDPwxUR8RJvjjybMKI",
+   "data_id": "0x15c3cf10584d3183:0xa2309b3c8e6f12f1",
+   "latlng": [
+    21.487078399999998,
+    39.1840589
+   ],
+   "rating": 4.3,
+   "reviews": 6560,
+   "price": null,
+   "type": "Seafood restaurant",
+   "address": "F5PM+RJ, Historic Jeddah, Jeddah 22233",
+   "hours": {
+    "thursday": "12:15–11 PM",
+    "friday": "1–11 PM",
+    "saturday": "12:15–11 PM",
+    "sunday": "12:15–11 PM",
+    "monday": "12:15–11 PM",
+    "tuesday": "12:15–11 PM",
+    "wednesday": "12:15–11 PM"
+   },
+   "open_state": "Closed · Opens 12:15 PM",
+   "website": "https://instagram.com/baeshenfishrestaurant.sa?igshid=YmMyMTA2M2Y=",
+   "phone": "050 367 4710",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdrhkjlr8uKEA5pLwgitgXRLDtO7bTyQ5rRUF_9hJ6fsYcR1SL6JVq_6BxGJQbLOvORuQ4htQKVEo17DN0dGcDQMAxBh7I8mzgOLDq6AiAcViVKymIYZgr9GLOjkAQdQ8QBjGmET-Fay0sX=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "node-3633006247": {
+  "city": "jeddah",
+  "kind": "restaurant",
+  "ours_name": "Garuda",
+  "query": "area search",
+  "score": 1.0,
+  "km": 0.02,
+  "google": {
+   "kind": "restaurant",
+   "name": "Garuda Restaurant",
+   "place_id": "ChIJB4PtHhHPwxUR_yDvm5P8qIY",
+   "data_id": "0x15c3cf111eed8307:0x86a8fc939bef20ff",
+   "latlng": [
+    21.4861419,
+    39.183076199999995
+   ],
+   "rating": 4.2,
+   "reviews": 469,
+   "price": null,
+   "type": "Indonesian restaurant",
+   "address": "شارع الملك عبدالعزيز, Historic Jeddah, Jeddah 22233",
+   "hours": {
+    "thursday": "11 AM–11 PM",
+    "friday": "11 AM–11 PM",
+    "saturday": "11 AM–11 PM",
+    "sunday": "11 AM–11 PM",
+    "monday": "11 AM–11 PM",
+    "tuesday": "11 AM–11 PM",
+    "wednesday": "11 AM–11 PM"
+   },
+   "open_state": "Closed · Opens 11 AM",
+   "website": null,
+   "phone": "053 295 8642",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfn61ap6zhiAjpD4CMtTTg8M84e29uhjnzFv9Q9zEN9H6EzIKKyHLdBS5rW3HC2oVNtF77srdt3pIppkQ7ebfpBRgvV6vfF3a3BHepkXZHnd9Tah-6dmvlA-A-neeDAtcItEXTx=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "node-11824031969": {
+  "city": "jeddah",
+  "kind": "cafe",
+  "ours_name": "Divan Cafe",
+  "query": "area search",
+  "score": 0.95,
+  "km": 0.03,
+  "google": {
+   "kind": "restaurant",
+   "name": "Divan's Memories Cafe",
+   "place_id": "ChIJf2ZB2RbPwxURxqcsgcmo_k4",
+   "data_id": "0x15c3cf16d941667f:0x4efea8c9812ca7c6",
+   "latlng": [
+    21.4838588,
+    39.1834342
+   ],
+   "rating": 3.9,
+   "reviews": 149,
+   "price": null,
+   "type": "Cafe",
+   "address": "Historic Jeddah, Jeddah 22233",
+   "hours": {
+    "thursday": "8 AM–11:15 PM",
+    "friday": "4–11:15 PM",
+    "saturday": "8 AM–11:15 PM",
+    "sunday": "8 AM–11:15 PM",
+    "monday": "8 AM–11:15 PM",
+    "tuesday": "8 AM–11:15 PM",
+    "wednesday": "8 AM–11:15 PM"
+   },
+   "open_state": "Closed · Opens 8 AM",
+   "website": null,
+   "phone": "054 545 2729",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf9_eWlKOCUA69Mue22taJq9QQC03il1FNn2M7kK10BMhtL58LYtTd140pUcb3HbW8rtQM9XC2l4p3jHVRKPIBQXKWIasvOuGpwg4khMlkm-UMXexUiYr-oef4ZXOgK70s47l8e=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "way-1268328374": {
+  "city": "jeddah",
+  "kind": "cafe",
+  "ours_name": "Gateway Coffee",
+  "query": "area search",
+  "score": 0.95,
+  "km": 0.01,
+  "google": {
+   "kind": "restaurant",
+   "name": "Gateway Coffee | بوابة القهوة",
+   "place_id": "ChIJt7dngLvPwxURH9pn3qUlEpw",
+   "data_id": "0x15c3cfbb8067b7b7:0x9c1225a5de67da1f",
+   "latlng": [
+    21.4835444,
+    39.186708599999996
+   ],
+   "rating": 4.4,
+   "reviews": 912,
+   "price": null,
+   "type": "Coffee shop",
+   "address": "3165-3181 Souq Al Alawi, Historic Jeddah, Jeddah 22236",
+   "hours": {
+    "thursday": "Open 24 hours",
+    "friday": "Open 24 hours",
+    "saturday": "Open 24 hours",
+    "sunday": "Open 24 hours",
+    "monday": "Open 24 hours",
+    "tuesday": "Open 24 hours",
+    "wednesday": "Open 24 hours"
+   },
+   "open_state": "Open 24 hours",
+   "website": null,
+   "phone": "055 104 8675",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdUwrn5Vl_dG5Sg92up0TxJjl_bVahbR5pBlm-Adk5vLiTaD13BduBCgcbAe7QH3buPSqwJ8uytNhguJgdLdHGCL-_MIhePk_HLozavmPXVW4mAAufZn1PW5-pJA186ifSLkFLOgeD5Qr7A=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "node-6937699686": {
+  "city": "jeddah",
+  "kind": "cafe",
+  "ours_name": "Bufia al Badid",
+  "query": "area search",
+  "score": 0.6,
+  "km": 0.21,
+  "google": {
+   "kind": "restaurant",
+   "name": "Sobia.Bar",
+   "place_id": "ChIJc1oK74LPwxUR_rgKlaCA4i8",
+   "data_id": "0x15c3cf82ef0a5a73:0x2fe280a0950ab8fe",
+   "latlng": [
+    21.4848254,
+    39.187297
+   ],
+   "rating": 4.5,
+   "reviews": 275,
+   "price": null,
+   "type": "Coffee shop",
+   "address": "6890 Barhat Amru Ibn Hilal, Al Balad District, 3192, Jeddah 22236",
+   "hours": {
+    "thursday": "12–11 PM",
+    "friday": "3–11 PM",
+    "saturday": "12–11 PM",
+    "sunday": "12–11 PM",
+    "monday": "12–11 PM",
+    "tuesday": "12–11 PM",
+    "wednesday": "12–11 PM"
+   },
+   "open_state": "Closed · Opens 12 PM",
+   "website": "https://instagram.com/sobia.bar?utm_medium=copy_link",
+   "phone": "050 564 9740",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd7uFBc9UhURRxmQeCZmtT0CrEtKFDdpKmzkToff8VDwt6gE-5lClgzjBCxfGcBg6bWGRCnULUcAmY9fT8z1AZfOVyIfCuratqMtarkZisIRb7vnFljo9xGoCcXTb9FpK4H73zS=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "node-4225656789": {
+  "city": "jeddah",
+  "kind": "restaurant",
+  "ours_name": "shakura fish restaurant",
+  "query": "area search",
+  "score": 0.64,
+  "km": 0.25,
+  "google": {
+   "kind": "restaurant",
+   "name": "Saedi Fish Restaurant",
+   "place_id": "ChIJjc2BsGLFwxUR8OctnGtwyr8",
+   "data_id": "0x15c3c562b081cd8d:0xbfca706b9c2de7f0",
+   "latlng": [
+    21.517930399999997,
+    39.1536494
+   ],
+   "rating": 3.8,
+   "reviews": 10669,
+   "price": null,
+   "type": "Seafood restaurant",
+   "address": "2128 Al Kurnaysh Br Rd, Al-Hamra'a, 7281, Jeddah 23212",
+   "hours": {
+    "thursday": "1 PM–2 AM",
+    "friday": "1 PM–2 AM",
+    "saturday": "1 PM–2 AM",
+    "sunday": "1 PM–2 AM",
+    "monday": "1 PM–2 AM",
+    "tuesday": "1 PM–2 AM",
+    "wednesday": "1 PM–2 AM"
+   },
+   "open_state": "Closed · Opens 1 PM",
+   "website": null,
+   "phone": "055 503 6346",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcvTXerHXxf5_mtUEhCUK9sO84vs2jzO33Bfc8U_KqwMrYHZw1A7GZSg7TKGkX3AxMZ-BHS0DxdkYxppMIQ29arIaPNvTImq9Dj4mpXt4LzrnLAU9MZ8xPqZOSrdKg0BElf33u3mA=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "node-3633015025": {
+  "city": "jeddah",
+  "kind": "restaurant",
+  "ours_name": "Spears",
+  "query": "area search",
+  "score": 1.0,
+  "km": 0.08,
+  "google": {
+   "kind": "restaurant",
+   "name": "Spears Restaurant",
+   "place_id": "ChIJOQNz7ofPwxURpz0hgBpRoSQ",
+   "data_id": "0x15c3cf87ee730339:0x24a1511a80213da7",
+   "latlng": [
+    21.51607,
+    39.155115599999995
+   ],
+   "rating": 4.1,
+   "reviews": 620,
+   "price": null,
+   "type": "Brazilian restaurant",
+   "address": "Al Kurnaysh Br Rd, Al-Hamra'a, Jeddah 23212",
+   "hours": {
+    "thursday": "6 PM–12 AM",
+    "friday": "1–4 PM, 7 PM–12 AM",
+    "saturday": "Closed",
+    "sunday": "Closed",
+    "monday": "Closed",
+    "tuesday": "Closed",
+    "wednesday": "Closed"
+   },
+   "open_state": "Closed · Opens 6 PM",
+   "website": "https://www.ihg.com/intercontinental/hotels/us/en/jeddah/jedha/hoteldetail/dining",
+   "phone": "012 229 5555",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeClXaclliXt06CQZll9lPAvJEokLeN1n6EX4iHMiQH2XVxvzCpXsx6gF6XvjAQJWDr_T1Vs06z35FJOexsW-JIokVR3Pw8d1IJuoBAROd1Gh0PCfBDqOA2i0OgPOEzm2SVMv8x=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "node-3051809243": {
+  "city": "jeddah",
+  "kind": "restaurant",
+  "ours_name": "Sakura",
+  "query": "area search",
+  "score": 0.95,
+  "km": 0.05,
+  "google": {
+   "kind": "restaurant",
+   "name": "Sakura Japanese Restaurant",
+   "place_id": "ChIJg-2NTADPwxURxhfLE_Kmrbc",
+   "data_id": "0x15c3cf004c8ded83:0xb7ada6f213cb17c6",
+   "latlng": [
+    21.5167003,
+    39.155678
+   ],
+   "rating": 4.6,
+   "reviews": 170,
+   "price": null,
+   "type": "Japanese restaurant",
+   "address": "P.O.Box, 10924 Al Mansourah, Al-Hamra'a, Jeddah 21443",
+   "hours": {
+    "thursday": "1–11:30 PM",
+    "friday": "1–11:30 PM",
+    "saturday": "1–11:30 PM",
+    "sunday": "1–4 PM, 7–11:30 PM",
+    "monday": "1–4 PM, 7–11:30 PM",
+    "tuesday": "1–4 PM, 7–11:30 PM",
+    "wednesday": "1–4 PM, 7–11:30 PM"
+   },
+   "open_state": "Closed · Opens 1 PM",
+   "website": null,
+   "phone": "055 289 3752",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdB6-QWWmQYICG1Hz854h8un8vjhaNaOfquAJACCPxquesf-JwP8FHr4sll7WsuorWF75HoCEZ4efX0LV_FzmIBIkQ3lgaB5PDBxdjxM0MKOk8GZsXORcyxZByCAIfbvvmbuEQM5JnjDoJD=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "node-3051815253": {
+  "city": "jeddah",
+  "kind": "restaurant",
+  "ours_name": "Brasa de Brazil",
+  "query": "area search",
+  "score": 1.0,
+  "km": 0.0,
+  "google": {
+   "kind": "restaurant",
+   "name": "Brasa de Brazil Jeddah",
+   "place_id": "ChIJZfD4_5HPwxURuEXXtQg2C0Y",
+   "data_id": "0x15c3cf91fff8f065:0x460b3608b5d745b8",
+   "latlng": [
+    21.519319,
+    39.164575899999996
+   ],
+   "rating": 4.3,
+   "reviews": 9661,
+   "price": null,
+   "type": "Brazilian restaurant",
+   "address": "Al-Hamra'a, شارع الأندلس، حي, Jeddah",
+   "hours": {
+    "thursday": "12 PM–1 AM",
+    "friday": "12 PM–1 AM",
+    "saturday": "12 PM–12 AM",
+    "sunday": "12 PM–12 AM",
+    "monday": "12 PM–12 AM",
+    "tuesday": "12 PM–12 AM",
+    "wednesday": "12 PM–12 AM"
+   },
+   "open_state": "Closed · Opens 12 PM",
+   "website": "https://www.brasadebrazil.com/OneLink/",
+   "phone": "056 043 2730",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfDElwp1l_RWHOea11DUShke-N9xunM0V5aJvXarRR0A2u5jDvJWXybSfDAMqR2sqimYCmXTzYONBMdbPGQo_ANHdRjKynGFe53Leqz9ip_hLZOjVTXPheilAqAB7Q6oR1BDF_S=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "node-10596350818": {
+  "city": "jeddah",
+  "kind": "restaurant",
+  "ours_name": "The Waterfront Kitchen",
+  "query": "area search",
+  "score": 1.0,
+  "km": 0.04,
+  "google": {
+   "kind": "restaurant",
+   "name": "The Waterfront Kitchen",
+   "place_id": "ChIJMyE4exLbwxUR3GtpLAERNRM",
+   "data_id": "0x15c3db127b382133:0x133511012c696bdc",
+   "latlng": [
+    21.6227073,
+    39.108001699999996
+   ],
+   "rating": 4.9,
+   "reviews": 1301,
+   "price": null,
+   "type": "Buffet restaurant",
+   "address": "3rd Floor, Ash Shati, Corniche Road, Jeddah",
+   "hours": {
+    "thursday": "7–11:30 AM, 1–4 PM",
+    "friday": "7–11:30 AM, 1–4 PM",
+    "saturday": "7–11:30 AM, 1–4 PM",
+    "sunday": "7–11:30 AM, 1–4 PM",
+    "monday": "7–11:30 AM, 1–4 PM",
+    "tuesday": "7–11:30 AM, 1–4 PM",
+    "wednesday": "7–11:30 AM, 1–4 PM"
+   },
+   "open_state": "Closed · Opens 7 AM",
+   "website": "https://www.thewaterfrontkitchen.com/",
+   "phone": "800 440 8888",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdGJuHknlK38RLFlNs_sO13wOkCCBpJcpfk1vqrU-QuI2vYEYbgNRxezZXeU8Iyzotv5_RI6dhNpJ-e0UiXlPAoSLRxT1mgNVotyYPTAuYdDixBUiWDDj_t-TJPpFMzsvKyt_IIAg=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "node-3794547257": {
+  "city": "jeddah",
+  "kind": "restaurant",
+  "ours_name": "Sushi Yoshi",
+  "query": "area search",
+  "score": 1.0,
+  "km": 0.01,
+  "google": {
+   "kind": "restaurant",
+   "name": "Sushi Yoshi",
+   "place_id": "ChIJv9s8BrbbwxURHJfAvM5JGug",
+   "data_id": "0x15c3dbb6063cdbbf:0xe81a49cebcc0971c",
+   "latlng": [
+    21.6153968,
+    39.108121
+   ],
+   "rating": 4.3,
+   "reviews": 168,
+   "price": null,
+   "type": "Sushi restaurant",
+   "address": "Corniche, Jeddah 23512",
+   "hours": {
+    "thursday": "1 PM–1 AM",
+    "friday": "1 PM–1 AM",
+    "saturday": "1 PM–12 AM",
+    "sunday": "1 PM–12 AM",
+    "monday": "1 PM–12 AM",
+    "tuesday": "1 PM–12 AM",
+    "wednesday": "1 PM–12 AM"
+   },
+   "open_state": "Closed · Opens 1 PM",
+   "website": null,
+   "phone": "9200 08506",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeAMiPk8KBlX04LZPlBo8wBXTkNh3ZwtFe4iaduY3SVQqJKORmX9P6mKGsxNY7zP9oBcBRY99dCYZpOBIaCyUJvTloYj9kXWqXnHSU896N1gW7b7i8_Z0_L1-jWUYZbAXckZbqoYg=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "node-5468607323": {
+  "city": "jeddah",
+  "kind": "cafe",
+  "ours_name": "SARA",
+  "query": "area search",
+  "score": 1.0,
+  "km": 0.01,
+  "google": {
+   "kind": "restaurant",
+   "name": "Sara Cafe",
+   "place_id": "ChIJNy0S0FnawxURDs-kKS1iGP8",
+   "data_id": "0x15c3da59d0122d37:0xff18622d29a4cf0e",
+   "latlng": [
+    21.598483899999998,
+    39.1237681
+   ],
+   "rating": 4.3,
+   "reviews": 1632,
+   "price": null,
+   "type": "Coffee shop",
+   "address": "Al Batarji Branch, Al Zahra, Jeddah 21512",
+   "hours": {
+    "thursday": "7 AM–11 PM",
+    "friday": "7 AM–11 PM",
+    "saturday": "7 AM–11 PM",
+    "sunday": "7 AM–11 PM",
+    "monday": "7 AM–11 PM",
+    "tuesday": "7 AM–11 PM",
+    "wednesday": "7 AM–11 PM"
+   },
+   "open_state": "Closed · Opens 7 AM",
+   "website": "https://www.instagram.com/saracafesa?igsh=NHllOXA3aTM2dDgy",
+   "phone": "056 462 0992",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc800J4k7pKD-DwhIKaX1qHpKxREjcbD79UIZ4OyAS8A2QHMhTG723yANXZ24IAqHxVLyklvRD3sRM0hzogvlc1Goc_9qJvlOgCA62hj-l1mi58Dex3CJZZRaZ8bXU_6GkogjFM=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "node-12050622471": {
+  "city": "jeddah",
+  "kind": "cafe",
+  "ours_name": "كيمس",
+  "query": "area search",
+  "score": 1.0,
+  "km": 0.0,
+  "google": {
+   "kind": "restaurant",
+   "name": "كيمس",
+   "place_id": "ChIJtz3CxUvbwxURzM-BWTs5Tw0",
+   "data_id": "0x15c3db4bc5c23db7:0xd4f393b5981cfcc",
+   "latlng": [
+    21.6043254,
+    39.1074463
+   ],
+   "rating": 4.2,
+   "reviews": 2027,
+   "price": null,
+   "type": "Cafe",
+   "address": "J444+4V, Al Kurnaysh Br Rd, Ash Shati, Jeddah 23511",
+   "hours": {
+    "thursday": "Open 24 hours",
+    "friday": "Open 24 hours",
+    "saturday": "Open 24 hours",
+    "sunday": "Open 24 hours",
+    "monday": "Open 24 hours",
+    "tuesday": "Open 24 hours",
+    "wednesday": "Open 24 hours"
+   },
+   "open_state": "Open 24 hours",
+   "website": null,
+   "phone": "054 407 8266",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdaRoBdT99Xoc9LGnjdh9vLnLGrs_2_8-3UpTJJ0ga-O15y1jj75Ir_n9bYbH6zOC1z8kZDYt7-FtmmgV4QrfoHPJdrrK_4xZz7n-sNLfmKp0yEF_ANS7KFsiyZhN0rKFmRlzp-Fw=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "node-13760359501": {
+  "city": "jeddah",
+  "kind": "restaurant",
+  "ours_name": "Lazy Cat",
+  "query": "area search",
+  "score": 1.0,
+  "km": 0.02,
+  "google": {
+   "kind": "restaurant",
+   "name": "Lazy Cat Jeddah",
+   "place_id": "ChIJHW4cts_bwxURMtDXfyQ88_c",
+   "data_id": "0x15c3dbcfb61c6e1d:0xf7f33c247fd7d032",
+   "latlng": [
+    21.5729312,
+    39.1482974
+   ],
+   "rating": 4.6,
+   "reviews": 7008,
+   "price": null,
+   "type": "Breakfast restaurant",
+   "address": "21, 5729506,39.1483245, Abdul Maqsud Khojah. Al Rawdah, Jeddah",
+   "hours": {
+    "thursday": "7 AM–4 PM",
+    "friday": "7 AM–4 PM",
+    "saturday": "7 AM–4 PM",
+    "sunday": "7 AM–4 PM",
+    "monday": "7 AM–4 PM",
+    "tuesday": "7 AM–4 PM",
+    "wednesday": "7 AM–4 PM"
+   },
+   "open_state": "Closed · Opens 7 AM",
+   "website": "https://www.eatlazycat.com/en-sa/home",
+   "phone": "053 505 5201",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf7suzR1dnIa2JFScji1zKlExU0ImqBTVzNDmbuDaYNYIWiN1fD6OAK2Jti3w128bm-24G0gGity1BtnJE8LjNY4DziSKs3z5m2ZTqdTLHe0efPCZVly5IMake1v5eXg8eSHSMB9ccPEaQC=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "node-13500782757": {
+  "city": "jeddah",
+  "kind": "cafe",
+  "ours_name": "Enjoy",
+  "query": "area search",
+  "score": 0.95,
+  "km": 0.02,
+  "google": {
+   "kind": "restaurant",
+   "name": "Enjoy cafe | Al-Rawda",
+   "place_id": "ChIJTwTDSgDRwxURAVwtj_b_U48",
+   "data_id": "0x15c3d1004ac3044f:0x8f53fff68f2d5c01",
+   "latlng": [
+    21.5751736,
+    39.1575683
+   ],
+   "rating": 4.7,
+   "reviews": 127,
+   "price": null,
+   "type": "Coffee shop",
+   "address": "Ar Rawdah, Jeddah 23434",
+   "hours": {
+    "thursday": "6 AM–4 AM",
+    "friday": "6 AM–4 AM",
+    "saturday": "6 AM–4 AM",
+    "sunday": "6 AM–4 AM",
+    "monday": "6 AM–4 AM",
+    "tuesday": "6 AM–4 AM",
+    "wednesday": "6 AM–4 AM"
+   },
+   "open_state": "Closed · Opens 6 AM",
+   "website": null,
+   "phone": "056 749 5196",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdE2L9rgfjqnBoSvSzYie-qWtfFEQZdoHU53sdu92IvEUL32_isaRx5onzeOoR4cNL2REVcuLVWu_Mj0BfcoT-rxUwB2Sa7ChrqHql79KvaVuNtJSi-3K3HiDiC1ZKNHZEzHItFU_QT_MBO=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ }
+}

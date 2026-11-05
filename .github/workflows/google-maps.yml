@@ -6,6 +6,7 @@
 #   {"city": "abha", "test": true}                      3 searches: restaurants, cafes, hotels
 #   {"city": "abha", "pages": 3, "arabic_pages": 1}     full pass for one city
 #   {"runs": [{...}, {...}]}                            several runs in one go
+#   {"fill": "attractions"}                             one name search per place still without a photo
 name: Google Maps via SerpApi
 
 on:
@@ -40,6 +41,11 @@ jobs:
           if not os.environ.get("SERPAPI_API_KEY"):
               sys.exit("FAILED: the repository secret SERPAPI_API_KEY is missing")
           for run in spec.get("runs", [spec]):
+              if run.get("fill"):
+                  args = ["python", "-m", "collect.google_maps_serp", "--fill", run["fill"]]
+                  r = subprocess.run(args, capture_output=True, text=True)
+                  print(r.stdout + r.stderr[-3000:]); print("exit", r.returncode)
+                  continue
               args = ["python", "-m", "collect.google_maps_serp", "--city", run["city"]]
               if run.get("test"):
                   args.append("--test")
@@ -57,5 +63,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
           git add data/raw/google_maps_*.json data/raw/google_maps_last_run.txt || true
-          git diff --cached --quiet || git commit -m "Google Maps results: $(python -c 'import json;s=json.load(open(".github/maps-run.json"));print(", ".join(r["city"] for r in s.get("runs",[s])))')"
+          git diff --cached --quiet || git commit -m "Google Maps results: $(python -c 'import json;s=json.load(open(".github/maps-run.json"));print(", ".join(r.get("city") or "fill " + r["fill"] for r in s.get("runs",[s])))')"
           git push
