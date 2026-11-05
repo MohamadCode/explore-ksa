@@ -1,1 +1,1 @@
-{"runs": [{"city": "jeddah", "pages": 3, "arabic_pages": 1, "kinds": ["restaurant", "cafe", "hotel"]}, {"city": "jeddah", "pages": 1, "kinds": ["attraction"]}]}
+{"runs": [{"fill": "attractions"}, {"fill": "hotels"}]}

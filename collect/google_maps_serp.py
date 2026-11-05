@@ -410,7 +410,7 @@ def export(slug: str) -> dict:
     rep = json.loads((RAW / f"google_maps_{slug}.json").read_text(encoding="utf-8"))
     names, rv = titles(_cache()), review()
     enrich = json.loads(ENRICH.read_text(encoding="utf-8")) if ENRICH.exists() else {}
-    enrich = {k: v for k, v in enrich.items() if v.get("city") != slug}
+    enrich = {k: v for k, v in enrich.items() if v.get("city") != slug or v.get("from") == "fill"}
     for k in rep["kinds"].values():
         for m in k["matched"]:
             g = m["google"]
@@ -461,9 +461,90 @@ def export(slug: str) -> dict:
     ENRICH.write_text(json.dumps(dict(sorted(enrich.items())), ensure_ascii=False, indent=1), encoding="utf-8")
     return {k: len(v) for k, v in picked.items()} | {"enriched": sum(1 for v in enrich.values() if v.get("city") == slug)}
 
+
+# ---------------------------------------------------------------- fill photos for places still without one
+FILL = RAW / "google_maps_fill.json"
+CHAINS = ["البيك", "albaik", "al baik", "كودو", "kudu", "الرومانسية", "romansiah", "بارنز", "barn", "مايسترو",
+          "maestro", "هاف مليون", "half million", "د. كيف", "dr.cafe", "dr. cafe", "شاورمر", "shawarmer",
+          "برو 92", "brew92", "brew 92", "الطازج", "tazaj", "كامل ستيب", "camel step"]
+FILL_KM = {"attraction": 3.0, "hotel": 1.0, "restaurant": 0.3, "cafe": 0.3}
+
+
+def site_rows() -> list[dict]:
+    """Every place as the site shows it (static/data.js), with our seed id and kind."""
+    t = (ROOT / "static" / "data.js").read_text(encoding="utf-8")
+    d = json.loads(t[t.index("=") + 1:].rstrip().rstrip(";"))
+    out = [{**a, "kind": "attraction", "sid": a["id"]} for a in d["attractions"]]
+    out += [{**h, "kind": "hotel", "sid": h["id"][2:]} for h in d["hotels"]]
+    out += [{**r, "sid": r["id"][2:]} for r in d["restaurants"]]
+    return out
+
+
+def is_chain(x: dict) -> bool:
+    blob = f"{x.get('name') or ''} {x.get('name_ar') or ''}".lower()
+    return any(w in blob for w in CHAINS)
+
+
+def fill_targets(what: str) -> list[dict]:
+    rows = [x for x in site_rows() if not x.get("photo_url") and not is_chain(x)]
+    if what == "attractions":
+        return [x for x in rows if x["kind"] == "attraction"]
+    if what == "hotels":
+        return [x for x in rows if x["kind"] == "hotel"]
+    raise SystemExit(f"unknown --fill {what}")
+
+
+def fill(what: str) -> dict:
+    """One Google Maps search per place, by its own name near its own pin. Only photo, rating and hours are
+    taken: the pin stays ours, because a single-name search is weaker evidence than the city-wide match."""
+    load_env()
+    cities = {c["slug"]: c for c in json.loads((SEED / "cities.json").read_text(encoding="utf-8"))}
+    cache, used = _cache(), []
+    done = json.loads(FILL.read_text(encoding="utf-8")) if FILL.exists() else {}
+    for x in fill_targets(what):
+        city = cities[x["city"]]
+        q = f"{x.get('name') or x.get('name_ar')} {city['name_en']}"
+        data = fetch({"engine": "google_maps", "type": "search", "q": q, "ll": f"@{x['lat']},{x['lng']},15z",
+                      "hl": "en", "gl": "sa"}, cache, used)
+        raw = ([data["place_results"]] if data.get("place_results") else []) + (data.get("local_results") or [])
+        best = None
+        for r in raw[:10]:
+            g = norm(r, x["kind"])
+            if not g["latlng"] or not g["latlng"][0] or not g.get("thumbnail"):
+                continue
+            s = score([x.get("name"), x.get("name_ar")], g["name"] or "")
+            km = haversine_km([x["lat"], x["lng"]], g["latlng"])
+            if s >= 0.6 and km <= FILL_KM.get(x["kind"], 1.0) and (not best or s > best[0]):
+                best = (s, km, g)
+        done[x["sid"]] = {"city": x["city"], "kind": x["kind"], "ours_name": x.get("name_ar") or x.get("name"), "query": q,
+                          **({"score": best[0], "km": round(best[1], 2), "google": best[2]} if best else {"found": False})}
+    FILL.write_text(json.dumps(done, ensure_ascii=False, indent=1), encoding="utf-8")
+    hit = sum(1 for v in done.values() if v.get("google") and v["kind"] in (("attraction",) if what == "attractions" else ("hotel",)))
+    return {"searches_used_now": len(used), "with_photo_now": hit, "targets": len(fill_targets(what))}
+
+
+def merge_fill() -> int:
+    """Accepted fill results -> google_maps_enrich.json (photo, rating, hours; never the pin)."""
+    if not FILL.exists():
+        return 0
+    rv = review()
+    enrich = json.loads(ENRICH.read_text(encoding="utf-8")) if ENRICH.exists() else {}
+    n = 0
+    for sid, v in json.loads(FILL.read_text(encoding="utf-8")).items():
+        if not v.get("google") or sid in rv["reject"] or v["google"]["place_id"] in rv["skip"]:
+            continue
+        if sid in enrich and enrich[sid].get("from") != "fill":
+            continue
+        enrich[sid] = {"city": v["city"], "from": "fill", **google_fields(v["google"])}
+        n += 1
+    ENRICH.write_text(json.dumps(dict(sorted(enrich.items())), ensure_ascii=False, indent=1), encoding="utf-8")
+    return n
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("--city", required=True)
+    ap.add_argument("--city")
+    ap.add_argument("--fill", choices=["attractions", "hotels"], help="one name search per place still without a photo")
+    ap.add_argument("--merge-fill", action="store_true", help="add accepted fill results to the site data (no searches)")
     ap.add_argument("--test", action="store_true", help="1 page of restaurants, cafes and hotels (3 searches)")
     ap.add_argument("--pages", type=int, default=1)
     ap.add_argument("--arabic-pages", type=int, default=0, help="extra pages of the same searches in Arabic")
@@ -472,6 +553,10 @@ if __name__ == "__main__":
     ap.add_argument("--export", action="store_true", help="write the reviewed places for the site (no searches)")
     a = ap.parse_args()
     OFFLINE = a.offline
+    if a.fill:
+        raise SystemExit(print(a.fill, fill(a.fill)))
+    if a.merge_fill:
+        raise SystemExit(print("merged", merge_fill()))
     if a.export:
         raise SystemExit(print(a.city, export(a.city)))
     print(summary(run(a.city, TEST_KINDS if a.test else a.kinds, 1 if a.test else a.pages,
