@@ -1,0 +1,569 @@
+{
+ "city": "jeddah",
+ "kinds": {
+  "attraction": {
+   "ours": 18,
+   "google": 20,
+   "coverage_pct": {
+    "rating": 100,
+    "hours": 80,
+    "thumbnail": 100,
+    "website": 15
+   },
+   "matched": [
+    {
+     "ours": "att-nasseef",
+     "ours_name": "بيت نصيف",
+     "score": 0.67,
+     "km": 0.02,
+     "google": {
+      "kind": "attraction",
+      "name": "Beit Nassif Museum",
+      "place_id": "ChIJMYSoNxrPwxURB4AP9yosg2k",
+      "data_id": "0x15c3cf1a37a88431:0x69832c2af70f8007",
+      "latlng": [
+       21.4841396,
+       39.1876259
+      ],
+      "rating": 4.4,
+      "reviews": 6170,
+      "price": null,
+      "type": "Tourist attraction",
+      "address": "F5MQ+M32, Al Dhahab, Historic Jeddah, Jeddah 22236",
+      "hours": {
+       "thursday": "9–11 AM, 6 PM–12 AM",
+       "friday": "9–11 AM, 6 PM–12 AM",
+       "saturday": "9–11 AM, 5–11 PM",
+       "sunday": "9–11 AM, 5–11 PM",
+       "monday": "9–11 AM, 5–11 PM",
+       "tuesday": "9–11 AM, 5–11 PM",
+       "wednesday": "9–11 AM, 5–11 PM"
+      },
+      "open_state": "Closed · Opens 9 AM",
+      "website": null,
+      "phone": null,
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdkuuMnEt6oGVs40o4QQzs-mXU3UDxgQcRIqfYApDdaYD8fd50Jod0cI0UB0_K-shwWm51MGVcsf31Qty6ur5PwI30buNerJmvC5Q56NNyP4_m8oTNe_seUMj6moac8_qCpwTqRSg=w1000-h1000-c-n",
+      "permanently_closed": false
+     }
+    },
+    {
+     "ours": "att-waterfront",
+     "ours_name": "واجهة جدة البحرية",
+     "score": 1.0,
+     "km": 0.4,
+     "google": {
+      "kind": "attraction",
+      "name": "Jeddah waterfront",
+      "place_id": "ChIJXUv8J0TbwxURKS_x3RvZ37s",
+      "data_id": "0x15c3db4427fc4b5d:0xbbdfd91bddf12f29",
+      "latlng": [
+       21.6023186,
+       39.1077514
+      ],
+      "rating": 4.7,
+      "reviews": 339,
+      "price": null,
+      "type": "Tourist attraction",
+      "address": "J425+W4C, Ash Shati, Jeddah 23511",
+      "hours": null,
+      "open_state": null,
+      "website": null,
+      "phone": null,
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcMPWdz3vSsIcS1fYRhA3NnaEkwBK7LobqmaDwDNGNFKeu6HZr3qAwMY35IUhIKU0k0SnDD4hxuuV3ynxG3ahrY3-R-_bTfMSCxlTFFGnJN-aQGXpdDEGJBpqpx7gk6bJ5ecrlNI52ryqg=w1000-h1000-c-n",
+      "permanently_closed": false
+     }
+    },
+    {
+     "ours": "att-fountain",
+     "ours_name": "نافورة الملك فهد",
+     "score": 0.92,
+     "km": 0.0,
+     "google": {
+      "kind": "attraction",
+      "name": "King Fahad's Fountain",
+      "place_id": "ChIJvxXeH-jFwxUREPc1wv14Bzg",
+      "data_id": "0x15c3c5e81fde15bf:0x380778fdc235f710",
+      "latlng": [
+       21.5156556,
+       39.1450512
+      ],
+      "rating": 4.5,
+      "reviews": 12705,
+      "price": null,
+      "type": "Tourist attraction",
+      "address": "Al Andalus, Jeddah 23311",
+      "hours": {
+       "thursday": "9 AM–8 PM",
+       "friday": "9 AM–8 PM",
+       "saturday": "6–8 PM",
+       "sunday": "9 AM–8 PM",
+       "monday": "Closed",
+       "tuesday": "Closed",
+       "wednesday": "9 AM–8 PM"
+      },
+      "open_state": "Closed · Opens 9 AM",
+      "website": null,
+      "phone": null,
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdJ7BEZWJ0iRkLrGwwlof-AoefNBQXfV3KnKYxz6nDm7wVQ-WWtSkw54sL0DDCLX0Wch7o01f_wv4Guo3HQbSGRCoQnJ0qLP1I3U2AVZEflsk4fbmM90sPkxTTV7nECm7ceCrsL4A=w1000-h1000-c-n",
+      "permanently_closed": false
+     }
+    },
+    {
+     "ours": "att-fakieh",
+     "ours_name": "فقيه أكواريوم",
+     "score": 1.0,
+     "km": 0.03,
+     "google": {
+      "kind": "attraction",
+      "name": "Fakieh Aquarium",
+      "place_id": "ChIJVWPZ8CbbwxURB8sRk21l3yU",
+      "data_id": "0x15c3db26f0d96355:0x25df656d9311cb07",
+      "latlng": [
+       21.5722026,
+       39.109616599999995
+      ],
+      "rating": 4.2,
+      "reviews": 37787,
+      "price": null,
+      "type": "Tourist attraction",
+      "address": "Al Kurnaysh Br Rd, Next to, Al Kuranaysh Rd, Jeddah 23413",
+      "hours": {
+       "thursday": "10 AM–11 PM",
+       "friday": "10 AM–11 PM",
+       "saturday": "10 AM–11 PM",
+       "sunday": "10 AM–11 PM",
+       "monday": "10 AM–11 PM",
+       "tuesday": "10 AM–11 PM",
+       "wednesday": "10 AM–11 PM"
+      },
+      "open_state": "Closed · Opens 10 AM",
+      "website": "http://www.fakiehaquarium.com/",
+      "phone": "012 606 6144",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcrZSOKGZsC8MiG2Wyz3lhbec0pclruoe-NbM_RxcHUIukCzCjj63gADrZE2POaRiuG-LtOSB6P33QV5RDeExKL_SuCApxvyvGDHpc6YbWiFOgtN2pP2yyOVspD3KhuqjMohGtt3Q=w1000-h1000-c-n",
+      "permanently_closed": false
+     }
+    }
+   ],
+   "closed": [],
+   "pin_conflicts": [],
+   "near_check": [
+    {
+     "ours": "att-sharbatly",
+     "ours_name": "بيت الشربتلي",
+     "google_name": "Jeddah Historical Wall",
+     "m": 63,
+     "score": 0.27
+    }
+   ],
+   "unmatched_ours": [
+    "att-balad-walk",
+    "att-alawi",
+    "att-shafii",
+    "att-bab-makkah",
+    "att-rahma",
+    "att-flagpole",
+    "att-redsea-mall",
+    "att-mall-arabia",
+    "att-obhur-beach",
+    "att-matbouli",
+    "att-sharbatly",
+    "att-yacht-club",
+    "att-stars-avenue",
+    "att-andalus-mall"
+   ],
+   "new": [
+    {
+     "kind": "attraction",
+     "name": "Jeddah Waterfront Harbor",
+     "place_id": "ChIJaQF6wSTbwxURBuQr6_n-1Sk",
+     "data_id": "0x15c3db24c17a0169:0x29d5fef9eb2be406",
+     "latlng": [
+      21.6158207,
+      39.1062671
+     ],
+     "rating": 4.7,
+     "reviews": 19915,
+     "price": null,
+     "type": "Tourist attraction",
+     "address": "Jeddah 23510",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcI9maXVzfulVhT7jwsoaKBmBDInxi7SaPvNDRs4mtfOXzgBYxO6L6c9Ktrlc_PSHgi7E1u4GUzt3jLTGqISLZchMjgT7TOpR-zarI-U-8klvdPTzFxqTJQUHyXYyRphEq2GQUO1L4Kq9OW=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "Old Jeddah, Al Balad",
+     "place_id": "ChIJzW2ypxrPwxURM3Qq3nM8Cqs",
+     "data_id": "0x15c3cf1aa7b26dcd:0xab0a3c73de2a7433",
+     "latlng": [
+      21.4879841,
+      39.185531399999995
+     ],
+     "rating": 4.5,
+     "reviews": 6249,
+     "price": null,
+     "type": "Tourist attraction",
+     "address": "3022-3107 Bazan Ln, Historic Jeddah, Jeddah 22236",
+     "hours": {
+      "thursday": "5 PM–12 AM",
+      "friday": "5 PM–12 AM",
+      "saturday": "5 PM–12 AM",
+      "sunday": "5 PM–12 AM",
+      "monday": "5 PM–12 AM",
+      "tuesday": "5 PM–12 AM",
+      "wednesday": "5 PM–12 AM"
+     },
+     "open_state": "Closed · Opens 5 PM",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLexI3BlXFYAYSyVk07Jscm0qL30Og9X9tPeZnChCuWxsEPHPq1xNbDxRAz6APXBMROwu9HiaAsA8q1kUko-tzay4BLr6iW19AJplr9gktNx72s83sGZd6y6uexwbdljDF5HruU=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "Jeddah Sign",
+     "place_id": "ChIJL3Tq9gTbwxURMerYTTwnPCQ",
+     "data_id": "0x15c3db04f6ea742f:0x243c273c4dd8ea31",
+     "latlng": [
+      21.5926235,
+      39.105769599999995
+     ],
+     "rating": 4.6,
+     "reviews": 5552,
+     "price": null,
+     "type": "Tourist attraction",
+     "address": "H4V4+28R, Ash Shati, Jeddah 23417",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": "http://www.jeddah.gov.sa/Projects/JW/index.php",
+     "phone": "012 614 9999",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdnij7oZxcgpsOZi73VYMSqmiyB0R4xQxzX_T9GbSBTtMreO68JNgSx4DHzrZtcywBTFLXKE0IsU90N9GYl4sPlucAmP9JU7hJcdypQOQVDUCALA7TPP6J_yp8MRiLZI8z1jrUB=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "Jeddah Waterfront Park",
+     "place_id": "ChIJiU_3bGrbwxURk1q0V9-iSn4",
+     "data_id": "0x15c3db6a6cf74f89:0x7e4aa2df57b45a93",
+     "latlng": [
+      21.5955361,
+      39.1055406
+     ],
+     "rating": 4.7,
+     "reviews": 5490,
+     "price": null,
+     "type": "Park",
+     "address": "H4W4+567، الشاطئ، جدة 23510،",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd9qwARg7sFxG-8EAXpEY-q4ggUqMOgjs4C9h0Y1K3LJgmvooplAyl_GWOGuZTw2M9C_1G8Na8Ux6Vmlb6kOPSSIsIC9Qg7IYNZ7b0SsCpS8isC2mZuLYrOtfDLd7Hfr15OpKw0aKp2FV4=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "‏Al-Bay'ah Square",
+     "place_id": "ChIJAc-FbwXPwxURyMNXAuSsLZ4",
+     "data_id": "0x15c3cf056f85cf01:0x9e2dace40257c3c8",
+     "latlng": [
+      21.490488,
+      39.186646599999996
+     ],
+     "rating": 4.4,
+     "reviews": 3045,
+     "price": null,
+     "type": "Tourist attraction",
+     "address": "F5RP+5MR, Al-Madinah Al-Munawarah Rd, Historic Jeddah, Jeddah 21462",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLceWy84LIpq_8gKbfiRq7Qb7A3rimpLF7bjNxPcfxXQJWhG6OZWoKI1J_HYPDnwEmgpInkpoigzq6QhAGjqkdCRkI0y1o6Sh8F9cMWw66hhFuDfszfXi27ibsHX8YkuPGEW1duE=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "Al Taybat International City Museum of Science and Information",
+     "place_id": "ChIJVWd8aPXQwxURfNdcUUvrti4",
+     "data_id": "0x15c3d0f5687c6755:0x2eb6eb4b515cd77c",
+     "latlng": [
+      21.580993199999998,
+      39.176665799999995
+     ],
+     "rating": 4.5,
+     "reviews": 2656,
+     "price": null,
+     "type": "Tourist attraction",
+     "address": "3170 Raihanat Al Jazirah, Al Faisaliyyah, District, Jeddah 23442",
+     "hours": {
+      "thursday": "10 AM–1 PM, 5–9 PM",
+      "friday": "Closed",
+      "saturday": "10 AM–1 PM, 5–9 PM",
+      "sunday": "10 AM–1 PM, 5–9 PM",
+      "monday": "10 AM–1 PM, 5–9 PM",
+      "tuesday": "10 AM–1 PM, 5–9 PM",
+      "wednesday": "10 AM–1 PM, 5–9 PM"
+     },
+     "open_state": "Closed · Opens 10 AM",
+     "website": null,
+     "phone": "056 386 6984",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdEjM492ykUAaexr9OOXHL_knIKj5VlO65c28y66J6SZdgM75JV_0J9pTme0Ia3lR5q0Jjqrlu3OilW6d7o6wOZhx9eJ66i0ljWwhmsCydJUbfYFtdu2-bbjSQcwqja5Ne242zkLQ=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "Corniche Jeddah Beach",
+     "place_id": "ChIJpcMqKsTPwxURV0_bYXPtldU",
+     "data_id": "0x15c3cfc42a2ac3a5:0xd595ed7361db4f57",
+     "latlng": [
+      21.5077857,
+      39.161681099999996
+     ],
+     "rating": 4.5,
+     "reviews": 1551,
+     "price": null,
+     "type": "Tourist attraction",
+     "address": "6166، 3034 Al Kurnaysh Br Rd, Al-Ruwais, Jeddah 23211",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcEMJ6kkWOgPcaYVSfvfAKvV6nqqedwoKNjjwn05rg9K_ss2maUzo4x36VMpZIweZV0PG9xDGLyDOqxpdheHNIXo4ZsW11GW-A2HcKD2cexUY56QuQtgngGtmvij-7Eo9y_uCU=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "Jeddah Park Fountain",
+     "place_id": "ChIJsS5H1YDRwxUReG2am2cNgcg",
+     "data_id": "0x15c3d180d5472eb1:0xc8810d679b9a6d78",
+     "latlng": [
+      21.557563899999998,
+      39.184951399999996
+     ],
+     "rating": 4.5,
+     "reviews": 652,
+     "price": null,
+     "type": "Tourist attraction",
+     "address": "العزيزية،، العزيزية، جدة 23334،",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd9rviaLhTXUhgEL7Qk1NBy8pPfjmVh8hJi6uCKa6rlR5BKzTm7meKcxLYDHUTDikri2REi6m5HYu9EHXtxgR9YKk92dZXJPHbvcocJVt_Q-8vsrXx6rCaDysQMQEJjKdFukPIK=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "Altawhed Square",
+     "place_id": "ChIJ4xzTIQfbwxURu34o_3j2ihE",
+     "data_id": "0x15c3db0721d31ce3:0x118af678ff287ebb",
+     "latlng": [
+      21.597871899999998,
+      39.1062575
+     ],
+     "rating": 4.7,
+     "reviews": 569,
+     "price": null,
+     "type": "Tourist attraction",
+     "address": "H4X4+4GR, Ash Shati, Jeddah 23510",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLed8xJWco41JTMkjJrH92a9q_0yLMGFLpFNWdgAo1vne_FuzKI4ZtDstbJz08Hos_qe3HTGHKQrg470GtTmvdmujJVt9ev3WMB7EQ5T3sen8pA3W1mnXfoo67Sg8inQXlMBQw=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "Bayt Al-Balad",
+     "place_id": "ChIJVZN9sRHPwxURiYnjkF4W0wU",
+     "data_id": "0x15c3cf11b17d9355:0x5d3165e90e38989",
+     "latlng": [
+      21.4877517,
+      39.1826454
+     ],
+     "rating": 4.3,
+     "reviews": 247,
+     "price": null,
+     "type": "Tourist attraction",
+     "address": "F5QM+432, الكنداسه, Historic Jeddah, Jeddah 22233",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeLeu6fd8AZR3Yjuvd7yraJ98oc4KDJGNx_uVfYIcLdNu9kP9fzpcxpotabnKhdeDZjLX4tNXAow7M-ZGusSo-S4gq50r5dMteky2OmH--vBE9vTCxHNYb6Wy4tiAgRHQjx4D0-0w=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "Dolphin Show",
+     "place_id": "ChIJl5rmJxfbwxUR9XJarr4DONA",
+     "data_id": "0x15c3db1727e69a97:0xd03803beae5a72f5",
+     "latlng": [
+      21.5717852,
+      39.109701799999996
+     ],
+     "rating": 4.1,
+     "reviews": 233,
+     "price": null,
+     "type": "Tourist attraction",
+     "address": "Al Kurnaysh Br Rd, Al Nawras،, 8984 2057 طريق الكورنيش Ash Shati District جدة 23413 Next to،, Jeddah 23413",
+     "hours": {
+      "thursday": "10 AM–11 PM",
+      "friday": "10 AM–11 PM",
+      "saturday": "10 AM–11 PM",
+      "sunday": "10 AM–11 PM",
+      "monday": "10 AM–11 PM",
+      "tuesday": "10 AM–11 PM",
+      "wednesday": "10 AM–11 PM"
+     },
+     "open_state": "Closed · Opens 10 AM",
+     "website": "https://www.fakiehaquarium.com/",
+     "phone": "055 759 8239",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeEJKbqRehmextjMqtiYKdAjfPlDl77jaUMvpsBgG-3ZMCUAYzInI2syZBFEx6GVuWSZmys6fnyZ933BnB4mQMsys9HHbeyMS3ugFId9XH9b8FW5Au9mgdjzbzA6bD8=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "The Golden Eagle Statue",
+     "place_id": "ChIJBV5jjP_ZwxURdnKpf0YDGHg",
+     "data_id": "0x15c3d9ff8c635e05:0x781803467fa97276",
+     "latlng": [
+      21.6473716,
+      39.101304999999996
+     ],
+     "rating": 4.5,
+     "reviews": 164,
+     "price": null,
+     "type": "Tourist attraction",
+     "address": "Ash Shati, 6826 طريق الكورنيش، حي الشاطئ، جدة 23613 2420،،, Jeddah 23610",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": "056 857 2422",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLccRqwubaBNzq1Hb5HrCkAACxP3coqoCFU6QWivueps1g6GP70PdPwuV0ud-8BOuf6Ki0sliMxDfUBcufjgqgyciUie73X74GC-zHxFcn4OxvgEkrApBqaI_sAXf4Sk0PlTnhAVuw=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "JED statue",
+     "place_id": "ChIJRb9ZTSHZwxURtLbCRp9aZsc",
+     "data_id": "0x15c3d9214d59bf45:0xc7665a9f46c2b6b4",
+     "latlng": [
+      21.6402321,
+      39.1503187
+     ],
+     "rating": 4.6,
+     "reviews": 106,
+     "price": null,
+     "type": "Tourist attraction",
+     "address": "J5R2+34W, King Abdulaziz International Airport, Jeddah 23631",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdefKkb_HsAqDAeDaJZo7JFb7OKjJzpwF5OQXtqkPKlnpL9O-92bysUokzbAhZELriznCwq_twGLsd6BaU-zIQ6tQNVOrHR_Ye7LEeoDccArhST9piir3EW5DDhdNWSJmWL-cJM=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "Seafront Sitting Area",
+     "place_id": "ChIJkYi72_jbwxURU7TzPEzAqwM",
+     "data_id": "0x15c3dbf8dbbb8891:0x3abc04c3cf3b453",
+     "latlng": [
+      21.5764447,
+      39.1092216
+     ],
+     "rating": 4.4,
+     "reviews": 61,
+     "price": null,
+     "type": "Tourist attraction",
+     "address": "H4G5+HMH, H4G5+PM، الشاطئ،،, Jeddah 23410",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcWmD1A_xUwsMmLZL2HAW8r2rjy2iL4T69BKaKPKOjRGXad1u2AEUceG-WjjX0_F2_PCBU4PonZi7bViM78O0QyZp8guZEVErJd1UGP_bm4NNefb0dW04dAYslUOMniGerXH5pDtA=w1000-h1000-c-n",
+     "permanently_closed": false
+    }
+   ]
+  }
+ },
+ "searches_used_now": 1
+}
