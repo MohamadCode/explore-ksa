@@ -1,0 +1,955 @@
+{
+ "_source": "Google Maps via SerpApi, chosen by collect.google_maps_serp --export (rating >= 4.0, >= 50 reviews, still open, inside the city; person's decisions in data/seed/google_maps_review.json)",
+ "places": [
+  {
+   "id": "jeddah-g6a9781fb",
+   "kind": "restaurant",
+   "name": "Khayal Restaurant",
+   "name_ar": "مطعم خيال",
+   "latlng": [
+    21.609582,
+    39.14106
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "barbecue"
+  },
+  {
+   "id": "jeddah-g8d45033b",
+   "kind": "restaurant",
+   "name": "Al-Wazzan Restaurant",
+   "name_ar": "الوزان للمطاعم",
+   "latlng": [
+    21.558138,
+    39.18091
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "lebanese"
+  },
+  {
+   "id": "jeddah-g2a377e0b",
+   "kind": "restaurant",
+   "name": "Al-Romansiah",
+   "name_ar": "الرومانسية",
+   "latlng": [
+    21.59782,
+    39.161557
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "jeddah-g870e7408",
+   "kind": "restaurant",
+   "name": "Blue Ocean Restaurant",
+   "name_ar": "بلو اوشن",
+   "latlng": [
+    21.572218,
+    39.109369
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "jeddah-gce79486c",
+   "kind": "restaurant",
+   "name": "Taksim Point Restaurant",
+   "name_ar": null,
+   "latlng": [
+    21.61176,
+    39.235168
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "turkish"
+  },
+  {
+   "id": "jeddah-ge5bcef34",
+   "kind": "restaurant",
+   "name": "Amar Jeddah",
+   "name_ar": null,
+   "latlng": [
+    21.548596,
+    39.138352
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "lebanese"
+  },
+  {
+   "id": "jeddah-g293073ff",
+   "kind": "restaurant",
+   "name": "مطاعم السدة",
+   "name_ar": "مطاعم السدة",
+   "latlng": [
+    21.525548,
+    39.17031
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "jeddah-gfcc6b09c",
+   "kind": "restaurant",
+   "name": "Alaaly Seafood Restaurant",
+   "name_ar": null,
+   "latlng": [
+    21.572448,
+    39.148655
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "seafood"
+  },
+  {
+   "id": "jeddah-g6b79d840",
+   "kind": "restaurant",
+   "name": "Papaya",
+   "name_ar": "مطعم بابايا",
+   "latlng": [
+    21.582751,
+    39.130855
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "jeddah-gc75eed9d",
+   "kind": "restaurant",
+   "name": "Section B",
+   "name_ar": null,
+   "latlng": [
+    21.604826,
+    39.11627
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "burger"
+  },
+  {
+   "id": "jeddah-gb7d3932d",
+   "kind": "restaurant",
+   "name": "Olive Garden Jeddah",
+   "name_ar": "اوليف جاردن",
+   "latlng": [
+    21.613484,
+    39.117908
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "italian"
+  },
+  {
+   "id": "jeddah-ga41de7bb",
+   "kind": "restaurant",
+   "name": "Fogo de Chão Brazilian Steak House",
+   "name_ar": null,
+   "latlng": [
+    21.576149,
+    39.143056
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "brazilian"
+  },
+  {
+   "id": "jeddah-ge99c95cb",
+   "kind": "restaurant",
+   "name": "Albasali seafood restaurant",
+   "name_ar": null,
+   "latlng": [
+    21.486081,
+    39.190254
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "seafood"
+  },
+  {
+   "id": "jeddah-g4ef8371b",
+   "kind": "restaurant",
+   "name": "Layali Aliraq Restaurant",
+   "name_ar": null,
+   "latlng": [
+    21.601627,
+    39.142805
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "arab"
+  },
+  {
+   "id": "jeddah-g44d76332",
+   "kind": "restaurant",
+   "name": "P.F. Chang's",
+   "name_ar": "بي اف تشانغز",
+   "latlng": [
+    21.553396,
+    39.167535
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "asian_fusion"
+  },
+  {
+   "id": "jeddah-g178bdde8",
+   "kind": "restaurant",
+   "name": "La Calle",
+   "name_ar": "لا كالي",
+   "latlng": [
+    21.553799,
+    39.143125
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "jeddah-g645f76d2",
+   "kind": "restaurant",
+   "name": "Wakame Malik",
+   "name_ar": "وكامي الملك",
+   "latlng": [
+    21.577165,
+    39.127812
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "sushi"
+  },
+  {
+   "id": "jeddah-g04154472",
+   "kind": "restaurant",
+   "name": "Shababik",
+   "name_ar": null,
+   "latlng": [
+    21.551633,
+    39.1437
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "lebanese"
+  },
+  {
+   "id": "jeddah-g92fbe8f7",
+   "kind": "restaurant",
+   "name": "Swiss Butter",
+   "name_ar": null,
+   "latlng": [
+    21.553489,
+    39.167317
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "steak_house"
+  },
+  {
+   "id": "jeddah-g0f7228b0",
+   "kind": "restaurant",
+   "name": "مطعم مشراق",
+   "name_ar": "مطعم مشراق",
+   "latlng": [
+    21.581377,
+    39.143913
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "jeddah-g4302d75e",
+   "kind": "restaurant",
+   "name": "MYAZU",
+   "name_ar": null,
+   "latlng": [
+    21.550448,
+    39.152942
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "japanese"
+  },
+  {
+   "id": "jeddah-g58a8e68e",
+   "kind": "restaurant",
+   "name": "Entrecôte Jeddah",
+   "name_ar": "انتركوت جدة - رولي دي باريس",
+   "latlng": [
+    21.572604,
+    39.134327
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "french"
+  },
+  {
+   "id": "jeddah-g4101bd55",
+   "kind": "restaurant",
+   "name": "Hareed Restaurant",
+   "name_ar": null,
+   "latlng": [
+    21.562042,
+    39.162724
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "grill"
+  },
+  {
+   "id": "jeddah-g52a4f026",
+   "kind": "restaurant",
+   "name": "Da Bao",
+   "name_ar": null,
+   "latlng": [
+    21.562051,
+    39.161459
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "international"
+  },
+  {
+   "id": "jeddah-g50c0c7f2",
+   "kind": "restaurant",
+   "name": "Jewel of Nizam Restaurant",
+   "name_ar": null,
+   "latlng": [
+    21.553574,
+    39.220641
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "modern_indian"
+  },
+  {
+   "id": "jeddah-g8a588147",
+   "kind": "restaurant",
+   "name": "Sultan's Steakhouse",
+   "name_ar": null,
+   "latlng": [
+    21.558388,
+    39.150498
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "turkish"
+  },
+  {
+   "id": "jeddah-gf9249d65",
+   "kind": "restaurant",
+   "name": "Nafoura Restaurant",
+   "name_ar": "مطعم النافورة",
+   "latlng": [
+    21.513858,
+    39.15425
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "mediterranean"
+  },
+  {
+   "id": "jeddah-gf03b5736",
+   "kind": "restaurant",
+   "name": "Manko Jeddah",
+   "name_ar": null,
+   "latlng": [
+    21.548562,
+    39.138312
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "peruvian"
+  },
+  {
+   "id": "jeddah-gf2ac1c39",
+   "kind": "restaurant",
+   "name": "SURA Korean Fine Dining",
+   "name_ar": null,
+   "latlng": [
+    21.559005,
+    39.153355
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "korean"
+  },
+  {
+   "id": "jeddah-gb8ec5c66",
+   "kind": "restaurant",
+   "name": "Biryani Gate Restaurant Jeddah",
+   "name_ar": "مطعم برياني كيت",
+   "latlng": [
+    21.547996,
+    39.21057
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "north_indian"
+  },
+  {
+   "id": "jeddah-g119e99d1",
+   "kind": "cafe",
+   "name": "Cup & Couch Cafe and Roastery",
+   "name_ar": "مقهى ومحمصة كوب وكنبة",
+   "latlng": [
+    21.596472,
+    39.145225
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "jeddah-g2d44a654",
+   "kind": "cafe",
+   "name": "اوفردوز",
+   "name_ar": "اوفردوز",
+   "latlng": [
+    21.61543,
+    39.106847
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "jeddah-g850cea34",
+   "kind": "cafe",
+   "name": "L’ETO Caffe",
+   "name_ar": null,
+   "latlng": [
+    21.556782,
+    39.184938
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "jeddah-g9be6d2e5",
+   "kind": "cafe",
+   "name": "BREW92",
+   "name_ar": null,
+   "latlng": [
+    21.559421,
+    39.135901
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "jeddah-g6d46beca",
+   "kind": "cafe",
+   "name": "مطعم ولاونج مون لايت",
+   "name_ar": "مطعم ولاونج مون لايت",
+   "latlng": [
+    21.546156,
+    39.235399
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "jeddah-g0c27f0a1",
+   "kind": "cafe",
+   "name": "BELLE VIE",
+   "name_ar": "بل ڤي",
+   "latlng": [
+    21.576736,
+    39.127317
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "jeddah-g3554367b",
+   "kind": "cafe",
+   "name": "Kim’s coffee",
+   "name_ar": null,
+   "latlng": [
+    21.615364,
+    39.187972
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "jeddah-g98a7202f",
+   "kind": "cafe",
+   "name": "CLE CAFE",
+   "name_ar": null,
+   "latlng": [
+    21.573984,
+    39.16333
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "jeddah-g23d1ed37",
+   "kind": "cafe",
+   "name": "After Six Cafe",
+   "name_ar": "مقهى مابعد السادسة",
+   "latlng": [
+    21.595131,
+    39.145763
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "jeddah-gbc4bf024",
+   "kind": "cafe",
+   "name": "MCC",
+   "name_ar": null,
+   "latlng": [
+    21.576187,
+    39.196062
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "jeddah-gbe90f9db",
+   "kind": "cafe",
+   "name": "Sorted Speciality Coffee by SORT",
+   "name_ar": "سورتد قهوة مختصة",
+   "latlng": [
+    21.581576,
+    39.147519
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "jeddah-g233a3c5e",
+   "kind": "cafe",
+   "name": "MA Cafe",
+   "name_ar": "ام ايه كافية",
+   "latlng": [
+    21.548608,
+    39.163961
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "jeddah-gceab00ed",
+   "kind": "cafe",
+   "name": "Hemi Cafe & Roastery",
+   "name_ar": "هيمي كافيه ومحمصة",
+   "latlng": [
+    21.602609,
+    39.142414
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "jeddah-g8db62940",
+   "kind": "cafe",
+   "name": "Culture Cafe",
+   "name_ar": "كلتشر كافيه",
+   "latlng": [
+    21.517637,
+    39.153779
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "jeddah-g1dbcef88",
+   "kind": "cafe",
+   "name": "بلاك بوشن",
+   "name_ar": "بلاك بوشن",
+   "latlng": [
+    21.566895,
+    39.155997
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "jeddah-g16a33fdf",
+   "kind": "cafe",
+   "name": "95 Celsius AL-KHAYAT",
+   "name_ar": null,
+   "latlng": [
+    21.547686,
+    39.149727
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "jeddah-g6fcdc802",
+   "kind": "cafe",
+   "name": "Urban Roastery & Coffee Bar",
+   "name_ar": null,
+   "latlng": [
+    21.537802,
+    39.164374
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "jeddah-g8ac601a0",
+   "kind": "cafe",
+   "name": "مقهى الرحلة",
+   "name_ar": "مقهى الرحلة",
+   "latlng": [
+    21.521487,
+    39.160117
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "jeddah-gd1f995c5",
+   "kind": "cafe",
+   "name": "COSMO",
+   "name_ar": null,
+   "latlng": [
+    21.572791,
+    39.148379
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "jeddah-g1f85e860",
+   "kind": "cafe",
+   "name": "Alert Coffee",
+   "name_ar": null,
+   "latlng": [
+    21.52243,
+    39.161623
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "jeddah-g482f4c2e",
+   "kind": "cafe",
+   "name": "dully's",
+   "name_ar": "دوليس",
+   "latlng": [
+    21.591851,
+    39.142173
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "jeddah-g80978955",
+   "kind": "cafe",
+   "name": "Meraki Artisan",
+   "name_ar": null,
+   "latlng": [
+    21.572958,
+    39.148615
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "jeddah-gec001f9b",
+   "kind": "cafe",
+   "name": "مقهى ساره",
+   "name_ar": "مقهى ساره",
+   "latlng": [
+    21.598484,
+    39.123768
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "jeddah-g9b3fa832",
+   "kind": "cafe",
+   "name": "Snug",
+   "name_ar": null,
+   "latlng": [
+    21.572322,
+    39.152862
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "jeddah-g6ff600b7",
+   "kind": "cafe",
+   "name": "HOOT Coffee House",
+   "name_ar": null,
+   "latlng": [
+    21.591489,
+    39.131083
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "jeddah-g0e9429e3",
+   "kind": "hotel",
+   "name": "The Ritz-Carlton Jeddah",
+   "name_ar": null,
+   "latlng": [
+    21.524797,
+    39.151689
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "luxury"
+  },
+  {
+   "id": "jeddah-g0a0febef",
+   "kind": "hotel",
+   "name": "Al Nawras Resort",
+   "name_ar": null,
+   "latlng": [
+    21.584894,
+    39.107084
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "jeddah-gce75302e",
+   "kind": "hotel",
+   "name": "InterContinental Jeddah by IHG",
+   "name_ar": "فندق انتركونتيننتال",
+   "latlng": [
+    21.515629,
+    39.155746
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "upscale"
+  },
+  {
+   "id": "jeddah-g01710a09",
+   "kind": "hotel",
+   "name": "Holiday Inn Jeddah Gateway by IHG",
+   "name_ar": null,
+   "latlng": [
+    21.626134,
+    39.15437
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "midscale"
+  },
+  {
+   "id": "jeddah-gd6d10399",
+   "kind": "hotel",
+   "name": "Crowne Plaza Jeddah Hotel",
+   "name_ar": null,
+   "latlng": [
+    21.517424,
+    39.155826
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "upscale"
+  },
+  {
+   "id": "jeddah-gafa24351",
+   "kind": "hotel",
+   "name": "Radisson Blu Hotel, Jeddah Al Salam",
+   "name_ar": null,
+   "latlng": [
+    21.5944,
+    39.149408
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "upscale"
+  },
+  {
+   "id": "jeddah-g0ce62848",
+   "kind": "hotel",
+   "name": "Radisson Blu Hotel, Jeddah Corniche",
+   "name_ar": "فندق راديسون بلو",
+   "latlng": [
+    21.635433,
+    39.103993
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "upscale"
+  },
+  {
+   "id": "jeddah-gbf972b23",
+   "kind": "hotel",
+   "name": "فندق الدار البيضاء",
+   "name_ar": "فندق الدار البيضاء",
+   "latlng": [
+    21.58515,
+    39.161409
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "jeddah-ge76e6f0c",
+   "kind": "hotel",
+   "name": "Casablanca Grand Hotel",
+   "name_ar": null,
+   "latlng": [
+    21.632664,
+    39.150462
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "jeddah-g21e438c7",
+   "kind": "hotel",
+   "name": "ibis Jeddah Malik Road",
+   "name_ar": "فندق إيبيس جدة طريق الملك",
+   "latlng": [
+    21.603031,
+    39.121681
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "jeddah-gaa7e7429",
+   "kind": "hotel",
+   "name": "Warwick Jeddah",
+   "name_ar": null,
+   "latlng": [
+    21.510534,
+    39.237023
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "midscale"
+  },
+  {
+   "id": "jeddah-ga7ae9352",
+   "kind": "hotel",
+   "name": "Mövenpick Hotel Tahlia Jeddah",
+   "name_ar": null,
+   "latlng": [
+    21.547907,
+    39.156472
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "upscale"
+  },
+  {
+   "id": "jeddah-g125e87c6",
+   "kind": "hotel",
+   "name": "Park Inn by Radisson Jeddah Madinah Road",
+   "name_ar": null,
+   "latlng": [
+    21.646478,
+    39.141974
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "midscale"
+  },
+  {
+   "id": "jeddah-g7e389b2e",
+   "kind": "hotel",
+   "name": "Ramada by Wyndham Continental Jeddah",
+   "name_ar": null,
+   "latlng": [
+    21.529551,
+    39.18128
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "midscale"
+  },
+  {
+   "id": "jeddah-g92494cc2",
+   "kind": "hotel",
+   "name": "Clarion Hotel Jeddah Airport",
+   "name_ar": null,
+   "latlng": [
+    21.628766,
+    39.183416
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "jeddah-g3682dad3",
+   "kind": "hotel",
+   "name": "Grand Hotel",
+   "name_ar": null,
+   "latlng": [
+    21.473352,
+    39.182403
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "jeddah-g0188cfda",
+   "kind": "hotel",
+   "name": "Jeddah Marriott Hotel Madinah Road",
+   "name_ar": null,
+   "latlng": [
+    21.60624,
+    39.157767
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "upscale"
+  },
+  {
+   "id": "jeddah-gfabf23e5",
+   "kind": "hotel",
+   "name": "Hyatt House Jeddah Sari Street",
+   "name_ar": null,
+   "latlng": [
+    21.577938,
+    39.153264
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "upscale"
+  },
+  {
+   "id": "jeddah-g9eec3141",
+   "kind": "hotel",
+   "name": "بلاتينيوم السبعين للشقق المخدومة",
+   "name_ar": "بلاتينيوم السبعين للشقق المخدومة",
+   "latlng": [
+    21.553006,
+    39.204557
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "jeddah-g2c2170fa",
+   "kind": "hotel",
+   "name": "Aparthotel Adagio Jeddah City Center",
+   "name_ar": null,
+   "latlng": [
+    21.552888,
+    39.173866
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  }
+ ]
+}

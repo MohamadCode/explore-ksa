@@ -101,6 +101,13 @@ Al Khobar 20 m, Novotel Dammam Business Park 30 m, Al Kiswah Towers 50 m). That 
   it, Al Baik vs. a nearby restaurant). Chains with many branches (Al Romansiah, Barn's, dr.CAFE) are not
   matched by name alone.
 
+### Jeddah (13 searches)
+
+Jeddah's restaurants, cafés and hotels come from OpenStreetMap, so they were compared as they are. 26 matched
+(13 hotels, among them Park Hyatt, Shangri-La, Waldorf Astoria Qasr Al Sharq and Rosewood, all within 50 m),
+including one matched by hand (OSM's "Speciality coffee Talent" is Google's "Talent Cafe", 4 m apart). Two
+automatic matches were rejected (The Waterfront Kitchen vs. the waterfront harbour, Juffreys vs. Overdose).
+
 ## Still open
 
 - 45 Abha/Taif places and one Dammam museum rest on a single source (the official Visit Saudi pin), because

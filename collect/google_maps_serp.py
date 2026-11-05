@@ -299,7 +299,7 @@ GOOGLE_TIERS = [
                  "millennium", "millenium", "dar al tawhid", "al safwah", "dana rayhaan", "rotana corniche"]),
     ("midscale", ["courtyard", "aloft", "four points", "hilton garden inn", "residence inn", "ascott", "somerset",
                   "centro", "naviti", "wyndham", "warwick", "makarem", "emaar", "elaf", "dar rayhaan"]),
-    ("economy", ["oyo", "apartment", "شقق", "inn "]),
+    ("economy", ["oyo", "apartment", "شقق", "clarion", "adagio"]),
 ]
 URDU = re.compile(r"[\u0679\u0688\u0691\u06BA\u06BE\u06C1\u06D2]")     # letters Arabic does not use
 
@@ -434,10 +434,10 @@ def export(slug: str) -> dict:
             latin, arabic = en_l or ar_l, ar_a or en_a
             fix = rv["names"].get(g["place_id"], {})
             latin, arabic = fix.get("name", latin), fix.get("name_ar", arabic)
-            key = name_key(latin or arabic)
-            if len(key) < 2 or key in taken:     # no real name, or a second branch of a name we already list
+            keys = {name_key(n) for n in (latin, arabic) if n} - {""}
+            if not keys or max(len(k) for k in keys) < 2 or keys & taken:   # no real name, or a name we already list
                 continue
-            taken.add(key)
+            taken |= keys
             if pricing.should_skip(f"{latin or ''} {arabic or ''}"):
                 continue
             seen.add(g["place_id"])

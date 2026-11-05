@@ -132,19 +132,6 @@
    "cuisine": "steak_house"
   },
   {
-   "id": "riyadh-g2b48ea0f",
-   "kind": "restaurant",
-   "name": "Lusin Centria Mall",
-   "name_ar": "لوسين",
-   "latlng": [
-    24.697819,
-    46.683452
-   ],
-   "latlng_source": "google maps",
-   "source_name": "Google Maps",
-   "cuisine": "armenian"
-  },
-  {
    "id": "riyadh-g678a5174",
    "kind": "restaurant",
    "name": "Sushi Library Riyadh Park",
@@ -390,6 +377,19 @@
    "latlng_source": "google maps",
    "source_name": "Google Maps",
    "cuisine": "japanese"
+  },
+  {
+   "id": "riyadh-g4375d215",
+   "kind": "restaurant",
+   "name": "V Restaurant KSA",
+   "name_ar": "في ريستورنت",
+   "latlng": [
+    24.700931,
+    46.675922
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "italian"
   },
   {
    "id": "riyadh-gcbd6b312",
@@ -754,7 +754,7 @@
    ],
    "latlng_source": "google maps",
    "source_name": "Google Maps",
-   "tier": "economy"
+   "tier": "midscale"
   },
   {
    "id": "riyadh-g723f2233",
@@ -923,7 +923,7 @@
    ],
    "latlng_source": "google maps",
    "source_name": "Google Maps",
-   "tier": "economy"
+   "tier": "midscale"
   },
   {
    "id": "riyadh-gfc8b810d",
