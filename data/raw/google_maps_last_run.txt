@@ -1,6 +1,6 @@
-abha: 3 new searches used
-  restaurant ours  11 | google  20 | matched   1 | new (>= 4.0, >= 50 reviews)  18 | closed 0 | fields % {'rating': 100, 'hours': 90, 'thumbnail': 100, 'website': 75}
-  cafe       ours   8 | google  20 | matched   0 | new (>= 4.0, >= 50 reviews)  19 | closed 0 | fields % {'rating': 100, 'hours': 95, 'thumbnail': 100, 'website': 70}
-  hotel      ours   7 | google  20 | matched   0 | new (>= 4.0, >= 50 reviews)  13 | closed 0 | fields % {'rating': 100, 'hours': 0, 'thumbnail': 100, 'website': 50}
+taif: 3 new searches used
+  restaurant ours  11 | google  20 | matched   2 | new (>= 4.0, >= 50 reviews)  14 | closed 0 | pin conflicts 0 | nearby to check 5 | fields % {'rating': 100, 'hours': 95, 'thumbnail': 100, 'website': 35}
+  cafe       ours   3 | google  20 | matched   0 | new (>= 4.0, >= 50 reviews)  19 | closed 0 | pin conflicts 0 | nearby to check 0 | fields % {'rating': 100, 'hours': 95, 'thumbnail': 100, 'website': 50}
+  hotel      ours   7 | google  20 | matched   3 | new (>= 4.0, >= 50 reviews)  16 | closed 0 | pin conflicts 0 | nearby to check 0 | fields % {'rating': 100, 'hours': 0, 'thumbnail': 100, 'website': 80}
 
 exit 0
