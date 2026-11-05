@@ -547,3 +547,19 @@ class TestGoogleMaps(unittest.TestCase):
                 self.assertTrue(s <= p["latlng"][0] <= n and w <= p["latlng"][1] <= e, p["id"])
                 self.assertEqual(p["source_name"], "Google Maps")
                 self.assertIn(p["kind"], ("restaurant", "cafe", "hotel"))
+
+
+class TestClaudeInstructions(unittest.TestCase):
+    """The parser's instructions must map the new cities' landmarks to their city (a live test sent
+    "السودة ورجال ألمع" to out_of_scope before these were added)."""
+
+    def test_new_city_landmarks_are_named(self):
+        for word, city in (("السودة", "abha"), ("رجال ألمع", "abha"), ("الهدا", "taif"), ("الشفا", "taif")):
+            line = next(l for l in llm.SYSTEM.splitlines() if word in l)
+            self.assertIn(city, line)
+        self.assertIn("NEVER out_of_scope", llm.SYSTEM)
+
+    def test_key_whitespace_is_ignored(self):
+        import os
+        with mock.patch.dict(os.environ, {"ANTHROPIC_API_KEY": "  sk-ant-x\n"}):
+            self.assertEqual(llm.api_key(), "sk-ant-x")

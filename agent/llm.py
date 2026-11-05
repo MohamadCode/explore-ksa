@@ -26,7 +26,10 @@ Read the traveller's message (usually Saudi-dialect Arabic) and call set_trip_in
 Rules:
 - The product covers these cities only: {_CITY_LIST}.
 - city: the destination city slug if the message names one of them or a landmark clearly inside one
-  (e.g. Diriyah → riyadh, Umrah / Masjid al-Haram → makkah, Quba / the Prophet's Mosque → madinah, Ithra / Dhahran → khobar).
+  (e.g. Diriyah → riyadh, Umrah / Masjid al-Haram → makkah, Quba / the Prophet's Mosque → madinah, Ithra / Dhahran → khobar,
+  Al Soudah (السودة) / Rijal Almaa (رجال ألمع) / Al-Muftaha / Habala / Khamis Mushait / Aseer (عسير) → abha,
+  Al Hada (الهدا) / Al Shafa (الشفا) / the rose farms (مزارع الورد) / Okaz / Ar-Ruddaf → taif).
+  A village, mountain, district or landmark near a covered city belongs to that city: it is NEVER out_of_scope.
   "From Riyadh to Jeddah" → jeddah. Omit city if no destination is named.
 - If the user wants a city that is NOT in the list, mode=out_of_scope and set other_city (in Arabic).
 - mode=recommend when they ask which places/restaurants suit them without asking for a trip plan; mode=plan when they want a day/trip/itinerary or give a budget or duration; mode=smalltalk for greetings/off-topic.
