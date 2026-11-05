@@ -78,7 +78,7 @@ def fetch(params: dict, cache: dict, used: list) -> dict:
     url = ENDPOINT + "?" + urllib.parse.urlencode({**params, "api_key": key})
     req = urllib.request.Request(url, headers={"User-Agent": "explore-ksa/1.0"})
     with urllib.request.urlopen(req, timeout=30) as r:
-        data = json.loads(r.read().decode("utf-8"))
+        data = json.loads(r.read().decode("utf-8").replace(key, "<key>"))   # the key never reaches the cache
     used.append(params["q"])
     if data.get("error") and "hasn't returned any results" not in data["error"]:
         raise SystemExit(f"SerpApi error: {data['error']}")
