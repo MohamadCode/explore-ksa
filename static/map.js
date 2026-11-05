@@ -27,7 +27,7 @@
           const w = box.clientWidth, h = box.clientHeight;
           if (w === lastW && h === lastH) return;
           const wasHidden = !lastW || !lastH; lastW = w; lastH = h;
-          if (box._lf) { box._lf.invalidateSize(); if (wasHidden && box._bounds) fitTo(box._lf, box._bounds); } else draw(box);
+          if (box._lf) { box._lf.invalidateSize(); if ((wasHidden || !box._lf._loaded) && box._bounds) fitTo(box._lf, box._bounds); } else draw(box);
         });
       });
       ro.observe(box); observers.set(box, ro);
@@ -48,6 +48,9 @@
   }
 
   function fitTo(m, b) {
+    // Leaflet caches the container size and ignores invalidateSize() until the map has a view, so a map
+    // created while its box had no width (hidden pane, narrow layout) stayed blank. Re-measure every time.
+    m._sizeChanged = true;
     if (!m.getSize().x) return;
     m.fitBounds(b, { padding: [28, 28], maxZoom: 16, animate: false });
   }
