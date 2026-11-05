@@ -174,7 +174,7 @@
      "ours": "taif-r03",
      "ours_name": "مطعم ومقهى مله",
      "google_name": "Ever cafe",
-     "m": 119,
+     "m": 112,
      "score": 0.0
     },
     {
@@ -3100,7 +3100,7 @@
      "ours": "taif-h01",
      "ours_name": "فندق ورويك الطائف",
      "score": 1.0,
-     "km": 0.01,
+     "km": 0.02,
      "google": {
       "kind": "hotel",
       "name": "Warwick Taif Hotel",
@@ -4116,6 +4116,20 @@
      "ours_latlng": [
       21.37161,
       40.258134
+     ],
+     "google_latlng": [
+      21.334223299999998,
+      40.3480376
+     ]
+    },
+    {
+     "ours": "tif-shafa-mountain",
+     "ours_name": "جبل الشفا",
+     "google_name": "Al Hada mountain road",
+     "km": 28.3,
+     "ours_latlng": [
+      21.086421,
+      40.284786
      ],
      "google_latlng": [
       21.334223299999998,

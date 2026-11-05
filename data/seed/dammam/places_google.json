@@ -1,0 +1,893 @@
+{
+ "_source": "Google Maps via SerpApi, chosen by collect.google_maps_serp --export (rating >= 4.0, >= 50 reviews, still open, inside the city; person's decisions in data/seed/google_maps_review.json)",
+ "places": [
+  {
+   "id": "dammam-gf81c4b95",
+   "kind": "restaurant",
+   "name": "Shajarat Al-durr Restaurant",
+   "name_ar": "مطعم شجرة الدر",
+   "latlng": [
+    26.456833,
+    50.100971
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "barbecue"
+  },
+  {
+   "id": "dammam-g54db3fc2",
+   "kind": "restaurant",
+   "name": "Sadd Ma'arib",
+   "name_ar": "مطعم سد مأرب للأكلات الشعبية فرع الدمام - يوجد قسم خاص بالعائلات",
+   "latlng": [
+    26.441524,
+    50.074918
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "yemeni"
+  },
+  {
+   "id": "dammam-g144dd501",
+   "kind": "restaurant",
+   "name": "الرومانسية - الفيصلية",
+   "name_ar": "الرومانسية - الفيصلية",
+   "latlng": [
+    26.405789,
+    50.061685
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "dammam-gfd2c0496",
+   "kind": "restaurant",
+   "name": "مطعم المذاق العثماني",
+   "name_ar": "مطعم المذاق العثماني",
+   "latlng": [
+    26.471728,
+    50.131481
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "dammam-g5e73e0c3",
+   "kind": "restaurant",
+   "name": "Harat Ward",
+   "name_ar": "حارة ورد الدمام",
+   "latlng": [
+    26.457587,
+    50.097115
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "lebanese"
+  },
+  {
+   "id": "dammam-gca64f602",
+   "kind": "restaurant",
+   "name": "مطعم فتة وصنوبر الدمام",
+   "name_ar": "مطعم فتة وصنوبر الدمام",
+   "latlng": [
+    26.455036,
+    50.097042
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "lebanese"
+  },
+  {
+   "id": "dammam-gef3e4c21",
+   "kind": "restaurant",
+   "name": "Steak House",
+   "name_ar": null,
+   "latlng": [
+    26.460248,
+    50.120946
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "american"
+  },
+  {
+   "id": "dammam-g26e2074a",
+   "kind": "restaurant",
+   "name": "مطعم بيت الروبيان",
+   "name_ar": "مطعم بيت الروبيان",
+   "latlng": [
+    26.459381,
+    50.086613
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "seafood"
+  },
+  {
+   "id": "dammam-ge9927ff4",
+   "kind": "restaurant",
+   "name": "SOLACE",
+   "name_ar": "سولاس",
+   "latlng": [
+    26.465546,
+    50.060448
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "dammam-g836d1ead",
+   "kind": "restaurant",
+   "name": "مطعم تكية شام",
+   "name_ar": "مطعم تكية شام",
+   "latlng": [
+    26.406543,
+    50.10762
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "dammam-g0c5b6145",
+   "kind": "restaurant",
+   "name": "Roma Castle Restaurant",
+   "name_ar": null,
+   "latlng": [
+    26.423437,
+    50.093293
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "turkish"
+  },
+  {
+   "id": "dammam-g1b3caabb",
+   "kind": "restaurant",
+   "name": "Holidays Restaurant",
+   "name_ar": null,
+   "latlng": [
+    26.442265,
+    50.097672
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "indian"
+  },
+  {
+   "id": "dammam-g86df271e",
+   "kind": "restaurant",
+   "name": "مطعم بلاميدا",
+   "name_ar": "مطعم بلاميدا",
+   "latlng": [
+    26.479837,
+    50.117629
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "dammam-g7d50fe06",
+   "kind": "restaurant",
+   "name": "Lumiere Restaurant",
+   "name_ar": null,
+   "latlng": [
+    26.466181,
+    50.123066
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "dammam-ga373ec92",
+   "kind": "restaurant",
+   "name": "مطعم ومقهى بيتش بارك",
+   "name_ar": "مطعم ومقهى بيتش بارك",
+   "latlng": [
+    26.466391,
+    50.122897
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "dammam-g4ef33bc9",
+   "kind": "restaurant",
+   "name": "Loop Restaurant & Cafe",
+   "name_ar": null,
+   "latlng": [
+    26.481352,
+    50.117951
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "syrian"
+  },
+  {
+   "id": "dammam-g62b79af0",
+   "kind": "restaurant",
+   "name": "Al Tanour Restaurants Dammam Branch",
+   "name_ar": null,
+   "latlng": [
+    26.469737,
+    50.059605
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "arab"
+  },
+  {
+   "id": "dammam-g05ddedf4",
+   "kind": "restaurant",
+   "name": "Royal Malabar Restaurant",
+   "name_ar": "مطعم رويال مالابار",
+   "latlng": [
+    26.455698,
+    50.097043
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "modern_indian"
+  },
+  {
+   "id": "dammam-g7c751144",
+   "kind": "restaurant",
+   "name": "مطعم طبلية زمان",
+   "name_ar": "مطعم طبلية زمان",
+   "latlng": [
+    26.458907,
+    50.113265
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "dammam-g62a396d9",
+   "kind": "restaurant",
+   "name": "KILO KABAB",
+   "name_ar": null,
+   "latlng": [
+    26.464137,
+    50.121476
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "arab"
+  },
+  {
+   "id": "dammam-g506b4b8f",
+   "kind": "restaurant",
+   "name": "Macs Eatery",
+   "name_ar": "مطعم ماكس ايتري",
+   "latlng": [
+    26.456973,
+    50.096814
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "tex-mex"
+  },
+  {
+   "id": "dammam-gaaed79c0",
+   "kind": "restaurant",
+   "name": "Mijana",
+   "name_ar": null,
+   "latlng": [
+    26.450876,
+    50.118657
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "lebanese"
+  },
+  {
+   "id": "dammam-g47bdcd09",
+   "kind": "restaurant",
+   "name": "Syrian House Restaurant",
+   "name_ar": null,
+   "latlng": [
+    26.441683,
+    50.077145
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "syrian"
+  },
+  {
+   "id": "dammam-g95425b24",
+   "kind": "restaurant",
+   "name": "Indian Tanoor Restaurant",
+   "name_ar": null,
+   "latlng": [
+    26.458603,
+    50.083743
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "indian"
+  },
+  {
+   "id": "dammam-gbb718d84",
+   "kind": "restaurant",
+   "name": "مطاعم ليالي زمان الدمام",
+   "name_ar": "مطاعم ليالي زمان الدمام",
+   "latlng": [
+    26.440822,
+    50.123885
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "dammam-g52bf7a22",
+   "kind": "restaurant",
+   "name": "All Day",
+   "name_ar": null,
+   "latlng": [
+    26.404889,
+    50.102153
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "dammam-gb9690eed",
+   "kind": "restaurant",
+   "name": "Moma’s Urban Eatery",
+   "name_ar": null,
+   "latlng": [
+    26.453033,
+    50.116802
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "breakfast"
+  },
+  {
+   "id": "dammam-gc5bb1efa",
+   "kind": "restaurant",
+   "name": "Rummaan Dammam Hyderabadi Restaurant",
+   "name_ar": null,
+   "latlng": [
+    26.443707,
+    50.098297
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "indian"
+  },
+  {
+   "id": "dammam-gf60109a7",
+   "kind": "restaurant",
+   "name": "Food Star Restaurant",
+   "name_ar": null,
+   "latlng": [
+    26.447202,
+    50.090415
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "pakistani"
+  },
+  {
+   "id": "dammam-g5590c2e8",
+   "kind": "restaurant",
+   "name": "Fish & Rice Seafood Restaurant",
+   "name_ar": "مطعم سمك ورز للمأكولات البحرية",
+   "latlng": [
+    26.416729,
+    50.026852
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "seafood"
+  },
+  {
+   "id": "dammam-gb797ff38",
+   "kind": "cafe",
+   "name": "7 Grams",
+   "name_ar": null,
+   "latlng": [
+    26.451225,
+    50.131009
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "dammam-g85c2dc33",
+   "kind": "cafe",
+   "name": "Piccolo",
+   "name_ar": "بكلو كافيه",
+   "latlng": [
+    26.400393,
+    50.073456
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "dammam-g4c433762",
+   "kind": "cafe",
+   "name": "troy coffee lounge",
+   "name_ar": "تروي كوفي",
+   "latlng": [
+    26.452437,
+    50.124063
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "dammam-g7a415e75",
+   "kind": "cafe",
+   "name": "GRAPH Cafe",
+   "name_ar": "مقهى ومحمصة",
+   "latlng": [
+    26.40748,
+    50.066636
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "dammam-gcd535944",
+   "kind": "cafe",
+   "name": "Levels Board Games Cafe",
+   "name_ar": "ليفلز",
+   "latlng": [
+    26.467885,
+    50.059259
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "dammam-g4caff0a3",
+   "kind": "cafe",
+   "name": "Greek House Cafe",
+   "name_ar": null,
+   "latlng": [
+    26.45385,
+    50.120515
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "dammam-gd676d85c",
+   "kind": "cafe",
+   "name": "Avenue Café",
+   "name_ar": "أفينيو كافيه",
+   "latlng": [
+    26.420911,
+    50.101329
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "dammam-g5b5f5469",
+   "kind": "cafe",
+   "name": "Meow Cafe",
+   "name_ar": null,
+   "latlng": [
+    26.45987,
+    50.064584
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "dammam-g81f168ef",
+   "kind": "cafe",
+   "name": "Savor Bakery",
+   "name_ar": null,
+   "latlng": [
+    26.411176,
+    50.109292
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "dammam-gf722818f",
+   "kind": "cafe",
+   "name": "Ace Cafe & Lounge",
+   "name_ar": "ايس كوفي",
+   "latlng": [
+    26.467803,
+    50.05952
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "dammam-gef39ac40",
+   "kind": "cafe",
+   "name": "Eleven Three",
+   "name_ar": null,
+   "latlng": [
+    26.453079,
+    50.080716
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "dammam-g188b54af",
+   "kind": "cafe",
+   "name": "Cafficha Coffee",
+   "name_ar": null,
+   "latlng": [
+    26.462585,
+    50.092188
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "dammam-gcf64a88c",
+   "kind": "cafe",
+   "name": "Mantorose Cafe",
+   "name_ar": null,
+   "latlng": [
+    26.462383,
+    50.114397
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "dammam-gdf3393b8",
+   "kind": "cafe",
+   "name": "CORE COFFEE & ROASTERY",
+   "name_ar": null,
+   "latlng": [
+    26.458702,
+    50.092696
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "dammam-g902e7b12",
+   "kind": "cafe",
+   "name": "Marsa Café",
+   "name_ar": "دوح وشاهي كورنيش الدمام مرسى كافيه",
+   "latlng": [
+    26.460126,
+    50.112623
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "dammam-gc0386475",
+   "kind": "cafe",
+   "name": "Le 42 Cafe",
+   "name_ar": null,
+   "latlng": [
+    26.423796,
+    50.030318
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "dammam-g0347bbd4",
+   "kind": "cafe",
+   "name": "Club 90 Resto Cafe",
+   "name_ar": null,
+   "latlng": [
+    26.438615,
+    50.111271
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "dammam-g72790dde",
+   "kind": "cafe",
+   "name": "قهوة بارك",
+   "name_ar": "قهوة بارك",
+   "latlng": [
+    26.451954,
+    50.127081
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "dammam-g19521602",
+   "kind": "cafe",
+   "name": "Beside neighbors",
+   "name_ar": null,
+   "latlng": [
+    26.471493,
+    50.131476
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "dammam-gd56d6b8b",
+   "kind": "cafe",
+   "name": "Wayz Breakfast, Brunch & Coffee",
+   "name_ar": null,
+   "latlng": [
+    26.461346,
+    50.073498
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "dammam-g4e24d190",
+   "kind": "cafe",
+   "name": "Rosh Coffee & Sweet's",
+   "name_ar": null,
+   "latlng": [
+    26.421858,
+    50.086437
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "dammam-ga4d1993b",
+   "kind": "cafe",
+   "name": "Stress Out Resto Cafe",
+   "name_ar": null,
+   "latlng": [
+    26.422998,
+    50.109384
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "dammam-g5cb04c80",
+   "kind": "hotel",
+   "name": "Wyndham Garden Dammam",
+   "name_ar": "ويندام جاردن الدمام",
+   "latlng": [
+    26.427778,
+    50.097569
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "midscale"
+  },
+  {
+   "id": "dammam-g61b08cc2",
+   "kind": "hotel",
+   "name": "Dammam Palace Hotel",
+   "name_ar": "فندق الدمام بالاس",
+   "latlng": [
+    26.428804,
+    50.103659
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "dammam-gf06c625b",
+   "kind": "hotel",
+   "name": "Rotana Corniche",
+   "name_ar": "دانا ريحان من روتانا",
+   "latlng": [
+    26.454173,
+    50.112647
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "upscale"
+  },
+  {
+   "id": "dammam-gd28224d7",
+   "kind": "hotel",
+   "name": "Golden Tulip Corniche Dammam",
+   "name_ar": null,
+   "latlng": [
+    26.457647,
+    50.096284
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "midscale"
+  },
+  {
+   "id": "dammam-g0059be85",
+   "kind": "hotel",
+   "name": "Naviti Warwick Dammam",
+   "name_ar": "نافيتي ورويك",
+   "latlng": [
+    26.459473,
+    50.093798
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "midscale"
+  },
+  {
+   "id": "dammam-g9cb6c9e8",
+   "kind": "hotel",
+   "name": "Residence Inn by Marriott Dammam",
+   "name_ar": null,
+   "latlng": [
+    26.451662,
+    50.118908
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "upscale"
+  },
+  {
+   "id": "dammam-g4b90d32d",
+   "kind": "hotel",
+   "name": "فندق إس مسكن",
+   "name_ar": "فندق إس مسكن",
+   "latlng": [
+    26.458566,
+    50.089953
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "dammam-g0bec3a31",
+   "kind": "hotel",
+   "name": "Beach View Hotel",
+   "name_ar": null,
+   "latlng": [
+    26.476991,
+    50.117794
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "dammam-g56b67b4d",
+   "kind": "hotel",
+   "name": "First Grand Hotel",
+   "name_ar": null,
+   "latlng": [
+    26.452853,
+    50.122121
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "dammam-g73b416ea",
+   "kind": "hotel",
+   "name": "Time Dammam Residence",
+   "name_ar": null,
+   "latlng": [
+    26.452958,
+    50.11664
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "dammam-gca400e1b",
+   "kind": "hotel",
+   "name": "Boudl Corniche",
+   "name_ar": null,
+   "latlng": [
+    26.453916,
+    50.130867
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "midscale"
+  },
+  {
+   "id": "dammam-gfbbd47b4",
+   "kind": "hotel",
+   "name": "تريبر إن للشقق الفندقيه",
+   "name_ar": "تريبر إن للشقق الفندقيه",
+   "latlng": [
+    26.485288,
+    50.128359
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "dammam-ga48cefb9",
+   "kind": "hotel",
+   "name": "KARIM DAMMAM",
+   "name_ar": "فندق كارم الدمام",
+   "latlng": [
+    26.461294,
+    50.074045
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "dammam-gf955981a",
+   "kind": "hotel",
+   "name": "Wow",
+   "name_ar": "اونيسن 2 للشقق المخدومة",
+   "latlng": [
+    26.466966,
+    50.122434
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "dammam-geef521f4",
+   "kind": "hotel",
+   "name": "أونيسن للشقق المخدومة",
+   "name_ar": "أونيسن للشقق المخدومة",
+   "latlng": [
+    26.457651,
+    50.097546
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "dammam-g77f5a501",
+   "kind": "hotel",
+   "name": "Honest",
+   "name_ar": null,
+   "latlng": [
+    26.454154,
+    50.124854
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "dammam-g12714eb3",
+   "kind": "hotel",
+   "name": "Reef Alsharqia Serviced Apartments",
+   "name_ar": "ريف الشرقية للشقق المخدومة",
+   "latlng": [
+    26.459406,
+    50.094572
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "dammam-g3659c179",
+   "kind": "hotel",
+   "name": "OYO 560 Al Eairy Apartment Dammam 4",
+   "name_ar": null,
+   "latlng": [
+    26.427891,
+    50.06925
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  }
+ ]
+}

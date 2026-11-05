@@ -1,0 +1,883 @@
+{
+ "_source": "Google Maps via SerpApi, chosen by collect.google_maps_serp --export (rating >= 4.0, >= 50 reviews, still open, inside the city; person's decisions in data/seed/google_maps_review.json)",
+ "places": [
+  {
+   "id": "madinah-g4f4afe6f",
+   "kind": "restaurant",
+   "name": "Zaitoon Restaurant",
+   "name_ar": "زيتون",
+   "latlng": [
+    24.471468,
+    39.610038
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "madinah-ge1b0b7d0",
+   "kind": "restaurant",
+   "name": "Jamil's Restaurant",
+   "name_ar": "مطعم الجمیل",
+   "latlng": [
+    24.49187,
+    39.610057
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "madinah-ge4ea1c6f",
+   "kind": "restaurant",
+   "name": "Ulus restaurant",
+   "name_ar": "مطعم أولوس التركي",
+   "latlng": [
+    24.485072,
+    39.577564
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "turkish"
+  },
+  {
+   "id": "madinah-gf4047584",
+   "kind": "restaurant",
+   "name": "Social House",
+   "name_ar": "حـيـاكـم",
+   "latlng": [
+    24.4854,
+    39.575655
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "madinah-gebc19289",
+   "kind": "restaurant",
+   "name": "محمود كباب",
+   "name_ar": "محمود كباب",
+   "latlng": [
+    24.463682,
+    39.610771
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "madinah-g832c6ba1",
+   "kind": "restaurant",
+   "name": "Matam desihut",
+   "name_ar": null,
+   "latlng": [
+    24.458098,
+    39.613043
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "international"
+  },
+  {
+   "id": "madinah-gf398b9b3",
+   "kind": "restaurant",
+   "name": "Sauce Boss",
+   "name_ar": null,
+   "latlng": [
+    24.463818,
+    39.611056
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "madinah-ge5a2f97b",
+   "kind": "restaurant",
+   "name": "Swiss Butter",
+   "name_ar": null,
+   "latlng": [
+    24.493702,
+    39.595441
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "steak_house"
+  },
+  {
+   "id": "madinah-g80d6fcb4",
+   "kind": "restaurant",
+   "name": "سنابل المدينة",
+   "name_ar": "سنابل المدينة",
+   "latlng": [
+    24.47272,
+    39.612049
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "madinah-g385e1da2",
+   "kind": "restaurant",
+   "name": "Golden Hills Restaurant Madinah",
+   "name_ar": null,
+   "latlng": [
+    24.49068,
+    39.610638
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "madinah-ge4649f83",
+   "kind": "restaurant",
+   "name": "Sea Spice Restaurant",
+   "name_ar": "بهار البحر",
+   "latlng": [
+    24.471167,
+    39.610657
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "madinah-g0ce9b933",
+   "kind": "restaurant",
+   "name": "كابون",
+   "name_ar": "كابون",
+   "latlng": [
+    24.493792,
+    39.582785
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "breakfast"
+  },
+  {
+   "id": "madinah-g986c1d33",
+   "kind": "restaurant",
+   "name": "Bangla Fish Restaurant",
+   "name_ar": null,
+   "latlng": [
+    24.459357,
+    39.610961
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "fish_&_chips"
+  },
+  {
+   "id": "madinah-gbed17b18",
+   "kind": "restaurant",
+   "name": "Sonargaon Restaurant",
+   "name_ar": null,
+   "latlng": [
+    24.473838,
+    39.609494
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "madinah-g788c9636",
+   "kind": "restaurant",
+   "name": "Village Shinwari & Siddique Bhaiya Kabab Restaurant",
+   "name_ar": null,
+   "latlng": [
+    24.490514,
+    39.611942
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "madinah-g02d17513",
+   "kind": "restaurant",
+   "name": "Mezban Hotel",
+   "name_ar": null,
+   "latlng": [
+    24.458719,
+    39.583391
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "bangladeshi"
+  },
+  {
+   "id": "madinah-gc500cefb",
+   "kind": "restaurant",
+   "name": "Cheese House",
+   "name_ar": "تشيز هاوس",
+   "latlng": [
+    24.488765,
+    39.581564
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "madinah-g0d797c15",
+   "kind": "restaurant",
+   "name": "Arwa Taiba Restaurant",
+   "name_ar": null,
+   "latlng": [
+    24.456518,
+    39.615574
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "international"
+  },
+  {
+   "id": "madinah-g7f37f161",
+   "kind": "restaurant",
+   "name": "Al Khan Restaurant Madinah",
+   "name_ar": null,
+   "latlng": [
+    24.490579,
+    39.609474
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "pakistani"
+  },
+  {
+   "id": "madinah-gb65b5ce7",
+   "kind": "restaurant",
+   "name": "Flame 92 Restaurants",
+   "name_ar": null,
+   "latlng": [
+    24.464121,
+    39.610358
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "pakistani"
+  },
+  {
+   "id": "madinah-g9205a4fd",
+   "kind": "restaurant",
+   "name": "KA19 MANGLORE RESTAURANT",
+   "name_ar": null,
+   "latlng": [
+    24.454636,
+    39.620562
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "modern_indian"
+  },
+  {
+   "id": "madinah-g40347406",
+   "kind": "restaurant",
+   "name": "Pakistani Multani Restaurant Rukn Rihab",
+   "name_ar": null,
+   "latlng": [
+    24.457133,
+    39.615504
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "pakistani"
+  },
+  {
+   "id": "madinah-g0cceea87",
+   "kind": "restaurant",
+   "name": "Noodon",
+   "name_ar": "نودن",
+   "latlng": [
+    24.478117,
+    39.58844
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "madinah-g8b5e0c7f",
+   "kind": "restaurant",
+   "name": "New Jawa Restaurant",
+   "name_ar": null,
+   "latlng": [
+    24.473571,
+    39.613131
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "indonesian"
+  },
+  {
+   "id": "madinah-ga1e20276",
+   "kind": "restaurant",
+   "name": "Medina Asia Restaurant",
+   "name_ar": null,
+   "latlng": [
+    24.506131,
+    39.610453
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "international"
+  },
+  {
+   "id": "madinah-g3318f23c",
+   "kind": "restaurant",
+   "name": "City Owners Restaurant Madina Munawarrah",
+   "name_ar": null,
+   "latlng": [
+    24.473437,
+    39.609687
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "international"
+  },
+  {
+   "id": "madinah-g76f05089",
+   "kind": "restaurant",
+   "name": "GULSHAN RESTAURANT",
+   "name_ar": null,
+   "latlng": [
+    24.473911,
+    39.610053
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "madinah-gb4d42976",
+   "kind": "restaurant",
+   "name": "Ghazi Foods Madina",
+   "name_ar": null,
+   "latlng": [
+    24.492877,
+    39.611775
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "international"
+  },
+  {
+   "id": "madinah-g9165da8b",
+   "kind": "restaurant",
+   "name": "Madinah food street",
+   "name_ar": null,
+   "latlng": [
+    24.473088,
+    39.610961
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "madinah-gba7cbb63",
+   "kind": "restaurant",
+   "name": "Mehran Restaurant",
+   "name_ar": null,
+   "latlng": [
+    24.472059,
+    39.591854
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "madinah-gf5c8eca5",
+   "kind": "cafe",
+   "name": "Namq Cafe",
+   "name_ar": "نمق",
+   "latlng": [
+    24.483405,
+    39.5727
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "madinah-gcfdc6f32",
+   "kind": "cafe",
+   "name": "قهوة الطوال",
+   "name_ar": "قهوة الطوال",
+   "latlng": [
+    24.450326,
+    39.625774
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "madinah-gcf66448d",
+   "kind": "cafe",
+   "name": "Kiffa",
+   "name_ar": null,
+   "latlng": [
+    24.471156,
+    39.613795
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "madinah-g50f592af",
+   "kind": "cafe",
+   "name": "44x coffee",
+   "name_ar": "كافيه فورتي فور اكس",
+   "latlng": [
+    24.493873,
+    39.592725
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "madinah-g88081da8",
+   "kind": "cafe",
+   "name": "Single Cafe",
+   "name_ar": "سنجل كافية",
+   "latlng": [
+    24.499204,
+    39.581824
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "madinah-g00c3b22d",
+   "kind": "cafe",
+   "name": "Pump cafe",
+   "name_ar": null,
+   "latlng": [
+    24.49014,
+    39.58097
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "madinah-g830236e4",
+   "kind": "cafe",
+   "name": "كسرة بن كافيه",
+   "name_ar": "كسرة بن كافيه",
+   "latlng": [
+    24.433554,
+    39.589155
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "madinah-g7621927e",
+   "kind": "cafe",
+   "name": "ROW",
+   "name_ar": "رو",
+   "latlng": [
+    24.472466,
+    39.610318
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "madinah-g73753e57",
+   "kind": "cafe",
+   "name": "Java plus",
+   "name_ar": null,
+   "latlng": [
+    24.464208,
+    39.609617
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "madinah-g978e93e6",
+   "kind": "cafe",
+   "name": "BREW92",
+   "name_ar": null,
+   "latlng": [
+    24.471946,
+    39.608557
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "madinah-g9b4359f0",
+   "kind": "cafe",
+   "name": "Castello Coffee Sultanah",
+   "name_ar": "قلعة البن سلطانه",
+   "latlng": [
+    24.488084,
+    39.585006
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "madinah-g1af8a837",
+   "kind": "cafe",
+   "name": "Alina Cafe",
+   "name_ar": null,
+   "latlng": [
+    24.485254,
+    39.574899
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "madinah-g76e1c283",
+   "kind": "cafe",
+   "name": "Maknoon cafe",
+   "name_ar": "مكنون كافيه",
+   "latlng": [
+    24.456941,
+    39.588997
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "madinah-g562cd844",
+   "kind": "cafe",
+   "name": "Camel Step",
+   "name_ar": null,
+   "latlng": [
+    24.497157,
+    39.585002
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "madinah-g799738c4",
+   "kind": "cafe",
+   "name": "Castello Coffee Qurban",
+   "name_ar": "قلعة البن قربان",
+   "latlng": [
+    24.446328,
+    39.619718
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "madinah-g8f40a0d9",
+   "kind": "cafe",
+   "name": "Specialty coffee & Tea",
+   "name_ar": "قصة حجاز",
+   "latlng": [
+    24.451376,
+    39.581608
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "madinah-g3472ba1e",
+   "kind": "cafe",
+   "name": "MOOD LAB",
+   "name_ar": "مود لاب - المركزية",
+   "latlng": [
+    24.47268,
+    39.609274
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "madinah-g399ec782",
+   "kind": "cafe",
+   "name": "Half Million MADINAH Haram",
+   "name_ar": null,
+   "latlng": [
+    24.467431,
+    39.605569
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "madinah-g75fe836c",
+   "kind": "cafe",
+   "name": "Tolima Cafe",
+   "name_ar": "توليما كافيه",
+   "latlng": [
+    24.496476,
+    39.5934
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "madinah-g651b7b9d",
+   "kind": "hotel",
+   "name": "Sofitel Shahd Al Madinah",
+   "name_ar": null,
+   "latlng": [
+    24.472117,
+    39.611689
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "luxury"
+  },
+  {
+   "id": "madinah-g2103e9fc",
+   "kind": "hotel",
+   "name": "InterContinental Dar al Iman Madinah by IHG",
+   "name_ar": null,
+   "latlng": [
+    24.471414,
+    39.60872
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "upscale"
+  },
+  {
+   "id": "madinah-g0504b0b6",
+   "kind": "hotel",
+   "name": "InterContinental Dar al Hijra Ic Madinah by IHG",
+   "name_ar": null,
+   "latlng": [
+    24.473439,
+    39.61085
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "upscale"
+  },
+  {
+   "id": "madinah-g163cda83",
+   "kind": "hotel",
+   "name": "Taiba Front Hotel",
+   "name_ar": null,
+   "latlng": [
+    24.471316,
+    39.60946
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "madinah-g69e4d1ac",
+   "kind": "hotel",
+   "name": "Madinah Hilton",
+   "name_ar": null,
+   "latlng": [
+    24.471902,
+    39.610928
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "upscale"
+  },
+  {
+   "id": "madinah-gfef2de54",
+   "kind": "hotel",
+   "name": "Nozol Royal Inn",
+   "name_ar": null,
+   "latlng": [
+    24.472755,
+    39.610553
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "madinah-g31ec7fdf",
+   "kind": "hotel",
+   "name": "Grand Millenium Al Haram Hotel",
+   "name_ar": null,
+   "latlng": [
+    24.472117,
+    39.613273
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "upscale"
+  },
+  {
+   "id": "madinah-g0d94e475",
+   "kind": "hotel",
+   "name": "New ELAF Taiba Hotel I",
+   "name_ar": "فندق إيلاف طيبة الجديد",
+   "latlng": [
+    24.471191,
+    39.607044
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "midscale"
+  },
+  {
+   "id": "madinah-gf727191a",
+   "kind": "hotel",
+   "name": "Millennium Taiba Hotel",
+   "name_ar": "فندق ميلينيوم طيبة المدينة",
+   "latlng": [
+    24.465327,
+    39.606726
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "upscale"
+  },
+  {
+   "id": "madinah-gc42b9cfb",
+   "kind": "hotel",
+   "name": "Emaar Royal Hotel Medina",
+   "name_ar": null,
+   "latlng": [
+    24.47317,
+    39.613274
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "midscale"
+  },
+  {
+   "id": "madinah-g8187127f",
+   "kind": "hotel",
+   "name": "Al Eiman Royal Hotel",
+   "name_ar": null,
+   "latlng": [
+    24.473111,
+    39.61335
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "midscale"
+  },
+  {
+   "id": "madinah-gfd40b0d6",
+   "kind": "hotel",
+   "name": "ASTONEAST TAIBA HOTEL",
+   "name_ar": null,
+   "latlng": [
+    24.473452,
+    39.612032
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "madinah-g43d4f3b4",
+   "kind": "hotel",
+   "name": "اعمار ايليت",
+   "name_ar": "اعمار ايليت",
+   "latlng": [
+    24.471155,
+    39.606633
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "madinah-g6459cdb8",
+   "kind": "hotel",
+   "name": "New Madinah Hotel",
+   "name_ar": null,
+   "latlng": [
+    24.464065,
+    39.611703
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "madinah-gc4a23f70",
+   "kind": "hotel",
+   "name": "Emaar Mektan Hotel",
+   "name_ar": null,
+   "latlng": [
+    24.467648,
+    39.604592
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "midscale"
+  },
+  {
+   "id": "madinah-gf1913a6c",
+   "kind": "hotel",
+   "name": "Jayden Hotel",
+   "name_ar": null,
+   "latlng": [
+    24.46387,
+    39.613855
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "madinah-gaf96db16",
+   "kind": "hotel",
+   "name": "Tabah Towers Hotel",
+   "name_ar": null,
+   "latlng": [
+    24.471697,
+    39.606539
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "madinah-gc0c787f4",
+   "kind": "hotel",
+   "name": "MIAS HOTEL",
+   "name_ar": null,
+   "latlng": [
+    24.467749,
+    39.605854
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "madinah-ga569349c",
+   "kind": "hotel",
+   "name": "Mysk Al Balad Hotel Madinah",
+   "name_ar": null,
+   "latlng": [
+    24.465265,
+    39.60975
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "madinah-g6af57209",
+   "kind": "hotel",
+   "name": "Diwan Rose Hotel",
+   "name_ar": "فندق ديوان روز",
+   "latlng": [
+    24.465723,
+    39.602859
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  }
+ ]
+}

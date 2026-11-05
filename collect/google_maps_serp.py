@@ -121,17 +121,46 @@ def inside(latlng, city) -> bool:
     return bool(latlng and latlng[0] and s <= latlng[0] <= n and w <= latlng[1] <= e)
 
 
+def _pins() -> tuple[dict, dict]:
+    ov = json.loads((SEED / "location_overrides.json").read_text(encoding="utf-8"))
+    ver = RAW / "osm_verify.json"
+    return ov, (json.loads(ver.read_text(encoding="utf-8")) if ver.exists() else {})
+
+
 def our_places(slug: str, kind: str) -> list[dict]:
+    """Our places with the pin the site really uses (a person's decision, then an accepted OSM check, then
+    the seed). Places a person removed are kept but marked, so Google can be evidence to bring them back."""
     if kind == "attraction":
         f = SEED / slug / "attractions.json"
-        return json.loads(f.read_text(encoding="utf-8")) if f.exists() else []
-    f = SEED / slug / "places.json"
-    rows = json.loads(f.read_text(encoding="utf-8")) if f.exists() else []
-    return [p for p in rows if p.get("kind") == kind]
+        rows = json.loads(f.read_text(encoding="utf-8")) if f.exists() else []
+    else:
+        f = SEED / slug / "places.json"
+        rows = [p for p in (json.loads(f.read_text(encoding="utf-8")) if f.exists() else []) if p.get("kind") == kind]
+        if slug == "jeddah":   # Jeddah's places come from OpenStreetMap (collect.osm_collect), keyed like build_db does
+            osm = json.loads((RAW / "osm_places.json").read_text(encoding="utf-8")).get("places", [])
+            rows += [{**p, "id": p["osm_id"].replace("/", "-"), "latlng": [p["lat"], p["lng"]]}
+                     for p in osm if p.get("kind") == kind]
+    ov, ver = _pins()
+    out = []
+    for p in rows:
+        h, v = ov.get(p["id"]) or {}, ver.get(p["id"]) or {}
+        if h.get("latlng"):
+            p = {**p, "latlng": h["latlng"]}
+        elif v.get("apply"):
+            p = {**p, "latlng": [v["lat"], v["lng"]]}
+        elif not p.get("latlng") and p.get("fallback_latlng"):
+            p = {**p, "latlng": p["fallback_latlng"]}
+        if not p.get("latlng"):
+            continue
+        out.append({**p, "removed": bool(h.get("remove"))})
+    return out
 
 
 NEAR_KM = 0.15
-GENERIC = re.compile(r"\b(restaurant|restaurants|cafe|caf\u00e9|coffee|kitchen|hotel|abha|taif)\b|مطعم|مقهى|كافيه|كافي|قهوة|فندق", re.I)
+STRONG = 0.85
+GENERIC = re.compile(r"\b(restaurant|restaurants|cafe|caf\u00e9|coffee|kitchen|hotel|street|road|branch|"
+                     r"abha|taif|riyadh|makkah|mecca|madinah|medina|dammam|khobar|al khobar|jeddah)\b|"
+                     r"مطعم|مقهى|كافيه|كافي|قهوة|فندق|شارع|طريق|فرع|أبها|الطائف|الرياض|مكة|المدينة|الدمام|الخبر|جدة", re.I)
 
 
 def score(names: list, theirs: str) -> float:
@@ -171,7 +200,8 @@ def compare(ours: list[dict], google: list[dict], city: dict, used: set) -> dict
                 continue
             s = score(names, g["name"] or "")
             d = haversine_km(p["latlng"], g["latlng"]) if p.get("latlng") else None
-            if s >= 0.6 and (d is None or d <= MATCH_KM) and (not best or s > best[0]):
+            ok = s >= STRONG or (s >= 0.6 and d is not None and d <= NEAR_KM)   # a loose name needs a close pin
+            if ok and not p["removed"] and (d is None or d <= MATCH_KM) and (not best or s > best[0]):
                 best = (s, g, d)
             elif s >= 0.8 and d is not None and d > MATCH_KM:
                 conflicts.append({"ours": p["id"], "ours_name": names[1] or names[0], "google_name": g["name"],
@@ -261,10 +291,36 @@ CUISINE_AR_T = {"إيطالية": "italian", "هندية": "indian", "تركية
                 "اللحوم": "grill", "عربي": "arab", "للإفطار": "breakfast", "بحرية": "seafood", "أسماك": "seafood"}
 
 
+# Brands the shared tier rule (collect/pricing.py, also used for Jeddah) does not know. Checked first for Google
+# hotels only, so Jeddah's existing rows stay as they are. The tier only picks the *estimated* nightly rate.
+GOOGLE_TIERS = [
+    ("luxury", ["conrad", "address ", "jw marriott", "st. regis", "waldorf", "ritz"]),
+    ("upscale", ["marriott", "grand hyatt", "hyatt", "doubletree", "voco", "intercontinental", "m hotel",
+                 "millennium", "millenium", "dar al tawhid", "al safwah", "dana rayhaan", "rotana corniche"]),
+    ("midscale", ["courtyard", "aloft", "four points", "hilton garden inn", "residence inn", "ascott", "somerset",
+                  "centro", "naviti", "wyndham", "warwick", "makarem", "emaar", "elaf", "dar rayhaan"]),
+    ("economy", ["oyo", "apartment", "شقق", "inn "]),
+]
+URDU = re.compile(r"[\u0679\u0688\u0691\u06BA\u06BE\u06C1\u06D2]")     # letters Arabic does not use
+
+
+def google_tier(name: str) -> str:
+    from collect import pricing
+    n = f" {name.lower()} "
+    for tier, words in GOOGLE_TIERS:
+        if any(w in n for w in words):
+            return tier
+    return pricing.hotel_tier(name, None)
+
+
+def name_key(n: str) -> str:
+    return re.sub(r"\W+", "", GENERIC.sub(" ", (n or "").lower()))
+
+
 def split_name(title: str) -> tuple[str | None, str | None]:
     """'Olive Garden Abha-مطعم أوليف جاردن أبها' -> ('Olive Garden Abha', 'مطعم أوليف جاردن أبها');
     'بنباستك برجر bunbastic burger' -> ('bunbastic burger', 'بنباستك برجر'). Branch names are kept."""
-    clean = re.sub(r"[\u200e\u200f\ufe0f\u2600-\u27bf\U0001F000-\U0001FAFF]", "", title or "")
+    clean = re.sub(r"[\u200e\u200f\ufe0f\u2600-\u27bf\U0001F000-\U0001FAFF\u0980-\u09FF®™]", "", title or "")
     lat_parts, ar_parts = [], []
     for x in SPLIT.split(clean):
         x = (x or "").strip(" ,")
@@ -280,7 +336,11 @@ def split_name(title: str) -> tuple[str | None, str | None]:
             ar_parts.append(x)
         elif LATIN.search(x) or x[:1].isdigit():
             lat_parts.append(x)
-    return (lat_parts[0] if lat_parts else None), (" - ".join(ar_parts) if ar_parts else None)
+    latin = lat_parts[0].strip(" -,.|") if lat_parts else None
+    arabic = " - ".join(ar_parts) if ar_parts else None
+    if arabic and URDU.search(arabic):
+        arabic = None
+    return latin or None, arabic
 
 
 def hours_text(oh) -> str | None:
@@ -356,6 +416,9 @@ def export(slug: str) -> dict:
             g = m["google"]
             enrich[m["ours"]] = {"city": slug, "lat": g["latlng"][0], "lng": g["latlng"][1], **google_fields(g)}
     town = (city["name_en"].lower(), city["name_ar"], city["name_ar"].replace("أ", "ا"))
+    taken = {name_key(n) for k in ("restaurant", "cafe", "hotel") for p in our_places(slug, k)
+             for n in (p.get("name"), p.get("name_ar")) if n}
+    taken.discard("")
     picked, seen = {"restaurant": [], "cafe": [], "hotel": []}, set()
     for searched in ("restaurant", "cafe", "hotel"):
         for g in (rep["kinds"].get(searched) or {}).get("new", []):
@@ -371,6 +434,10 @@ def export(slug: str) -> dict:
             latin, arabic = en_l or ar_l, ar_a or en_a
             fix = rv["names"].get(g["place_id"], {})
             latin, arabic = fix.get("name", latin), fix.get("name_ar", arabic)
+            key = name_key(latin or arabic)
+            if len(key) < 2 or key in taken:     # no real name, or a second branch of a name we already list
+                continue
+            taken.add(key)
             if pricing.should_skip(f"{latin or ''} {arabic or ''}"):
                 continue
             seen.add(g["place_id"])
@@ -383,7 +450,7 @@ def export(slug: str) -> dict:
                 if "fine dining" in (g.get("type") or "").lower():
                     row["level"] = 3
             if kind == "hotel":
-                row["tier"] = pricing.hotel_tier(f"{latin or ''} {arabic or ''}", None)
+                row["tier"] = google_tier(f"{latin or ''} {arabic or ''}")
             picked[kind].append(row)
             enrich[pid] = {"city": slug, **google_fields(g)}
     rows = [r for k in ("restaurant", "cafe", "hotel") for r in picked[k]]

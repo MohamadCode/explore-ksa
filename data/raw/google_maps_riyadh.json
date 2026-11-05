@@ -1,0 +1,4440 @@
+{
+ "city": "riyadh",
+ "kinds": {
+  "restaurant": {
+   "ours": 16,
+   "google": 59,
+   "coverage_pct": {
+    "rating": 100,
+    "hours": 100,
+    "thumbnail": 100,
+    "website": 81
+   },
+   "matched": [],
+   "closed": [],
+   "pin_conflicts": [
+    {
+     "ours": "riyadh-r03",
+     "ours_name": "لوسين",
+     "google_name": "Lusin Centria Mall",
+     "km": 8.4,
+     "ours_latlng": [
+      24.750261,
+      46.623631
+     ],
+     "google_latlng": [
+      24.6978193,
+      46.6834524
+     ]
+    }
+   ],
+   "near_check": [
+    {
+     "ours": "riyadh-r03",
+     "ours_name": "لوسين",
+     "google_name": "Blue Garden Riyadh بلو جاردن الرياض",
+     "m": 60,
+     "score": 0.23
+    },
+    {
+     "ours": "riyadh-r10",
+     "ours_name": "مايز",
+     "google_name": "Al Bujairi Heritage Park",
+     "m": 75,
+     "score": 0.16
+    },
+    {
+     "ours": "riyadh-r11",
+     "ours_name": "فيلا ماماز",
+     "google_name": "Al Bujairi Heritage Park",
+     "m": 75,
+     "score": 0.25
+    }
+   ],
+   "unmatched_ours": [
+    "riyadh-r01",
+    "riyadh-r02",
+    "riyadh-r03",
+    "riyadh-r04",
+    "riyadh-r05",
+    "riyadh-r06",
+    "riyadh-r07",
+    "riyadh-r08",
+    "riyadh-r09",
+    "riyadh-r10",
+    "riyadh-r11",
+    "riyadh-r12",
+    "riyadh-r13",
+    "riyadh-r14",
+    "riyadh-r15",
+    "riyadh-r16"
+   ],
+   "new": [
+    {
+     "kind": "restaurant",
+     "name": "Karam Beirut Restaurant - Riyadh Tahlia Street",
+     "place_id": "ChIJDXjX3w4DLz4RFegvlTEsXgA",
+     "data_id": "0x3e2f030edfd7780d:0x5e2c31952fe815",
+     "latlng": [
+      24.7037615,
+      46.702149399999996
+     ],
+     "rating": 4.1,
+     "reviews": 11892,
+     "price": null,
+     "type": "Lebanese restaurant",
+     "address": "Opp. Lamborghini Showroom،, طريق الأمير محمد بن عبدالعزيز،, As Sulimaniyah, Riyadh 12223",
+     "hours": {
+      "thursday": "12 PM–1 AM",
+      "friday": "1 PM–1 AM",
+      "saturday": "12 PM–1 AM",
+      "sunday": "12 PM–1 AM",
+      "monday": "12 PM–1 AM",
+      "tuesday": "12 PM–1 AM",
+      "wednesday": "12 PM–1 AM"
+     },
+     "open_state": "Closed · Opens 12 PM",
+     "website": "http://www.karambeirut.com/",
+     "phone": "011 416 1717",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe0EU062iA7QHc50L2hkFghHyV-i9NYJkY1dXXCbXTj4WCYCOPWqTfam4W8xjy4Ad6kmc8mdXXB5x1r0TkQZTqQIo8PzYQZVj81Eb6wjswfdwY5Q58KwEqTMR3ltSUs2Pwq_YweWw=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "The Butcher Shop & Grill",
+     "place_id": "ChIJlYJgUxYDLz4RpaENOLfsAJs",
+     "data_id": "0x3e2f031653608295:0x9b00ecb7380da1a5",
+     "latlng": [
+      24.700302699999998,
+      46.6919562
+     ],
+     "rating": 4.8,
+     "reviews": 11422,
+     "price": null,
+     "type": "Steak house",
+     "address": "Tahlia street, Al Olaya, Riyadh 12241",
+     "hours": {
+      "thursday": "7 AM–1 AM",
+      "friday": "7 AM–1 AM",
+      "saturday": "7 AM–12 AM",
+      "sunday": "7 AM–12 AM",
+      "monday": "7 AM–12 AM",
+      "tuesday": "7 AM–12 AM",
+      "wednesday": "7 AM–12 AM"
+     },
+     "open_state": "Closed · Opens 7 AM",
+     "website": "https://butchershoparabia.com/?y_source=1_ODIzODUyNDMtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
+     "phone": "011 288 5156",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcp1tUvnW7IrpbCHXCTjLRGqtRY2Aive74AgPt_bizbA-Nuc6_Pv0mcKl8yNzavzJHU0CvUBKBx-44aeN8XlpHnb82licbBuB-1_x0V9uvL0OlyqmEmj6t7B0Al_f5im7sYIsoPrA=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "MYAZU Riyadh",
+     "place_id": "ChIJ8YsLeQsDLz4RUWQagqXaTgc",
+     "data_id": "0x3e2f030b790b8bf1:0x74edaa5821a6451",
+     "latlng": [
+      24.6999984,
+      46.7048876
+     ],
+     "rating": 4.5,
+     "reviews": 11115,
+     "price": null,
+     "type": "Sushi restaurant",
+     "address": "Musad Bin Jalawi, As Sulimaniyah, Riyadh 12244",
+     "hours": {
+      "thursday": "1 PM–1:30 AM",
+      "friday": "1 PM–1:30 AM",
+      "saturday": "1 PM–12:30 AM",
+      "sunday": "1 PM–12:30 AM",
+      "monday": "1 PM–12:30 AM",
+      "tuesday": "1 PM–12:30 AM",
+      "wednesday": "1 PM–1:30 AM"
+     },
+     "open_state": "Closed · Opens 1 PM",
+     "website": "https://www.myazu.com/",
+     "phone": "9200 09686",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdEOWVDDkjXq1gvo9oTkMKrBRoI56r2OehuDg5miX4jf31J9qaI4MbSxbG6LDXEnVk5llD_RHrqDBgd0lv2xC8KUNHGjdwqiFrAAcOe9KXSqY0mU04BOPCTOoMsBsbQVUZsNWwX=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "برج الحمام",
+     "place_id": "ChIJ7ZTktKcELz4RkrMny4NCgEw",
+     "data_id": "0x3e2f04a7b4e494ed:0x4c804283cb27b392",
+     "latlng": [
+      24.6676643,
+      46.6820411
+     ],
+     "rating": 4.2,
+     "reviews": 10277,
+     "price": null,
+     "type": "مطعم مأكولات لبنانية",
+     "address": "شارع التخصصي, المؤتمرات, الرياض 12711",
+     "hours": {
+      "الخميس": "١٢:٠٠م–١:٣٠ص",
+      "الجمعة": "١٢:٠٠م–١:٣٠ص",
+      "السبت": "١٢:٠٠م–١٢:٣٠ص",
+      "الأحد": "١٢:٠٠م–١٢:٣٠ص",
+      "الاثنين": "١٢:٠٠م–١٢:٣٠ص",
+      "الثلاثاء": "١٢:٠٠م–١٢:٣٠ص",
+      "الأربعاء": "١٢:٠٠م–١٢:٣٠ص"
+     },
+     "open_state": "مغلق · يفتح عند الساعة ١٢ م",
+     "website": "https://burjalhamamksa.com/",
+     "phone": "9200 08460",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe7z11bjccthbXiGVjor_PFZ7X7n7yjEvceBPdVhumUJpplR3Z0LM_UgkTXdgabVzH8QA0HLMAxcitxGha3rqJLQOD8-YFTivgna4-aOEyaHDsYNCDtPPowqUidDOBOomj17-4I=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "مطاعم شدى الأفق",
+     "place_id": "ChIJGSGL3MIFLz4R9dsI6k-1cWU",
+     "data_id": "0x3e2f05c2dc8b2119:0x6571b54fea08dbf5",
+     "latlng": [
+      24.635029199999998,
+      46.737130799999996
+     ],
+     "rating": 4.8,
+     "reviews": 10241,
+     "price": null,
+     "type": "مطعم عربي",
+     "address": "طريق الخرج, الصالحية, الرياض 12662",
+     "hours": {
+      "الخميس": "نعمل على مدار 24 ساعة",
+      "الجمعة": "نعمل على مدار 24 ساعة",
+      "السبت": "نعمل على مدار 24 ساعة",
+      "الأحد": "نعمل على مدار 24 ساعة",
+      "الاثنين": "نعمل على مدار 24 ساعة",
+      "الثلاثاء": "نعمل على مدار 24 ساعة",
+      "الأربعاء": "نعمل على مدار 24 ساعة"
+     },
+     "open_state": "مفتوح على مدار الساعة",
+     "website": "https://www.tiktok.com/@alofaq1?_t=ZS-8wja92irvTE&_r=1",
+     "phone": "055 119 9584",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdAR62e5QuMSk291PT4Ghuj47JY_uSrR_c6gAdylKQpENrW4haOLJxrKJT8A0HUIshPLqdmObDni3qWNDcpJfFqEAD3xkRK5Uj5iKc9DUrk7QJcBI6RsI1rOjsQS14awV91gAjNdcoyBOco=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Eataly",
+     "place_id": "ChIJk7-k4w4DLz4ROxrs07ueQok",
+     "data_id": "0x3e2f030ee3a4bf93:0x89429ebbd3ec1a3b",
+     "latlng": [
+      24.704080899999997,
+      46.7028214
+     ],
+     "rating": 4.5,
+     "reviews": 9513,
+     "price": null,
+     "type": "Italian restaurant",
+     "address": "Al Malik An Nasir, As Sulimaniyah, Riyadh 12223",
+     "hours": {
+      "thursday": "8 AM–12 AM",
+      "friday": "8 AM–12 AM",
+      "saturday": "8 AM–12 AM",
+      "sunday": "8 AM–12 AM",
+      "monday": "8 AM–12 AM",
+      "tuesday": "8 AM–12 AM",
+      "wednesday": "8 AM–12 AM"
+     },
+     "open_state": "Closed · Opens 8 AM",
+     "website": "https://www.eatalyarabia.com/stores/eataly-riyadh/?y_source=1_ODA2MzQwMDUtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
+     "phone": "011 515 3260",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfAcWRKeOfsFH7XO77C_pIcxWjWwCNn9xUWVgTUI023I3ADAjgu7LN_81dvKAaSfgGfOz3OojjoGGzF2p-IF3FBzB-JK5qX3vRWkswgLgW3iBbtDKN7oU9xIEi5XPskD_MwmuAh=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "TOKYO",
+     "place_id": "ChIJdZEv6ecCLz4RgqQ02zKka6Y",
+     "data_id": "0x3e2f02e7e92f9175:0xa66ba432db34a482",
+     "latlng": [
+      24.7181459,
+      46.6867051
+     ],
+     "rating": 4.4,
+     "reviews": 9451,
+     "price": null,
+     "type": "Japanese restaurant",
+     "address": "Al Urubah Rd, Al Wurud, Riyadh 12245",
+     "hours": {
+      "thursday": "12:30 PM–12 AM",
+      "friday": "12:30 PM–12 AM",
+      "saturday": "12:30 PM–12 AM",
+      "sunday": "12:30 PM–12 AM",
+      "monday": "12:30 PM–12 AM",
+      "tuesday": "12:30 PM–12 AM",
+      "wednesday": "12:30 PM–12 AM"
+     },
+     "open_state": "Closed · Opens 12:30 PM",
+     "website": "https://tokyoarabia.com/",
+     "phone": "9200 09662",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdekCj8me8E38s9y1vjq82ptbAfQ5VsJq7xoMllagdWWkHiE-DvmMMxgUVFkhGnc31BcmXwuKyCE35DcaupYqGIW7zdR_L-cLPEcPU2SW33OUESnllAac4tschHUvhEizpWJT4-0Q=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "ميت موت الرياض",
+     "place_id": "ChIJycZrT0MDLz4Rrm9H9Ys3Uw4",
+     "data_id": "0x3e2f03434f6bc6c9:0xe53378bf5476fae",
+     "latlng": [
+      24.7037908,
+      46.7024785
+     ],
+     "rating": 4.6,
+     "reviews": 8818,
+     "price": null,
+     "type": "مطعم أطباق اللحوم",
+     "address": "طريق الأمير محمد بن عبدالعزيز, التحلية, الرياض 12223",
+     "hours": {
+      "الخميس": "١٢:٠٠م–١:٠٠ص",
+      "الجمعة": "١٢:٠٠م–١:٠٠ص",
+      "السبت": "١٢:٠٠م–١:٠٠ص",
+      "الأحد": "١٢:٠٠م–١:٠٠ص",
+      "الاثنين": "١٢:٠٠م–١:٠٠ص",
+      "الثلاثاء": "١٢:٠٠م–١:٠٠ص",
+      "الأربعاء": "١٢:٠٠م–١:٠٠ص"
+     },
+     "open_state": "مغلق · يفتح عند الساعة ١٢ م",
+     "website": "https://linktr.ee/meat.moot",
+     "phone": "053 500 8314",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeOYi6Yw5kxtfbSoQnBtKVpl94-rMgPB_-YIbULRcdXTH8yI3TIs9yyXt485_c5MHAzvT0ksGMrtKHXKorVck4B9XRfyWHJaSdzHw_G2NsdGR1MhYm8bXCqHVuemJ0UFnVXPOMhMA=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Beit Omar",
+     "place_id": "ChIJ12hZJTEDLz4RFQEhxxwTWhY",
+     "data_id": "0x3e2f0331255968d7:0x165a131cc7210115",
+     "latlng": [
+      24.693375399999997,
+      46.677268399999996
+     ],
+     "rating": 4.4,
+     "reviews": 7949,
+     "price": null,
+     "type": "Restaurant",
+     "address": "8049 Prince Muhammad Bin Abdulaziz Rd, Al Olaya, 3407, Riyadh 12313",
+     "hours": {
+      "thursday": "1 PM–1 AM",
+      "friday": "1 PM–1 AM",
+      "saturday": "1 PM–1 AM",
+      "sunday": "1 PM–1 AM",
+      "monday": "1 PM–1 AM",
+      "tuesday": "1 PM–1 AM",
+      "wednesday": "1 PM–1 AM"
+     },
+     "open_state": "Closed · Opens 1 PM",
+     "website": "http://beitomar.com/ar/menu?fbclid=PAZnRzaASnpLdleHRuA2FlbQIxMQBzcnRjBmFwcF9pZA8xMjQwMjQ1NzQyODc0MTQAAaeVGdxueSP2aEC8edLa6qN5CGv5x6OXYzqPEPRxRBvMeAOLalCv-tzJG9PfoA_aem_jGQo9UF7_gW6DVjhnNUIKg",
+     "phone": "011 279 0030",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfo80dyVhhh7Joq1X0W3XCT594TBPCQPigoXUuhdVKE5F0gmZdC5LKbZGk3OHKUheYuJcjd1pUb7GW4rDePqMwWU4XWtkOav6romClzMPvBuNHi7c7RgFWH8_A5vy3A36IeU91JNw=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "PORTERHOUSE",
+     "place_id": "ChIJOZCkxzADLz4RMOvd2UqJP98",
+     "data_id": "0x3e2f0330c7a49039:0xdf3f894ad9ddeb30",
+     "latlng": [
+      24.694001999999998,
+      46.6788305
+     ],
+     "rating": 4.2,
+     "reviews": 6522,
+     "price": null,
+     "type": "Steak house",
+     "address": "Prince Muhammad Bin Abdulaziz Rd, Al Olaya, Riyadh 12313",
+     "hours": {
+      "thursday": "12:30 PM–1 AM",
+      "friday": "12:30 PM–1 AM",
+      "saturday": "12:30 PM–1 AM",
+      "sunday": "12:30 PM–1 AM",
+      "monday": "12:30 PM–1 AM",
+      "tuesday": "12:30 PM–1 AM",
+      "wednesday": "12:30 PM–1 AM"
+     },
+     "open_state": "Closed · Opens 12:30 PM",
+     "website": "https://porterhouse-sa.com/",
+     "phone": "011 217 0088",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe092IwIwl04txJMnGwKVgNTRI0oD9LkthhOTpqPnzgaenmyzCpQqnsDr6AKjsD50XBzBu8KaYhO_lnNO-odsZx3RD8qkK43xQ_h1XTycWhpmYFWBN9_RKS47L7ogOAsa81WemJ2Q=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Lusin Centria Mall",
+     "place_id": "ChIJc0InEzsDLz4RBz-hzJBdYgs",
+     "data_id": "0x3e2f033b13274273:0xb625d90cca13f07",
+     "latlng": [
+      24.6978193,
+      46.6834524
+     ],
+     "rating": 4.2,
+     "reviews": 6089,
+     "price": null,
+     "type": "Armenian restaurant",
+     "address": "Prince Muhammad Bin Abdulaziz Rd, Centria Mall Olaya Street intersection with, Riyadh",
+     "hours": {
+      "thursday": "12 PM–12 AM",
+      "friday": "12 PM–12 AM",
+      "saturday": "12 PM–12 AM",
+      "sunday": "12 PM–12 AM",
+      "monday": "12 PM–12 AM",
+      "tuesday": "12 PM–12 AM",
+      "wednesday": "12 PM–12 AM"
+     },
+     "open_state": "Closed · Opens 12 PM",
+     "website": "https://lusinrestaurant.com/saudi/?utm_source=GMB&utm_medium=organic&utm_campaign=centria_mall",
+     "phone": "011 520 0161",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfsJaJaLpzGBJNDq7l8AVQJXencUeAg-CjhI_uQdhfluneann6-5jSQQN2IuUkGst2axerw2W39SAdLRH6psCJEoZ-8Jw-kHyhUE84PdDt8KBSabs3V0dKuDlP8ULQAF_NI6DTdtw=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Sushi Library Riyadh Park",
+     "place_id": "ChIJI5tfvpTjLj4RHR2KE5VGt3w",
+     "data_id": "0x3e2ee394be5f9b23:0x7cb74695138a1d1d",
+     "latlng": [
+      24.7563431,
+      46.6306996
+     ],
+     "rating": 4.8,
+     "reviews": 5943,
+     "price": null,
+     "type": "Japanese restaurant",
+     "address": "Riyadh Park, Al Aqiq, Riyadh 13511",
+     "hours": {
+      "thursday": "12 PM–12:30 AM",
+      "friday": "1 PM–12:30 AM",
+      "saturday": "12 PM–12:30 AM",
+      "sunday": "12 PM–12:30 AM",
+      "monday": "12 PM–12:30 AM",
+      "tuesday": "12 PM–12:30 AM",
+      "wednesday": "12 PM–12:30 AM"
+     },
+     "open_state": "Closed · Opens 12 PM",
+     "website": null,
+     "phone": "055 388 5912",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdqYbEa6LRF9_jKwE80Z-jfr_5Jo-lqgywaFT0qeSzEzFM_bQibPII4GMgdAQhR0D2DJOMAUyQUE0hvyuXFjvjcBnfey5iGBxHbxhltmipiUFFFO1Mt-i_tZTHDDQRnI1VS4f7EgYY3D2QO=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Amar Riyadh",
+     "place_id": "ChIJkbaj11gdLz4RH7SSYGfDd4g",
+     "data_id": "0x3e2f1d58d7a3b691:0x8877c3676092b41f",
+     "latlng": [
+      24.6900579,
+      46.6691881
+     ],
+     "rating": 4.7,
+     "reviews": 5722,
+     "price": null,
+     "type": "Restaurant",
+     "address": "Prince Muhammad Bin Abdulaziz Rd, Al Mathar Ash Shamali, Riyadh 12314",
+     "hours": {
+      "thursday": "12 PM–1:30 AM",
+      "friday": "12 PM–1:30 AM",
+      "saturday": "12 PM–1 AM",
+      "sunday": "12 PM–1 AM",
+      "monday": "12 PM–1 AM",
+      "tuesday": "12 PM–1 AM",
+      "wednesday": "12 PM–1 AM"
+     },
+     "open_state": "Closed · Opens 12 PM",
+     "website": "https://www.amarrestaurants.com/",
+     "phone": "055 742 7070",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdBj-pq0Fq-Kmte9vJopwQzoMGKWcvO0_o8QptMv3BqDSkdkPIN9Ct11F8XSHU_D67nrEX80ctBWRKECc9d3nvicYkCkSu9sP9jq166siBVh8p0jVPCPXzGhGzgk0T4vLV4Fa0NM5dE4-xz=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "MUUNNI'S - مونيز",
+     "place_id": "ChIJJ1tlOh0dLz4RPBE9n3dhmfY",
+     "data_id": "0x3e2f1d1d3a655b27:0xf69961779f3d113c",
+     "latlng": [
+      24.7320609,
+      46.6487968
+     ],
+     "rating": 4.4,
+     "reviews": 5687,
+     "price": null,
+     "type": "Restaurant",
+     "address": "Al Takhassousi, Al Mohammadiyyah, Riyadh 12362",
+     "hours": {
+      "thursday": "12 PM–12 AM",
+      "friday": "12:30 PM–12 AM",
+      "saturday": "12 PM–12 AM",
+      "sunday": "12 PM–12 AM",
+      "monday": "12 PM–12 AM",
+      "tuesday": "12 PM–12 AM",
+      "wednesday": "12 PM–12 AM"
+     },
+     "open_state": "Closed · Opens 12 PM",
+     "website": "https://www.instagram.com/muunnisksa/reels/",
+     "phone": "011 456 3099",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeejFyMFU_mYo3opCrEKula8bnEN3Fcu2PDvVf7K1cYX4ZdOuIvg2DQrkC_Ou1O8z6dRFtiS0gSNtVpQ60JWzTjZag0S8_8UTnZzBUTIa8ApHR_7bLiOZVuqr1Bz6JnNsofvS9I=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "COYA",
+     "place_id": "ChIJFdsh0_YDLz4RS6f_R_47YXM",
+     "data_id": "0x3e2f03f6d321db15:0x73613bfe47ffa74b",
+     "latlng": [
+      24.704533599999998,
+      46.705886199999995
+     ],
+     "rating": 4.6,
+     "reviews": 5276,
+     "price": null,
+     "type": "Latin American restaurant",
+     "address": "8710 Prince Abdulaziz Ibn Musaid Ibn Jalawi St, As Sulimaniyah, 4237, Riyadh 12223",
+     "hours": {
+      "thursday": "1 PM–1:30 AM",
+      "friday": "1 PM–1:30 AM",
+      "saturday": "1 PM–12:30 AM",
+      "sunday": "1 PM–12:30 AM",
+      "monday": "1 PM–12:30 AM",
+      "tuesday": "1 PM–12:30 AM",
+      "wednesday": "1 PM–1:30 AM"
+     },
+     "open_state": "Closed · Opens 1 PM",
+     "website": "https://coyarestaurant.com/",
+     "phone": "9200 10352",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe-z30q9ztIKClm4DzFnpvfZO69wvy9io_Sbl8xGKMPipf6uyGMpTvq2it58Ip6GscQAx6WgvSQ14tZdAprlWai8golprXoMjCiKaO22kU-1fUxdqT3SKI7FpR_exyfanl2rDDe=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Wildfire Brazilian Steakhouse وايلدفاير",
+     "place_id": "ChIJbVXoL2njLj4RGNPD5v_Tgd0",
+     "data_id": "0x3e2ee3692fe8556d:0xdd81d3ffe6c3d318",
+     "latlng": [
+      24.7390002,
+      46.635237499999995
+     ],
+     "rating": 4.8,
+     "reviews": 4872,
+     "price": null,
+     "type": "Brazilian restaurant",
+     "address": "RDC Hotel & Convention, Crowne Plaza, Riyadh",
+     "hours": {
+      "thursday": "6–11:30 PM",
+      "friday": "2 PM–12 AM",
+      "saturday": "2 PM–12 AM",
+      "sunday": "6–11:30 PM",
+      "monday": "6–11:30 PM",
+      "tuesday": "6–11:30 PM",
+      "wednesday": "6–11:30 PM"
+     },
+     "open_state": "Closed · Opens 6 PM",
+     "website": "https://widget.servmeco.com/?oid=1497",
+     "phone": "011 813 1399",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdNoFXqWqgeI6PgryvCR9isGPkKxl7dcG6VlzLmC2tIMQnZYarH8_TvgZIwUJ2vAAumllG9e4QneodYRe_o0g-3Ob2dstEG24EZamr-3t-g47OVycJWkM4B_Hwp91ZuS_uDf3KC=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Kayzo",
+     "place_id": "ChIJpQMxihkdLz4RN7fPqhXG60U",
+     "data_id": "0x3e2f1d198a3103a5:0x45ebc615aacfb737",
+     "latlng": [
+      24.703864199999998,
+      46.7061857
+     ],
+     "rating": 4.7,
+     "reviews": 4218,
+     "price": null,
+     "type": "Japanese restaurant",
+     "address": "2752 Prince Musaid bin Abdulaziz bin Jalawi Street, As Sulimaniyah, District, 8273, Riyadh 12234",
+     "hours": {
+      "thursday": "1 PM–1:30 AM",
+      "friday": "1 PM–1:30 AM",
+      "saturday": "1 PM–12:30 AM",
+      "sunday": "1 PM–12:30 AM",
+      "monday": "1 PM–12:30 AM",
+      "tuesday": "1 PM–12:30 AM",
+      "wednesday": "1 PM–1:30 AM"
+     },
+     "open_state": "Closed · Opens 1 PM",
+     "website": "https://www.kayzo.com/",
+     "phone": "9200 14156",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLez1FuFKtlaCWjuEgAadpozJiERbE0umufRGwA-AOyWpu4XWCZ5-duoMdqiD0ksNAkhHxOX4Rjr75L6q9JrDStnv8G-pZxZ1v3KXfqS0uFXPSho9bEUvdENr6ZK51XchRt7abVy3g=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Nozomi Riyadh",
+     "place_id": "ChIJk_s8vzcDLz4RbeLdBcNsKPE",
+     "data_id": "0x3e2f0337bf3cfb93:0xf1286cc305dde26d",
+     "latlng": [
+      24.7010494,
+      46.6771162
+     ],
+     "rating": 4.7,
+     "reviews": 4014,
+     "price": null,
+     "type": "Japanese restaurant",
+     "address": "7448 King Fahd Rd, Al Olaya, 4255, Riyadh 12331",
+     "hours": {
+      "thursday": "1 PM–1:30 AM",
+      "friday": "1 PM–1:30 AM",
+      "saturday": "1 PM–1:15 AM",
+      "sunday": "1 PM–1:15 AM",
+      "monday": "1 PM–1:15 AM",
+      "tuesday": "1 PM–1:15 AM",
+      "wednesday": "1 PM–1:15 AM"
+     },
+     "open_state": "Closed · Opens 1 PM",
+     "website": "https://nozomiksa.co/",
+     "phone": "9200 11923",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcKbU48P929fUIjY8ore9vlG4HOPngGR5Wvmv_HqN9K8YRjB2eTDByx6GDwk8CepNBAT-rFmWSOW9q_WCmhYHg20RZLgOJAAA1ALMo6G9qAwrp_ZwMC-8vgbAykmjSC8cMFT9NTXykn44rZ=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Feluka Restaurant",
+     "place_id": "ChIJRw-pueEDLz4RzQKxG2fKVmM",
+     "data_id": "0x3e2f03e1b9a90f47:0x6356ca671bb102cd",
+     "latlng": [
+      24.7045596,
+      46.701991
+     ],
+     "rating": 4.6,
+     "reviews": 3850,
+     "price": null,
+     "type": "Seafood restaurant",
+     "address": "PP32+QRF, As Sulimaniyah, Riyadh 12243",
+     "hours": {
+      "thursday": "1 PM–1 AM",
+      "friday": "1 PM–1 AM",
+      "saturday": "1 PM–1 AM",
+      "sunday": "1 PM–1 AM",
+      "monday": "1 PM–1 AM",
+      "tuesday": "1 PM–1 AM",
+      "wednesday": "1 PM–1 AM"
+     },
+     "open_state": "Closed · Opens 1 PM",
+     "website": "http://www.feluka.co/",
+     "phone": "011 222 3424",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeT0LZFtS-MggWvO_JYjBnGMplQb5kbmLnQB5A_pBbRZXkpKwnCbiieM7l8pMe4C-PX85lCNgy6d4vfWIlBaMT3Ehj6JjS1rFTS3mce4edgL79ZXGdNbW512dcs8fCHKy40EUDu=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Blue Garden Riyadh بلو جاردن الرياض",
+     "place_id": "ChIJm29VSvzjLj4RDn2LQCpZco4",
+     "data_id": "0x3e2ee3fc4a556f9b:0x8e72592a408b7d0e",
+     "latlng": [
+      24.7503913,
+      46.624207999999996
+     ],
+     "rating": 4.5,
+     "reviews": 3714,
+     "price": null,
+     "type": "Lebanese restaurant",
+     "address": "2662 Al Housn, An Nakheel, Riyadh 12385",
+     "hours": {
+      "thursday": "12 PM–2 AM",
+      "friday": "12 PM–2 AM",
+      "saturday": "12 PM–2 AM",
+      "sunday": "12 PM–2 AM",
+      "monday": "12 PM–2 AM",
+      "tuesday": "12 PM–2 AM",
+      "wednesday": "12 PM–2 AM"
+     },
+     "open_state": "Closed · Opens 12 PM",
+     "website": "https://www.bluegardenrest.com/",
+     "phone": "9200 04102",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd0pWV-tOoTCtEl9xdxm4rIF64GKceuo0nFv1ZQkYLghxqdY6HAIRRWNf_tHJ-09N9Pe8g5DyZva4jP8coL7hW5emGRYSCizYPYPOsYgzMW_2ubrgnozQUcbyD0Y2e94yf1nbk=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Thai Soi Al Takhsossi",
+     "place_id": "ChIJt3EpMesDLz4RJcQTjSVj0lw",
+     "data_id": "0x3e2f03eb312971b7:0x5cd263258d13c425",
+     "latlng": [
+      24.6761722,
+      46.6754933
+     ],
+     "rating": 4.6,
+     "reviews": 3460,
+     "price": null,
+     "type": "Thai restaurant",
+     "address": "MMGG+C34, 3198 Makkah Al Mukarramah Br Rd, Al Mathar Ash Shamali, Riyadh 12312",
+     "hours": {
+      "thursday": "11:30 AM–2:30 AM",
+      "friday": "11:30 AM–2:30 AM",
+      "saturday": "11:30 AM–2:30 AM",
+      "sunday": "11:30 AM–2:30 AM",
+      "monday": "11:30 AM–2:30 AM",
+      "tuesday": "11:30 AM–2:30 AM",
+      "wednesday": "11:30 AM–2:30 AM"
+     },
+     "open_state": "Closed · Opens 11:30 AM",
+     "website": "http://www.thaisoi.com/",
+     "phone": "053 377 1127",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeFCwtNMgVbD-fNiLtIL1c45Rzxk6h6QsHvYxd72v5uV4d-prFLfpTU4bKsWgAi4tM-Xor21uxvWtLDiu4F40hHfnGll17Kj812iXYQHZjWVFnHASQePduTg__XPxt6zaHuvBIu_3upK7sf=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "PieRev- باي ريف",
+     "place_id": "ChIJ6b05AXLjLj4RPKX2_LuJLoQ",
+     "data_id": "0x3e2ee3720139bde9:0x842e89bbfcf6a53c",
+     "latlng": [
+      24.7518899,
+      46.640192299999995
+     ],
+     "rating": 4.7,
+     "reviews": 3270,
+     "price": null,
+     "type": "Italian restaurant",
+     "address": "Al Takhassousi, An Nakheel, Riyadh 12383",
+     "hours": {
+      "thursday": "11 AM–3:30 AM",
+      "friday": "11 AM–3:30 AM",
+      "saturday": "11 AM–3:30 AM",
+      "sunday": "11 AM–3:30 AM",
+      "monday": "11 AM–3:30 AM",
+      "tuesday": "11 AM–3:30 AM",
+      "wednesday": "11 AM–3:30 AM"
+     },
+     "open_state": "Closed · Opens 11 AM",
+     "website": "https://instagram.com/pierev.sa?utm_medium=copy_link",
+     "phone": "050 869 2040",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdva_OABZ9m98GvfaM8zL-iTvS1gzPXLpRp3BCg6p5xP1wQ4nHhI4TvRfcIHK1My4mR3uyqfCBtv9XVT4jIxqqJgKd1GllOqlzkcZRzLGaafUksceKy-RvDQ4ecG8Ir4zOnjsAH5g=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Gymkhana",
+     "place_id": "ChIJN06I3mYcLz4RnURsYV8e9ns",
+     "data_id": "0x3e2f1c66de884e37:0x7bf61e5f616c449d",
+     "latlng": [
+      24.6667314,
+      46.6253258
+     ],
+     "rating": 4.6,
+     "reviews": 3209,
+     "price": null,
+     "type": "Indian restaurant",
+     "address": "2941 طريق مكة المكرمة الفرعي, Al Hada, Riyadh 12912",
+     "hours": {
+      "thursday": "1 PM–1 AM",
+      "friday": "1 PM–1 AM",
+      "saturday": "1 PM–1 AM",
+      "sunday": "5:30 PM–1 AM",
+      "monday": "5:30 PM–1 AM",
+      "tuesday": "5:30 PM–1 AM",
+      "wednesday": "5:30 PM–1 AM"
+     },
+     "open_state": "Closed · Opens 1 PM",
+     "website": "https://coolinc.com.sa/experiences/gymkhana/",
+     "phone": "011 451 6483",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcya3TO6tX_4vUoF_gd6_J_JHFYlgxgywrwceQyHUl4nwPbVA4X7BNXEFbaNC-9jHeSy-E0j1E7141nA9D8Iya3kqka3J8JN6rjRAOqLbysGmXivE5vdQOwDB23xhDHQusME_wvjd2prkc=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Santini",
+     "place_id": "ChIJVWk04H0dLz4RYe6ajrp0XLI",
+     "data_id": "0x3e2f1d7de0346955:0xb25c74ba8e9aee61",
+     "latlng": [
+      24.691098,
+      46.6334659
+     ],
+     "rating": 4.4,
+     "reviews": 3175,
+     "price": null,
+     "type": "Italian restaurant",
+     "address": "Laysen Valley, Umm Al Hamam Al Gharbi, Building 28, Riyadh 12329",
+     "hours": {
+      "thursday": "1 PM–1 AM",
+      "friday": "1 PM–1 AM",
+      "saturday": "1 PM–12:30 AM",
+      "sunday": "1 PM–12:30 AM",
+      "monday": "1 PM–12:30 AM",
+      "tuesday": "1 PM–12:30 AM",
+      "wednesday": "1 PM–12:30 AM"
+     },
+     "open_state": "Closed · Opens 1 PM",
+     "website": "https://www.sevenrooms.com/reservations/santinisaudiarabia",
+     "phone": "011 520 7324",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe-MEFst2--WSgREJYdej5eTARkfrmwZSRtxiuP9nb_D14tYnh_Wq3XU8r34ABYmM6su3PcRrXkVGPnibRznf-ljsj5DVWxunUzYvBhI9jW-1cRMq7ncSAlteGjqOD7fpG1o_2-=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Baytoti | بيتوتي",
+     "place_id": "ChIJo91zqNUDLz4Rl5-fDRvefiY",
+     "data_id": "0x3e2f03d5a873dda3:0x267ede1b0d9f9f97",
+     "latlng": [
+      24.699312499999998,
+      46.6894375
+     ],
+     "rating": 4.7,
+     "reviews": 3044,
+     "price": null,
+     "type": "Chinese restaurant",
+     "address": "MMXQ+PQ, Al Olaya, Riyadh 12241",
+     "hours": {
+      "thursday": "11 AM–4 AM",
+      "friday": "12:45 PM–4 AM",
+      "saturday": "12:45 PM–3 AM",
+      "sunday": "11 AM–3 AM",
+      "monday": "11 AM–3 AM",
+      "tuesday": "11 AM–3 AM",
+      "wednesday": "11 AM–3 AM"
+     },
+     "open_state": "Closed · Opens 11 AM",
+     "website": "https://baytoti.com/",
+     "phone": "9200 07741",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeuljVECJs31yqBsTJh8HZvziSuy_DaU_Q3G6lUykHE0i7o0jiwvyPVK2t2z-Xhs0a1AfXmRPFb48ang1hB8FJ2YmBmajDRYFgVzHeyqqSZxYDPkuyRz5MuSVt9IyRF7jZOm0X8=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "مطعم بيراديز الهندي - العليا peradiz",
+     "place_id": "ChIJnaTU3fcDLz4RbR_iTZYH290",
+     "data_id": "0x3e2f03f7ddd4a49d:0xdddb07964de21f6d",
+     "latlng": [
+      24.697792399999997,
+      46.6860333
+     ],
+     "rating": 4.8,
+     "reviews": 3005,
+     "price": null,
+     "type": "Indian restaurant",
+     "address": "Prince Mohammad ibn Abdulaziz road, Al Olaya, Riyadh 12241",
+     "hours": {
+      "thursday": "12:30 PM–2:30 AM",
+      "friday": "12:30 PM–2:30 AM",
+      "saturday": "12:30 PM–2:30 AM",
+      "sunday": "12:30 PM–2 AM",
+      "monday": "12:30 PM–2 AM",
+      "tuesday": "12:30 PM–2 AM",
+      "wednesday": "12:30 PM–2 AM"
+     },
+     "open_state": "Closed · Opens 12:30 PM",
+     "website": null,
+     "phone": "055 200 5913",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeyixnwfvuBH0m63x_CBYMeGu6FcK6RbVJps4Oba0ZqnhSltSXV7zxQVDo2xOnacxeqwP8quFvnOf6r3uidIM1QrPHZmfbHx7e28pfWVUAxhOkPRMt5s5RIuVsm4GcuzItLzA5CB4X9Fo1e=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "مطعم مرايا",
+     "place_id": "ChIJaw978ycDLz4RjN0H3TZtR7Y",
+     "data_id": "0x3e2f0327f37b0f6b:0xb6476d36dd07dd8c",
+     "latlng": [
+      24.7012653,
+      46.711385199999995
+     ],
+     "rating": 4.5,
+     "reviews": 2726,
+     "price": null,
+     "type": "مطعم عربي",
+     "address": "7995 طريق الأمير سلطان بن عبدالعزيز, 3249, الرياض 12232",
+     "hours": {
+      "الخميس": "نعمل على مدار 24 ساعة",
+      "الجمعة": "١٢:٠٠–٤:٠٠ص, ١:٠٠م–١٢:٠٠ص",
+      "السبت": "نعمل على مدار 24 ساعة",
+      "الأحد": "نعمل على مدار 24 ساعة",
+      "الاثنين": "نعمل على مدار 24 ساعة",
+      "الثلاثاء": "نعمل على مدار 24 ساعة",
+      "الأربعاء": "نعمل على مدار 24 ساعة"
+     },
+     "open_state": "مفتوح · يغلق عند الساعة ٤ ص",
+     "website": "https://linktr.ee/marayafood",
+     "phone": "055 574 3178",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfNJ04RSBqjikjT_RmRdSUbfLtz4wq4N6PuOIAWwmulk9hN6tKM7ztfz9pucdwsrUPAT2RDYT9WaTnMV0lgjqDFtvKqxNmH4Yl1ZtSyVirE1dZeOVohpfj5zXuAxdXeaXcOETrgfMy9x_Yd=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "اوفيليا مطعم وكافيه",
+     "place_id": "ChIJrydqj80DLz4RE1Qju995b40",
+     "data_id": "0x3e2f03cd8f6a27af:0x8d6f79dfbb235413",
+     "latlng": [
+      24.7341698,
+      46.680338899999995
+     ],
+     "rating": 4,
+     "reviews": 2581,
+     "price": null,
+     "type": "مطعم راقٍ",
+     "address": "3295 طريق الملك عبدالله الفرعي، الورود، الرياض 12254 8271،, الرياض 12272",
+     "hours": {
+      "الخميس": "نعمل على مدار 24 ساعة",
+      "الجمعة": "نعمل على مدار 24 ساعة",
+      "السبت": "نعمل على مدار 24 ساعة",
+      "الأحد": "نعمل على مدار 24 ساعة",
+      "الاثنين": "نعمل على مدار 24 ساعة",
+      "الثلاثاء": "نعمل على مدار 24 ساعة",
+      "الأربعاء": "نعمل على مدار 24 ساعة"
+     },
+     "open_state": "مفتوح على مدار الساعة",
+     "website": "https://linktr.ee/opheliaksa",
+     "phone": "053 636 7775",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcKg9vO7t1sIBAxkNZm4GCaV2pmgJKr6ZDCoCqh15Lx0NyF0XmWs8oFLiaiaQ0O9_PQOsKZ3tb4NSl2DzpEvIlZT6bk2yhIrKvMtNxsh4UuwcCI5u8WcD8tZ9qFCQne1dtNxUZfYg=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Robata Riyadh",
+     "place_id": "ChIJpXFjjCTjLj4R7m79X_d8Hd8",
+     "data_id": "0x3e2ee3248c6371a5:0xdf1d7cf75ffd6eee",
+     "latlng": [
+      24.7517757,
+      46.623752499999995
+     ],
+     "rating": 4.7,
+     "reviews": 2537,
+     "price": null,
+     "type": "Japanese restaurant",
+     "address": "The canaopy, Riyadh 13512",
+     "hours": {
+      "thursday": "1 PM–1:30 AM",
+      "friday": "1 PM–1:30 AM",
+      "saturday": "1 PM–12:30 AM",
+      "sunday": "1 PM–12:30 AM",
+      "monday": "1 PM–12:30 AM",
+      "tuesday": "1 PM–12:30 AM",
+      "wednesday": "1 PM–1:30 AM"
+     },
+     "open_state": "Closed · Opens 1 PM",
+     "website": "https://www.robatasaudi.com/",
+     "phone": "9200 05613",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeH92KSwD_YzYgVReeDKEzBi23Y2vnPsG2QjpbfdDPaAzMCSMJ4gW_JcHR9ELZ5AZAkKLh3mZlKTbUfyykFYsYX0-IlBu42AmWlT1YDJrdkK90-o_CpWnLVG7b44NAV-ypJn3kZ6JJOstk=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "ROKA Riyadh",
+     "place_id": "ChIJ73QkKFwDLz4Rv2z4L4QyySA",
+     "data_id": "0x3e2f035c282474ef:0x20c932842ff86cbf",
+     "latlng": [
+      24.705635299999997,
+      46.7063975
+     ],
+     "rating": 4.4,
+     "reviews": 2381,
+     "price": null,
+     "type": "Japanese restaurant",
+     "address": "5140 Prince Muhammad Bin Abdulaziz Rd, As Sulimaniyah, Riyadh 12243",
+     "hours": {
+      "thursday": "1 PM–12:30 AM",
+      "friday": "1 PM–12:30 AM",
+      "saturday": "1 PM–12 AM",
+      "sunday": "1 PM–12 AM",
+      "monday": "1 PM–12 AM",
+      "tuesday": "1 PM–12 AM",
+      "wednesday": "1 PM–12 AM"
+     },
+     "open_state": "Closed · Opens 1 PM",
+     "website": "https://www.rokarestaurant.com/en/roka-midtown-riyadh?utm_source=InfoButtonClick&utm_medium=Home&utm_campaign=GoogleBusinessProfile",
+     "phone": "9200 12327",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc3W_34glLpmW_sLds3HXEx9zZzfuUCghJ8_i62UbDh_R4IWDiOwp6Ej3SPlUPWpw4guQNeT-11TeJtqM9HBWGnvPyKWm5nUDFE2PtAWZ_RTIruSoVbrry23Oc-bgx_uH7f4YI=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "V Restaurant KSA",
+     "place_id": "ChIJV20PikcDLz4RCILNHJ4D1ZU",
+     "data_id": "0x3e2f03478a0f6d57:0x95d5039e1ccd8208",
+     "latlng": [
+      24.7009306,
+      46.675922
+     ],
+     "rating": 4.5,
+     "reviews": 1589,
+     "price": null,
+     "type": "Italian restaurant",
+     "address": "Musa Ibn Nusair St, Al Olaya, Riyadh 12331",
+     "hours": {
+      "thursday": "12 PM–2 AM",
+      "friday": "1 PM–2 AM",
+      "saturday": "12 PM–1 AM",
+      "sunday": "12 PM–1 AM",
+      "monday": "12 PM–1 AM",
+      "tuesday": "12 PM–1 AM",
+      "wednesday": "12 PM–1 AM"
+     },
+     "open_state": "Closed · Opens 12 PM",
+     "website": null,
+     "phone": "053 777 5687",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfiw482Ll8_sEEeIR2OyM21-62SKspE-9DO4rxL188HaPkkmUYg2hGY6xYcebzYvyfAtP30P3M9YgaLmfrYjOw_WTQN2OX3VfldEP83reJ-Mju1KhTN18ULxdc-u7MlxSIeukrl=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "The Break restaurant مطعم ذا بريك",
+     "place_id": "ChIJzWiiPwADLz4RUymw72MuwM0",
+     "data_id": "0x3e2f03003fa268cd:0xcdc02e63efb02953",
+     "latlng": [
+      24.688061299999998,
+      46.7175224
+     ],
+     "rating": 4.8,
+     "reviews": 1526,
+     "price": null,
+     "type": "Restaurant",
+     "address": "3812 King Abdulaziz Rd, حي الوزارات, RCWA8578, 8578, Riyadh 12622",
+     "hours": {
+      "thursday": "7 AM–1 AM",
+      "friday": "7 AM–1 AM",
+      "saturday": "7 AM–1 AM",
+      "sunday": "7 AM–1 AM",
+      "monday": "7 AM–1 AM",
+      "tuesday": "7 AM–1 AM",
+      "wednesday": "7 AM–1 AM"
+     },
+     "open_state": "Closed · Opens 7 AM",
+     "website": null,
+     "phone": "053 272 0111",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeXpqCBMsQb1KNNFY1fEx8QxOuO0qB6UV22wyeKqqSlCFAa_x45iiBrQ04Urd0TOSvdeUvryD6RitUWBZ0tlt1OnExYhC0yMh6Y0VK__vjSdff0MtO_WvcQARlNlbJe400guxzCAvTU-5-P=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Madeo",
+     "place_id": "ChIJN06I3mYcLz4RnZOdg8s4aLg",
+     "data_id": "0x3e2f1c66de884e37:0xb86838cb839d939d",
+     "latlng": [
+      24.667391499999997,
+      46.6269713
+     ],
+     "rating": 4.5,
+     "reviews": 1435,
+     "price": null,
+     "type": "Fine dining restaurant",
+     "address": "2941 طريق مكة المكرمة الفرعي, Al Hada, Riyadh 12912",
+     "hours": {
+      "thursday": "1 PM–1 AM",
+      "friday": "1 PM–1 AM",
+      "saturday": "1 PM–1 AM",
+      "sunday": "5:30 PM–1 AM",
+      "monday": "5:30 PM–1 AM",
+      "tuesday": "5:30 PM–1 AM",
+      "wednesday": "5:30 PM–1 AM"
+     },
+     "open_state": "Closed · Opens 1 PM",
+     "website": "https://coolinc.com.sa/experiences/madeo-riyadh/",
+     "phone": "011 451 6483",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdOx95BBNa6-UWC-rLMpp19G32bU5_pb7VCzlMeHaCrk8SdLRzueut3S76X_JDGOIHbP4gdBhPthEPyXMUW_lYUAeHbRKk7I6eX4Wpx0pCskWWtohPrJJHravHwy75gIo_2-5jXnKQIu7M=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Resol Riyadh",
+     "place_id": "ChIJtdG7fqkDLz4RUTErPrx1YmQ",
+     "data_id": "0x3e2f03a97ebbd1b5:0x646275bc3e2b3151",
+     "latlng": [
+      24.723801899999998,
+      46.6754582
+     ],
+     "rating": 4.4,
+     "reviews": 1140,
+     "price": null,
+     "type": "Breakfast restaurant",
+     "address": "Dist, 2831 Prince Sultan Bin Salman Bin Abdulaziz St, Al Woroud, Riyadh 12251",
+     "hours": {
+      "thursday": "7 AM–5 PM",
+      "friday": "7 AM–5 PM",
+      "saturday": "7 AM–5 PM",
+      "sunday": "7 AM–5 PM",
+      "monday": "7 AM–5 PM",
+      "tuesday": "7 AM–5 PM",
+      "wednesday": "7 AM–5 PM"
+     },
+     "open_state": "Closed · Opens 7 AM",
+     "website": "https://www.menu-restaurant-ksa.com/2022/06/resol.html",
+     "phone": "050 439 7911",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcj8tsWXl6QxYg7TNTDEBx8KCHWQziW2pUV4EW9NH7-pFrPt6sjNVMveWGRhy5COpcYGPouYI6xlQdbCJf9OSFWTKpqr3YZNTGC7SOaNH4IhNX-5pVZBdY0nAdKfyo272a_KITu=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "La Brasserie لابراسيري",
+     "place_id": "ChIJ5xEISkcDLz4RsRVNndr1-1k",
+     "data_id": "0x3e2f03474a0811e7:0x59fbf5da9d4d15b1",
+     "latlng": [
+      24.6904438,
+      46.684097099999995
+     ],
+     "rating": 4.7,
+     "reviews": 1067,
+     "price": null,
+     "type": "Restaurant",
+     "address": "King Fahd Rd, Al Olaya, Riyadh 12216",
+     "hours": {
+      "thursday": "6–11 AM, 12–4 PM, 7–11:30 PM",
+      "friday": "6–11 AM, 1–5 PM, 7–11:30 PM",
+      "saturday": "6–11 AM, 12–4 PM, 7–11:30 PM",
+      "sunday": "6–11 AM, 12–4 PM, 7–11:30 PM",
+      "monday": "6–11 AM, 12–4 PM, 7–11:30 PM",
+      "tuesday": "6–11 AM, 12–4 PM, 7–11:30 PM",
+      "wednesday": "6–11 AM, 12–4 PM, 7–11:30 PM"
+     },
+     "open_state": "Closed · Opens 6 AM",
+     "website": "https://www.sevenrooms.com/reservations/morydlabrasserie",
+     "phone": "011 273 2005",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfkvMe1MYEcabCrljGxdRG9DJeCCzO9zPG3_1HlEo6rjZzzjODb4nh4Uus1nSv6-oM5TbyNDWlzb2E-pAu2V9B4VbQMjeraMXURmbAtHAo19s96jH4KzJXD34bAsdHz95i5dkyNbg=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Pantera Riyadh",
+     "place_id": "ChIJZ1a9wekDLz4R2nXP2_O4FBI",
+     "data_id": "0x3e2f03e9c1bd5667:0x1214b8f3dbcf75da",
+     "latlng": [
+      24.7014314,
+      46.7017799
+     ],
+     "rating": 4.4,
+     "reviews": 771,
+     "price": null,
+     "type": "Mediterranean restaurant",
+     "address": "8327 Al Ayinah, As Sulimaniyah, 3818, Riyadh 12223",
+     "hours": {
+      "thursday": "4 PM–1 AM",
+      "friday": "1 PM–1 AM",
+      "saturday": "1 PM–1 AM",
+      "sunday": "4 PM–12:30 AM",
+      "monday": "4 PM–12:30 AM",
+      "tuesday": "4 PM–12:30 AM",
+      "wednesday": "4 PM–12:30 AM"
+     },
+     "open_state": "Closed · Opens 4 PM",
+     "website": "https://pantera.redro.menu/ar/restaurant/riyadh/a-la-carte.html#alslt",
+     "phone": "011 500 4151",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLegWA4UFSEglxcLM5P1mtCFkJxB_pVqyU8ZmoAIvd1Y5K9Sl-tbWAECIxvzl1JC86MFN5kjHE6mKBOP2OjKTjSrF0l2vOAqGc1mzt4acIey_cf017U6D79iTQUHt6duGOj6u3oo6k_TVSqE=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Calicut Notebook Restaurant - Riyadh",
+     "place_id": "ChIJu2VNLAAFLz4RScFq1Wewxc0",
+     "data_id": "0x3e2f05002c4d65bb:0xcdc5b067d56ac149",
+     "latlng": [
+      24.663603499999997,
+      46.703311
+     ],
+     "rating": 4.2,
+     "reviews": 736,
+     "price": null,
+     "type": "Restaurant",
+     "address": "Inside LuLu Hypermarket, King Faisal Road, Al Murabba, Riyadh 12612",
+     "hours": {
+      "thursday": "8 AM–12 AM",
+      "friday": "8 AM–12 AM",
+      "saturday": "8 AM–12 AM",
+      "sunday": "8 AM–12 AM",
+      "monday": "8 AM–12 AM",
+      "tuesday": "8 AM–12 AM",
+      "wednesday": "8 AM–12 AM"
+     },
+     "open_state": "Closed · Opens 8 AM",
+     "website": "http://www.calicutnotebook.com/",
+     "phone": "011 403 9853",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe7GGc7FtDlOiQ86Teis9eJuzJKIdBSaxLmv0d4ZiNsCxnbzsOoHmGx7h_Aw0uYk6qfmprysuciTrtOH9lqPtdaILQtkAdZ2Y80dH2ANnaNhukWNEUXEh0nO-kLwItxycXdSvy_bv0gPVNH=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Morini Riyadh | موريني الرياض",
+     "place_id": "ChIJrxEfWfLjLj4R3-wr57WfJ-c",
+     "data_id": "0x3e2ee3f2591f11af:0xe7279fb5e72becdf",
+     "latlng": [
+      24.7503559,
+      46.613268999999995
+     ],
+     "rating": 4.3,
+     "reviews": 684,
+     "price": null,
+     "type": "Italian restaurant",
+     "address": "Jareed Hotel, Prince Turki Bin Abdulaziz Road, Hittin, Exit 2, 933, Riyadh 11321",
+     "hours": {
+      "thursday": "7–11 AM, 12 PM–12 AM",
+      "friday": "7–11 AM, 12 PM–12 AM",
+      "saturday": "7 AM–2 PM, 2:30 PM–12 AM",
+      "sunday": "7 AM–2 PM, 2:30 PM–12 AM",
+      "monday": "7–11 AM, 12 PM–12 AM",
+      "tuesday": "7–11 AM, 12 PM–12 AM",
+      "wednesday": "7–11 AM, 12 PM–12 AM"
+     },
+     "open_state": "Closed · Opens 7 AM",
+     "website": "https://www.jareedhotels.com/dining",
+     "phone": "011 216 6176",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdKtEzf6xPk14UbdLsbaHv_thV3LKIjHonAvquDkXoGoYqxxW0ZBFsGmq-6c2X7Y5DjbnH89jDHKRVZdH8gS36jhBsoaXffYLSRySn9PgzNEwyPb0l_B87XLWRFIpiL5IBBSZg7Pw=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Midtown Street",
+     "place_id": "ChIJgwLf_yoDLz4RSd0r_Q52B3Y",
+     "data_id": "0x3e2f032affdf0283:0x7607760efd2bdd49",
+     "latlng": [
+      24.6948729,
+      46.6828262
+     ],
+     "rating": 4.8,
+     "reviews": 651,
+     "price": null,
+     "type": "Restaurant",
+     "address": "52 Street, Tahlia, Riyadh 12212",
+     "hours": {
+      "thursday": "12 PM–2 AM",
+      "friday": "4 PM–3 AM",
+      "saturday": "2 PM–12 AM",
+      "sunday": "12 PM–2 AM",
+      "monday": "12 PM–2 AM",
+      "tuesday": "12 PM–2 AM",
+      "wednesday": "12 PM–2 AM"
+     },
+     "open_state": "Closed · Opens 12 PM",
+     "website": null,
+     "phone": "055 261 9492",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe2gmBGEH-T6mWItBFjwgBG0C3gg5stJG4E8ykIQ-w8LJEv26v92THdyurYyvUDo6TrdiLjmhWk29j5RO4Daw280FOe0CLA5XO0T0b9WN82Su4eWSKLAKk0xjgsDmiYe1fQbUmi_6sfNOHw=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Fanaa Fusion Multi-Cuisine Restaurant",
+     "place_id": "ChIJR0xRcgAFLz4Ria_mIQ_-AHA",
+     "data_id": "0x3e2f050072514c47:0x7000fe0f21e6af89",
+     "latlng": [
+      24.6443916,
+      46.7179344
+     ],
+     "rating": 4.9,
+     "reviews": 504,
+     "price": null,
+     "type": "Family restaurant",
+     "address": "Al Amal, Riyadh 12643",
+     "hours": {
+      "thursday": "7:30 AM–1 AM",
+      "friday": "7:30 AM–1 AM",
+      "saturday": "7:30 AM–1 AM",
+      "sunday": "7:30 AM–1 AM",
+      "monday": "7:30 AM–1 AM",
+      "tuesday": "7:30 AM–1 AM",
+      "wednesday": "7:30 AM–1 AM"
+     },
+     "open_state": "Closed · Opens 7:30 AM",
+     "website": null,
+     "phone": "050 966 8529",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcAuzL87YgAoHFQLDZ23wKwKgrBO6t_j-CQUEFK_RV4-Oyf9Jynbkj3u9TlcZldqTSyU6ApJrxOz24LHTj2IKcGjL-KEVeRIh2R9F0RmhJ_VPBgn88ME8NwN35XSn-JHTT4dwnqUhRGN9dT=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "VB World Restaurant - Riyadh Sulimaniyah",
+     "place_id": "ChIJMV1xgnkDLz4RAnwIoPBdnSg",
+     "data_id": "0x3e2f037982715d31:0x289d5df0a0087c02",
+     "latlng": [
+      24.7075501,
+      46.6895996
+     ],
+     "rating": 4.6,
+     "reviews": 490,
+     "price": null,
+     "type": "Indian restaurant",
+     "address": "As Sulimaniyah, Riyadh 12241",
+     "hours": {
+      "thursday": "7 AM–11:30 PM",
+      "friday": "7 AM–11:30 PM",
+      "saturday": "7 AM–11 PM",
+      "sunday": "7 AM–11 PM",
+      "monday": "7 AM–11 PM",
+      "tuesday": "7 AM–11 PM",
+      "wednesday": "7 AM–11 PM"
+     },
+     "open_state": "Closed · Opens 7 AM",
+     "website": null,
+     "phone": "053 209 8677",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfkYnCbN1_Fwn_1zHkZvTTcBNfw2kMNPPepFSlwI0UAR0O5kw53fwkKvwTnzpIfE2OJUhLSWoygSjptu3qrXG61KOhuIbDdTOdTw6tUza3lAjEJOMvEv7nAohFhgCM_WdcvfPmMHeaduz0=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Byö Restaurant",
+     "place_id": "ChIJ09eCHW4DLz4RsE7SDTPoako",
+     "data_id": "0x3e2f036e1d82d7d3:0x4a6ae8330dd24eb0",
+     "latlng": [
+      24.6929871,
+      46.6746291
+     ],
+     "rating": 4.6,
+     "reviews": 412,
+     "price": null,
+     "type": "Japanese restaurant",
+     "address": "4082 Prince Muhammad Bin Abdulaziz Rd, Al Olaya, Riyadh 12331",
+     "hours": {
+      "thursday": "Closed",
+      "friday": "Closed",
+      "saturday": "Closed",
+      "sunday": "Closed",
+      "monday": "9 AM–5 PM",
+      "tuesday": "Closed",
+      "wednesday": "Closed"
+     },
+     "open_state": "Closed · Opens 9 AM Mon",
+     "website": "http://mytable.sa/share/profile/1376000",
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcvayDa3-7fnm6Iu-Axn9l2B2Z17l8SN7I6n_2nb7CIeyS0WVNUBwg8Gw8kbqxqiptD2L0aCWYDA3dFV066AzUSxGVwcpk6_QU2rnmF1d26Bykyti5XTXW7sHiP9mg1w6qS4UK7oQ=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "The Med Restaurant - Cantonal Hotel",
+     "place_id": "ChIJH-4yJAADLz4Ru-l3REETrBM",
+     "data_id": "0x3e2f03002432ee1f:0x13ac13414477e9bb",
+     "latlng": [
+      24.7065098,
+      46.6774133
+     ],
+     "rating": 4.7,
+     "reviews": 345,
+     "price": null,
+     "type": "Western restaurant",
+     "address": "84 Al Awsat Valley St, Al Olaya, Riyadh 12214",
+     "hours": {
+      "thursday": "6:30 AM–11:30 PM",
+      "friday": "6:30 AM–11:30 PM",
+      "saturday": "6:30 AM–11:30 PM",
+      "sunday": "6:30 AM–11:30 PM",
+      "monday": "6:30 AM–11:30 PM",
+      "tuesday": "6:30 AM–11:30 PM",
+      "wednesday": "6:30 AM–11:30 PM"
+     },
+     "open_state": "Closed · Opens 6:30 AM",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeSIYJu4oGDpyBBLT3dDB680Oc9U7tLgws5LUK_myLo3qWTepumpBT495gjePLjOgtdGY9NiqyVfsx6Adbjo86zsRkQXrk1Kv6A9Uo5ZNlY7AfeR81PFd-V9SVqmHuiAPwd3y4xJx-h7ur3=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Le Petit Chef - Riyadh",
+     "place_id": "ChIJVZlzudodLz4RL9HA7fHMFPc",
+     "data_id": "0x3e2f1ddab9739955:0xf714ccf1edc0d12f",
+     "latlng": [
+      24.7288726,
+      46.667967399999995
+     ],
+     "rating": 4.3,
+     "reviews": 312,
+     "price": null,
+     "type": "Restaurant",
+     "address": "King Abdullah Ibn Abdulaziz Road, Le Meridien Riyadh, Riyadh 11544",
+     "hours": {
+      "thursday": "6:30–11 PM",
+      "friday": "6:30–11 PM",
+      "saturday": "6:30–11 PM",
+      "sunday": "Closed",
+      "monday": "Closed",
+      "tuesday": "Closed",
+      "wednesday": "Closed"
+     },
+     "open_state": "Closed · Opens 6:30 PM",
+     "website": "https://lepetitchef.com/le-meridien-riyadh-lpc3",
+     "phone": "011 826 6666",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdZGXZvh9MCf0ESfVKZDUAbkLDe0zYttvxpzVV2-oCTSGZ1kJkAe_fiLiJS4O6mSXXdjcYvTKPK3Sci0861jbtXvmc2noH1ed_6kSnb1MmSH-pLB148iAl2deY9NYU3MLNe7XzofQEFbok=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "LDN Circus",
+     "place_id": "ChIJ6_ON7DADLz4RKBDmCBKESQo",
+     "data_id": "0x3e2f0330ec8df3eb:0xa49841208e61028",
+     "latlng": [
+      24.6664718,
+      46.6232496
+     ],
+     "rating": 4.5,
+     "reviews": 295,
+     "price": null,
+     "type": "Irish pub",
+     "address": "Al-Sahmi, Street, Al-Hada District, Abdullah bin Huzafah, Riyadh 64819",
+     "hours": {
+      "thursday": "12 PM–1 AM",
+      "friday": "12 PM–1 AM",
+      "saturday": "12 PM–1 AM",
+      "sunday": "12 PM–1 AM",
+      "monday": "12 PM–1 AM",
+      "tuesday": "12 PM–1 AM",
+      "wednesday": "12 PM–1 AM"
+     },
+     "open_state": "Closed · Opens 12 PM",
+     "website": "https://www.marriott.com/en-us/hotels/ruhab-courtyard-riyadh-diplomatic-quarter/dining/?scid=feed67b0-9a2f-4de1-8df6-114544116108",
+     "phone": "059 976 9779",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcep5nZ9VvULA0sAoURcXP1n4CWZoslROGTzw1QQXxwGXOoPdfYCGre5DWkp6CUTjmQ_naT7kJ-dEARwAR_Ap_uglrntDf5ZXMArag9XTMnJ1SVWlGLyWvadQobieAWre3usFnV1N0faHyQ=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Zéline All Day Dining",
+     "place_id": "ChIJsYia8UUdLz4RL6iAuj0v_OU",
+     "data_id": "0x3e2f1d45f19a88b1:0xe5fc2f3dba80a82f",
+     "latlng": [
+      24.7056826,
+      46.6546963
+     ],
+     "rating": 4.9,
+     "reviews": 280,
+     "price": null,
+     "type": "Restaurant",
+     "address": "6218 Al Urubah Rd, Ar Rahmaniyyah, Riyadh 12342",
+     "hours": {
+      "thursday": "6:30 AM–11 PM",
+      "friday": "6:30 AM–11 PM",
+      "saturday": "6:30 AM–11 PM",
+      "sunday": "6:30 AM–11 PM",
+      "monday": "6:30 AM–11 PM",
+      "tuesday": "6:30 AM–11 PM",
+      "wednesday": "6:30 AM–11 PM"
+     },
+     "open_state": "Closed · Opens 6:30 AM",
+     "website": "https://sofitel.accor.com/en/hotels/9029/R001.restaurant.html",
+     "phone": "011 254 3020",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfBB8Rw3C-3MDHMmbObsUAfKwaHld64Ex7BtkzOU7ROL7ulsSpHYEQvW2QZEzm9HEwO1KL84g1Glql_pJk_VAVzfMBBqT8LAeRoPXmffcI-tcehRgsYG2rd3kXJ8g_faut4VYBnlMXT6HH2=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "مطعم و لاونج بيريدايزا Pairidaèza Restaurant & Lounge",
+     "place_id": "ChIJbSJJ7QgDLz4RcX0jHZ89cpw",
+     "data_id": "0x3e2f0308ed49226d:0x9c723d9f1d237d71",
+     "latlng": [
+      24.6906696,
+      46.7321108
+     ],
+     "rating": 4.8,
+     "reviews": 250,
+     "price": null,
+     "type": "Fusion restaurant",
+     "address": "Park Inn by Radisson Riyadh 7314 Al Ihsa St., Az Zahra District 12811-2914, Riyadh 12811",
+     "hours": {
+      "thursday": "5 PM–2 AM",
+      "friday": "5 PM–2 AM",
+      "saturday": "5 PM–2 AM",
+      "sunday": "5 PM–2 AM",
+      "monday": "5 PM–2 AM",
+      "tuesday": "5 PM–2 AM",
+      "wednesday": "5 PM–2 AM"
+     },
+     "open_state": "Closed · Opens 5 PM",
+     "website": "https://www.radissonhotels.com/en-us/hotels/park-inn-riyadh/restaurant/pairidaeza?cid=a:se+b:gmb+c:emea+i:local+e:pii+d:mea+t:fnb+r:+h:SARUH2",
+     "phone": "054 169 1944",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdAn02fiGl8H51F4sg4E2LWtMCNvWpOGF1qR2l3Ln915lXe7-U1e4iwzWboE0_WIwnhK6bOu1-ygy_ySAgq6-saVZVpJDYYHhb9-fGuQksD8Sf97iVpP_baLkfk8dkBgTgm9bw=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Taleed by Michael Mina",
+     "place_id": "ChIJa4IF7-ThLj4R9rFSaq0VTrA",
+     "data_id": "0x3e2ee1e4ef05826b:0xb04e15ad6a52b1f6",
+     "latlng": [
+      24.7398907,
+      46.572275499999996
+     ],
+     "rating": 4.7,
+     "reviews": 234,
+     "price": null,
+     "type": "Fine dining restaurant",
+     "address": "7628 King Faisal Ibn Abd Al Aziz, Road, Riyadh 13712",
+     "hours": {
+      "thursday": "6:30–11:30 PM",
+      "friday": "6:30–11:30 PM",
+      "saturday": "Closed",
+      "sunday": "6:30–11:30 PM",
+      "monday": "6:30–11:30 PM",
+      "tuesday": "6:30–11:30 PM",
+      "wednesday": "6:30–11:30 PM"
+     },
+     "open_state": "Closed · Opens 6:30 PM",
+     "website": "https://www.marriott.com/en-us/hotels/ruhlc-bab-samhan-a-luxury-collection-hotel-diriyah/dining/?scid=feed67b0-9a2f-4de1-8df6-114544116108",
+     "phone": "011 429 0303",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLek_d9uS5Zb_Cr_48ACT1Irng9WqEOcfNMRH5uR_AS9pQxKYTbakXMRhGZS0o5qN4d0JVyXRCXTCiRPb2-FgcRz96WZkW6p-SNCYhqqBG7weQvamBogiFbxBDh5d8C2yk7o41Hf7bAm4hAS=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "TAV Restaurant",
+     "place_id": "ChIJcZe0MNYDLz4Rjmg2Qp1d7OE",
+     "data_id": "0x3e2f03d630b49771:0xe1ec5d9d4236688e",
+     "latlng": [
+      24.6995395,
+      46.682724099999994
+     ],
+     "rating": 4.9,
+     "reviews": 210,
+     "price": null,
+     "type": "Restaurant",
+     "address": "Olaya St, Al Olaya, Riyadh 12241",
+     "hours": {
+      "thursday": "1 PM–1 AM",
+      "friday": "1 PM–1 AM",
+      "saturday": "1 PM–1 AM",
+      "sunday": "1 PM–1 AM",
+      "monday": "1 PM–1 AM",
+      "tuesday": "1 PM–1 AM",
+      "wednesday": "1 PM–1 AM"
+     },
+     "open_state": "Closed · Opens 1 PM",
+     "website": "http://www.tav.sa/",
+     "phone": "9200 17475",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdPrhWODy3ha0Oyc0SAGiiPIwY2CT_M2WE2--SxfY8bw3SZ7q5LBrc9gu6pR-8D2OzwM_bfnewtSiEqSo1LXLiRraONYzRlEw70UuZXcaog_z0PAme7A4r3RLLpw6FDih9DXzvkbPQWO6X8=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Cucina",
+     "place_id": "ChIJK6dLNAADLz4RCrp8_T37qJA",
+     "data_id": "0x3e2f0300344ba72b:0x90a8fb3dfd7cba0a",
+     "latlng": [
+      24.6865265,
+      46.7125227
+     ],
+     "rating": 4.7,
+     "reviews": 196,
+     "price": null,
+     "type": "Italian restaurant",
+     "address": "District, 8333 King Saud Road Al Wizarat, Riyadh 12622",
+     "hours": {
+      "thursday": "1 PM–12 AM",
+      "friday": "1 PM–12 AM",
+      "saturday": "1 PM–12 AM",
+      "sunday": "1 PM–12 AM",
+      "monday": "1 PM–12 AM",
+      "tuesday": "1 PM–12 AM",
+      "wednesday": "1 PM–12 AM"
+     },
+     "open_state": "Closed · Opens 1 PM",
+     "website": "https://www.marriott.com/en-us/hotels/ruhsa-riyadh-marriott-hotel/dining/?scid=feed67b0-9a2f-4de1-8df6-114544116108",
+     "phone": "058 108 5117",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdG7O7X-qpH-APCo3Iskz02BNLZMVhFFG-MnVctNiXxhmzLClAll6IDHUfq60LXB_PUlDM8fbu_5-vqzwnKj_yr2YOYg-Xj3MwLga6sOG0jItgNbxdeFsamHiSvL8ED2qztUIzuFlUiGLkI=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Nomas",
+     "place_id": "ChIJS-x586kdLz4RroSZXuHz2xo",
+     "data_id": "0x3e2f1da9f379ec4b:0x1adbf3e15e9984ae",
+     "latlng": [
+      24.6746519,
+      46.623660799999996
+     ],
+     "rating": 4.8,
+     "reviews": 194,
+     "price": null,
+     "type": "Fine dining restaurant",
+     "address": "Abdullah Alsahmi St, Al Safarat, Riyadh 12511",
+     "hours": {
+      "thursday": "12:30–4 PM, 6–11:30 PM",
+      "friday": "12:30–4 PM, 6–11:30 PM",
+      "saturday": "12:30–4 PM, 6–11:30 PM",
+      "sunday": "12:30–4 PM, 6–11:30 PM",
+      "monday": "12:30–4 PM, 6–11:30 PM",
+      "tuesday": "12:30–4 PM, 6–11:30 PM",
+      "wednesday": "12:30–4 PM, 6–11:30 PM"
+     },
+     "open_state": "Closed · Opens 12:30 PM",
+     "website": "https://www.marriott.com/en-us/hotels/ruhdq-marriott-riyadh-diplomatic-quarter/dining/",
+     "phone": "050 325 9990",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf6Xk7Gwg8ZXAfmyGniSu6hfzRy-jnrR7XToY2OVxvWbgRTVmYohDKl2aNgN2Y4jR-if42zlJdhZTPMjDMqyvbd7tdZfr24yhVxS65hzFsGAygNMREae29CPnt-DqEJSED-jj_SRAhI4axd=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Azzurro",
+     "place_id": "ChIJg4umJWIcLz4Rf9Z7trwQI_8",
+     "data_id": "0x3e2f1c6225a68b83:0xff2310bcb67bd67f",
+     "latlng": [
+      24.6653527,
+      46.630136
+     ],
+     "rating": 4.1,
+     "reviews": 194,
+     "price": null,
+     "type": "Italian restaurant",
+     "address": "فندق الريتز-كارلتون, Al Hada, MJ8J+43R، طريق مكة المكرمة، حي, Riyadh",
+     "hours": {
+      "thursday": "12 AM–3:30 PM, 7 PM–12 AM",
+      "friday": "12:30–3:30 PM, 7 PM–12 AM",
+      "saturday": "12:30–3:30 PM, 7 PM–12 AM",
+      "sunday": "12:30–3:30 PM, 7 PM–12 AM",
+      "monday": "12:30–3:30 PM, 7 PM–12 AM",
+      "tuesday": "12:30–3:30 PM, 7 PM–12 AM",
+      "wednesday": "12:30 PM–12 AM"
+     },
+     "open_state": "Open · Closes 3:30 PM · Reopens 7 PM",
+     "website": "http://www.ritzcarlton.com/en/hotels/saudi-arabia/riyadh/dining",
+     "phone": "011 802 8333",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfyc0RArCVERhs7e4GG8b3a2m39bOOJgY02GfbUQpb25xUBLg_W75xo1L2OugafQENanesWYqyosDeTgFkUehFe9lbxvmXvVmK-FsXPVG41ZqllT4tzmGAwWvbbfWYW0l_-PLJrVQ=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Desi Kitchen",
+     "place_id": "ChIJueM94MMFLz4RCmavFvCn3tg",
+     "data_id": "0x3e2f05c3e03de3b9:0xd8dea7f016af660a",
+     "latlng": [
+      24.6586476,
+      46.7042572
+     ],
+     "rating": 4.7,
+     "reviews": 179,
+     "price": null,
+     "type": "Indian restaurant",
+     "address": "Passport department metro station, King Faisal Road, Al Murabba, Riyadh 12613",
+     "hours": {
+      "thursday": "10:30 AM–12 AM",
+      "friday": "1 PM–12 AM",
+      "saturday": "10:30 AM–12 AM",
+      "sunday": "10:30 AM–12 AM",
+      "monday": "10:30 AM–12 AM",
+      "tuesday": "10:30 AM–12 AM",
+      "wednesday": "10:30 AM–12 AM"
+     },
+     "open_state": "Closed · Opens 10:30 AM",
+     "website": null,
+     "phone": "057 502 8539",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLewlRJEeVfa7UzIb7SYDR8kojd4ydStuXXJMsWIm_cnh1KOnOIORduQh43sfgiK18qJ591Owy5QlRWbTf9dDvEheMsJLxtDjBR9vGguju1rL_t8aXFvISulRVZxL_z78sPHwzCh6ykdScQq=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "ENCORE Restaurant",
+     "place_id": "ChIJL1DVPREdLz4R9tt2oVSqEiM",
+     "data_id": "0x3e2f1d113dd5502f:0x2312aa54a176dbf6",
+     "latlng": [
+      24.678597099999998,
+      46.6313464
+     ],
+     "rating": 4.7,
+     "reviews": 156,
+     "price": null,
+     "type": "Restaurant",
+     "address": "أبو بكر الكرخي, Al Safarat, Riyadh 12512",
+     "hours": {
+      "thursday": "7 AM–11 PM",
+      "friday": "12 PM–12 AM",
+      "saturday": "9 AM–12 AM",
+      "sunday": "7 AM–11 PM",
+      "monday": "7 AM–11 PM",
+      "tuesday": "7 AM–11 PM",
+      "wednesday": "7 AM–11 PM"
+     },
+     "open_state": "Closed · Opens 7 AM",
+     "website": "https://corelife.fit/en-us/core-social-wellness-club/social-wellness-club-riyadh/encore-riyadh",
+     "phone": "050 801 9750",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcEZhwz-_W9pgZ7Vf-2NI4JzvO0TWRP3bON9PczG_Zhx6K0RzpWenexaHnpeVjBzfh0buwWO8v8qZbQyVnbRDLG9zKhxrbqEFCk0c7tOPMb4cYLsCMzoLa_dEUcBi6H6pskTPwyjQ=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Mazaj Restaurant",
+     "place_id": "ChIJoUIB2ETjLj4RUFUdreFYny8",
+     "data_id": "0x3e2ee344d80142a1:0x2f9f58e1ad1d5550",
+     "latlng": [
+      24.7644503,
+      46.6532402
+     ],
+     "rating": 4.5,
+     "reviews": 115,
+     "price": null,
+     "type": "Restaurant",
+     "address": "District, Northern Ringroad, Exit 4 Al Ghadeer, Riyadh",
+     "hours": {
+      "thursday": "7 AM–11 PM",
+      "friday": "7 AM–11 PM",
+      "saturday": "7 AM–11 PM",
+      "sunday": "7 AM–11 PM",
+      "monday": "7 AM–11 PM",
+      "tuesday": "7 AM–11 PM",
+      "wednesday": "7 AM–11 PM"
+     },
+     "open_state": "Closed · Opens 7 AM",
+     "website": "https://movenpick.accor.com/en/middle-east/saudi-arabia/riyadh/hotel-residences-riyadh/restaurants/mazaj.html?utm_source=google+Maps&utm_medium=seo+maps&utm_content=restaurant-B4X1-mazaj&utm_campaign=seo+maps",
+     "phone": "011 213 9888",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeP38mUxXDIGmk31LAhKHy1AAnNaqmySNBbm4AMw3U6Vsi7EUdum4iToXfeOVWvYtdz-YT7V4hylWBms4K9LXz-JaUQXeLmLWSmqEbDG474svxx2ls7hY7DY62eh-xi14_rdrt-sQ=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "restaurant",
+     "name": "Dish Restaurant",
+     "place_id": "ChIJK-Owxr0DLz4RQVnHGeOVjkM",
+     "data_id": "0x3e2f03bdc6b0e32b:0x438e95e319c75941",
+     "latlng": [
+      24.679520099999998,
+      46.6926925
+     ],
+     "rating": 4.3,
+     "reviews": 70,
+     "price": null,
+     "type": "Eclectic restaurant",
+     "address": "2385 Olaya St, Al Olaya, Riyadh 12611",
+     "hours": {
+      "thursday": "6 AM–11 PM",
+      "friday": "6 AM–11 PM",
+      "saturday": "6 AM–11 PM",
+      "sunday": "6 AM–11 PM",
+      "monday": "6 AM–11 PM",
+      "tuesday": "6 AM–11 PM",
+      "wednesday": "6 AM–11 PM"
+     },
+     "open_state": "Closed · Opens 6 AM",
+     "website": "https://www.marriott.com/en-us/hotels/ruhal-aloft-riyadh/dining/",
+     "phone": "011 234 1111",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfDuUrUflmet5ZCxkJz3MlkTDtZoUkdIIvqKblSW3fsS1Z9kzyZwOEyGGw_Qkcp4MZBVmhXKQakxxdO_lATUd5PqH6rulKvdGLsFnm6PexZJ9nnI7fSN1Htbye3TLZFd0SN4nE=w1000-h1000-c-n",
+     "permanently_closed": false
+    }
+   ]
+  },
+  "cafe": {
+   "ours": 7,
+   "google": 64,
+   "coverage_pct": {
+    "rating": 100,
+    "hours": 95,
+    "thumbnail": 98,
+    "website": 67
+   },
+   "matched": [
+    {
+     "ours": "riyadh-r22",
+     "ours_name": "إليكسر بن",
+     "score": 0.95,
+     "km": 0.01,
+     "google": {
+      "kind": "cafe",
+      "name": "Elixir Bunn Coffee Roasters",
+      "place_id": "ChIJuelhFhPiLj4R-vbGiLH97Zo",
+      "data_id": "0x3e2ee2131661e9b9:0x9aedfdb188c6f6fa",
+      "latlng": [
+       24.7342147,
+       46.611276499999995
+      ],
+      "rating": 4.1,
+      "reviews": 5003,
+      "price": null,
+      "type": "Coffee shop",
+      "address": "7157 Salem Bin Maaqil Al Nakheel Dist 4133, Riyadh 12392",
+      "hours": {
+       "thursday": "6:30 AM–1 AM",
+       "friday": "6:30 AM–1 AM",
+       "saturday": "6:30 AM–11:30 PM",
+       "sunday": "6:30 AM–11:30 PM",
+       "monday": "6:30 AM–11:30 PM",
+       "tuesday": "6:30 AM–11:30 PM",
+       "wednesday": "6:30 AM–12 AM"
+      },
+      "open_state": "Closed · Opens 6:30 AM",
+      "website": "https://elixirbunn.com/",
+      "phone": "058 133 6317",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdQrL-9xWv2M73VYC_i98Dbyu3TT-mAhvv73tIO11500MxbPfZMaN3ZWKcpuX6Q5I0-Lu5f2ktpLIPym46ikHNvlLPVUZxLCoizEG67rfjebA0nzowmEtmoe-Pw_ZwQ1y5tEzzhwQ=w1000-h1000-c-n",
+      "permanently_closed": false
+     }
+    }
+   ],
+   "closed": [],
+   "pin_conflicts": [
+    {
+     "ours": "riyadh-r19",
+     "ours_name": "د. كيف",
+     "google_name": "dr.CAFE KF Rd, Al Olaya | د.كيف طريق الملك فهد، العليا | Hybrid V12 Station",
+     "km": 4.9,
+     "ours_latlng": [
+      24.692621,
+      46.732495
+     ],
+     "google_latlng": [
+      24.6871594,
+      46.6839041
+     ]
+    }
+   ],
+   "near_check": [],
+   "unmatched_ours": [
+    "riyadh-r17",
+    "riyadh-r18",
+    "riyadh-r19",
+    "riyadh-r20",
+    "riyadh-r21",
+    "riyadh-r23"
+   ],
+   "new": [
+    {
+     "kind": "cafe",
+     "name": "Urth Caffé — Tahlia",
+     "place_id": "ChIJpwbCxS8DLz4REWiOCO8GjMs",
+     "data_id": "0x3e2f032fc5c206a7:0xcb8c06ef088e6811",
+     "latlng": [
+      24.7057076,
+      46.705649199999996
+     ],
+     "rating": 4.4,
+     "reviews": 16820,
+     "price": null,
+     "type": "Cafe",
+     "address": "Prince Muhammad Bin Abdulaziz Rd, As Sulimaniyah, Riyadh 12243",
+     "hours": {
+      "thursday": "7 AM–1:30 AM",
+      "friday": "7 AM–1:30 AM",
+      "saturday": "7 AM–1:30 AM",
+      "sunday": "7 AM–1:30 AM",
+      "monday": "7 AM–1:30 AM",
+      "tuesday": "7 AM–1:30 AM",
+      "wednesday": "7 AM–1:30 AM"
+     },
+     "open_state": "Closed · Opens 7 AM",
+     "website": "https://www.urthcaffe.sa/",
+     "phone": "9200 07498",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe655boQz_aDkLvo3hFFtuyAL5DGfOiA-9xZ4kmc4O3nRC8s9hdbmhg0dfcpMXXRLLxztg8xt4G8Sw8eqGBoq0tVlcCcnS0LTNexCFXeHWQExl7U16Ac4EpROVvFFoidEbXNL8=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Cafe Bateel & Bateel - Tahlia Street",
+     "place_id": "ChIJxUb57L4DLz4RDXnKpswwkhY",
+     "data_id": "0x3e2f03beecf946c5:0x169230cca6ca790d",
+     "latlng": [
+      24.6998475,
+      46.690836
+     ],
+     "rating": 4.6,
+     "reviews": 11293,
+     "price": null,
+     "type": "Restaurant",
+     "address": "Tahlia Street, Al Olaya, Riyadh 12241",
+     "hours": {
+      "thursday": "8 AM–12 AM",
+      "friday": "8 AM–12 AM",
+      "saturday": "8 AM–12 AM",
+      "sunday": "8 AM–12 AM",
+      "monday": "8 AM–12 AM",
+      "tuesday": "8 AM–12 AM",
+      "wednesday": "8 AM–12 AM"
+     },
+     "open_state": "Closed · Opens 8 AM",
+     "website": "https://www.bateel.com/",
+     "phone": "800 111 0222",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcbuOj7ypk3VrunXLKgMa4-AvGjlp5G1rKdeFjzJzc_cNDk4rLTIDD6zxrqQ1uGuJzruINtWnpStIqI9vImQ2Si-OiJDBExKyvxJv1GiHnAav0hvZqAUL0f-226sz5hGWIhD296iw=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "L'ETO caffe",
+     "place_id": "ChIJ-5gtGE4dLz4Re815_yFr9xU",
+     "data_id": "0x3e2f1d4e182d98fb:0x15f76b21ff79cd7b",
+     "latlng": [
+      24.6930923,
+      46.669443199999996
+     ],
+     "rating": 4.7,
+     "reviews": 5426,
+     "price": null,
+     "type": "Cafe",
+     "address": "Panorama Mall, Al Mathar Ash Shamali, Riyadh, Saudi Arabia, Riyadh Saudi Arabia،, Riyadh",
+     "hours": {
+      "thursday": "9 AM–12 AM",
+      "friday": "9 AM–12 AM",
+      "saturday": "9 AM–12 AM",
+      "sunday": "9 AM–12 AM",
+      "monday": "9 AM–12 AM",
+      "tuesday": "9 AM–12 AM",
+      "wednesday": "9 AM–12 AM"
+     },
+     "open_state": "Closed · Opens 9 AM",
+     "website": "https://letocaffe.com/",
+     "phone": "057 352 6844",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfBK4RQtt-bZqRBcHJyGPbGd_cF-F2VV5FIYMC6MVFSwCpOQ9Ygy2BTsRMRKhiSfUFlbaWQIf3vSRILfpQNvzFsF_CV-3GNeZgANbrHdOe0oUmgGc--0R0e23aJWfYFy0tkqP4=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "November Coffee",
+     "place_id": "ChIJR_VAzIECLz4RqEAlL5Hw41g",
+     "data_id": "0x3e2f0281cc40f547:0x58e3f0912f2540a8",
+     "latlng": [
+      24.7547842,
+      46.7063577
+     ],
+     "rating": 4.2,
+     "reviews": 5397,
+     "price": null,
+     "type": "Cafe",
+     "address": "An Nuzhah, شارع الأمير مقرن بن عبدالعزيز، حي, Riyadh",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": "http://www.novembercoffee.com/",
+     "phone": "056 603 6888",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf7ZeAZcmRZW0vp99CrGzXFaHxHNXUBMTBIfNDDyJnWLbL86MhIC2FyI4ZSUcZ_KC5vup1Zm-bdmX9XrgaSiN8KUKzN-zMWVNeSaIzn-GPqS50zU1wn_ZUCz36ut4WjcfTqWAv1gg=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Atmosphere Specialty Coffee",
+     "place_id": "ChIJRYsnsNYDLz4RkHWAWN2iLy0",
+     "data_id": "0x3e2f03d6b0278b45:0x2d2fa2dd58807590",
+     "latlng": [
+      24.7351001,
+      46.6766686
+     ],
+     "rating": 4.2,
+     "reviews": 5153,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "King Fahd, الأمير أحمد بن عبدالعزيز، حي, Riyadh 12272",
+     "hours": {
+      "thursday": "6 AM–2 AM",
+      "friday": "6 AM–2 AM",
+      "saturday": "6 AM–1 AM",
+      "sunday": "6 AM–1 AM",
+      "monday": "6 AM–1 AM",
+      "tuesday": "6 AM–1 AM",
+      "wednesday": "6 AM–1 AM"
+     },
+     "open_state": "Closed · Opens 6 AM",
+     "website": "https://www.atmospheresa.com/en",
+     "phone": "053 403 8230",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdMQd85KLWxkq17-__8JIRrn3qCuhS3F_8KjpKF0QUK02CEPSKhPXodVWxUTjqcUrwga7h7FBteL8RxkjNxpEvWHD52ontv5hZi7XD-LBFASeoQPNb6NDD8otcz5qlvsU1DsMh4=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "dr.CAFE KF Rd, Al Olaya | د.كيف طريق الملك فهد، العليا | Hybrid V12 Station",
+     "place_id": "ChIJHwOkiHkDLz4Rw9s3NxGe7fI",
+     "data_id": "0x3e2f037988a4031f:0xf2ed9e113737dbc3",
+     "latlng": [
+      24.6871594,
+      46.6839041
+     ],
+     "rating": 4.5,
+     "reviews": 4426,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "King Fahd Rd, Al Olaya, Riyadh 12311",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": "https://drcafe.com/ar-sa",
+     "phone": "059 300 4134",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdN4ifMYk6YSIOmXC19tufRQ5xMa-y9z4TmgVOb_7tpjp5Q0bFdb2nMhQ0WVBvDehFfNnp6_1fpzW9R_8WJe0aDd2585j0TcUV3bX1bhW4054XwYFl_iRxUNSFhUUsFYfUxDi94BQ=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Some Coffee Bar",
+     "place_id": "ChIJnZX2k07jLj4RtzK9zf17r0M",
+     "data_id": "0x3e2ee34e93f6959d:0x43af7bfdcdbd32b7",
+     "latlng": [
+      24.755190499999998,
+      46.669332
+     ],
+     "rating": 4.2,
+     "reviews": 4231,
+     "price": null,
+     "type": "Cafe",
+     "address": "Al Lazekeiah, Al Muruj, Riyadh 12282",
+     "hours": {
+      "thursday": "6 AM–11:30 PM",
+      "friday": "6 AM–11:30 PM",
+      "saturday": "6 AM–11:30 PM",
+      "sunday": "6 AM–11:30 PM",
+      "monday": "6 AM–11:30 PM",
+      "tuesday": "6 AM–11:30 PM",
+      "wednesday": "6 AM–11:30 PM"
+     },
+     "open_state": "Closed · Opens 6 AM",
+     "website": "https://somecoffee.com/",
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcHAVVPCCv4OxwpMRxDmu788sNw4SgO-uxxtKdCdvgeE-y8gsOJtN1Nc2NBj2srStfVl8kseKXPN8CH9Fr0bvN8Fd-iOv3PnxZL5rtCRWf4tfTC44teV9JPimHOU8tabb1e3cSg=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "CAF LAB | Olaya 2",
+     "place_id": "ChIJSSTU7R7jLj4RDwuc3JALRPY",
+     "data_id": "0x3e2ee31eedd42449:0xf6440b90dc9c0b0f",
+     "latlng": [
+      24.6931875,
+      46.6858125
+     ],
+     "rating": 4.5,
+     "reviews": 2783,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "MMVP+786, Alnoor Way, As Sulimaniyah, Riyadh 12222",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": "053 985 0009",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfZr9r0qWQs_cTwcsueNDSpa505kOSyP6Zb-mYMNJMlZa7NI9Zu-yjV-QZh98Q37TeIWFPxba0ZAPs0Ej0JSlSveRrNvTEbPSLtT21fYWICVToV1xZygznbpm2d5r7-T4iFHbwEmWbD23ew=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "ULICA SPECIALTY COFFEE",
+     "place_id": "ChIJY_TTCr3jLj4R7es9JgXuPY0",
+     "data_id": "0x3e2ee3bd0ad3f463:0x8d3dee05263debed",
+     "latlng": [
+      24.7660308,
+      46.6579549
+     ],
+     "rating": 4.7,
+     "reviews": 2540,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "Northern Ring Rd, Al Ghadir, Riyadh 13311",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "12–5 AM, 12 PM–12 AM",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open · Closes 5 AM Fri",
+     "website": "https://www.instagram.com/ulica_sa",
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc9yjFKY_SDePxNxVwKvMxYZAhUhfmGN7QHyC0HnN4sqcgyKtSqRRn4TX1acSltIk6F5IczBMrObhIBkfh6MCBYcWj1lZwqqHo2UAQny6ekQXHnXe7m4LbWh-2rO3UlSo8fE-0=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Social Cafe & Roastery",
+     "place_id": "ChIJHQLgMvQdLz4R35melPHgMWw",
+     "data_id": "0x3e2f1df432e0021d:0x6c31e0f1949e99df",
+     "latlng": [
+      24.7257824,
+      46.6435797
+     ],
+     "rating": 4,
+     "reviews": 2502,
+     "price": null,
+     "type": "Cafe",
+     "address": "Prince Turki St, King Saud University, Riyadh 12371",
+     "hours": {
+      "thursday": "7 AM–2 AM",
+      "friday": "12 PM–2 AM",
+      "saturday": "7 AM–1 AM",
+      "sunday": "7 AM–1 AM",
+      "monday": "7 AM–1 AM",
+      "tuesday": "7 AM–1 AM",
+      "wednesday": "7 AM–1 AM"
+     },
+     "open_state": "Closed · Opens 7 AM",
+     "website": "http://www.socialcafe.me/",
+     "phone": "054 080 5745",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf-nM3pBMSLjsiTa_e7otXh8r9v4U8o03Ae9oOeSPU3wSIDmsEFJVQwy-1o4latd2azko9MkkUnzxlDkG3rau0j0xm2y62i1IdP6Qoi0-NvBSUpmtlsJIx7r70qztdUyVosrFaivg=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "sentio cafe",
+     "place_id": "ChIJS-QbQNcDLz4RiyeTSLRCdn0",
+     "data_id": "0x3e2f03d7401be44b:0x7d7642b44893278b",
+     "latlng": [
+      24.692713299999998,
+      46.674019699999995
+     ],
+     "rating": 4.4,
+     "reviews": 2388,
+     "price": null,
+     "type": "Cafe",
+     "address": "Prince Muhammad Bin Abdulaziz Rd, Al Olaya, Riyadh 12331",
+     "hours": {
+      "wednesday": "12–5 AM, 12 PM–12 AM",
+      "thursday": "12–5 AM, 12 PM–12 AM",
+      "friday": "12–6 AM, 12:30 PM–12 AM",
+      "saturday": "12–6 AM, 12 PM–12 AM",
+      "sunday": "12–5 AM, 12 PM–12 AM",
+      "monday": "12–5 AM, 12 PM–12 AM",
+      "tuesday": "12–5 AM, 12 PM–12 AM"
+     },
+     "open_state": "Closes soon · 5 AM · Reopens 12 PM",
+     "website": "https://www.instagram.com/sentio_sa?igsh=Y3ZncmdmYjRxcmJw",
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLflcA6xZAr2lwUBuZg80hEeEI8wsXvstKgMgOpofxNX0UqNJn2lQznaWGa8CXNwDICO28rLn5cc9mmpeWLKf3dmgZqEO5ixztfNfij0nKSgiv1Ib6iVVwytMJN5gDQm7VlBe3mKew=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "ADAB cafe",
+     "place_id": "ChIJa6vlapD9Lj4ROLQz42I489w",
+     "data_id": "0x3e2efd906ae5ab6b:0xdcf33862e333b438",
+     "latlng": [
+      24.771391899999998,
+      46.720106
+     ],
+     "rating": 4.1,
+     "reviews": 2358,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "Exit 9, Al-Imam Saud Bin Abdul Aziz road, Al Mughrizat, Riyadh 12483",
+     "hours": {
+      "thursday": "5:30 AM–2 AM",
+      "friday": "5:30 AM–2 AM",
+      "saturday": "5:30 AM–1 AM",
+      "sunday": "5:30 AM–1 AM",
+      "monday": "5:30 AM–1 AM",
+      "tuesday": "5:30 AM–1 AM",
+      "wednesday": "5:30 AM–1 AM"
+     },
+     "open_state": "Closed · Opens 5:30 AM",
+     "website": "http://www.twitter.com/adab_cafe",
+     "phone": "011 470 9658",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcN7bs9Ink3vGZATR9qE2LWP5w0KvJl22FidZt8eBQGkcTe9k0esZ-89o0Otvv-n3enP3ytS07xxOnQQpI0KW4Ow2k7Uh5fA3ir6d3_7DN1W1Lg-Nq84KjNGDg_ry7Vocmm5hME=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Best coffee",
+     "place_id": "ChIJO3WXbPsELz4Rhhk6PVIbMiA",
+     "data_id": "0x3e2f04fb6c97753b:0x20321b523d3a1986",
+     "latlng": [
+      24.645245199999998,
+      46.701077399999996
+     ],
+     "rating": 4.3,
+     "reviews": 2241,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "حي, King Saud Rd, Al Wisham, Riyadh 12735",
+     "hours": {
+      "thursday": "9 AM–2 AM",
+      "friday": "12 PM–2 AM",
+      "saturday": "9 AM–2 AM",
+      "sunday": "9 AM–2 AM",
+      "monday": "9 AM–2 AM",
+      "tuesday": "9 AM–2 AM",
+      "wednesday": "9 AM–2 AM"
+     },
+     "open_state": "Closed · Opens 9 AM",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf6eUTbGP1dUxZrU4qsQZ1mlJirljBiWEF39p9PkAwuv11yNgPMpe_z68yBLuR312MJpOz82z8I8LgCHpOXAylZNN1BmVHbvuTHYvpQWeyK0deqaQG_MaHnJOwiW1MFz0p4Ultx=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "OVER UNDER",
+     "place_id": "ChIJN06I3mYcLz4RZQz3ekPhZp4",
+     "data_id": "0x3e2f1c66de884e37:0x9e66e1437af70c65",
+     "latlng": [
+      24.6669232,
+      46.626702699999996
+     ],
+     "rating": 4.5,
+     "reviews": 2128,
+     "price": null,
+     "type": "Cafe",
+     "address": "2941 طريق مكة المكرمة الفرعي, Al Hada, Riyadh 12912",
+     "hours": {
+      "thursday": "12 PM–2 AM",
+      "friday": "12 PM–2 AM",
+      "saturday": "12 PM–2 AM",
+      "sunday": "12 PM–1:30 AM",
+      "monday": "12 PM–1:30 AM",
+      "tuesday": "12 PM–1:30 AM",
+      "wednesday": "12 PM–1:30 AM"
+     },
+     "open_state": "Closed · Opens 12 PM",
+     "website": "https://coolinc.com.sa/experiences/over-under/",
+     "phone": "011 451 6483",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf9s9TVOZbTi9MPMcx1FDpks5mUoaZPwsaAVDLGiRTY3TpLrA0dH5G8lygaCSilSA2XNY_Nngyd4oCLzloZbOpM76IYTD7Vv00rf8DTxEDUeX76AzGsvL0zW2e1l4XPpE7Zblw=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "SOUL CAFE",
+     "place_id": "ChIJU8ud2Vb9Lj4RN0460HlmuKs",
+     "data_id": "0x3e2efd56d99dcb53:0xabb86679d03a4e37",
+     "latlng": [
+      24.772149499999998,
+      46.6975932
+     ],
+     "rating": 4.3,
+     "reviews": 2125,
+     "price": null,
+     "type": "Cafe",
+     "address": "QMCX+W4, At Taawun, Riyadh 12475",
+     "hours": {
+      "thursday": "7 AM–2 AM",
+      "friday": "2 PM–2 AM",
+      "saturday": "7 AM–1 AM",
+      "sunday": "7 AM–1 AM",
+      "monday": "7 AM–1 AM",
+      "tuesday": "7 AM–1 AM",
+      "wednesday": "7 AM–1 AM"
+     },
+     "open_state": "Closed · Opens 7 AM",
+     "website": "https://instagram.com/soulcafeksa?utm_medium=copy_link",
+     "phone": "053 900 9903",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcBIjJbAcZduhE5Gt_vy8hX4-J0CmFOpyyruKEVNE34xZ7-UYjHtI46wPGUkzmdNc-Q59CZSJ3Tuo3FKV4AdnyOaiV3FlVJNEUvg0PgBIDVcFlCYwwCic55ZJQjq3uc0StshhCqDw=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "سلام كافيه",
+     "place_id": "ChIJW6lNQ4HjLj4RAPSo_s8kdVs",
+     "data_id": "0x3e2ee381434da95b:0x5b7524cffea8f400",
+     "latlng": [
+      24.737826,
+      46.642232899999996
+     ],
+     "rating": 4.4,
+     "reviews": 2024,
+     "price": null,
+     "type": "كافيه",
+     "address": "الشارقة ش, المحمدية, الرياض 12364",
+     "hours": {
+      "الخميس": "٦:٣٠ص–١:٣٠ص",
+      "الجمعة": "١:٠٠م–١:٣٠ص",
+      "السبت": "٦:٣٠ص–١٢:٠٠ص",
+      "الأحد": "٦:٣٠ص–١٢:٠٠ص",
+      "الاثنين": "٦:٣٠ص–١٢:٠٠ص",
+      "الثلاثاء": "٦:٣٠ص–١٢:٠٠ص",
+      "الأربعاء": "٦:٣٠ص–١٢:٠٠ص"
+     },
+     "open_state": "مغلق · يفتح عند الساعة ٦:٣٠ ص",
+     "website": "https://linktr.ee/salamcafe.sa",
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLestPdh7JFtVhcpwyBc0rmSvH_KhAZhmnKDbn8xCXTM-VXJMa0Y42xFr1jSxTdxfrzofLUgWz8cuQt26_lijLPzP1IIveLeSSWBpRGVo6GVcQh9G4ykiETcaVdq2u_d1UlGUxLFqA=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "9th Street Coffee Roasters",
+     "place_id": "ChIJGToy-pj9Lj4RXV3SN4AY9RA",
+     "data_id": "0x3e2efd98fa323a19:0x10f5188037d25d5d",
+     "latlng": [
+      24.751263899999998,
+      46.6707557
+     ],
+     "rating": 4.5,
+     "reviews": 1682,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "4050 6629 Imam Saud Bin Abdulaziz Bin Mohammed Rd, Al Muruj, Riyadh 12282",
+     "hours": {
+      "thursday": "6 AM–12 AM",
+      "friday": "6 AM–12 AM",
+      "saturday": "6 AM–12 AM",
+      "sunday": "6 AM–12 AM",
+      "monday": "6 AM–12 AM",
+      "tuesday": "6 AM–12 AM",
+      "wednesday": "6 AM–12 AM"
+     },
+     "open_state": "Closed · Opens 6 AM",
+     "website": "https://9thstroasters.com/",
+     "phone": "050 044 9898",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdsqJxPXUJId9gQdZz-n2_WKgSeuA7W17aR4hm-DRKTUU_3PJUl9_C6msk5sGlT79R98g1B7JXIfFLjUULtaUbymPEV745fEOkJeDzopEn5Ydy04ybhkOVXwI03Beuo3lUxvttnqA=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Dear You",
+     "place_id": "ChIJo4YhbK0DLz4Ry-v54UH2f_Y",
+     "data_id": "0x3e2f03ad6c2186a3:0xf67ff641e1f9ebcb",
+     "latlng": [
+      24.683795999999997,
+      46.702015599999996
+     ],
+     "rating": 4.2,
+     "reviews": 1627,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "Makkah Al Mukarramah Br Rd, As Sulimaniyah, Riyadh 12621",
+     "hours": {
+      "thursday": "6 AM–2 AM",
+      "friday": "12 PM–2 AM",
+      "saturday": "9 AM–2 AM",
+      "sunday": "6 AM–2 AM",
+      "monday": "6 AM–2 AM",
+      "tuesday": "6 AM–2 AM",
+      "wednesday": "6 AM–2 AM"
+     },
+     "open_state": "Closed · Opens 6 AM",
+     "website": null,
+     "phone": "050 457 2920",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcdXzj5OooOeibW1A0JybX_n2Of6ey6UH4tpV_4jCFbKiU5kMP2lkqyVbmCEetjYfseFdAPIBAwFNPI-77KEn93qByNmby_IzrpKiw22Hw4HRfGHz9Z9tErcGMT_oNNN2bhdy6J_A=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "& Coffee",
+     "place_id": "ChIJibOUEK4FLz4RcAvfI87YErE",
+     "data_id": "0x3e2f05ae1094b389:0xb112d8ce23df0b70",
+     "latlng": [
+      24.6664952,
+      46.6832766
+     ],
+     "rating": 4.4,
+     "reviews": 1614,
+     "price": null,
+     "type": "Cafe",
+     "address": "7059 التخصصي، المؤتمرات، الرياض 12712 3488،",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": "053 632 3334",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe15WXuSDieQGzmTOe9Gw10j-S58Alk0ORDHhPNjS8lOGMb-0iLTY7l2PlzO7XJFiAlXGkl4bFr7nJTGfx3XPdF7hsZYclrwZk4XdsQa0zKWvCIlRFmS9NYO_FbVRmJVVI91j6-AQ=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Midtown",
+     "place_id": "ChIJFXYF94oDLz4RHL4ETWw_kZk",
+     "data_id": "0x3e2f038af7057615:0x99913f6c4d04be1c",
+     "latlng": [
+      24.7067657,
+      46.7066054
+     ],
+     "rating": 4.4,
+     "reviews": 1406,
+     "price": null,
+     "type": "Bar",
+     "address": "Prince Abdulaziz Ibn Musaid Ibn Jalawi St, شارع الأمير محمد بن عبدالعزيز, Riyadh 11564",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": "https://www.centria.com.sa/",
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcRcUn76TEiWKQ0iN9pgNfCrGXyR-NlTodxq6K0J3fXzO8WTlI_rj1NJZC5W5YtPrR8xBsFbrEET4Et2L7AszLIDW6ap_8-3hOYMFxauSM-Ld_mP0kuVIQin6lHKr2n2aWAPMQO=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Tahlia Cafe | مقهى التحلية",
+     "place_id": "ChIJZ9H-DdADLz4RNqMjGJYwbNg",
+     "data_id": "0x3e2f03d00dfed167:0xd86c30961823a336",
+     "latlng": [
+      24.7025392,
+      46.697295499999996
+     ],
+     "rating": 4.2,
+     "reviews": 1141,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "Prince Muhammad Bin Abdulaziz Rd, As Sulimaniyah, Riyadh 12242",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": "https://uqr.to/r07u",
+     "phone": "058 069 4203",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeraCkMDd18lnhDeqVB2av3HnDpnwaH-hhcekOYGmSLYU8bqEgl8hh29reIwkuZO5Ogo35q2VQmEVJ4GLBOl6zyUplISvZXZsxHftZvvNLenN0zwW-1lz9GYZPKYM2EzeZwTx2rqw=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Key cafe",
+     "place_id": "ChIJgfRwXocDLz4RP0f4h0U0pYA",
+     "data_id": "0x3e2f03875e70f481:0x80a5344587f8473f",
+     "latlng": [
+      24.7078427,
+      46.6746905
+     ],
+     "rating": 4.1,
+     "reviews": 1028,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "King Fahd Rd, Al Olaya, Riyadh 12214",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": "https://instagram.com/keycafe.sa?igshid=MzRlODBiNWFlZA==",
+     "phone": "053 382 1020",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeMXznLf2h78Ur2mLBGnjJDW22Jo9RhLVdU06U8jlb8af2fJsaaz1HJeI3_sVLfdkfgx8WjcQNM4HmHbYt6qVC2fSmttzZQOuCfy7XzXpHMFI_PFisWYh9Qy5T4UP1KAjK6ky_C=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "مقهى السبعينات Seventies Café",
+     "place_id": "ChIJwcc06vwDLz4Rtkz49eMbZ34",
+     "data_id": "0x3e2f03fcea34c7c1:0x7e671be3f5f84cb6",
+     "latlng": [
+      24.6866232,
+      46.6889693
+     ],
+     "rating": 4.5,
+     "reviews": 949,
+     "price": null,
+     "type": "Cafe",
+     "address": "Olaya St, Al Olaya, Riyadh 12221",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": "http://70scafe.sa/",
+     "phone": "059 334 9498",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLesffkhf2s3lgsaa_H10ah9lr5q6hYlE4N4vUPRQVd-gVqwpFI23TBQzE16EfWllqDV1ZolYG5WD-YDjcKMgy_jixF1L36ETsYglN1ROFoyRjWIzULhCADLp3PAs9wS1TauFuYu=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "محمصة قهوة شفل",
+     "place_id": "ChIJ1bQ3ybsDLz4RgiStd3T4KUM",
+     "data_id": "0x3e2f03bbc937b4d5:0x4329f87477ad2482",
+     "latlng": [
+      24.706349499999998,
+      46.675365899999996
+     ],
+     "rating": 4.4,
+     "reviews": 790,
+     "price": null,
+     "type": "كافيه",
+     "address": "2349 طريق الملك فهد الفرعي, العليا, الرياض 12214",
+     "hours": {
+      "الخميس": "نعمل على مدار 24 ساعة",
+      "الجمعة": "نعمل على مدار 24 ساعة",
+      "السبت": "نعمل على مدار 24 ساعة",
+      "الأحد": "نعمل على مدار 24 ساعة",
+      "الاثنين": "نعمل على مدار 24 ساعة",
+      "الثلاثاء": "نعمل على مدار 24 ساعة",
+      "الأربعاء": "نعمل على مدار 24 ساعة"
+     },
+     "open_state": "مفتوح على مدار الساعة",
+     "website": "https://shovel.tryorder.net/menu",
+     "phone": "055 256 4448",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLezbxVn99vdUcVK6DFwDbY_L-_o6ihSfptEnmx8HyGPEdZrKzsnDBStMFzd_iTmrBc87H04esZ5PldCwplXvC6EUtPrM9yaP1C_mBdWoQ_82sex6AgquKAO-79iFxQfWdPO50fChw=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "كفو كافيه Cafu Cafe",
+     "place_id": "ChIJIUvnEgADLz4RQNm2YYy-SeU",
+     "data_id": "0x3e2f030012e74b21:0xe549be8c61b6d940",
+     "latlng": [
+      24.6926308,
+      46.6860284
+     ],
+     "rating": 4.8,
+     "reviews": 705,
+     "price": null,
+     "type": "Cafe",
+     "address": "Main Road, Al Olaya, Riyadh 12222",
+     "hours": {
+      "thursday": "7 AM–4 AM",
+      "friday": "7 AM–4 AM",
+      "saturday": "7 AM–2 AM",
+      "sunday": "7 AM–2 AM",
+      "monday": "7 AM–2 AM",
+      "tuesday": "7 AM–2 AM",
+      "wednesday": "7 AM–2 AM"
+     },
+     "open_state": "Closed · Opens 7 AM",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdlC1GKIjMxjjowW7HT8pNESS5IGYEBpU1FlI7F-RJLFPs_XaSQB3RW7LcGSzZAsXBUgcwQrBZ_uOTmOWQAbDjX5_5fP9QEDbjckKRU_PUBrLUfsDDjHwNXDEWi-F7wS87Ff-7PNtvwpvOz=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "MEETING CAFFEINE",
+     "place_id": "ChIJ9_gOE3oDLz4Rm6joL2iCcGk",
+     "data_id": "0x3e2f037a130ef8f7:0x697082682fe8a89b",
+     "latlng": [
+      24.740650799999997,
+      46.672003
+     ],
+     "rating": 4.6,
+     "reviews": 678,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "Prince Nayef Ibn Abd Al Aziz, King Fahd, Riyadh 12274",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": "055 283 8086",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLepoQPvkleNqFywg5LcGSYAtMqijfA3kOkJgUdirv78zj0LsOy8qniFo4KNhasNobEGF4ArNH9F-GU_5y2QBZ2MHLkXY23lOG5Si_D_xOHZfDE8wS8jVaT41YeipoXsdaqLM1Y7=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "المرفئ",
+     "place_id": "ChIJr3gTGgAFLz4RtjB1ub9qU7A",
+     "data_id": "0x3e2f05001a1378af:0xb0536abfb97530b6",
+     "latlng": [
+      24.668209599999997,
+      46.7002281
+     ],
+     "rating": 4.5,
+     "reviews": 527,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "3167 King Faisal Road, Al Murabba, حي, 7966, Riyadh 12612",
+     "hours": {
+      "thursday": "6 AM–12 AM",
+      "friday": "1 PM–12 AM",
+      "saturday": "6 AM–12 AM",
+      "sunday": "6 AM–12 AM",
+      "monday": "6 AM–12 AM",
+      "tuesday": "6 AM–12 AM",
+      "wednesday": "6 AM–12 AM"
+     },
+     "open_state": "Closed · Opens 6 AM",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeJI75LGjBa8YlB4Xsk1_s2nHbUaWELcF8BRzDatLFueKfLmu5iWzdom0s2bc1SggK4FYTWYlRry6Id0faKVqEZNB7oOOMsjaEIu1LJVljHFh5UFKqOeg_8l4XNbmuKOUbMWv9gn8Vsv56T=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "IK coffee Downtown",
+     "place_id": "ChIJoUYKBoUDLz4RsVh1QXnfpIo",
+     "data_id": "0x3e2f0385060a46a1:0x8aa4df79417558b1",
+     "latlng": [
+      24.704719599999997,
+      46.6840196
+     ],
+     "rating": 4.5,
+     "reviews": 510,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "Musa Ibn Nusair St, Al Olaya, Riyadh 12241",
+     "hours": {
+      "thursday": "7 AM–2 AM",
+      "friday": "7 AM–2 AM",
+      "saturday": "7 AM–11 PM",
+      "sunday": "7 AM–11 PM",
+      "monday": "7 AM–11 PM",
+      "tuesday": "7 AM–11 PM",
+      "wednesday": "7 AM–11 PM"
+     },
+     "open_state": "Closed · Opens 7 AM",
+     "website": "https://linktr.ee/ikcoffee?utm_source=linktree_profile_share&ltsid=91ddb3f7-ebc6-4f6c-81f0-3b8b3ef4b4f1",
+     "phone": "055 998 0264",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcySfbX7Rpo4FdtkevIdvFNyi1h3A9ENAyClbS1U1icyJeNAa-cow1gkPgR-2dYlAOLBKhafLnpkXJgSF1KRm8ovJkJy-L9bFOhno7HbvZmdaqRm7z29-8F3oaPXIZpCIyjYAt1_P9b8xnB=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Kermez Cafe",
+     "place_id": "ChIJs6KWCwADLz4RS5zJKDabhaE",
+     "data_id": "0x3e2f03000b96a2b3:0xa1859b3628c99c4b",
+     "latlng": [
+      24.6951853,
+      46.684694
+     ],
+     "rating": 4.3,
+     "reviews": 508,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "حي العليا, 7649 العليا، 2095, Riyadh 12222",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": "https://kermez-cafe.vercel.app/",
+     "phone": "057 377 4405",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd35FUNE2UC69yPBYMg17eaIK4PNnP427mR2t_PjgOlw7ML3QvuLObmEyiU-x6yRRO4V8dqYHvUVfaeRAVm3TWjFO7XjIkHjnhKBn5T6PETErzqdwpHnXqK0ze4wcew8UfWCDWs76bIi-Ga=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "First Series Coffee",
+     "place_id": "ChIJMasuxoEDLz4RfhHsiQGwCAs",
+     "data_id": "0x3e2f0381c62eab31:0xb08b00189ec117e",
+     "latlng": [
+      24.681525999999998,
+      46.6916574
+     ],
+     "rating": 4.7,
+     "reviews": 466,
+     "price": null,
+     "type": "Cafe",
+     "address": "Olaya St, Al Olaya, Riyadh 12221",
+     "hours": {
+      "thursday": "6 AM–12 AM",
+      "friday": "12 PM–12 AM",
+      "saturday": "7 AM–12 AM",
+      "sunday": "6 AM–12 AM",
+      "monday": "6 AM–12 AM",
+      "tuesday": "6 AM–12 AM",
+      "wednesday": "6 AM–12 AM"
+     },
+     "open_state": "Closed · Opens 6 AM",
+     "website": "https://firstseriescoffee.com/",
+     "phone": "055 002 0777",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfC9Z_pFgH75kObEfve5Jz6wwvjHBgXCdFuaRrg7jhufCVKqW0BnizZmRZLCFoXqhiqDiYJ2pesZpBzI4_rpVXhHoVltxA1W5ENNT_D9Yl4W0I6t1CUgcsrpKtMkLpMsjrOudTiyQ=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "minimal cafe",
+     "place_id": "ChIJLS5bg7YdLz4RNvjmU2ssVjU",
+     "data_id": "0x3e2f1db6835b2e2d:0x35562c6b53e6f836",
+     "latlng": [
+      24.699164,
+      46.6699372
+     ],
+     "rating": 4.5,
+     "reviews": 416,
+     "price": null,
+     "type": "Cafe",
+     "address": "Musa Ibn Nusair St, Al Olaya, Riyadh 12333",
+     "hours": {
+      "thursday": "6 AM–1 AM",
+      "friday": "6 AM–1 AM",
+      "saturday": "6 AM–1 AM",
+      "sunday": "6 AM–1 AM",
+      "monday": "6 AM–1 AM",
+      "tuesday": "6 AM–1 AM",
+      "wednesday": "6 AM–1 AM"
+     },
+     "open_state": "Closed · Opens 6 AM",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcccuqFcWZFHVI6lk6oMmel2ksfsG3LWltUkt09efYH5Yxh9m2Ug81Wjj30aGYoUzsqE5IWqkmQ7WEGzPQ-b5SW2rDNrsAO2abQc6EUtCDWZJEYD_QIcPGwfw_tvYDWu_U-o9TXtlXvfO_u=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "UNSORSO CAFE",
+     "place_id": "ChIJx9cB_RrjLj4Rnwha-0L_0Dc",
+     "data_id": "0x3e2ee31afd01d7c7:0x37d0ff42fb5a089f",
+     "latlng": [
+      24.7572805,
+      46.6524035
+     ],
+     "rating": 4.7,
+     "reviews": 410,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "Olaya St, Al Muruj, Riyadh 12264",
+     "hours": {
+      "thursday": "6 AM–1 AM",
+      "friday": "12 PM–1 AM",
+      "saturday": "6 AM–1 AM",
+      "sunday": "6 AM–1 AM",
+      "monday": "6 AM–1 AM",
+      "tuesday": "6 AM–1 AM",
+      "wednesday": "6 AM–1 AM"
+     },
+     "open_state": "Closed · Opens 6 AM",
+     "website": null,
+     "phone": "059 595 0090",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLec8qFos2HT2mzvEtNVnsAX3FjYxTh_iIoMIniL3Adwdiy4vVQuvPaHlb1da0x-OWos5PTKwF9yENYxdX8KeS7Nvy_r8dntwF-u_MKSqqRCDw1n-1qwpdPCkFuIenKjqZaqEsA6=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "دي دبليو كافيه | DW Cafe",
+     "place_id": "ChIJv0ZHGuzjLj4RXIE-czXEN50",
+     "data_id": "0x3e2ee3ec1a4746bf:0x9d37c435733e815c",
+     "latlng": [
+      24.6768254,
+      46.6913067
+     ],
+     "rating": 4.4,
+     "reviews": 389,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "Olaya St, Al Olaya, Riyadh 12652",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": "https://dw-corner-cafe.easymenu.site/Dw",
+     "phone": "057 080 4509",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcQzgUs7KWotA7L7g8936giEJJjBLL16UGbaW3uW2O0ppf7OetDWPNKrLk30L4bq6tLkgAKEcl1DKYDxg8xcVaS0qXm6PLQpmXMdLWh8J-CCUmliXZ_gQsDLZ1aaQa2JD9DWloi-Ya6GMn8=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Road Café | قهوة الطريق",
+     "place_id": "ChIJ2f_XSywdLz4RHN7qsatPKNo",
+     "data_id": "0x3e2f1d2c4bd7ffd9:0xda284fabb1eade1c",
+     "latlng": [
+      24.7102942,
+      46.667091199999994
+     ],
+     "rating": 4.5,
+     "reviews": 383,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "6686 Al Urubah Rd, Ar Rahmaniyyah, Riyadh 12341",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": "https://wa.me/966548145555",
+     "phone": "011 465 6503",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd0zuTKcGLu0leaA3V4i6GfYxUV0En0Rl344yMXWsGDU2ak-08P_bFLNgvBHRk2j9_itJjDwwVCvhvbD8_I4uwplNoMSYh5cRIaMq186d47JsGsc4dPtEpvY1ZiS7pLT33bzcs=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Nov27 Cafe",
+     "place_id": "ChIJ9zo8NCoFLz4RSzjBWDBxSLo",
+     "data_id": "0x3e2f052a343c3af7:0xba48713058c1384b",
+     "latlng": [
+      24.6675145,
+      46.733854799999996
+     ],
+     "rating": 4.1,
+     "reviews": 378,
+     "price": null,
+     "type": "Cafe",
+     "address": "Al Ameen Abdullah Al Ali Al Naeem St, Al Malaz, Riyadh 12836",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": "054 154 9121",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLffjqDeUJhR0n_lypl6wGFR6EZchkN0DMvcZyfyDHDEc6PT-Da6ifiIUvLOY61J2T_hygOVjMGyEDzULASPzox1fNrBdwXk5ydsuQGj_gW8NlPATZV_4bzQcTtO1OGgD665F7Ih=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "CAF LAB | ORO Square",
+     "place_id": "ChIJN_QJBAAFLz4RG0FBDpaCkc8",
+     "data_id": "0x3e2f05000409f437:0xcf9182960e41411b",
+     "latlng": [
+      24.6668386,
+      46.6949476
+     ],
+     "rating": 4.4,
+     "reviews": 275,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "King Fahad Branch Rd, An Namudhajiyah, Riyadh 12731",
+     "hours": {
+      "thursday": "8 AM–1 AM",
+      "friday": "8 AM–1 AM",
+      "saturday": "8 AM–1 AM",
+      "sunday": "8 AM–1 AM",
+      "monday": "8 AM–1 AM",
+      "tuesday": "8 AM–1 AM",
+      "wednesday": "8 AM–1 AM"
+     },
+     "open_state": "Closed · Opens 8 AM",
+     "website": "https://cafelab.etqanagency.com/",
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLecy-xwFLVoX2mhtUIjWG7mkmURY0zZ3P2t4rZMqTcHEfRvP3OyFNXhOwiXNxEiTXEdu3vS_fRq74pcbpPN6oeSaoN3TFzQK1p64CCBqX1AS3m7XTYpjI9m0UUgDeNls48BRl3NrnL9OtSk=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "L'obsc",
+     "place_id": "ChIJCWmO4XrhLj4RrrU3792dU0g",
+     "data_id": "0x3e2ee17ae18e6909:0x48539dddef37b5ae",
+     "latlng": [
+      24.7459851,
+      46.5808592
+     ],
+     "rating": 4.6,
+     "reviews": 273,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "Al Imam Abdallah Ibn Sa ud, Al Faisaliyah, Riyadh 13712",
+     "hours": {
+      "thursday": "6 AM–2 AM",
+      "friday": "12 PM–2 AM",
+      "saturday": "6 AM–12 AM",
+      "sunday": "6 AM–1 AM",
+      "monday": "6 AM–1 AM",
+      "tuesday": "6 AM–1 AM",
+      "wednesday": "6 AM–1 AM"
+     },
+     "open_state": "Closed · Opens 6 AM",
+     "website": null,
+     "phone": "053 916 8916",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdydlhC4tbsSm-6NdCS7K5atQ0YrKAoLI0mOk1qtocqTQ9A_yLTxxOKieQgAkMcrZziWAyZKwz8xjmwVK7rsYLaz1BRLRMe4nbeVp5lMJB2troPntXy9snCNFTAd4iMNQHORAhb=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Terrace cafe",
+     "place_id": "ChIJ-QtMZQPjLj4R2SYB4D2NgY8",
+     "data_id": "0x3e2ee303654c0bf9:0x8f818d3de00126d9",
+     "latlng": [
+      24.774328699999998,
+      46.6398722
+     ],
+     "rating": 4,
+     "reviews": 246,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "8289 Al Mubarak Ibn Abi Talib Al Aqiq Riyadh 13511 3880 Al Mubarak Ibn Abi Talib, 3880, Al Aqiq, Riyadh 13511",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": "011 455 5599",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdO7y_TYGg_S8qL9A9mGNZzld78WlGitGBqMFamgp6h_6e88TexLCPm0x8GtKIEQnos9rMVEFB2xlqXePgdG9IXeNdyGVbJ-cGP62DRwIDte167SAaF_EU-wEW38PqfuVsdbFI=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "The Coffee Table",
+     "place_id": "ChIJsUKK07YdLz4RQjgbpH46bXk",
+     "data_id": "0x3e2f1db6d38a42b1:0x796d3a7ea41b3842",
+     "latlng": [
+      24.6743101,
+      46.623562199999995
+     ],
+     "rating": 4.3,
+     "reviews": 238,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "6781 Abdullah Alsahmi St, Al Safarat, Riyadh 12511",
+     "hours": {
+      "thursday": "7 AM–11 PM",
+      "friday": "7 AM–11 PM",
+      "saturday": "7 AM–11 PM",
+      "sunday": "7 AM–11 PM",
+      "monday": "7 AM–11 PM",
+      "tuesday": "7 AM–11 PM",
+      "wednesday": "7 AM–11 PM"
+     },
+     "open_state": "Closed · Opens 7 AM",
+     "website": "http://marriott.com/ruhdq",
+     "phone": "011 835 3000",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfLpjUQRQZn2cRUzJgPja7OywgaEtE8KGcVsSY3J3AcbsISSGSlnw5vqT6CIjqP48k0Ckwkau9ivsxsHiR26PEpkXs9ywpEfTMMC-JJeqNq0XlKjZw2bbVQ9bdV1NEhNTkHz3OR=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "ملموم كافيه | Malmoum cafe",
+     "place_id": "ChIJIxjL-XkdLz4RqXi0Bphsi7M",
+     "data_id": "0x3e2f1d79f9cb1823:0xb38b6c9806b478a9",
+     "latlng": [
+      24.700737699999998,
+      46.646356399999995
+     ],
+     "rating": 4.6,
+     "reviews": 221,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "3685 Al Urubah Branch Rd, Umm Al Hamam Al Gharbi, Riyadh 12328, Riyadh 11111",
+     "hours": {
+      "thursday": "9 AM–7 PM",
+      "friday": "Closed",
+      "saturday": "9 AM–7 PM",
+      "sunday": "9 AM–7 PM",
+      "monday": "9 AM–7 PM",
+      "tuesday": "9 AM–7 PM",
+      "wednesday": "9 AM–7 PM"
+     },
+     "open_state": "Closed · Opens 9 AM",
+     "website": "https://instagram.com/malmoum.cafe?igshid=YmMyMTA2M2Y=",
+     "phone": "050 146 4563",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe_AgI_U5Kov2nbUvjaaf8qoDmLhDx9bJU_ocXlzYC9uIR_O_VT5Yf5O9jQ7ots8VApub4ydcTaL4G8Ne2mIwjn2SiAevNEb7gaesvfGBqcbDKMYSlpmjimoFXFIG_CcZeTWpEyTA=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Lilly's Cafe - Al Mamlaka Social Dining",
+     "place_id": "ChIJzbBqbnwDLz4RvcxFd8egHFg",
+     "data_id": "0x3e2f037c6e6ab0cd:0x581ca0c77745ccbd",
+     "latlng": [
+      24.712664999999998,
+      46.674946
+     ],
+     "rating": 4,
+     "reviews": 163,
+     "price": null,
+     "type": "Cafe",
+     "address": "Street, Kingdom Centre, Second Floor Al Olaya, Riyadh 11321",
+     "hours": {
+      "thursday": "8 AM–3 AM",
+      "friday": "11:30 AM–3 AM",
+      "saturday": "11:30 AM–1 AM",
+      "sunday": "11:30 AM–1 AM",
+      "monday": "8 AM–1 AM",
+      "tuesday": "8 AM–1 AM",
+      "wednesday": "8 AM–1 AM"
+     },
+     "open_state": "Closed · Opens 8 AM",
+     "website": "https://lillys-cafe.com/",
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfGjFlqUAISA4LYGx7Au_oD9Ngu4hp4iZ6o9DT94Els1rVh_oyK8Qzj918PlojphbPweOCtjq_rLmWvBHvvrXdwjgCw6Grftd7t9xdR1L5rKYPh8MUjQN_wmByayN5LnH_XljRp=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "HULCHUL CAFE RIYADH ( Hara)",
+     "place_id": "ChIJnXrBMfwFLz4R7yFSNUxuX1g",
+     "data_id": "0x3e2f05fc31c17a9d:0x585f6e4c355221ef",
+     "latlng": [
+      24.669237499999998,
+      46.7107065
+     ],
+     "rating": 4.3,
+     "reviews": 110,
+     "price": null,
+     "type": "Cafe",
+     "address": "Dhahraan Al Janoob, Al Wizarat, Riyadh 12626",
+     "hours": {
+      "thursday": "4:30 AM–2 AM",
+      "friday": "4:30 AM–2 AM",
+      "saturday": "4:30 AM–2 AM",
+      "sunday": "4:30 AM–12 AM",
+      "monday": "4:30 AM–12 AM",
+      "tuesday": "4:30 AM–12 AM",
+      "wednesday": "4:30 AM–12 AM"
+     },
+     "open_state": "Opens soon · 4:30 AM",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcMgSperdp4mmwtD7pjT4XkJYNwjAL-WFUwy2BNQX5MZ45ZbvW1z8Pwy3lqPmhM8ziJwQJzuXKK_z1DWgJ12VBbUqKPXh8XTvedEDc2mHI_vkj837bOJC3HdjAXaSScIZxakcY=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "ATRIUM CAFE",
+     "place_id": "ChIJLeSs5pkDLz4Ropf5v_WvmaM",
+     "data_id": "0x3e2f0399e6ace42d:0xa399aff5bff997a2",
+     "latlng": [
+      24.6860535,
+      46.7123622
+     ],
+     "rating": 4.3,
+     "reviews": 94,
+     "price": null,
+     "type": "Cafe",
+     "address": "District, King Saud Road, Al Wazarat, Riyadh",
+     "hours": {
+      "thursday": "6:30 AM–11 PM",
+      "friday": "6:30 AM–11 PM",
+      "saturday": "6:30 AM–11 PM",
+      "sunday": "6:30 AM–11 PM",
+      "monday": "6:30 AM–11 PM",
+      "tuesday": "6:30 AM–11 PM",
+      "wednesday": "6:30 AM–11 PM"
+     },
+     "open_state": "Closed · Opens 6:30 AM",
+     "website": "https://www.marriott.com/hotels/hotel-information/restaurant/ruhsa-riyadh-marriott-hotel/",
+     "phone": "011 477 9300",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc1MwImEHKUQ9mSTdTQWl92PfgEHuYP64l9p6dJkqdSlhprimsQf5w9bkwTpePkOiXG3alTAwcqO6kKvGZvkmirhUQq-GWa9q6E-bwTbj9jgxVINnF5GcPnOlAv9ERNQR6KS9Ikpw=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "cafe",
+     "name": "Latitude 24",
+     "place_id": "ChIJg4zWpJ0dLz4R9oDQSl6kiXM",
+     "data_id": "0x3e2f1d9da4d68c83:0x7389a45e4ad080f6",
+     "latlng": [
+      24.728773399999998,
+      46.667909699999996
+     ],
+     "rating": 4.3,
+     "reviews": 71,
+     "price": null,
+     "type": "Coffee shop",
+     "address": "2081 King Abdullah Branch Rd, Al Wurud, 7680, Riyadh 12253",
+     "hours": {
+      "thursday": "7 AM–2 AM",
+      "friday": "7 AM–2 AM",
+      "saturday": "7 AM–2 AM",
+      "sunday": "7 AM–2 AM",
+      "monday": "7 AM–2 AM",
+      "tuesday": "7 AM–2 AM",
+      "wednesday": "7 AM–2 AM"
+     },
+     "open_state": "Closed · Opens 7 AM",
+     "website": null,
+     "phone": "059 837 0780",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf_iqO-c6Vq9itXyo2PGevyMBDXz7xU8IsaG6XIYblg0iIegoVWJWRnEhqGacl0hBItsSVxT5_fng9k4FDivsVHhIHqvwBTexRJdu9SO6wmJmf6Ucc94QW1DP59On6BoXoMHdJ1RA=w1000-h1000-c-n",
+     "permanently_closed": false
+    }
+   ]
+  },
+  "hotel": {
+   "ours": 9,
+   "google": 55,
+   "coverage_pct": {
+    "rating": 100,
+    "hours": 0,
+    "thumbnail": 100,
+    "website": 87
+   },
+   "matched": [
+    {
+     "ours": "riyadh-h01",
+     "ours_name": "فورسيزونز الرياض — برج المملكة",
+     "score": 0.97,
+     "km": 0.1,
+     "google": {
+      "kind": "hotel",
+      "name": "Four Seasons Hotel Riyadh At Kingdom Center",
+      "place_id": "ChIJmZNIDYkDLz4RvkI6LbJcj7c",
+      "data_id": "0x3e2f03890d489399:0xb78f5cb22d3a42be",
+      "latlng": [
+       24.7113676,
+       46.674307299999995
+      ],
+      "rating": 4.6,
+      "reviews": 15586,
+      "price": "$401",
+      "type": "Hotel",
+      "address": "Kingdom Centre, Olaya St, Al Olaya, Riyadh 11321",
+      "hours": null,
+      "open_state": null,
+      "website": "https://www.fourseasons.com/riyadh/?utm_source=google&utm_medium=organicsearch&utm_campaign=tor-riy-hre-mid-seo-na&utm_content=na-na&utm_term=na",
+      "phone": "011 211 5000",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdAR3Nc-kEDR_1tneVIXzARh1BEfxYpltWfl-ZDqt9fSh-_4bb-fHvKPh8N2fciEHGyqmBPindgk1wo9au_ngPzefj-E_ACHoVCaNAg5Gv8BLJosNUB0Edd-FwhQZpeKZN09IU91ZFE3w8=w1000-h1000-c-n",
+      "permanently_closed": false
+     }
+    },
+    {
+     "ours": "riyadh-h03",
+     "ours_name": "ريتز كارلتون الرياض",
+     "score": 1.0,
+     "km": 0.06,
+     "google": {
+      "kind": "hotel",
+      "name": "The Ritz-Carlton, Riyadh",
+      "place_id": "ChIJgfVVImIcLz4RG6HMk3RvQIA",
+      "data_id": "0x3e2f1c622255f581:0x80406f7493cca11b",
+      "latlng": [
+       24.6654654,
+       46.631125399999995
+      ],
+      "rating": 4.6,
+      "reviews": 16277,
+      "price": "$303",
+      "type": "Hotel",
+      "address": "Makkah Al Mukarramah Rd, Al Hada, Riyadh 11493",
+      "hours": null,
+      "open_state": null,
+      "website": "https://www.ritzcarlton.com/en/hotels/ruhrz-the-ritz-carlton-riyadh/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
+      "phone": "011 802 8020",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcVsh3-ooZa8lPsRuiQ8jzTS3LmyNB8JUV-W5aEA4hnHVDQCo1CnjDEJt0obZvfEQ_hdWzDX8cBx96AqD9wrDyLw4SNWTnefG5Y_yqY-9Nt6KvS3m8A99_j9HAM9TJlzxXQX7ir5JQbu-qH=w1000-h1000-c-n",
+      "permanently_closed": false
+     }
+    },
+    {
+     "ours": "riyadh-h04",
+     "ours_name": "حياة ريجنسي الرياض العليا",
+     "score": 1.0,
+     "km": 0.03,
+     "google": {
+      "kind": "hotel",
+      "name": "Hyatt Regency Riyadh Olaya",
+      "place_id": "ChIJR61r3joDLz4RDKQ0LGia3go",
+      "data_id": "0x3e2f033ade6bad47:0xade9a682c34a40c",
+      "latlng": [
+       24.6983583,
+       46.6823957
+      ],
+      "rating": 4.4,
+      "reviews": 5672,
+      "price": "$180",
+      "type": "Hotel",
+      "address": "Olaya St, Al Olaya, Riyadh 12213",
+      "hours": null,
+      "open_state": null,
+      "website": "https://www.hyatt.com/hyatt-regency/en-US/ruhhr-hyatt-regency-riyadh-olaya?src=corp_lclb_google_seo_ruhhr&utm_source=google&utm_medium=organic&utm_campaign=lmr",
+      "phone": "011 288 1234",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLegVlz_AzpGq1YpnaxyIrIikWlzzbdIEI_UoakaJCITdp4vBeuELKIhl4_nslkVT2eqQCy3oD12-2St9F8Az17WjPdKbTPJYOfFRxW2hDBLww8H-FcMApJcWlcHRWzctpcrqriT=w1000-h1000-c-n",
+      "permanently_closed": false
+     }
+    },
+    {
+     "ours": "riyadh-h05",
+     "ours_name": "فندق نارسيس",
+     "score": 1.0,
+     "km": 0.02,
+     "google": {
+      "kind": "hotel",
+      "name": "Narcissus Hotel Riyadh",
+      "place_id": "ChIJl6n7wzsDLz4RxfyAu6mEHv0",
+      "data_id": "0x3e2f033bc3fba997:0xfd1e84a9bb80fcc5",
+      "latlng": [
+       24.6956749,
+       46.6836215
+      ],
+      "rating": 4.5,
+      "reviews": 17319,
+      "price": "R$1,133",
+      "type": "Hotel",
+      "address": "Olaya St, Al Olaya, Riyadh 12212",
+      "hours": null,
+      "open_state": null,
+      "website": "http://www.narcissusriyadh.com/",
+      "phone": "011 294 6300",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcwKXlzjLk4CHn6nqk4HAmvnCc5t0n84vbN005_8w7GOkv3jyZC9QkOXN5CUAQXYd2sbORe1lJyAmmVWdvo0C2lEMwPvYQaQc6FWN18QETnK_0Jb4Ol9Bbp_BL9fvdmeHdINUrf=w1000-h1000-c-n",
+      "permanently_closed": false
+     }
+    },
+    {
+     "ours": "riyadh-h06",
+     "ours_name": "نوفوتيل الرياض العنود",
+     "score": 1.0,
+     "km": 0.06,
+     "google": {
+      "kind": "hotel",
+      "name": "Novotel Riyadh Al Anoud",
+      "place_id": "ChIJQaYxlM0CLz4RWbguzKvtHXo",
+      "data_id": "0x3e2f02cd9431a641:0x7a1dedabcc2eb859",
+      "latlng": [
+       24.7068776,
+       46.675513599999995
+      ],
+      "rating": 4.3,
+      "reviews": 7558,
+      "price": "$86",
+      "type": "Hotel",
+      "address": "9033 King Fahd Rd, Al Olaya, Tower 1, Riyadh 12214",
+      "hours": null,
+      "open_state": null,
+      "website": "https://all.accor.com/lien_externe.svlt?goto=fiche_hotel&code_hotel=6532&merchantid=seo-maps-SA-6532&sourceid=aw-cen&utm_medium=seo%20maps&utm_source=google%20Maps&utm_campaign=seo%20maps",
+      "phone": "011 288 2323",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfPYzvqa4e12d7Gk_2NwvbBNSI4AqbQaIF_caaUF-qXZPk4KvbtQMAZaZEf8zhlMKL4TsBQltZC9RdlNwqgkJKrw5n51v4Xe4fTCGx1nUHv6BFwiOMhSJDL8x-VFpuCOFSmHZhYvPqyYUf9=w1000-h1000-c-n",
+      "permanently_closed": false
+     }
+    }
+   ],
+   "closed": [],
+   "pin_conflicts": [],
+   "near_check": [
+    {
+     "ours": "riyadh-h02",
+     "ours_name": "فندق الفيصلية",
+     "google_name": "A CAFE",
+     "m": 80,
+     "score": 0.2
+    },
+    {
+     "ours": "riyadh-h08",
+     "ours_name": "إيبيس الرياض شارع العليا",
+     "google_name": "Ibis Riyadh Hotel Al Muhammadiyah United Company Branch",
+     "m": 60,
+     "score": 0.38
+    }
+   ],
+   "unmatched_ours": [
+    "riyadh-h02",
+    "riyadh-h07",
+    "riyadh-h08",
+    "riyadh-h09"
+   ],
+   "new": [
+    {
+     "kind": "hotel",
+     "name": "Crowne Plaza Riyadh Rdc Hotel & Convention by IHG",
+     "place_id": "ChIJJ7mYpY_iLj4Rz1EZdgvgGuw",
+     "data_id": "0x3e2ee28fa598b927:0xec1ae00b761951cf",
+     "latlng": [
+      24.73895,
+      46.635259999999995
+     ],
+     "rating": 4.7,
+     "reviews": 21881,
+     "price": "$203",
+     "type": "Hotel",
+     "address": "Wady Al Muaydin Street, Unit 4, Imam Saud Ibn Abdul Aziz Road, Riyadh",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.ihg.com/crowneplaza/hotels/gb/en/riyadh/ruhit/hoteldetail?cm_mmc=GoogleMaps-_-CP-_-SA-_-RUHIT",
+     "phone": "011 813 1313",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdVK_eJXx2mwdAc3m2XAWXs3cxtc5UoKWc4MaCL4MKlbgRzjsR_9CPVggKXtzFcILACG3t9HKc8mCd-f49ODHsiV_x1aZae-mEGjUh0vHojQc2mF6Kx5DWckmexxbJ0pcVKOMUgvw=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "InterContinental Riyadh by IHG",
+     "place_id": "ChIJk5YkjlMELz4RJIb6EdUlfLo",
+     "data_id": "0x3e2f04538e249693:0xba7c25d511fa8624",
+     "latlng": [
+      24.6669,
+      46.692139999999995
+     ],
+     "rating": 4.6,
+     "reviews": 19296,
+     "price": "$159",
+     "type": "Hotel",
+     "address": "King Saud Rd, Al Mutamarat, Riyadh 12712",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.ihg.com/intercontinental/hotels/gb/en/riyadh/ruhha/hoteldetail?cm_mmc=GoogleMaps-_-IC-_-SA-_-RUHHA",
+     "phone": "011 465 5000",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdG4TsEblTBhNwC4dSRzkSmH6oDRKU88P1WTnCQwiIns8iZyn13nrsNAZggR-SBW3n7JcPU5YM7QayPSq3ve4WnusOlXYT8ts3MJ6lG0D2iLMzj7YyV2wgSvgWes93E6lFTTCtGeuQIYrmv=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Mövenpick Hotel and Residences Riyadh",
+     "place_id": "ChIJmSqNqhDjLj4RrLFSxYVyPGs",
+     "data_id": "0x3e2ee310aa8d2a99:0x6b3c7285c552b1ac",
+     "latlng": [
+      24.764220299999998,
+      46.653161
+     ],
+     "rating": 4.8,
+     "reviews": 17132,
+     "price": "$153",
+     "type": "Hotel",
+     "address": "District, 3478 North Ring Road Exit 4 Al Ghadeer, Riyadh",
+     "hours": null,
+     "open_state": null,
+     "website": "https://movenpick.accor.com/en/middle-east/saudi-arabia/riyadh/hotel-residences-riyadh.html?merchantid=seo-maps-SA-B4X1&sourceid=aw-cen&utm_medium=seo+maps&utm_source=google+Maps&utm_campaign=seo+maps&utm_content=Residences-Riyadh",
+     "phone": "011 213 9888",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLedDTjjeldXG1RvDk56zBuAAAZvUQqOMBkGuYvVznSoeN8XO_jlGxqmWMkYgEfxVz8aQpwMCiprOQyJbqoI6Ig6x8e3uNUZP6OfgGWau-YUguK6TdiEvrp7HLBeQoflxXmgBv44zw=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Riyadh Marriott Hotel",
+     "place_id": "ChIJZUo554MDLz4RMWe89KCKXkc",
+     "data_id": "0x3e2f0383e7394a65:0x475e8aa0f4bc6731",
+     "latlng": [
+      24.6859161,
+      46.712343
+     ],
+     "rating": 4.3,
+     "reviews": 11700,
+     "price": "$140",
+     "type": "Hotel",
+     "address": "District, 8333 King Saud Road Al Wizarat, Riyadh 12622",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.marriott.com/en-us/hotels/ruhsa-riyadh-marriott-hotel/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
+     "phone": "011 477 9300",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfAkRqO5okiFE6SxNzUdx225xVxCG2Bo1MCkfuRTquW6NgmYDUOQF3G8kkNXKLK-8ul0g7MV5iDCUU4M2qJG1n6nBLWHqBPNzW_6hPu8PaYT2z3zB7jVFHZnN7s5djfS1_zg-r8CWjkErIv=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Holiday Inn Riyadh - al Qasr by IHG",
+     "place_id": "ChIJnQA05UIDLz4RGKvQH3fOirU",
+     "data_id": "0x3e2f0342e534009d:0xb58ace771fd0ab18",
+     "latlng": [
+      24.684009999999997,
+      46.68801
+     ],
+     "rating": 4.2,
+     "reviews": 8083,
+     "price": "$82",
+     "type": "Hotel",
+     "address": "King Fahd Rd, District, Olaya, Riyadh",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.ihg.com/holidayinn/hotels/gb/en/riyadh/ruhaq/hoteldetail?cm_mmc=GoogleMaps-_-HI-_-SA-_-RUHAQ",
+     "phone": "011 462 5000",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeiITrNTC5-LhxieHbCTatpxuBNVS1pwVgR4vEaIDtqT6UHruMsKRHecOgVapA4xM0bvQyS_nqhgmQdkHje0eRwnPCN5WrODCOEw8ukz3UN0XZnrH4zY8sRa5IaQn8hmKLEhEYJ=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Crowne Plaza Riyadh Palace",
+     "place_id": "ChIJryiZNO0DLz4Rnwy8DtJJ34E",
+     "data_id": "0x3e2f03ed349928af:0x81df49d20ebc0c9f",
+     "latlng": [
+      24.664665799999998,
+      46.711351799999996
+     ],
+     "rating": 4.5,
+     "reviews": 8074,
+     "price": "$78",
+     "type": "Hotel",
+     "address": "Ibn Wasel, Ministries Area, King Abdulaziz Rd, Al Murabba, 7237 Prince Abdul Rahman, Riyadh 12628",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.ihg.com/crowneplaza/hotels/us/en/riyadh/ruhrp/hoteldetail",
+     "phone": "011 405 4444",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe6ov06Y_thZmDios9rvSYMJZ18bNZrHXbkF4V6TU-zT6gDdVvVKhPJE2_-9cPe_gzuMDOTQv3jjy9iF04_h7hY2RY568SYmkkII5qZwiop8vtDC5OAuvs5OrzIHsFaCW8dDbLLGg=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "DoubleTree by Hilton Riyadh - Al Muroj Business Gate",
+     "place_id": "ChIJcz8CMsTiLj4RFeFubluvTlM",
+     "data_id": "0x3e2ee2c432023f73:0x534eaf5b6e6ee115",
+     "latlng": [
+      24.7645195,
+      46.657239399999995
+     ],
+     "rating": 4.2,
+     "reviews": 7678,
+     "price": "$89",
+     "type": "Hotel",
+     "address": "2653 Northern Ring Rd, Al Muruj, Riyadh 12283",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.hilton.com/en/hotels/ruhamdi-doubletree-riyadh-al-muroj-business-gate/?SEO_id=GMB-EMEA-DI-RUHAMDI",
+     "phone": "011 528 5100",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf3oBz3L3kZf827oyfJzJKBhVjp0YEhjdRjCqWpS_JAUhaU4hEC8nxSEoNinI1ztfiLs7Nyz_bpym95Y61gIF25PkbC1BGRASrm8dIgnVVzTEAivhnF2XK8KueKXaU1dwWcF_o5=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Centro Waha by Rotana",
+     "place_id": "ChIJAQDAecDiLj4Ru6Q8fmraprE",
+     "data_id": "0x3e2ee2c079c00001:0xb1a6da6a7e3ca4bb",
+     "latlng": [
+      24.755994899999997,
+      46.6534518
+     ],
+     "rating": 4.4,
+     "reviews": 7633,
+     "price": "$71",
+     "type": "Hotel",
+     "address": "Olaya St, Al Muruj, Riyadh 11564",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.rotana.com/centrohotels/kingdomofsaudiarabia/riyadh/centrowaha",
+     "phone": "011 297 5777",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeNLM6XMfjKXL9qyOIND1GO05YL4Wuxa0nCU9OEQ4JodwCNgTIQWz72NxuIHFWGvOhComcMPWXyQQQ2GnsHXcgM2vHodcnaXwnqcdSeL4Cdsi0yBLc7_DtO5kNBXSByItAcxeuIbA=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Sheraton Riyadh Hotel & Towers",
+     "place_id": "ChIJg7Xvu04dLz4Rb64OsCiONn4",
+     "data_id": "0x3e2f1d4ebbefb583:0x7e368e28b00eae6f",
+     "latlng": [
+      24.7274703,
+      46.6652457
+     ],
+     "rating": 4.2,
+     "reviews": 7540,
+     "price": "$150",
+     "type": "Hotel",
+     "address": "King Abdullah Branch Rd, Al Wurud, Riyadh 12216",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.marriott.com/en-us/hotels/ruhsi-sheraton-riyadh-hotel-and-towers/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
+     "phone": "011 454 3300",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLci5AUih5uR6UPILj4y0DDiZHt-lM5a9c2Ff3r2WV-TK8oiKE6VOmEmrCjfWiJwHB-Joes995Bqcr5CsUQeWR3dxL_aaxUTVy3G_1t4q6K4qH4tbggQN-xUouQH076sp_S705VPrxkX8EW_=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Holiday Inn Riyadh - Olaya by IHG",
+     "place_id": "ChIJm9q-xL7iLj4RlzHXGqMfcZ0",
+     "data_id": "0x3e2ee2bec4beda9b:0x9d711fa31ad73197",
+     "latlng": [
+      24.6803886,
+      46.6905554
+     ],
+     "rating": 4.3,
+     "reviews": 7486,
+     "price": "$69",
+     "type": "Hotel",
+     "address": "Olaya St, Al Olaya, Riyadh 12211",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.ihg.com/holidayinn/hotels/gb/en/riyadh/ruhol/hoteldetail?cm_mmc=GoogleMaps-_-HI-_-SA-_-RUHOL",
+     "phone": "011 461 2000",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfKhDNWRHtPJaQKvBIZ5xnG2qhZASPEsM8Ef5w_ghj0OPhdIkUHnIl8xfp1MPCV34BhsDBie2YKLUsj3zQf5VUy4Yve5NOuBB_lxooxDtNOK0MqKrRaQd7V93T8ALX8SLsWjG0O=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Four Points by Sheraton Riyadh Khaldia",
+     "place_id": "ChIJnVmBb6kFLz4R8mbWqzGgoVw",
+     "data_id": "0x3e2f05a96f81599d:0x5ca1a031abd666f2",
+     "latlng": [
+      24.638113399999998,
+      46.7123856
+     ],
+     "rating": 4.1,
+     "reviews": 6386,
+     "price": "$71",
+     "type": "Hotel",
+     "address": "Imam Faisal Bin Turki Street, Ad Dirah, Riyadh 11421",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.marriott.com/en-us/hotels/ruhfp-four-points-riyadh-khaldia/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
+     "phone": "011 268 2222",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcvWrb1Js48eyrITWY9qt4zOGP9G0ChmrllkNlrhKUaJeNH5dXxlLMHv9FjnO9H9xNpROTf6PmSEwF-bpYc-sWhqNTlvJ0W5BKcpTAC1mTeL42VAS3V-D8fgoZniRSDWvc8s5yIwP7CVtU=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Courtyard by Marriott Riyadh Diplomatic Quarter",
+     "place_id": "ChIJA87mymccLz4RikghADM9I5Q",
+     "data_id": "0x3e2f1c67cae6ce03:0x94233d330021488a",
+     "latlng": [
+      24.6664983,
+      46.6229799
+     ],
+     "rating": 4.2,
+     "reviews": 5628,
+     "price": "$159",
+     "type": "Hotel",
+     "address": "Al-Hada District Abdullah Bin Huzafah, Al-Sahmi Street, Riyadh 64819",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.marriott.com/en-us/hotels/ruhab-courtyard-riyadh-diplomatic-quarter/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
+     "phone": "011 281 7300",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd07CsBWzYSZxdLft02ROwsgVJB1eGefQ_jvd72qlPVn25tbLbz_WS1TR4Jjf0ZAEe2mInC2NRmuNQIJek6BT9stya-KV76iEc_UgA0ty-qOjM1DJ3mHXHMCmfXBgQQJvk5Q8A8=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Hilton Garden Inn Riyadh Financial District",
+     "place_id": "ChIJP3BtN8PiLj4RFwDDtSCdLEw",
+     "data_id": "0x3e2ee2c3376d703f:0x4c2c9d20b5c30017",
+     "latlng": [
+      24.7651511,
+      46.6550989
+     ],
+     "rating": 4.5,
+     "reviews": 5185,
+     "price": "$112",
+     "type": "Hotel",
+     "address": "3606 Northern Ring Rd, Al Ghadir, Riyadh 13311",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.hilton.com/en/hotels/ruhskgi-hilton-garden-inn-riyadh-financial-district/?SEO_id=GMB-EMEA-GI-RUHSKGI",
+     "phone": "011 505 1010",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLduayGaHR9agMPOS_0nAwwpIEbRt4RFCDpqxTHgFDjn3JYSi9FRkwIIr89ZALK1Y9qhjtGFlb20CtAH5Q9rd632AAsRzFENeV9eRXR8Fh5tgBFFAtw5UyNLAhCJWa658CVUhzmg-g=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "JOUDYAN OLAYA by ELAF - Riyadh",
+     "place_id": "ChIJaYWjTvkDLz4RjdeckVlRWoY",
+     "data_id": "0x3e2f03f94ea38569:0x865a5159919cd78d",
+     "latlng": [
+      24.6993846,
+      46.682753399999996
+     ],
+     "rating": 4.6,
+     "reviews": 4549,
+     "price": "$74",
+     "type": "Hotel",
+     "address": "6341, Al Olaya, Riyadh 12241",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.joudyanhotels.com/olaya",
+     "phone": "011 445 9500",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLelR0bTViQSiB4Ml7bIipinSW91OQJDbeFUZCBVShJeedqBdeXerkdlVmYELvkoZYyyprhjYVLU-gIq87KfpGY-Q4vmk9Qti4qdYTG4XqmPMBBRyplbwXc8WXdFB2kVG2uV3CGThh7NiH9w=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "فندق التنفيذيين - العليا",
+     "place_id": "ChIJG964KtICLz4Rx1OwL8e8Zzw",
+     "data_id": "0x3e2f02d22ab8de1b:0x3c67bcc72fb053c7",
+     "latlng": [
+      24.7084843,
+      46.6779717
+     ],
+     "rating": 4,
+     "reviews": 4325,
+     "price": "$69",
+     "type": "Hotel",
+     "address": "Beside Al Aqaria Plaza and بجوار العقاريه بلازا 200 م من, Kingdom Centre, 2299 Olaya St, Al Olaya, Riyadh 12244",
+     "hours": null,
+     "open_state": null,
+     "website": "https://executiveshotelolayariyadh.book-onlinenow.net/index.aspx?nocountip=999.999.999.999",
+     "phone": "011 288 5522",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeKxGKrixRQFnBad-BoTAiniLRjPJ6NR-x820_Z6fwQ0d7FFbIIVv1yUECZ90l3vLlpM1F4jE1qR4Ksj-Dq7qXOhDihPPTqk_b09RZPlZBxIoweui7g4wtsnGSvErZCUXAwKXsQ=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Aloft by Marriott Riyadh",
+     "place_id": "ChIJf0WaonvkLj4RqJ4Miuv6-ww",
+     "data_id": "0x3e2ee47ba29a457f:0xcfbfaeb8a0c9ea8",
+     "latlng": [
+      24.679455599999997,
+      46.692657999999994
+     ],
+     "rating": 4.2,
+     "reviews": 4094,
+     "price": "$76",
+     "type": "Hotel",
+     "address": "2385 Olaya St, Al Olaya, Riyadh 12611",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.marriott.com/en-us/hotels/ruhal-aloft-riyadh/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
+     "phone": "011 234 1111",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcHGgxD6LCFUnFGOL8v7nUBLpkN-LxiffNFrSUyxzS7bq66cZtMCRQz3B2zm_sCrY_ikd9PZ8uVMetVaih0jvJfv1pLtQFWpcHdMahviOyWKPGFU-IWLVdt-IIZmRtoPGLMSlBbo8718uk=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "فندق بريرا الوزارات",
+     "place_id": "ChIJE-RFrXoELz4R9jdl9IXkagk",
+     "data_id": "0x3e2f047aad45e413:0x96ae485f46537f6",
+     "latlng": [
+      24.674109899999998,
+      46.7180359
+     ],
+     "rating": 4.5,
+     "reviews": 4049,
+     "price": "‏٦٤ US$",
+     "type": "فندق",
+     "address": "MPF9+J6V, طريق الملك عبدالعزيز, الوزارات, الرياض 12626",
+     "hours": null,
+     "open_state": null,
+     "website": "https://brairahotels.com/al-wizarat/",
+     "phone": "9200 00555",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW33ArLPMOdXkeCGQa6382roJrp7djrWGTueAUgFK9vJGkhyU9NOoD7C-77yCgYAWy8yORZkkgoq2msr-9McGHnsSlYNqCk3u1EP_1XOq-59FJZr63Aeo_bSRuxMAmEHpcQag0ks1Dp4UT7Q7f1Q8wNuxqPZihTkIAPsOdxKKMCJmENb8KpMJsbq=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Radisson Blu Hotel, Riyadh Convention & Exhibition Center",
+     "place_id": "ChIJGe0lcXICLz4Rhd_BRrVYjBg",
+     "data_id": "0x3e2f02727125ed19:0x188c58b546c1df85",
+     "latlng": [
+      24.753384099999998,
+      46.725350899999995
+     ],
+     "rating": 4.6,
+     "reviews": 3378,
+     "price": "$139",
+     "type": "Hotel",
+     "address": "Dist, King Abdullah Ibn Abdulaziz Rd, King Abdullah Dt., Riyadh 13315",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.radissonhotels.com/en-us/hotels/radisson-blu-riyadh-convention-center?cid=a:se+b:gmb+c:emea+i:local+e:rdb+d:mea+h:SARUHCER",
+     "phone": "011 215 4444",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe3mY_1V04fs8wqI0MVoAELNB-wv2__sGmhaOAvozyJwpwHH_EySz81KmEoxIJogeGPMdeXHX1W1vIwZIUyhW6QTxx1OpNUfybi5vXL5vPVy0r50kUrYY7twbhA88xH4jKIKH7WDGC7Sdz8=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Park Inn by Radisson Riyadh",
+     "place_id": "ChIJB2p3tfUDLz4RFSDX5upPXrI",
+     "data_id": "0x3e2f03f5b5776a07:0xb25e4feae6d72015",
+     "latlng": [
+      24.690666,
+      46.732206399999995
+     ],
+     "rating": 4.4,
+     "reviews": 3280,
+     "price": "$80",
+     "type": "Hotel",
+     "address": "Street, Al Ihsaa, Az Zahra, Riyadh 12811",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.radissonhotels.com/en-us/hotels/park-inn-riyadh?cid=a:se+b:gmb+c:emea+i:local+e:pii+d:mea+h:SARUH2",
+     "phone": "011 200 9999",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc433P33NFWjwYZO9saotLoVeyZmfWPSG-3iA6OwiLNV-KDh-AXw_a9d7l7OAL4h4pEKPycWwpxpZ5CjXzYEmUIgunfBXjPTNRzjVX_f8aCKW97I4HjokYuzEcPN82YR13OTwkp=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Hilton Riyadh Olaya",
+     "place_id": "ChIJDVLFZtMCLz4RjdAAdWULVrc",
+     "data_id": "0x3e2f02d366c5520d:0xb7560b657500d08d",
+     "latlng": [
+      24.710386399999997,
+      46.6723424
+     ],
+     "rating": 4.8,
+     "reviews": 3031,
+     "price": "$120",
+     "type": "Hotel",
+     "address": "8508 King Fahd Branch Rd, Al Olaya, Riyadh 12333",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.hilton.com/en/hotels/ruhkfhi-hilton-riyadh-olaya/?SEO_id=GMB-EMEA-HI-RUHKFHI",
+     "phone": "011 272 8800",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLevRX42bdrqTW8TkdrVhzOX1Ce0Q0QtE0GntSNj1pgnofQZ3jkOrOu95LU4lsP9K1UmY5-MsFI5oRndKrJPtIs_9Ic4B3zrtPPbKzybTSBPc09bQi1yZh14L09TCQ86Th_QK634Pw=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Gloria Inn Hotel",
+     "place_id": "ChIJPZ8TYqMFLz4Re0tQ9hQkQL4",
+     "data_id": "0x3e2f05a362139f3d:0xbe402414f6504b7b",
+     "latlng": [
+      24.6307565,
+      46.7172686
+     ],
+     "rating": 4,
+     "reviews": 2614,
+     "price": "$49",
+     "type": "Hotel",
+     "address": "2235 6075 شارع البطحاء الفرعي, Almarqab, Riyadh 12645",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.gloriainn.sa/",
+     "phone": "011 510 0222",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfDurMHkXnQnSO-RzEnP8lGvZb48lymGtQCoQ3T3vU8yoVxzK2X0oYN1_owmLolDmbBpFTbxzmAYX1_tL4u4NwNkt_Pj3Hh5BGuA8qVGhgC-VfF6kSCLVdDkLbpSCpD0k50Vyd7-g=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "فندق ورويك الرياض",
+     "place_id": "ChIJtWl2-aIFLz4R5-_fG766bBc",
+     "data_id": "0x3e2f05a2f97669b5:0x176cbabe1bdfefe7",
+     "latlng": [
+      24.6618696,
+      46.7180101
+     ],
+     "rating": 4.4,
+     "reviews": 2587,
+     "price": "R$473",
+     "type": "Hotel",
+     "address": "King Abdulaziz Rd, Al Malaz, Riyadh 12629",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": "056 833 5899",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfV6cOu27xNONbXDKq_zdaghP3Id9Xump_YY7Jz9-By35Drd_OJzuu9q8WJUQIlLKvFvNt1TQToYryZQqitR-JXZTDW4trH-BQF7z2X1I98TyExqesvxmIzS_BB-S85NQ_zplNZMw49WbrP=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Hyatt Place Riyadh Al Sulaimania",
+     "place_id": "ChIJDwT2PAgDLz4RIVDQdEo5JQA",
+     "data_id": "0x3e2f03083cf6040f:0x25394a74d05021",
+     "latlng": [
+      24.7072896,
+      46.7084972
+     ],
+     "rating": 4.5,
+     "reviews": 2135,
+     "price": "$109",
+     "type": "Hotel",
+     "address": "8662 Turki Ibn Abdullah Al Saud, As Sulimaniyah, Riyadh 12234",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.hyatt.com/hyatt-place/en-US/ruhzs-hyatt-place-riyadh-sulaimania?src=corp_lclb_google_seo_ruhzs&utm_source=google&utm_medium=organic&utm_campaign=lmr",
+     "phone": "011 283 1234",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc0jtHVlStcEfB2mCBXXNmTLFIDopFMF53rjllY73UbG1W8Nf3rYNvZERDCYXTUYPbZ5jkHBZR9vLfB3EnbZ_8L6vnPin0E1w_owjU29K0B9Bd65mPCSt56ajB1ckXkmLRgQ6Q=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Ramada by Wyndham Riyadh King Fahd Road",
+     "place_id": "ChIJj4qPtTYDLz4R4398_Rr-YiE",
+     "data_id": "0x3e2f0336b58f8a8f:0x2162fe1afd7c7fe3",
+     "latlng": [
+      24.660253599999997,
+      46.700370299999996
+     ],
+     "rating": 4.4,
+     "reviews": 2086,
+     "price": "$70",
+     "type": "Hotel",
+     "address": "King Fahd Rd, An Namudhajiyah, Riyadh 12734",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.wyndhamhotels.com/ramada/riyadh-saudi-arabia/ramada-riyadh-king-fahd-road/overview?CID=LC:wmcic5n98gs1g0r:51821&iata=00093796",
+     "phone": "011 506 0111",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeXjh4H8S4E7Xiyw14Qbrh-VgN0nnK2NRalNSOFfeMS7C8Yi3Tf3mQ379sXLf15yCK5CU0nzSaWMze0-0Fzs5auIIWRNUKuoHm76as1GPEwnZqOf4zsrlErWxkAFeE6SElURPWmCy-9BUMC=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Tajreed Hotel",
+     "place_id": "ChIJ3XAhwIrjLj4Rx4Z-NdSBon0",
+     "data_id": "0x3e2ee38ac02170dd:0x7da281d4357e86c7",
+     "latlng": [
+      24.7663583,
+      46.648829899999996
+     ],
+     "rating": 4.5,
+     "reviews": 2039,
+     "price": "R$463",
+     "type": "Hotel",
+     "address": "6599 Olya St, Al Ghadir, Riyadh 13311",
+     "hours": null,
+     "open_state": null,
+     "website": "http://tajreedhotel.com/",
+     "phone": "055 162 2501",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcjKGdjZwI_E5-9xF5nwskdJegS44wYMn3TR7-v4ifsVe3CVjCeswnmF_IBJGZtBgDybmk7wvL9GHXuyVJY0X23rds19xazKckxuMrU7tTA6BkMjbVqePybazijP4POHlPMs4cY2KScdIk=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "IntercityHotel Riyadh Malaz",
+     "place_id": "ChIJp6q5D3QFLz4R0sifZYBFrSA",
+     "data_id": "0x3e2f05740fb9aaa7:0x20ad4580659fc8d2",
+     "latlng": [
+      24.6720053,
+      46.7360724
+     ],
+     "rating": 4.2,
+     "reviews": 1772,
+     "price": "$50",
+     "type": "Hotel",
+     "address": "Jarir Street الإحساء Interchange, Riyadh 12831",
+     "hours": null,
+     "open_state": null,
+     "website": "https://hrewards.com/intercityhotel-riyadh-malaz?wt_mc=seo_listing.ich.yext.riad.hotel_link.text_cta",
+     "phone": "011 201 8700",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdxiwPm71wqXwvbTlMSrxsCwbwcW67z1lfHOdPam1bftTW4-psbTDJyDKQJu3CJYBkRnco9cuStZwRZx3o-mCBpPr6-RqmBtvziRsx-FnSx7MRUCg6c7NoDk1HAvYWTIGh6xyXjoteRimzu=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Hayat Alriyadh Hotel",
+     "place_id": "ChIJOVnhi2EFLz4R3qbxv2aXbpw",
+     "data_id": "0x3e2f05618be15939:0x9c6e9766bff1a6de",
+     "latlng": [
+      24.652271499999998,
+      46.708106199999996
+     ],
+     "rating": 4.4,
+     "reviews": 1630,
+     "price": "$54",
+     "type": "Hotel",
+     "address": "Al Washm St, Al Murabba, Riyadh 12613",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.hayatwasham.com/",
+     "phone": "050 880 8835",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfS6ITDLmwLeajY0EymrlrJaXiXa9Jpr9K3Ci6hjoGB_2peLIgNIrVfhuwzW21wyFjzyBZkoYHa6bhSH9-WzdwvzSIxMCqv1ifx_UyMJjkP4Q1Wt1s2uROLt7Opll5joF1RwGI=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Tura Hotel AlNuzha",
+     "place_id": "ChIJf-QPT3EDLz4R--Ya33NAKzw",
+     "data_id": "0x3e2f03714f0fe47f:0x3c2b4073df1ae6fb",
+     "latlng": [
+      24.754995599999997,
+      46.7059922
+     ],
+     "rating": 4.5,
+     "reviews": 1178,
+     "price": "$48",
+     "type": "Hotel",
+     "address": "3158 Prince Muqrin Ibn Abdulaziz St, An Nuzhah, Riyadh 12211",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.turahotel.com/",
+     "phone": "9200 02217",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdtpTDRSz0II7UN5Qd3Gk-C-XZhDgJ8NY4cKfNR7gJ4Zr8hxgDvZwk7F9mqqf81x1wG1_5kQPzfKkR8IOYr9_zFGcUHMJRhSv_KbfgOf7KwxikvfhBllqDvupylht5wz3OtvvTjimDaWrpZ=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "فندق روس & Ross Hotel",
+     "place_id": "ChIJP5-6f7YdLz4RhS7QW7QlhDA",
+     "data_id": "0x3e2f1db67fba9f3f:0x308425b45bd02e85",
+     "latlng": [
+      24.6990286,
+      46.6420065
+     ],
+     "rating": 4.5,
+     "reviews": 1130,
+     "price": "R$437",
+     "type": "Hotel",
+     "address": "Al Urubah Rd, Umm Al Hamam Al Gharbi, Riyadh 12328",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.rosshotel.net/",
+     "phone": "011 512 2779",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeQj3lWPhOUN9IwlB7x8pqjWdIW1U-RTVKg_1IJOFVPjF1DWU-KpSstPFRSLuve5ktLeuq7ylVlXmOIQvnjRL0k-_I7nPFPfSjdC-ObClmI4F6Clw4yhAlJu8oGs6bTftsnESZU=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Jareed Hotel | فندق جريد",
+     "place_id": "ChIJQyysi2fjLj4RzWq6Be08SrU",
+     "data_id": "0x3e2ee3678bac2c43:0xb54a3ced05ba6acd",
+     "latlng": [
+      24.750442099999997,
+      46.613202199999996
+     ],
+     "rating": 4.5,
+     "reviews": 1088,
+     "price": "$310",
+     "type": "Hotel",
+     "address": "Prince Turki Bin Abdulaziz Road The Boulevard, Riyadh 11321",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.jareedhotels.com/",
+     "phone": "011 400 4141",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLewYJBHdMCEGYgbv77qB3muVFlIXHTU5BlqLYwV7xzMdWjcbwuvFUU4njGygnx1k7pW_FbEyo_-aEvMLKhn5pzpdMheEyhdc7lSLeS-dO3QCCRaMJAJwen9O9fVTf_tKrijtmUnvx_A53Yk=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Mercure Riyadh Al Anoud",
+     "place_id": "ChIJ9f4FZo4ELz4RL1c5CpLD-_Y",
+     "data_id": "0x3e2f048e6605fef5:0xf6fbc3920a39572f",
+     "latlng": [
+      24.6643512,
+      46.701358299999995
+     ],
+     "rating": 4.6,
+     "reviews": 1002,
+     "price": "$68",
+     "type": "Hotel",
+     "address": "Rcra 3298, Al Murabba, Building No. 3298, Riyadh 12612",
+     "hours": null,
+     "open_state": null,
+     "website": "https://all.accor.com/lien_externe.svlt?goto=fiche_hotel&code_hotel=B4G5&merchantid=seo-maps-SA-B4G5&sourceid=aw-cen&utm_medium=seo%20maps&utm_source=google%20Maps&utm_campaign=seo%20maps",
+     "phone": "011 827 7899",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc-ys6FvKai-rt2Bil7SUKpEeYYK00FjyUp1hfp325sks5mdELw7iTqxg_jGvT-H5aJLx7ZjGF4bv8HNwZCSVvT5fCMWLSreezkiT5hOrKOx--qrQV53wCil4bKKDks1gxJbZhHeYKmd3xy=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "فندق بودل العليا",
+     "place_id": "ChIJjwZQPCUDLz4RnLwXE_3P-ow",
+     "data_id": "0x3e2f03253c50068f:0x8cfacffd1317bc9c",
+     "latlng": [
+      24.6922768,
+      46.686243499999996
+     ],
+     "rating": 4.1,
+     "reviews": 911,
+     "price": "‏٧٦ US$",
+     "type": "شقة مخدومة",
+     "address": "MMRP+QP, السليمانية, الرياض 12222",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": "011 829 5900",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeH91o9i3rBR_EeBrbmKLMq1IQPIFQlM3NsJNaNPkA3bD0jmOy-XuNIg5h4B2xz7vDzvZ5hsWqCG6OjYziEbDoQizCHGHkJnClzIG7dsT_sfCgD8rKc3qh9sT_WacEka1o762AU=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Crowne Plaza Riyadh - Al Takhassusi by IHG",
+     "place_id": "ChIJmdb9D40DLz4R-J_9moI_eBE",
+     "data_id": "0x3e2f038d0ffdd699:0x11783f829afd9ff8",
+     "latlng": [
+      24.676306399999998,
+      46.6788709
+     ],
+     "rating": 4.7,
+     "reviews": 621,
+     "price": "R$827",
+     "type": "Hotel",
+     "address": "Building No. 3554, Al Takhassousi, Al, Riyadh 12311",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.ihg.com/crowneplaza/hotels/gb/en/riyadh/ruhta/hoteldetail?cm_mmc=GoogleMaps-_-CP-_-SA-_-RUHTA",
+     "phone": "011 516 8000",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdPi6pIqSwoEOM_TnO3yr8FAGHP4miajCoNYHffNUMxbCZpZzBT1b-p__7QKXQTufwcfeoheVQGnJt-LzyUJiReUYXbF5Zx2O5C0_91uVreZc1U8Puea34c4thOxahgSh6lKqCmmCI4z-w=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "AW Hotel Riyadh",
+     "place_id": "ChIJJy7lB4wDLz4RfTnblfzFCRw",
+     "data_id": "0x3e2f038c07e52e27:0x1c09c5fc95db397d",
+     "latlng": [
+      24.690538999999998,
+      46.724249
+     ],
+     "rating": 4.4,
+     "reviews": 548,
+     "price": "R$312",
+     "type": "Hotel",
+     "address": "Salah Ad Din Al Ayyubi Rd, Az Zahra, Riyadh 12811",
+     "hours": null,
+     "open_state": null,
+     "website": "https://aw-hotels.com/",
+     "phone": "056 543 2226",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc1P9VY2iU93UruvW0y4-T95stpRnihPHrlRELg1b8KOVtiG8rO7GH-ixCfmP4mGESESfucDjkcN2qXWO25WruUfZzWYVO9hbwsclmYb1V2XbNDM_Whtx-hxlYfUv0PkdxY4iUb=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "hotel",
+     "name": "Tura Residence Olaya",
+     "place_id": "ChIJGz1C2oQDLz4RE3Z9eXyX-o8",
+     "data_id": "0x3e2f0384da423d1b:0x8ffa977c797d7613",
+     "latlng": [
+      24.6875291,
+      46.685665
+     ],
+     "rating": 4.2,
+     "reviews": 341,
+     "price": "$56",
+     "type": "Hotel",
+     "address": "6970 شارع رقم 34, 3431, No 34 RHOC3431, Riyadh 12211",
+     "hours": null,
+     "open_state": null,
+     "website": "https://www.turahotel.com/",
+     "phone": "9200 02217",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdqfFuKBxMS4bqLqyl1Xd1XvfLAXv9B7_KiUqURCI7zH_QM_CKxJV8O0lJ_6h4URHcERJiI7KQJd0NdZFgINMKpsn1J6esadlSc02Urqh3yzAIl-d0P0RQMaKU7YT5DzFMuZjp_TtXqNTJ9=w1000-h1000-c-n",
+     "permanently_closed": false
+    }
+   ]
+  },
+  "attraction": {
+   "ours": 14,
+   "google": 20,
+   "coverage_pct": {
+    "rating": 100,
+    "hours": 90,
+    "thumbnail": 100,
+    "website": 40
+   },
+   "matched": [
+    {
+     "ours": "ruh-murabba-palace",
+     "ours_name": "قصر المربع",
+     "score": 0.95,
+     "km": 0.03,
+     "google": {
+      "kind": "attraction",
+      "name": "Murabba Historical Palace",
+      "place_id": "ChIJ99RJ-FUELz4RdfqSva41Zd4",
+      "data_id": "0x3e2f0455f849d4f7:0xde6535aebd92fa75",
+      "latlng": [
+       24.646551799999997,
+       46.709168999999996
+      ],
+      "rating": 4.6,
+      "reviews": 1669,
+      "price": null,
+      "type": "Tourist attraction",
+      "address": "JPW5+6P9, 2722 King Saud Rd, Al Murabba, Riyadh 12631",
+      "hours": {
+       "thursday": "9 AM–6 PM",
+       "friday": "5–8 PM",
+       "saturday": "5–8 PM",
+       "sunday": "9 AM–2 PM",
+       "monday": "9 AM–6 PM",
+       "tuesday": "9 AM–6 PM",
+       "wednesday": "9 AM–6 PM"
+      },
+      "open_state": "Closed · Opens 9 AM",
+      "website": "https://www.darah.org.sa/",
+      "phone": null,
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdE64OZcBoSGQyMk7PGFN_xcyM4v7ui8JArAz4hAzCPM0Z6BmkHZ40jSjaqjvb_EcZHLkD38D0L8h0htHZgjXfka2U-ouuMILXZQTj4Vw6RMuLf-iKXRZQbZnRAM0kNR3xDfiiTDQ=w1000-h1000-c-n",
+      "permanently_closed": false
+     }
+    },
+    {
+     "ours": "ruh-zoo",
+     "ours_name": "حديقة حيوانات الرياض",
+     "score": 1.0,
+     "km": 0.18,
+     "google": {
+      "kind": "attraction",
+      "name": "Riyadh Zoo",
+      "place_id": "ChIJCWiDV5cFLz4RgycD1WJtVEo",
+      "data_id": "0x3e2f059757836809:0x4a546d62d5032783",
+      "latlng": [
+       24.6751702,
+       46.737432399999996
+      ],
+      "rating": 4.2,
+      "reviews": 49777,
+      "price": null,
+      "type": "Tourist attraction",
+      "address": "Al Malaz, Riyadh 12832",
+      "hours": {
+       "thursday": "8:30 AM–4:30 PM",
+       "friday": "1–4:30 PM",
+       "saturday": "8:30 AM–4:30 PM",
+       "sunday": "Closed",
+       "monday": "8:30 AM–4:30 PM",
+       "tuesday": "8:30 AM–4:30 PM",
+       "wednesday": "8:30 AM–4:30 PM"
+      },
+      "open_state": "Closed · Opens 8:30 AM",
+      "website": "https://riyadhzoo.ncw.gov.sa/",
+      "phone": null,
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf6sDFfj9wfn-bzKuYn2PO6Wpd6yYjgFsrRpbCnIUz78dov6BoJ43IIzk1x1IkRKzBhM0KXEdj2btM8DX6b7h3UfhBsK2ErJZM9IxxvG8Eqk57acXoxTvWzuD8lUG1hDBD0CFP96w=w1000-h1000-c-n",
+      "permanently_closed": false
+     }
+    },
+    {
+     "ours": "ruh-kingdom-sky",
+     "ours_name": "جسر برج المملكة",
+     "score": 0.96,
+     "km": 0.09,
+     "google": {
+      "kind": "attraction",
+      "name": "Kingdom Center Sky Bridge",
+      "place_id": "ChIJdZk8tiznLj4RBSsfYbEvl9I",
+      "data_id": "0x3e2ee72cb63c9975:0xd2972fb1611f2b05",
+      "latlng": [
+       24.711292999999998,
+       46.6744619
+      ],
+      "rating": 4.3,
+      "reviews": 1394,
+      "price": null,
+      "type": "Tourist attraction",
+      "address": "Kingdom Centre, Al Olaya, Riyadh 12214",
+      "hours": {
+       "thursday": "12–11 PM",
+       "friday": "4–11 PM",
+       "saturday": "12–11 PM",
+       "sunday": "12–11 PM",
+       "monday": "12–11 PM",
+       "tuesday": "12–11 PM",
+       "wednesday": "12–11 PM"
+      },
+      "open_state": "Closed · Opens 12 PM",
+      "website": "https://kingdomcentre.com.sa/shopping/sky-bridge/",
+      "phone": null,
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdT6j3oTFRNuf87Q-4hMRi54l-TdTSf9SNlUDl_LoBPP9aByaOxoiMoeVR3FXfz3-3e3XaClXL1QkTq22OVRgoXHTUQOTmuCbnAH99fuFZe774SOO93T1YZ7N-lXvBOaU19Si8sTpILMkY=w1000-h1000-c-n",
+      "permanently_closed": false
+     }
+    },
+    {
+     "ours": "ruh-boulevard",
+     "ours_name": "بوليفارد رياض سيتي",
+     "score": 1.0,
+     "km": 0.11,
+     "google": {
+      "kind": "attraction",
+      "name": "Boulevard City",
+      "place_id": "ChIJWyK3_PXjLj4RfqjCvJnbeLI",
+      "data_id": "0x3e2ee3f5fcb7225b:0xb278db99bcc2a87e",
+      "latlng": [
+       24.769368,
+       46.6045514
+      ],
+      "rating": 4.6,
+      "reviews": 73181,
+      "price": null,
+      "type": "Tourist attraction",
+      "address": "Hittin, Riyadh 13516",
+      "hours": {
+       "thursday": "4 PM–4 AM",
+       "friday": "4 PM–4 AM",
+       "saturday": "4 PM–4 AM",
+       "sunday": "4 PM–4 AM",
+       "monday": "4 PM–4 AM",
+       "tuesday": "4 PM–4 AM",
+       "wednesday": "4 PM–4 AM"
+      },
+      "open_state": "Closed · Opens 4 PM",
+      "website": "http://blvdcity.com/",
+      "phone": "9200 16131",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe1QWU9BQ6C7PPe8k2SM9ZH0ztwL98TWe4skti-BTRMc583D6ievxAGVl_DlPNM59zXYHd2XWTihm1zuRqR6A4MePfRj5zHwPMKZ_JRfl8Y9oViD5yPDcgqfJ32USVMa5v2ucpc7A=w1000-h1000-c-n",
+      "permanently_closed": false
+     }
+    }
+   ],
+   "closed": [],
+   "pin_conflicts": [],
+   "near_check": [
+    {
+     "ours": "ruh-masmak",
+     "ours_name": "قصر المصمك",
+     "google_name": "CAFÉ OLD RIYADH",
+     "m": 144,
+     "score": 0.11
+    },
+    {
+     "ours": "ruh-masmak",
+     "ours_name": "قصر المصمك",
+     "google_name": "Al Masmak Palace Museum",
+     "m": 6,
+     "score": 0.51
+    },
+    {
+     "ours": "ruh-souq-zal",
+     "ours_name": "سوق الزل",
+     "google_name": "CAFÉ OLD RIYADH",
+     "m": 133,
+     "score": 0.36
+    },
+    {
+     "ours": "ruh-faisaliah",
+     "ours_name": "برج الفيصلية",
+     "google_name": "A CAFE",
+     "m": 83,
+     "score": 0.12
+    }
+   ],
+   "unmatched_ours": [
+    "ruh-turaif",
+    "ruh-bujairi",
+    "ruh-masmak",
+    "ruh-souq-zal",
+    "ruh-justice-square",
+    "ruh-salam-park",
+    "ruh-national-museum",
+    "ruh-faisaliah",
+    "ruh-tahlia",
+    "ruh-kafd"
+   ],
+   "new": [
+    {
+     "kind": "attraction",
+     "name": "Boulevard World",
+     "place_id": "ChIJ4TqxoXPjLj4Rj0-3CepNlxY",
+     "data_id": "0x3e2ee373a1b13ae1:0x16974dea09b74f8f",
+     "latlng": [
+      24.7740278,
+      46.599771
+     ],
+     "rating": 4.7,
+     "reviews": 49859,
+     "price": null,
+     "type": "Tourist attraction",
+     "address": "7199 الحوي, Al Aqiq, 2662, Riyadh 13516",
+     "hours": {
+      "thursday": "4 PM–1 AM",
+      "friday": "4 PM–1 AM",
+      "saturday": "4 PM–1 AM",
+      "sunday": "4 PM–1 AM",
+      "monday": "4 PM–1 AM",
+      "tuesday": "4 PM–1 AM",
+      "wednesday": "4 PM–1 AM"
+     },
+     "open_state": "Closed · Opens 4 PM",
+     "website": "https://blvdworld.sa/",
+     "phone": "9200 16131",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc2jxyba3-9CIe3UI11z2DH9Zyzj_AXFSmOrybYvEQYgoWzaHpTlYBiYe5wgTCzjINU2V-AINSSWbxQ-HwYILw6Eo51SqNL2ds6S6XDeSDAPkMcBJizOgMluUjYfZAYlWHsSXdz=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "King Abdullah Park",
+     "place_id": "ChIJN1RXRTsELz4RvVlDwc69vqI",
+     "data_id": "0x3e2f043b45575437:0xa2bebdcec14359bd",
+     "latlng": [
+      24.6663657,
+      46.737159399999996
+     ],
+     "rating": 4.3,
+     "reviews": 44471,
+     "price": null,
+     "type": "Tourist attraction",
+     "address": "Al Ameen Abdullah Al Ali Al Naeem St, Al Malaz, Riyadh 12836",
+     "hours": {
+      "thursday": "1 PM–12 AM",
+      "friday": "1 PM–12 AM",
+      "saturday": "1 PM–12 AM",
+      "sunday": "1 PM–12 AM",
+      "monday": "1 PM–12 AM",
+      "tuesday": "1 PM–12 AM",
+      "wednesday": "1 PM–12 AM"
+     },
+     "open_state": "Closed · Opens 1 PM",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdRBc2gmVRlo3gzhlBIFv6-8Rv_Sj6ifYmJSsvQq0alDXljn3L-On7JB7NSEEPIqGgtSVWNI3Qg4WS6gfL5O36dadvwOfDqCrworVDByapZnH1hEfxSY_zr6fI_5mF3CpNFbPO5=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "Riyadh Season",
+     "place_id": "ChIJScHVRqbjLj4RKeh9UWzp5AM",
+     "data_id": "0x3e2ee3a646d5c149:0x3e4e96c517de829",
+     "latlng": [
+      24.768653,
+      46.6046208
+     ],
+     "rating": 4.5,
+     "reviews": 18254,
+     "price": null,
+     "type": "Tourist attraction",
+     "address": "6871 سويد بن حارثة،, Hittin, Riyadh 13516،",
+     "hours": {
+      "thursday": "4 PM–12 AM",
+      "friday": "4 PM–12 AM",
+      "saturday": "4 PM–12 AM",
+      "sunday": "4 PM–12 AM",
+      "monday": "4 PM–12 AM",
+      "tuesday": "4 PM–12 AM",
+      "wednesday": "4 PM–12 AM"
+     },
+     "open_state": "Closed · Opens 4 PM",
+     "website": "https://riyadhseason.com/",
+     "phone": "054 892 9234",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd89zXD_ZkvCTy-ODNQR-VFITeHwbaDBe93MM3V_tbxoEbaH_YHk9jUJG7fw5VHbtjqxz8xcy8pVN7gqMHcAHZMRJo_5q6lOTpoXAaM9ifBPI2culgVnYe-E0Tm2deB8wDU2ts=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "Al Bujairi Heritage Park",
+     "place_id": "ChIJowJ5_5fhLj4RPVF-DSyuKl4",
+     "data_id": "0x3e2ee197ff7902a3:0x5e2aae2c0d7e513d",
+     "latlng": [
+      24.736093399999998,
+      46.574162
+     ],
+     "rating": 4.4,
+     "reviews": 13298,
+     "price": null,
+     "type": "National park",
+     "address": "7296 Wadi Hanifah, Al Bujairi, 3134, Riyadh 13711",
+     "hours": {
+      "thursday": "10 AM–12 AM",
+      "friday": "10 AM–12 AM",
+      "saturday": "10 AM–11 PM",
+      "sunday": "10 AM–11 PM",
+      "monday": "10 AM–11 PM",
+      "tuesday": "10 AM–11 PM",
+      "wednesday": "10 AM–11 PM"
+     },
+     "open_state": "Closed · Opens 10 AM",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdozc2-KamaVRnf9lz5XQSKlxpbHvOaZRmDXjejxmVoWpvu1PWh5Ir5PKkJ4LOeX3oXEB9K0KU1gS-hLnXRGpgVOjVjRUmj3fs_Ohd8c1swPdUfwYPZsl886jJI9qBCboPzZjVU0g=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "Al Masmak Palace Museum",
+     "place_id": "ChIJJYr7j6YFLz4RfirEhjemb0M",
+     "data_id": "0x3e2f05a68ffb8a25:0x436fa63786c42a7e",
+     "latlng": [
+      24.631214699999997,
+      46.7133804
+     ],
+     "rating": 4.6,
+     "reviews": 5998,
+     "price": null,
+     "type": "Tourist attraction",
+     "address": "3153 Al Thumairi St, 3153 6937, Riyadh 12634",
+     "hours": {
+      "thursday": "3–9 PM",
+      "friday": "3–9 PM",
+      "saturday": "3–9 PM",
+      "sunday": "Closed",
+      "monday": "Closed",
+      "tuesday": "3–9 PM",
+      "wednesday": "3–9 PM"
+     },
+     "open_state": "Closed · Opens 3 PM",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeytuPKJadyvefHpY3zNLFHP7ayXccowEqlbrh6UK6nDVao8XfaZ8HtVR_delA66wnVEklo74r_UlBU_C3YsUtrQMFwG5X5JZhVr2llXsjgqe-a4ydpp9w1dEllmMp-leTiaZhwYw=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "Riyadh Water Tower",
+     "place_id": "ChIJLQRu8FQELz4RL8VSVkb6-kU",
+     "data_id": "0x3e2f0454f06e042d:0x45fafa465652c52f",
+     "latlng": [
+      24.645208699999998,
+      46.7123713
+     ],
+     "rating": 4.3,
+     "reviews": 2765,
+     "price": null,
+     "type": "Tourist attraction",
+     "address": "حي, 8466 King Saud Rd, Al Futah, 2979, Riyadh 12632",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc0OtmYjsfz7C5o98ennD8XnIjXy6F7Vzl70_GCxCfYM8PFJg95sYi0icd6d2fZg0WSMq4h60IRSgw9m-uVSK1bzsZ1Mvjar2RoBTw3KSMe2XFm6V-Hrosa8FsxZan30ttF_oGrOQ=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "Al-Olaya Park",
+     "place_id": "ChIJc7T8jVMDLz4Ro3LuO5QeIow",
+     "data_id": "0x3e2f03538dfcb473:0x8c221e943bee72a3",
+     "latlng": [
+      24.680487,
+      46.682565499999995
+     ],
+     "rating": 4.3,
+     "reviews": 1368,
+     "price": null,
+     "type": "Park",
+     "address": "3971 Abi Bakr Al Baqilani, Al Olaya, 7836 الشيخ حمد ال ثاني، العليا، الرياض 12333 3704،, Riyadh 12311",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf9Ns2oqEfMzb1s27cMz0PwGHn1Z1ioyvEsvRjHxu6eny3eg6WZG11dFoxV6eog0EF6B6paXHzJ-F7qGmXtyhcbJjyH5lek9Jy5ge_EndTzhVrLYYU2lJF3_49h_dns2tlgfcgg=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "Edge of the World Tours",
+     "place_id": "ChIJryTj_CpFKT4Rq8Pz196fq-A",
+     "data_id": "0x3e29452afce324af:0xe0ab9fded7f3c3ab",
+     "latlng": [
+      24.7071154,
+      46.688570999999996
+     ],
+     "rating": 4.5,
+     "reviews": 372,
+     "price": null,
+     "type": "Tourist attraction",
+     "address": "PM4Q+RCW, Musa Ibn Nusair St, As Sulimaniyah, Riyadh 12241",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": "https://edgeoftheworldtrip.com/",
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfi2TSZX4f1wWbVxYeMkGaQvNfjOMazgGTPQ5L5BqOdtQJWzjytBSNlg4a05tUhPjMz5sNdpJORPNXaUidsnJBg2oksLNIkAxQmUYcdVcUaqlqIZyjMV4Em2jbIrEaySSxHDanGqw=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "SEVEN Al Hamra",
+     "place_id": "ChIJdyNgp9wDLz4RS1ItFfNWzSE",
+     "data_id": "0x3e2f03dca7602377:0x21cd56f3152d524b",
+     "latlng": [
+      24.7625198,
+      46.7397612
+     ],
+     "rating": 4.6,
+     "reviews": 250,
+     "price": null,
+     "type": "Tourist attraction",
+     "address": "QP7Q+2W2, Al Hamra, Riyadh 13216",
+     "hours": null,
+     "open_state": null,
+     "website": "https://seven.sa/entertainment-destinations/al-hamra/",
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf6R_zkpVTnV035ZiUTp9gFkny3YrTr997VF8ZKZU5Y-W2a1bsc9tGHv7sNLxnEuGTSvPNSJ8nZUmmIi8eVuDsJff9plB47bSiSFNzR8MddZRIlp2JcmxYbkXP_bmc9jhnR4L_Hh-1IrSA=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "I ️Riyadh",
+     "place_id": "ChIJHbjoQ2wDLz4RRMH9vLM9lOA",
+     "data_id": "0x3e2f036c43e8b81d:0xe0943db3bcfdc144",
+     "latlng": [
+      24.6890297,
+      46.6738577
+     ],
+     "rating": 4.6,
+     "reviews": 53,
+     "price": null,
+     "type": "Tourist attraction",
+     "address": "Al Olaya, 7535 التخصصي، 3082, Saudi Arabia, Riyadh 12313",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfucoVuJYSRWn-6X2shGaf4vNUkZhKhXAWqErwmR-24fS1W-c89A88Zkcs15bc4vsINAK6smMhvfRRX6XPru1YS2IJNQS7tuS0VnO-G5JtiLetD67Ai5s_nGDH6HkZatm9Ugn4J=w1000-h1000-c-n",
+     "permanently_closed": false
+    }
+   ]
+  }
+ },
+ "searches_used_now": 0
+}

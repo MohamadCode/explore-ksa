@@ -1,6 +1,89 @@
-{"runs": [
-  {"city": "abha", "pages": 3, "arabic_pages": 1, "kinds": ["restaurant", "cafe", "hotel"]},
-  {"city": "abha", "pages": 1, "kinds": ["attraction"]},
-  {"city": "taif", "pages": 3, "arabic_pages": 1, "kinds": ["restaurant", "cafe", "hotel"]},
-  {"city": "taif", "pages": 1, "kinds": ["attraction"]}
-]}
+{
+ "runs": [
+  {
+   "city": "riyadh",
+   "pages": 3,
+   "arabic_pages": 1,
+   "kinds": [
+    "restaurant",
+    "cafe",
+    "hotel"
+   ]
+  },
+  {
+   "city": "riyadh",
+   "pages": 1,
+   "kinds": [
+    "attraction"
+   ]
+  },
+  {
+   "city": "makkah",
+   "pages": 3,
+   "arabic_pages": 1,
+   "kinds": [
+    "restaurant",
+    "cafe",
+    "hotel"
+   ]
+  },
+  {
+   "city": "makkah",
+   "pages": 1,
+   "kinds": [
+    "attraction"
+   ]
+  },
+  {
+   "city": "madinah",
+   "pages": 3,
+   "arabic_pages": 1,
+   "kinds": [
+    "restaurant",
+    "cafe",
+    "hotel"
+   ]
+  },
+  {
+   "city": "madinah",
+   "pages": 1,
+   "kinds": [
+    "attraction"
+   ]
+  },
+  {
+   "city": "dammam",
+   "pages": 3,
+   "arabic_pages": 1,
+   "kinds": [
+    "restaurant",
+    "cafe",
+    "hotel"
+   ]
+  },
+  {
+   "city": "dammam",
+   "pages": 1,
+   "kinds": [
+    "attraction"
+   ]
+  },
+  {
+   "city": "khobar",
+   "pages": 3,
+   "arabic_pages": 1,
+   "kinds": [
+    "restaurant",
+    "cafe",
+    "hotel"
+   ]
+  },
+  {
+   "city": "khobar",
+   "pages": 1,
+   "kinds": [
+    "attraction"
+   ]
+  }
+ ]
+}

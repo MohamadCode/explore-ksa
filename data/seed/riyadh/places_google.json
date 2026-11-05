@@ -1,0 +1,955 @@
+{
+ "_source": "Google Maps via SerpApi, chosen by collect.google_maps_serp --export (rating >= 4.0, >= 50 reviews, still open, inside the city; person's decisions in data/seed/google_maps_review.json)",
+ "places": [
+  {
+   "id": "riyadh-gce270518",
+   "kind": "restaurant",
+   "name": "Karam Beirut Restaurant",
+   "name_ar": "كرَم بيروت",
+   "latlng": [
+    24.703761,
+    46.702149
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "lebanese"
+  },
+  {
+   "id": "riyadh-g55383192",
+   "kind": "restaurant",
+   "name": "The Butcher Shop & Grill",
+   "name_ar": null,
+   "latlng": [
+    24.700303,
+    46.691956
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "steak_house"
+  },
+  {
+   "id": "riyadh-g054e0cbc",
+   "kind": "restaurant",
+   "name": "MYAZU Riyadh",
+   "name_ar": "ميازو",
+   "latlng": [
+    24.699998,
+    46.704888
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "sushi"
+  },
+  {
+   "id": "riyadh-g8e2e0c11",
+   "kind": "restaurant",
+   "name": "برج الحمام",
+   "name_ar": "برج الحمام",
+   "latlng": [
+    24.667664,
+    46.682041
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "lebanese"
+  },
+  {
+   "id": "riyadh-gab9a15be",
+   "kind": "restaurant",
+   "name": "مطاعم شدى الأفق",
+   "name_ar": "مطاعم شدى الأفق",
+   "latlng": [
+    24.635029,
+    46.737131
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "arab"
+  },
+  {
+   "id": "riyadh-ge124fe73",
+   "kind": "restaurant",
+   "name": "Eataly",
+   "name_ar": "إيتالي",
+   "latlng": [
+    24.704081,
+    46.702821
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "italian"
+  },
+  {
+   "id": "riyadh-gd1cb738a",
+   "kind": "restaurant",
+   "name": "TOKYO",
+   "name_ar": null,
+   "latlng": [
+    24.718146,
+    46.686705
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "japanese"
+  },
+  {
+   "id": "riyadh-ge0f9fc07",
+   "kind": "restaurant",
+   "name": "ميت موت الرياض",
+   "name_ar": "ميت موت الرياض",
+   "latlng": [
+    24.703791,
+    46.702478
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "grill"
+  },
+  {
+   "id": "riyadh-g58ba7023",
+   "kind": "restaurant",
+   "name": "Beit Omar",
+   "name_ar": null,
+   "latlng": [
+    24.693375,
+    46.677268
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "riyadh-gfc71556f",
+   "kind": "restaurant",
+   "name": "PORTERHOUSE",
+   "name_ar": null,
+   "latlng": [
+    24.694002,
+    46.67883
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "steak_house"
+  },
+  {
+   "id": "riyadh-g2b48ea0f",
+   "kind": "restaurant",
+   "name": "Lusin Centria Mall",
+   "name_ar": "لوسين",
+   "latlng": [
+    24.697819,
+    46.683452
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "armenian"
+  },
+  {
+   "id": "riyadh-g678a5174",
+   "kind": "restaurant",
+   "name": "Sushi Library Riyadh Park",
+   "name_ar": null,
+   "latlng": [
+    24.756343,
+    46.6307
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "sushi"
+  },
+  {
+   "id": "riyadh-gd91845bd",
+   "kind": "restaurant",
+   "name": "Amar Riyadh",
+   "name_ar": "قمر الرياض",
+   "latlng": [
+    24.690058,
+    46.669188
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "riyadh-g23826bca",
+   "kind": "restaurant",
+   "name": "MUUNNI'S",
+   "name_ar": "مونيز",
+   "latlng": [
+    24.732061,
+    46.648797
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "riyadh-gff1b44b1",
+   "kind": "restaurant",
+   "name": "COYA",
+   "name_ar": "كويا",
+   "latlng": [
+    24.704534,
+    46.705886
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "latin_american"
+  },
+  {
+   "id": "riyadh-gbf96908c",
+   "kind": "restaurant",
+   "name": "Wildfire Brazilian Steakhouse",
+   "name_ar": "وايلدفاير",
+   "latlng": [
+    24.739,
+    46.635237
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "brazilian"
+  },
+  {
+   "id": "riyadh-g4e6e483e",
+   "kind": "restaurant",
+   "name": "Kayzo",
+   "name_ar": null,
+   "latlng": [
+    24.703864,
+    46.706186
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "japanese"
+  },
+  {
+   "id": "riyadh-gc2ff0490",
+   "kind": "restaurant",
+   "name": "Nozomi Riyadh",
+   "name_ar": "نوزومي",
+   "latlng": [
+    24.701049,
+    46.677116
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "japanese"
+  },
+  {
+   "id": "riyadh-g3a4010ea",
+   "kind": "restaurant",
+   "name": "Feluka Restaurant",
+   "name_ar": null,
+   "latlng": [
+    24.70456,
+    46.701991
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "seafood"
+  },
+  {
+   "id": "riyadh-g5c887971",
+   "kind": "restaurant",
+   "name": "Blue Garden Riyadh",
+   "name_ar": "بلو جاردن الرياض",
+   "latlng": [
+    24.750391,
+    46.624208
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "lebanese"
+  },
+  {
+   "id": "riyadh-g1e253f84",
+   "kind": "restaurant",
+   "name": "Thai Soi Al Takhsossi",
+   "name_ar": null,
+   "latlng": [
+    24.676172,
+    46.675493
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "thai"
+  },
+  {
+   "id": "riyadh-g6e40b484",
+   "kind": "restaurant",
+   "name": "PieRev",
+   "name_ar": "باي ريف",
+   "latlng": [
+    24.75189,
+    46.640192
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "italian"
+  },
+  {
+   "id": "riyadh-gddbba987",
+   "kind": "restaurant",
+   "name": "Gymkhana",
+   "name_ar": null,
+   "latlng": [
+    24.666731,
+    46.625326
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "indian"
+  },
+  {
+   "id": "riyadh-g7bce7361",
+   "kind": "restaurant",
+   "name": "Santini",
+   "name_ar": null,
+   "latlng": [
+    24.691098,
+    46.633466
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "italian"
+  },
+  {
+   "id": "riyadh-g6ee58d20",
+   "kind": "restaurant",
+   "name": "Baytoti",
+   "name_ar": "بيتوتي",
+   "latlng": [
+    24.699312,
+    46.689437
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "chinese"
+  },
+  {
+   "id": "riyadh-g8c6e1b3b",
+   "kind": "restaurant",
+   "name": "peradiz",
+   "name_ar": "مطعم بيراديز الهندي - العليا",
+   "latlng": [
+    24.697792,
+    46.686033
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "indian"
+  },
+  {
+   "id": "riyadh-gec0d9874",
+   "kind": "restaurant",
+   "name": "مطعم مرايا",
+   "name_ar": "مطعم مرايا",
+   "latlng": [
+    24.701265,
+    46.711385
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "arab"
+  },
+  {
+   "id": "riyadh-g53e1b49a",
+   "kind": "restaurant",
+   "name": "اوفيليا مطعم وكافيه",
+   "name_ar": "اوفيليا مطعم وكافيه",
+   "latlng": [
+    24.73417,
+    46.680339
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": null
+  },
+  {
+   "id": "riyadh-g0e4d388b",
+   "kind": "restaurant",
+   "name": "Robata Riyadh",
+   "name_ar": null,
+   "latlng": [
+    24.751776,
+    46.623752
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "japanese"
+  },
+  {
+   "id": "riyadh-g9d32763a",
+   "kind": "restaurant",
+   "name": "ROKA Riyadh",
+   "name_ar": null,
+   "latlng": [
+    24.705635,
+    46.706398
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "cuisine": "japanese"
+  },
+  {
+   "id": "riyadh-gcbd6b312",
+   "kind": "cafe",
+   "name": "Urth Caffé",
+   "name_ar": null,
+   "latlng": [
+    24.705708,
+    46.705649
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "riyadh-g4d3ce21e",
+   "kind": "cafe",
+   "name": "L'ETO caffe",
+   "name_ar": null,
+   "latlng": [
+    24.693092,
+    46.669443
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "riyadh-g2f93fc03",
+   "kind": "cafe",
+   "name": "November Coffee",
+   "name_ar": "نوفمبر كوفي",
+   "latlng": [
+    24.754784,
+    46.706358
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "riyadh-g1b56e8a7",
+   "kind": "cafe",
+   "name": "Atmosphere Specialty Coffee",
+   "name_ar": null,
+   "latlng": [
+    24.7351,
+    46.676669
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "riyadh-g94d873f9",
+   "kind": "cafe",
+   "name": "dr.CAFE KF Rd, Al Olaya",
+   "name_ar": "د.كيف طريق الملك فهد، العليا",
+   "latlng": [
+    24.687159,
+    46.683904
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "riyadh-gc4caca28",
+   "kind": "cafe",
+   "name": "Some Coffee Bar",
+   "name_ar": null,
+   "latlng": [
+    24.75519,
+    46.669332
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "riyadh-g1a359a2d",
+   "kind": "cafe",
+   "name": "CAF LAB",
+   "name_ar": null,
+   "latlng": [
+    24.693188,
+    46.685812
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "riyadh-g4cb9a4b4",
+   "kind": "cafe",
+   "name": "ULICA SPECIALTY COFFEE",
+   "name_ar": "يوليكا كافيه",
+   "latlng": [
+    24.766031,
+    46.657955
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "riyadh-geab1ffd5",
+   "kind": "cafe",
+   "name": "Social Cafe & Roastery",
+   "name_ar": null,
+   "latlng": [
+    24.725782,
+    46.64358
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "riyadh-g419742a0",
+   "kind": "cafe",
+   "name": "sentio cafe",
+   "name_ar": "سنتيو كافيه",
+   "latlng": [
+    24.692713,
+    46.67402
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "riyadh-g2228a8fd",
+   "kind": "cafe",
+   "name": "ADAB cafe",
+   "name_ar": "مقهى أدب",
+   "latlng": [
+    24.771392,
+    46.720106
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "riyadh-g46a7bb61",
+   "kind": "cafe",
+   "name": "Best coffee",
+   "name_ar": null,
+   "latlng": [
+    24.645245,
+    46.701077
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "riyadh-g370d70e6",
+   "kind": "cafe",
+   "name": "OVER UNDER",
+   "name_ar": null,
+   "latlng": [
+    24.666923,
+    46.626703
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "riyadh-ga1928abe",
+   "kind": "cafe",
+   "name": "SOUL CAFE",
+   "name_ar": null,
+   "latlng": [
+    24.772149,
+    46.697593
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "riyadh-g41b12524",
+   "kind": "cafe",
+   "name": "سلام كافيه",
+   "name_ar": "سلام كافيه",
+   "latlng": [
+    24.737826,
+    46.642233
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "riyadh-ge8de54cf",
+   "kind": "cafe",
+   "name": "9th Street Coffee Roasters",
+   "name_ar": null,
+   "latlng": [
+    24.751264,
+    46.670756
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "riyadh-gd7dab9cb",
+   "kind": "cafe",
+   "name": "Dear You",
+   "name_ar": null,
+   "latlng": [
+    24.683796,
+    46.702016
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "riyadh-g65bd338e",
+   "kind": "cafe",
+   "name": "Tahlia Cafe",
+   "name_ar": "مقهى التحلية",
+   "latlng": [
+    24.702539,
+    46.697295
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "riyadh-g04cffb35",
+   "kind": "cafe",
+   "name": "Key cafe",
+   "name_ar": "كي",
+   "latlng": [
+    24.707843,
+    46.67469
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "riyadh-gb0d2c10c",
+   "kind": "cafe",
+   "name": "Seventies Café",
+   "name_ar": "مقهى السبعينات",
+   "latlng": [
+    24.686623,
+    46.688969
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "riyadh-ga86d13c7",
+   "kind": "cafe",
+   "name": "محمصة قهوة شفل",
+   "name_ar": "محمصة قهوة شفل",
+   "latlng": [
+    24.706349,
+    46.675366
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "riyadh-gb5d08614",
+   "kind": "cafe",
+   "name": "Cafu Cafe",
+   "name_ar": "كفو كافيه",
+   "latlng": [
+    24.692631,
+    46.686028
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "riyadh-g512cb23b",
+   "kind": "cafe",
+   "name": "MEETING CAFFEINE",
+   "name_ar": null,
+   "latlng": [
+    24.740651,
+    46.672003
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "riyadh-gbd22ee5c",
+   "kind": "cafe",
+   "name": "المرفئ",
+   "name_ar": "المرفئ",
+   "latlng": [
+    24.66821,
+    46.700228
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "riyadh-g60399fc7",
+   "kind": "cafe",
+   "name": "IK coffee Downtown",
+   "name_ar": null,
+   "latlng": [
+    24.70472,
+    46.68402
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps"
+  },
+  {
+   "id": "riyadh-g3a4ed2fa",
+   "kind": "hotel",
+   "name": "Crowne Plaza Riyadh Rdc Hotel & Convention by IHG",
+   "name_ar": null,
+   "latlng": [
+    24.73895,
+    46.63526
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "upscale"
+  },
+  {
+   "id": "riyadh-g0efce846",
+   "kind": "hotel",
+   "name": "InterContinental Riyadh by IHG",
+   "name_ar": null,
+   "latlng": [
+    24.6669,
+    46.69214
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "upscale"
+  },
+  {
+   "id": "riyadh-g3096adf2",
+   "kind": "hotel",
+   "name": "Mövenpick Hotel and Residences Riyadh",
+   "name_ar": null,
+   "latlng": [
+    24.76422,
+    46.653161
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "upscale"
+  },
+  {
+   "id": "riyadh-gee8371f1",
+   "kind": "hotel",
+   "name": "Riyadh Marriott Hotel",
+   "name_ar": null,
+   "latlng": [
+    24.685916,
+    46.712343
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "upscale"
+  },
+  {
+   "id": "riyadh-gf805c86a",
+   "kind": "hotel",
+   "name": "Holiday Inn Riyadh",
+   "name_ar": null,
+   "latlng": [
+    24.68401,
+    46.68801
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "riyadh-g723f2233",
+   "kind": "hotel",
+   "name": "Crowne Plaza Riyadh Palace",
+   "name_ar": null,
+   "latlng": [
+    24.664666,
+    46.711352
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "upscale"
+  },
+  {
+   "id": "riyadh-g4d46482b",
+   "kind": "hotel",
+   "name": "DoubleTree by Hilton Riyadh",
+   "name_ar": "دبل تري من هيلتون الرياض - بوابة المروج للأعمال",
+   "latlng": [
+    24.764519,
+    46.657239
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "upscale"
+  },
+  {
+   "id": "riyadh-ge8bbdb36",
+   "kind": "hotel",
+   "name": "Centro Waha by Rotana",
+   "name_ar": "سنترو واحة روتانا",
+   "latlng": [
+    24.755995,
+    46.653452
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "midscale"
+  },
+  {
+   "id": "riyadh-g02e53a3a",
+   "kind": "hotel",
+   "name": "Sheraton Riyadh Hotel & Towers",
+   "name_ar": null,
+   "latlng": [
+    24.72747,
+    46.665246
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "upscale"
+  },
+  {
+   "id": "riyadh-ga5ad4a07",
+   "kind": "hotel",
+   "name": "Four Points by Sheraton Riyadh Khaldia",
+   "name_ar": null,
+   "latlng": [
+    24.638113,
+    46.712386
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "midscale"
+  },
+  {
+   "id": "riyadh-g4a017f1f",
+   "kind": "hotel",
+   "name": "Courtyard by Marriott Riyadh Diplomatic Quarter",
+   "name_ar": null,
+   "latlng": [
+    24.666498,
+    46.62298
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "upscale"
+  },
+  {
+   "id": "riyadh-gaf32229a",
+   "kind": "hotel",
+   "name": "Hilton Garden Inn Riyadh Financial District",
+   "name_ar": null,
+   "latlng": [
+    24.765151,
+    46.655099
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "midscale"
+  },
+  {
+   "id": "riyadh-ga6ce2d73",
+   "kind": "hotel",
+   "name": "JOUDYAN OLAYA by ELAF",
+   "name_ar": null,
+   "latlng": [
+    24.699385,
+    46.682753
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "midscale"
+  },
+  {
+   "id": "riyadh-ga05fded9",
+   "kind": "hotel",
+   "name": "فندق التنفيذيين - العليا",
+   "name_ar": "فندق التنفيذيين - العليا",
+   "latlng": [
+    24.708484,
+    46.677972
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "riyadh-g0987a2bb",
+   "kind": "hotel",
+   "name": "Aloft by Marriott Riyadh",
+   "name_ar": null,
+   "latlng": [
+    24.679456,
+    46.692658
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "upscale"
+  },
+  {
+   "id": "riyadh-ge788875f",
+   "kind": "hotel",
+   "name": "فندق بريرا الوزارات",
+   "name_ar": "فندق بريرا الوزارات",
+   "latlng": [
+    24.67411,
+    46.718036
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "riyadh-gd38cfb81",
+   "kind": "hotel",
+   "name": "Radisson Blu Hotel, Riyadh Convention & Exhibition Center",
+   "name_ar": "فندق راديسون بلو",
+   "latlng": [
+    24.753384,
+    46.725351
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "upscale"
+  },
+  {
+   "id": "riyadh-gb7329067",
+   "kind": "hotel",
+   "name": "Park Inn by Radisson Riyadh",
+   "name_ar": "بارك إن باي راديسون الرياض",
+   "latlng": [
+    24.690666,
+    46.732206
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "riyadh-gfc8b810d",
+   "kind": "hotel",
+   "name": "Hilton Riyadh Olaya",
+   "name_ar": "هيلتون الرياض العليا",
+   "latlng": [
+    24.710386,
+    46.672342
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "upscale"
+  },
+  {
+   "id": "riyadh-g5b1f5b26",
+   "kind": "hotel",
+   "name": "Gloria Inn Hotel",
+   "name_ar": "فندق جلوريا إن",
+   "latlng": [
+    24.630757,
+    46.717269
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  }
+ ]
+}

@@ -709,19 +709,6 @@
    "tier": "upscale"
   },
   {
-   "id": "taif-g28968df9",
-   "kind": "hotel",
-   "name": "Le Reve hotel",
-   "name_ar": "لوريڤ هوتل",
-   "latlng": [
-    21.248545,
-    40.413826
-   ],
-   "latlng_source": "google maps",
-   "source_name": "Google Maps",
-   "tier": "economy"
-  },
-  {
    "id": "taif-g5d241b8a",
    "kind": "hotel",
    "name": "Boudl Al Taif",
@@ -784,7 +771,7 @@
    ],
    "latlng_source": "google maps",
    "source_name": "Google Maps",
-   "tier": "economy"
+   "tier": "upscale"
   },
   {
    "id": "taif-gbc1746a5",
@@ -950,6 +937,19 @@
    "latlng": [
     21.287005,
     40.419698
+   ],
+   "latlng_source": "google maps",
+   "source_name": "Google Maps",
+   "tier": "economy"
+  },
+  {
+   "id": "taif-gfd8c3d7c",
+   "kind": "hotel",
+   "name": "Armada Residence Hotel Apartments",
+   "name_ar": "شقق ارمادا ريزيدنس الفندقية",
+   "latlng": [
+    21.337273,
+    40.438426
    ],
    "latlng_source": "google maps",
    "source_name": "Google Maps",

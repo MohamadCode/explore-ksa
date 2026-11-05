@@ -4,7 +4,10 @@
   "abha-r12": "Google's 'Fog Walkway' is the walkway, not Fog Coffee (1.4 km apart)",
   "taif-r12": "'Meshraq Restaurant' is a different restaurant from Meteora; the names only share letters",
   "taif-h05": "Google's 'مطعم رماج' is a restaurant, our place is Ramaj Hotel",
-  "taif-h06": "'Vender Hotel' is not Lavender Hotel (570 m apart, different names)"
+  "taif-h06": "'Vender Hotel' is not Lavender Hotel (570 m apart, different names)",
+  "ruh-bujairi": "Al Bujairi Heritage Park is the park next to the terrace, not the terrace itself; its rating is for the park",
+  "ruh-tahlia": "'Cafe Bateel - Tahlia Street' is a café on the street, not the street",
+  "makkah-r01": "Al Baraka Restaurant is a different restaurant near our Al Baik pin"
  },
  "same": {
   "abha-h04": {
@@ -22,15 +25,36 @@
   "taif-h05": {
    "place_id": "ChIJ3aVrUdiJ6RURxMG2Ox21MSE",
    "why": "Remaj Hotel = فندق رماج, 20 m from our pin"
+  },
+  "dammam-h02": {
+   "place_id": "ChIJ6fZ0SKX7ST4ReD8sNKG_IEo",
+   "why": "Park Inn by Radisson Dammam, same name, inside Dammam; restores a hotel removed because OpenStreetMap had no Dammam branch"
+  },
+  "dammam-h04": {
+   "place_id": "ChIJAR54bs37ST4RDJYZsqqoNVA",
+   "why": "Braira Al Dammam Hotel, same name, inside Dammam; restores a hotel removed because OpenStreetMap did not have it"
   }
  },
  "skip": {
-  "ChIJY9xjgOhV4xURCoz4rIbIDHY": "Jorry Elite is the building that holds Ala Bali and La Scene, which we already list"
+  "ChIJY9xjgOhV4xURCoz4rIbIDHY": "Jorry Elite is the building that holds Ala Bali and La Scene, which we already list",
+  "ChIJn_zX0vq_vRURDBk7T__PhZY": "Madinah: second listing of ROW (another branch with the same name)",
+  "ChIJvYAoTwC_vRUR8qIYpoWLg1Q": "Madinah: second listing of Kiffa (another branch with the same name)",
+  "ChIJbXFxL0K_vRURON2GrF5o7gI": "Madinah: same café as 44x coffee (another branch with the same name)"
  },
  "names": {
   "ChIJ3yIeZRiJ6RURjTACbcgLSRQ": {
    "name_ar": "مبشور الطائف",
    "why": "Google's Arabic title carries a note ('no other branches') after the name"
+  },
+  "ChIJEXsUpswbwhURnAahyYhGGeA": {
+   "name": "Shouq Al Sham Restaurant",
+   "name_ar": "مطعم شوق الشام",
+   "why": "Google's Arabic title adds an advertising note after the name"
+  },
+  "ChIJMzGJ0Hn8ST4RS7_X9-qkssI": {
+   "name": "Holidays Restaurant",
+   "name_ar": null,
+   "why": "Google's title is the name plus advertising ('best Indian food in Dammam'); no Arabic name given"
   }
  }
 }

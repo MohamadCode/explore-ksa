@@ -88,6 +88,19 @@ the decisions and their reasons are in `data/seed/google_maps_review.json`.
   Ramaj Hotel vs. a restaurant of the same name, Lavender vs. Vender Hotel). Two places Google lists under
   another name were matched by hand (W Suites, Kinda).
 
+### Riyadh, Makkah, Madinah, Dammam, Khobar (65 searches)
+
+Compared against the pins the site really uses (after the decisions above), Google agrees with our hotel and
+landmark pins: 43 places matched automatically, almost all within 100 m (for example Kempinski Al Othman 30 m, Mövenpick
+Al Khobar 20 m, Novotel Dammam Business Park 30 m, Al Kiswah Towers 50 m). That confirms the OSM-based fixes.
+
+- **Two Dammam hotels restored**: Park Inn by Radisson Dammam and Braira Al Dammam had been removed because
+  OpenStreetMap had no match. Google lists both under the same name inside the city, so they are back with
+  Google's pin (`location_overrides.json`).
+- 3 automatic matches rejected (Bujairi Terrace vs. the heritage park next to it, Tahlia Street vs. a café on
+  it, Al Baik vs. a nearby restaurant). Chains with many branches (Al Romansiah, Barn's, dr.CAFE) are not
+  matched by name alone.
+
 ## Still open
 
 - 45 Abha/Taif places and one Dammam museum rest on a single source (the official Visit Saudi pin), because
