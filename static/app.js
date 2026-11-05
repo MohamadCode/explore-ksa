@@ -323,6 +323,8 @@
     $("#ksa-src").innerHTML = src.map((t) => `<li>${esc(t)}</li>`).join("");
   }
   // Commons licences require the author, the licence and a link back with every photo.
+  // Photos chosen by the team for areas that have no place photo of their own (static/img/areas/<area id>.jpg).
+  const AREA_PHOTOS = Object.fromEntries(["rawdah", "mak-aziziyah", "khb-center", "tif-shafa"].map((id) => [id, `/static/img/areas/${id}.jpg`]));
   const photoCredit = (x) => x.photo_src === "google" ? `<a href="${esc(x.photo_page || "https://maps.google.com")}" target="_blank" rel="noopener">${esc(T().photoGoogle)}</a>` : `${esc(T().photoBy(x.photo_credit))} · ${x.photo_license_url ? `<a href="${esc(x.photo_license_url)}" target="_blank" rel="noopener">${esc(x.photo_license)}</a>` : esc(x.photo_license)} · <a href="${esc(x.photo_page)}" target="_blank" rel="noopener">Wikimedia Commons</a>`;
   let homeToken = 0;
   function renderHome() {
@@ -337,15 +339,17 @@
 
     $("#areas-list").innerHTML = areas.map((a, i) => {
       const own = attrs.filter((x) => x.area_id === a.id);
-      const pic = own.find((x) => x.photo_url);
+      const areaImg = AREA_PHOTOS[a.id];  // a photo chosen for the area itself wins over a place's photo
+      const pic = areaImg ? null : own.find((x) => x.photo_url);
       const food = rests.filter((x) => x.area_id === a.id).length;
       const hc = hotels.filter((x) => x.area_id === a.id).length;
       const lead = i === 0;
       const picks = own.slice(0, 3).map((x) => `<button type="button" class="linkish" data-place="${x.id}">${esc(nm(x))}</button>`).join(EN() ? ", " : "، ");
       const meta = [own.length ? L.cnt.attraction(own.length) : "", food ? L.cnt.food(food) : "", hc ? L.cnt.hotel(hc) : ""].filter(Boolean).join(" · ");
       const leadList = lead ? `<ul class="lead-list">${own.map((x) => `<li><button type="button" class="linkish" data-place="${x.id}">${esc(nm(x))}</button><span>${esc(whyOf(x) || descOf(x))}</span></li>`).join("")}</ul>` : "";
-      return `<li class="area${lead ? " lead" : ""}${pic ? " has-photo" : ""}" data-sky="${c.slug}">
-        ${pic ? "" : `<div class="area-art" aria-hidden="true">${EJScene.tile(a.id, c.slug)}</div>`}
+      return `<li class="area${lead ? " lead" : ""}${pic || areaImg ? " has-photo" : ""}" data-sky="${c.slug}">
+        ${pic || areaImg ? "" : `<div class="area-art" aria-hidden="true">${EJScene.tile(a.id, c.slug)}</div>`}
+        ${areaImg ? `<figure class="area-photo"><button type="button" data-area="${a.id}" aria-label="${esc(areaName(a.id))}"><img src="${areaImg}" alt="" loading="lazy"></button></figure>` : ""}
         ${pic ? `<figure class="area-photo"><button type="button" data-place="${pic.id}" aria-label="${esc(nm(pic))}"><img src="${esc(pic.photo_url)}" alt="" loading="lazy"></button>
           <figcaption><span>${bidi(nm(pic))}</span><small>${photoCredit(pic)}</small></figcaption></figure>` : ""}
         <div class="area-top"><h3 class="area-name"><a href="${hashFor("places")}" data-area="${a.id}">${esc(areaName(a.id))}</a></h3></div>
