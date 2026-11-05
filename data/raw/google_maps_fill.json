@@ -2797,5 +2797,634 @@
    "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcPB55OHEdet5mfwvXnujCNpNaC-BGLu5XMcLBOVqUUZUhckgTQ_VrUC835yl2WMlXwCY8oGGSFJy4PuPPsuCQ0Z4N8iUEa6sRY0m97DUs8MA9yUqU92dnSY9acSJj2DSgvwnxU=w1000-h1000-c-n",
    "permanently_closed": false
   }
+ },
+ "node-4125369689": {
+  "city": "jeddah",
+  "kind": "restaurant",
+  "ours_name": "Bakso Mang Oedin Indonesian Restaurant",
+  "query": "area search",
+  "score": 0.74,
+  "km": 0.15,
+  "google": {
+   "kind": "restaurant",
+   "name": "BAKSO MANG OEDIN",
+   "place_id": "ChIJZctjFRHPwxURPA5MMEj7hEU",
+   "data_id": "0x15c3cf111563cb65:0x4584fb48304c0e3c",
+   "latlng": [
+    21.4866666,
+    39.183098799999996
+   ],
+   "rating": 4.3,
+   "reviews": 2533,
+   "price": null,
+   "type": "Restaurant",
+   "address": "Corniche commercial center, Baishin, Historic Jeddah, Jeddah 22233",
+   "hours": {
+    "thursday": "10 AM–11 PM",
+    "friday": "10 AM–11 PM",
+    "saturday": "10 AM–11 PM",
+    "sunday": "10 AM–11 PM",
+    "monday": "10 AM–11 PM",
+    "tuesday": "10 AM–11 PM",
+    "wednesday": "10 AM–11 PM"
+   },
+   "open_state": "Closed · Opens 10 AM",
+   "website": null,
+   "phone": "053 489 7517",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcb2k7iDRg_iym4e1h4Y4BoR9YW9yYcK4ncrMLTzkuJ8An3ArXixxrSIe66nMcpQHeZo-3JLz0wr8hbStj1tTZWqJ4VA-2RiYZyluw3Cbj6gkwFxpmGiDesZ4QRCcwF5b7Fv0k=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "node-7273939888": {
+  "city": "jeddah",
+  "kind": "restaurant",
+  "ours_name": "Wong Solo (Indonesian Food)",
+  "query": "area search",
+  "score": 0.6,
+  "km": 0.12,
+  "google": {
+   "kind": "restaurant",
+   "name": "House Of Indonesia Jeddah Restaurant",
+   "place_id": "ChIJu6yWG_fPwxURmfF6xfpvQZg",
+   "data_id": "0x15c3cff71b96acbb:0x98416ffac57af199",
+   "latlng": [
+    21.4858287,
+    39.1819147
+   ],
+   "rating": 4.5,
+   "reviews": 64,
+   "price": null,
+   "type": "Restaurant",
+   "address": "Baishin Branch, Historic Jeddah, Corniche Comercial Center, Jeddah 22233",
+   "hours": {
+    "thursday": "11 AM–10 PM",
+    "friday": "11 AM–10 PM",
+    "saturday": "11 AM–10 PM",
+    "sunday": "11 AM–10 PM",
+    "monday": "11 AM–10 PM",
+    "tuesday": "11 AM–10 PM",
+    "wednesday": "11 AM–10 PM"
+   },
+   "open_state": "Closed · Opens 11 AM",
+   "website": null,
+   "phone": "057 591 6182",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfOit48gTYsRyJqIhGEOoEj8CG9AALCiq2ROXfRBlfaJCqkMaUac23wXTBG1BPT1tDVOKhzni2IQnH5dWCrYfJkZ2xs6ZcocG0VtNkLRj6VdfJRdp1HpJzEYAuYnwtvatye6rvPZTL7ybs=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "node-12820819301": {
+  "city": "jeddah",
+  "kind": "restaurant",
+  "ours_name": "باعشن للاسماك،جدة مطعم",
+  "query": "area search",
+  "score": 1.0,
+  "km": 0.01,
+  "google": {
+   "kind": "restaurant",
+   "name": "Ba’eshen Seafood",
+   "place_id": "ChIJgzFNWBDPwxUR8RJvjjybMKI",
+   "data_id": "0x15c3cf10584d3183:0xa2309b3c8e6f12f1",
+   "latlng": [
+    21.487078399999998,
+    39.1840589
+   ],
+   "rating": 4.3,
+   "reviews": 6560,
+   "price": null,
+   "type": "Seafood restaurant",
+   "address": "F5PM+RJ, Historic Jeddah, Jeddah 22233",
+   "hours": {
+    "thursday": "12:15–11 PM",
+    "friday": "1–11 PM",
+    "saturday": "12:15–11 PM",
+    "sunday": "12:15–11 PM",
+    "monday": "12:15–11 PM",
+    "tuesday": "12:15–11 PM",
+    "wednesday": "12:15–11 PM"
+   },
+   "open_state": "Closed · Opens 12:15 PM",
+   "website": "https://instagram.com/baeshenfishrestaurant.sa?igshid=YmMyMTA2M2Y=",
+   "phone": "050 367 4710",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdrhkjlr8uKEA5pLwgitgXRLDtO7bTyQ5rRUF_9hJ6fsYcR1SL6JVq_6BxGJQbLOvORuQ4htQKVEo17DN0dGcDQMAxBh7I8mzgOLDq6AiAcViVKymIYZgr9GLOjkAQdQ8QBjGmET-Fay0sX=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "node-3633006247": {
+  "city": "jeddah",
+  "kind": "restaurant",
+  "ours_name": "Garuda",
+  "query": "area search",
+  "score": 1.0,
+  "km": 0.02,
+  "google": {
+   "kind": "restaurant",
+   "name": "Garuda Restaurant",
+   "place_id": "ChIJB4PtHhHPwxUR_yDvm5P8qIY",
+   "data_id": "0x15c3cf111eed8307:0x86a8fc939bef20ff",
+   "latlng": [
+    21.4861419,
+    39.183076199999995
+   ],
+   "rating": 4.2,
+   "reviews": 469,
+   "price": null,
+   "type": "Indonesian restaurant",
+   "address": "شارع الملك عبدالعزيز, Historic Jeddah, Jeddah 22233",
+   "hours": {
+    "thursday": "11 AM–11 PM",
+    "friday": "11 AM–11 PM",
+    "saturday": "11 AM–11 PM",
+    "sunday": "11 AM–11 PM",
+    "monday": "11 AM–11 PM",
+    "tuesday": "11 AM–11 PM",
+    "wednesday": "11 AM–11 PM"
+   },
+   "open_state": "Closed · Opens 11 AM",
+   "website": null,
+   "phone": "053 295 8642",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfn61ap6zhiAjpD4CMtTTg8M84e29uhjnzFv9Q9zEN9H6EzIKKyHLdBS5rW3HC2oVNtF77srdt3pIppkQ7ebfpBRgvV6vfF3a3BHepkXZHnd9Tah-6dmvlA-A-neeDAtcItEXTx=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "node-11824031969": {
+  "city": "jeddah",
+  "kind": "cafe",
+  "ours_name": "Divan Cafe",
+  "query": "area search",
+  "score": 0.95,
+  "km": 0.03,
+  "google": {
+   "kind": "restaurant",
+   "name": "Divan's Memories Cafe",
+   "place_id": "ChIJf2ZB2RbPwxURxqcsgcmo_k4",
+   "data_id": "0x15c3cf16d941667f:0x4efea8c9812ca7c6",
+   "latlng": [
+    21.4838588,
+    39.1834342
+   ],
+   "rating": 3.9,
+   "reviews": 149,
+   "price": null,
+   "type": "Cafe",
+   "address": "Historic Jeddah, Jeddah 22233",
+   "hours": {
+    "thursday": "8 AM–11:15 PM",
+    "friday": "4–11:15 PM",
+    "saturday": "8 AM–11:15 PM",
+    "sunday": "8 AM–11:15 PM",
+    "monday": "8 AM–11:15 PM",
+    "tuesday": "8 AM–11:15 PM",
+    "wednesday": "8 AM–11:15 PM"
+   },
+   "open_state": "Closed · Opens 8 AM",
+   "website": null,
+   "phone": "054 545 2729",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf9_eWlKOCUA69Mue22taJq9QQC03il1FNn2M7kK10BMhtL58LYtTd140pUcb3HbW8rtQM9XC2l4p3jHVRKPIBQXKWIasvOuGpwg4khMlkm-UMXexUiYr-oef4ZXOgK70s47l8e=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "way-1268328374": {
+  "city": "jeddah",
+  "kind": "cafe",
+  "ours_name": "Gateway Coffee",
+  "query": "area search",
+  "score": 0.95,
+  "km": 0.01,
+  "google": {
+   "kind": "restaurant",
+   "name": "Gateway Coffee | بوابة القهوة",
+   "place_id": "ChIJt7dngLvPwxURH9pn3qUlEpw",
+   "data_id": "0x15c3cfbb8067b7b7:0x9c1225a5de67da1f",
+   "latlng": [
+    21.4835444,
+    39.186708599999996
+   ],
+   "rating": 4.4,
+   "reviews": 912,
+   "price": null,
+   "type": "Coffee shop",
+   "address": "3165-3181 Souq Al Alawi, Historic Jeddah, Jeddah 22236",
+   "hours": {
+    "thursday": "Open 24 hours",
+    "friday": "Open 24 hours",
+    "saturday": "Open 24 hours",
+    "sunday": "Open 24 hours",
+    "monday": "Open 24 hours",
+    "tuesday": "Open 24 hours",
+    "wednesday": "Open 24 hours"
+   },
+   "open_state": "Open 24 hours",
+   "website": null,
+   "phone": "055 104 8675",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdUwrn5Vl_dG5Sg92up0TxJjl_bVahbR5pBlm-Adk5vLiTaD13BduBCgcbAe7QH3buPSqwJ8uytNhguJgdLdHGCL-_MIhePk_HLozavmPXVW4mAAufZn1PW5-pJA186ifSLkFLOgeD5Qr7A=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "node-6937699686": {
+  "city": "jeddah",
+  "kind": "cafe",
+  "ours_name": "Bufia al Badid",
+  "query": "area search",
+  "score": 0.6,
+  "km": 0.21,
+  "google": {
+   "kind": "restaurant",
+   "name": "Sobia.Bar",
+   "place_id": "ChIJc1oK74LPwxUR_rgKlaCA4i8",
+   "data_id": "0x15c3cf82ef0a5a73:0x2fe280a0950ab8fe",
+   "latlng": [
+    21.4848254,
+    39.187297
+   ],
+   "rating": 4.5,
+   "reviews": 275,
+   "price": null,
+   "type": "Coffee shop",
+   "address": "6890 Barhat Amru Ibn Hilal, Al Balad District, 3192, Jeddah 22236",
+   "hours": {
+    "thursday": "12–11 PM",
+    "friday": "3–11 PM",
+    "saturday": "12–11 PM",
+    "sunday": "12–11 PM",
+    "monday": "12–11 PM",
+    "tuesday": "12–11 PM",
+    "wednesday": "12–11 PM"
+   },
+   "open_state": "Closed · Opens 12 PM",
+   "website": "https://instagram.com/sobia.bar?utm_medium=copy_link",
+   "phone": "050 564 9740",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd7uFBc9UhURRxmQeCZmtT0CrEtKFDdpKmzkToff8VDwt6gE-5lClgzjBCxfGcBg6bWGRCnULUcAmY9fT8z1AZfOVyIfCuratqMtarkZisIRb7vnFljo9xGoCcXTb9FpK4H73zS=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "node-4225656789": {
+  "city": "jeddah",
+  "kind": "restaurant",
+  "ours_name": "shakura fish restaurant",
+  "query": "area search",
+  "score": 0.64,
+  "km": 0.25,
+  "google": {
+   "kind": "restaurant",
+   "name": "Saedi Fish Restaurant",
+   "place_id": "ChIJjc2BsGLFwxUR8OctnGtwyr8",
+   "data_id": "0x15c3c562b081cd8d:0xbfca706b9c2de7f0",
+   "latlng": [
+    21.517930399999997,
+    39.1536494
+   ],
+   "rating": 3.8,
+   "reviews": 10669,
+   "price": null,
+   "type": "Seafood restaurant",
+   "address": "2128 Al Kurnaysh Br Rd, Al-Hamra'a, 7281, Jeddah 23212",
+   "hours": {
+    "thursday": "1 PM–2 AM",
+    "friday": "1 PM–2 AM",
+    "saturday": "1 PM–2 AM",
+    "sunday": "1 PM–2 AM",
+    "monday": "1 PM–2 AM",
+    "tuesday": "1 PM–2 AM",
+    "wednesday": "1 PM–2 AM"
+   },
+   "open_state": "Closed · Opens 1 PM",
+   "website": null,
+   "phone": "055 503 6346",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcvTXerHXxf5_mtUEhCUK9sO84vs2jzO33Bfc8U_KqwMrYHZw1A7GZSg7TKGkX3AxMZ-BHS0DxdkYxppMIQ29arIaPNvTImq9Dj4mpXt4LzrnLAU9MZ8xPqZOSrdKg0BElf33u3mA=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "node-3633015025": {
+  "city": "jeddah",
+  "kind": "restaurant",
+  "ours_name": "Spears",
+  "query": "area search",
+  "score": 1.0,
+  "km": 0.08,
+  "google": {
+   "kind": "restaurant",
+   "name": "Spears Restaurant",
+   "place_id": "ChIJOQNz7ofPwxURpz0hgBpRoSQ",
+   "data_id": "0x15c3cf87ee730339:0x24a1511a80213da7",
+   "latlng": [
+    21.51607,
+    39.155115599999995
+   ],
+   "rating": 4.1,
+   "reviews": 620,
+   "price": null,
+   "type": "Brazilian restaurant",
+   "address": "Al Kurnaysh Br Rd, Al-Hamra'a, Jeddah 23212",
+   "hours": {
+    "thursday": "6 PM–12 AM",
+    "friday": "1–4 PM, 7 PM–12 AM",
+    "saturday": "Closed",
+    "sunday": "Closed",
+    "monday": "Closed",
+    "tuesday": "Closed",
+    "wednesday": "Closed"
+   },
+   "open_state": "Closed · Opens 6 PM",
+   "website": "https://www.ihg.com/intercontinental/hotels/us/en/jeddah/jedha/hoteldetail/dining",
+   "phone": "012 229 5555",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeClXaclliXt06CQZll9lPAvJEokLeN1n6EX4iHMiQH2XVxvzCpXsx6gF6XvjAQJWDr_T1Vs06z35FJOexsW-JIokVR3Pw8d1IJuoBAROd1Gh0PCfBDqOA2i0OgPOEzm2SVMv8x=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "node-3051809243": {
+  "city": "jeddah",
+  "kind": "restaurant",
+  "ours_name": "Sakura",
+  "query": "area search",
+  "score": 0.95,
+  "km": 0.05,
+  "google": {
+   "kind": "restaurant",
+   "name": "Sakura Japanese Restaurant",
+   "place_id": "ChIJg-2NTADPwxURxhfLE_Kmrbc",
+   "data_id": "0x15c3cf004c8ded83:0xb7ada6f213cb17c6",
+   "latlng": [
+    21.5167003,
+    39.155678
+   ],
+   "rating": 4.6,
+   "reviews": 170,
+   "price": null,
+   "type": "Japanese restaurant",
+   "address": "P.O.Box, 10924 Al Mansourah, Al-Hamra'a, Jeddah 21443",
+   "hours": {
+    "thursday": "1–11:30 PM",
+    "friday": "1–11:30 PM",
+    "saturday": "1–11:30 PM",
+    "sunday": "1–4 PM, 7–11:30 PM",
+    "monday": "1–4 PM, 7–11:30 PM",
+    "tuesday": "1–4 PM, 7–11:30 PM",
+    "wednesday": "1–4 PM, 7–11:30 PM"
+   },
+   "open_state": "Closed · Opens 1 PM",
+   "website": null,
+   "phone": "055 289 3752",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdB6-QWWmQYICG1Hz854h8un8vjhaNaOfquAJACCPxquesf-JwP8FHr4sll7WsuorWF75HoCEZ4efX0LV_FzmIBIkQ3lgaB5PDBxdjxM0MKOk8GZsXORcyxZByCAIfbvvmbuEQM5JnjDoJD=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "node-3051815253": {
+  "city": "jeddah",
+  "kind": "restaurant",
+  "ours_name": "Brasa de Brazil",
+  "query": "area search",
+  "score": 1.0,
+  "km": 0.0,
+  "google": {
+   "kind": "restaurant",
+   "name": "Brasa de Brazil Jeddah",
+   "place_id": "ChIJZfD4_5HPwxURuEXXtQg2C0Y",
+   "data_id": "0x15c3cf91fff8f065:0x460b3608b5d745b8",
+   "latlng": [
+    21.519319,
+    39.164575899999996
+   ],
+   "rating": 4.3,
+   "reviews": 9661,
+   "price": null,
+   "type": "Brazilian restaurant",
+   "address": "Al-Hamra'a, شارع الأندلس، حي, Jeddah",
+   "hours": {
+    "thursday": "12 PM–1 AM",
+    "friday": "12 PM–1 AM",
+    "saturday": "12 PM–12 AM",
+    "sunday": "12 PM–12 AM",
+    "monday": "12 PM–12 AM",
+    "tuesday": "12 PM–12 AM",
+    "wednesday": "12 PM–12 AM"
+   },
+   "open_state": "Closed · Opens 12 PM",
+   "website": "https://www.brasadebrazil.com/OneLink/",
+   "phone": "056 043 2730",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfDElwp1l_RWHOea11DUShke-N9xunM0V5aJvXarRR0A2u5jDvJWXybSfDAMqR2sqimYCmXTzYONBMdbPGQo_ANHdRjKynGFe53Leqz9ip_hLZOjVTXPheilAqAB7Q6oR1BDF_S=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "node-10596350818": {
+  "city": "jeddah",
+  "kind": "restaurant",
+  "ours_name": "The Waterfront Kitchen",
+  "query": "area search",
+  "score": 1.0,
+  "km": 0.04,
+  "google": {
+   "kind": "restaurant",
+   "name": "The Waterfront Kitchen",
+   "place_id": "ChIJMyE4exLbwxUR3GtpLAERNRM",
+   "data_id": "0x15c3db127b382133:0x133511012c696bdc",
+   "latlng": [
+    21.6227073,
+    39.108001699999996
+   ],
+   "rating": 4.9,
+   "reviews": 1301,
+   "price": null,
+   "type": "Buffet restaurant",
+   "address": "3rd Floor, Ash Shati, Corniche Road, Jeddah",
+   "hours": {
+    "thursday": "7–11:30 AM, 1–4 PM",
+    "friday": "7–11:30 AM, 1–4 PM",
+    "saturday": "7–11:30 AM, 1–4 PM",
+    "sunday": "7–11:30 AM, 1–4 PM",
+    "monday": "7–11:30 AM, 1–4 PM",
+    "tuesday": "7–11:30 AM, 1–4 PM",
+    "wednesday": "7–11:30 AM, 1–4 PM"
+   },
+   "open_state": "Closed · Opens 7 AM",
+   "website": "https://www.thewaterfrontkitchen.com/",
+   "phone": "800 440 8888",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdGJuHknlK38RLFlNs_sO13wOkCCBpJcpfk1vqrU-QuI2vYEYbgNRxezZXeU8Iyzotv5_RI6dhNpJ-e0UiXlPAoSLRxT1mgNVotyYPTAuYdDixBUiWDDj_t-TJPpFMzsvKyt_IIAg=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "node-3794547257": {
+  "city": "jeddah",
+  "kind": "restaurant",
+  "ours_name": "Sushi Yoshi",
+  "query": "area search",
+  "score": 1.0,
+  "km": 0.01,
+  "google": {
+   "kind": "restaurant",
+   "name": "Sushi Yoshi",
+   "place_id": "ChIJv9s8BrbbwxURHJfAvM5JGug",
+   "data_id": "0x15c3dbb6063cdbbf:0xe81a49cebcc0971c",
+   "latlng": [
+    21.6153968,
+    39.108121
+   ],
+   "rating": 4.3,
+   "reviews": 168,
+   "price": null,
+   "type": "Sushi restaurant",
+   "address": "Corniche, Jeddah 23512",
+   "hours": {
+    "thursday": "1 PM–1 AM",
+    "friday": "1 PM–1 AM",
+    "saturday": "1 PM–12 AM",
+    "sunday": "1 PM–12 AM",
+    "monday": "1 PM–12 AM",
+    "tuesday": "1 PM–12 AM",
+    "wednesday": "1 PM–12 AM"
+   },
+   "open_state": "Closed · Opens 1 PM",
+   "website": null,
+   "phone": "9200 08506",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeAMiPk8KBlX04LZPlBo8wBXTkNh3ZwtFe4iaduY3SVQqJKORmX9P6mKGsxNY7zP9oBcBRY99dCYZpOBIaCyUJvTloYj9kXWqXnHSU896N1gW7b7i8_Z0_L1-jWUYZbAXckZbqoYg=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "node-5468607323": {
+  "city": "jeddah",
+  "kind": "cafe",
+  "ours_name": "SARA",
+  "query": "area search",
+  "score": 1.0,
+  "km": 0.01,
+  "google": {
+   "kind": "restaurant",
+   "name": "Sara Cafe",
+   "place_id": "ChIJNy0S0FnawxURDs-kKS1iGP8",
+   "data_id": "0x15c3da59d0122d37:0xff18622d29a4cf0e",
+   "latlng": [
+    21.598483899999998,
+    39.1237681
+   ],
+   "rating": 4.3,
+   "reviews": 1632,
+   "price": null,
+   "type": "Coffee shop",
+   "address": "Al Batarji Branch, Al Zahra, Jeddah 21512",
+   "hours": {
+    "thursday": "7 AM–11 PM",
+    "friday": "7 AM–11 PM",
+    "saturday": "7 AM–11 PM",
+    "sunday": "7 AM–11 PM",
+    "monday": "7 AM–11 PM",
+    "tuesday": "7 AM–11 PM",
+    "wednesday": "7 AM–11 PM"
+   },
+   "open_state": "Closed · Opens 7 AM",
+   "website": "https://www.instagram.com/saracafesa?igsh=NHllOXA3aTM2dDgy",
+   "phone": "056 462 0992",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc800J4k7pKD-DwhIKaX1qHpKxREjcbD79UIZ4OyAS8A2QHMhTG723yANXZ24IAqHxVLyklvRD3sRM0hzogvlc1Goc_9qJvlOgCA62hj-l1mi58Dex3CJZZRaZ8bXU_6GkogjFM=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "node-12050622471": {
+  "city": "jeddah",
+  "kind": "cafe",
+  "ours_name": "كيمس",
+  "query": "area search",
+  "score": 1.0,
+  "km": 0.0,
+  "google": {
+   "kind": "restaurant",
+   "name": "كيمس",
+   "place_id": "ChIJtz3CxUvbwxURzM-BWTs5Tw0",
+   "data_id": "0x15c3db4bc5c23db7:0xd4f393b5981cfcc",
+   "latlng": [
+    21.6043254,
+    39.1074463
+   ],
+   "rating": 4.2,
+   "reviews": 2027,
+   "price": null,
+   "type": "Cafe",
+   "address": "J444+4V, Al Kurnaysh Br Rd, Ash Shati, Jeddah 23511",
+   "hours": {
+    "thursday": "Open 24 hours",
+    "friday": "Open 24 hours",
+    "saturday": "Open 24 hours",
+    "sunday": "Open 24 hours",
+    "monday": "Open 24 hours",
+    "tuesday": "Open 24 hours",
+    "wednesday": "Open 24 hours"
+   },
+   "open_state": "Open 24 hours",
+   "website": null,
+   "phone": "054 407 8266",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdaRoBdT99Xoc9LGnjdh9vLnLGrs_2_8-3UpTJJ0ga-O15y1jj75Ir_n9bYbH6zOC1z8kZDYt7-FtmmgV4QrfoHPJdrrK_4xZz7n-sNLfmKp0yEF_ANS7KFsiyZhN0rKFmRlzp-Fw=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "node-13760359501": {
+  "city": "jeddah",
+  "kind": "restaurant",
+  "ours_name": "Lazy Cat",
+  "query": "area search",
+  "score": 1.0,
+  "km": 0.02,
+  "google": {
+   "kind": "restaurant",
+   "name": "Lazy Cat Jeddah",
+   "place_id": "ChIJHW4cts_bwxURMtDXfyQ88_c",
+   "data_id": "0x15c3dbcfb61c6e1d:0xf7f33c247fd7d032",
+   "latlng": [
+    21.5729312,
+    39.1482974
+   ],
+   "rating": 4.6,
+   "reviews": 7008,
+   "price": null,
+   "type": "Breakfast restaurant",
+   "address": "21, 5729506,39.1483245, Abdul Maqsud Khojah. Al Rawdah, Jeddah",
+   "hours": {
+    "thursday": "7 AM–4 PM",
+    "friday": "7 AM–4 PM",
+    "saturday": "7 AM–4 PM",
+    "sunday": "7 AM–4 PM",
+    "monday": "7 AM–4 PM",
+    "tuesday": "7 AM–4 PM",
+    "wednesday": "7 AM–4 PM"
+   },
+   "open_state": "Closed · Opens 7 AM",
+   "website": "https://www.eatlazycat.com/en-sa/home",
+   "phone": "053 505 5201",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf7suzR1dnIa2JFScji1zKlExU0ImqBTVzNDmbuDaYNYIWiN1fD6OAK2Jti3w128bm-24G0gGity1BtnJE8LjNY4DziSKs3z5m2ZTqdTLHe0efPCZVly5IMake1v5eXg8eSHSMB9ccPEaQC=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
+ },
+ "node-13500782757": {
+  "city": "jeddah",
+  "kind": "cafe",
+  "ours_name": "Enjoy",
+  "query": "area search",
+  "score": 0.95,
+  "km": 0.02,
+  "google": {
+   "kind": "restaurant",
+   "name": "Enjoy cafe | Al-Rawda",
+   "place_id": "ChIJTwTDSgDRwxURAVwtj_b_U48",
+   "data_id": "0x15c3d1004ac3044f:0x8f53fff68f2d5c01",
+   "latlng": [
+    21.5751736,
+    39.1575683
+   ],
+   "rating": 4.7,
+   "reviews": 127,
+   "price": null,
+   "type": "Coffee shop",
+   "address": "Ar Rawdah, Jeddah 23434",
+   "hours": {
+    "thursday": "6 AM–4 AM",
+    "friday": "6 AM–4 AM",
+    "saturday": "6 AM–4 AM",
+    "sunday": "6 AM–4 AM",
+    "monday": "6 AM–4 AM",
+    "tuesday": "6 AM–4 AM",
+    "wednesday": "6 AM–4 AM"
+   },
+   "open_state": "Closed · Opens 6 AM",
+   "website": null,
+   "phone": "056 749 5196",
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdE2L9rgfjqnBoSvSzYie-qWtfFEQZdoHU53sdu92IvEUL32_isaRx5onzeOoR4cNL2REVcuLVWu_Mj0BfcoT-rxUwB2Sa7ChrqHql79KvaVuNtJSi-3K3HiDiC1ZKNHZEzHItFU_QT_MBO=w1000-h1000-c-n",
+   "permanently_closed": false
+  }
  }
 }
