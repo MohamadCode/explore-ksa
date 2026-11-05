@@ -23,7 +23,7 @@ import urllib.request
 from agent import llm
 
 TIMEOUT = 6.0
-MAX_TOKENS = 320
+MAX_TOKENS = 220
 REF = re.compile(r"\[\[(P\d{1,2})\]\]")
 DIGITS = str.maketrans("٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹", "01234567890123456789")
 NUMBER = re.compile(r"\d[\d,٬]*(?:\.\d+)?")
@@ -36,11 +36,15 @@ Rules (a program checks your text and throws it away if you break one):
   that is not in it. Never mention a place that is not in the JSON.
 - Write every place as its reference in double brackets, for example [[P3]]. Never write a place's name.
 - Copy numbers exactly as they appear in the JSON (costs in SAR/ريال). Do not compute new numbers.
-- 3 to 5 short sentences, no lists, no headings, no emojis, no markdown.
+- At most 3 short sentences (about 60 words), no lists, no headings, no emojis, no markdown.
+- No praise or descriptions that are not in the JSON: no "famous", "luxurious", "stunning", "delicious",
+  "best"… Describe a place only with its "type" or its "why" text.
 - Language: {lang}. Arabic = clear, friendly Modern Standard Arabic a Saudi reader finds natural.
-- Mention how the first day starts (one or two places), the hotel if there is one, and the total cost
-  against the budget when a budget is given. If "feasible" is false, say plainly that the budget is not
-  enough and give "suggested_budget". You may use one "why" text to say why a stop fits the request.
+- For a plan: say how the first day starts (one or two places), the hotel if there is one, and the total
+  cost against the budget when a budget is given. If "feasible" is false, say plainly that the budget is
+  not enough and give "suggested_budget_sar". You may use one "why" text to say why a stop fits.
+- For "suggestions": name two or three of them and why they fit. They are NOT a schedule: no times, no
+  order of visit. End by saying they can be turned into a full costed day.
 """
 
 
