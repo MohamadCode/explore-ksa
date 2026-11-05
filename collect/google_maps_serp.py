@@ -173,7 +173,7 @@ def score(names: list, theirs: str) -> float:
 def review() -> dict:
     f = SEED / "google_maps_review.json"
     r = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
-    return {k: r.get(k, {}) for k in ("reject", "same", "skip", "names")}
+    return {k: r.get(k, {}) for k in ("reject", "same", "skip", "names", "reject_fill")}
 
 
 def compare(ours: list[dict], google: list[dict], city: dict, used: set) -> dict:
@@ -568,7 +568,7 @@ def merge_fill() -> int:
     enrich = json.loads(ENRICH.read_text(encoding="utf-8")) if ENRICH.exists() else {}
     n = 0
     for sid, v in json.loads(FILL.read_text(encoding="utf-8")).items():
-        if not v.get("google") or sid in rv["reject"] or v["google"]["place_id"] in rv["skip"]:
+        if not v.get("google") or sid in rv["reject_fill"] or v["google"]["place_id"] in rv["skip"]:
             continue
         if sid in enrich and enrich[sid].get("from") != "fill":
             continue

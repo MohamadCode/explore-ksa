@@ -108,6 +108,16 @@ Jeddah's restaurants, cafés and hotels come from OpenStreetMap, so they were co
 including one matched by hand (OSM's "Speciality coffee Talent" is Google's "Talent Cafe", 4 m apart). Two
 automatic matches were rejected (The Waterfront Kitchen vs. the waterfront harbour, Juffreys vs. Overdose).
 
+### Photos for places still without one (120 searches)
+
+`python -m collect.google_maps_serp --fill attractions|hotels|jeddah-food` searched each attraction and hotel
+that still had no photo by its own name near its own pin (one search each), and Jeddah's restaurants and cafés
+by area. A result is used only when the names agree and it is within 3 km (attractions), 1 km (hotels) or
+300 m (restaurants); only its photo, rating and hours are taken, never its pin. 9 wrong results were rejected
+by hand (`reject_fill` in `data/seed/google_maps_review.json`), for example a physiotherapy centre called
+"Sahab" and a bird market for Qatif's Thursday market. Attractions without a photo went from 54 to 15,
+hotels from 49 to 22. Chains (Al Baik, Kudu, Al Romansiah and others) are left without a branch photo on purpose.
+
 ## Still open
 
 - 45 Abha/Taif places and one Dammam museum rest on a single source (the official Visit Saudi pin), because

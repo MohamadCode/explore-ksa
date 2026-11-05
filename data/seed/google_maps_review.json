@@ -1,5 +1,5 @@
 {
- "_how": "A person's decisions on the Google Maps comparison (data/raw/google_maps_<city>.json, from collect.google_maps_serp). 'reject' = an automatic match that is wrong (our id -> why). 'same' = one of our places that Google lists under another name (our id -> Google place_id, why). 'skip' = a Google place that must not be added (place_id -> why). 'names' = a corrected name for a Google place (place_id -> {name, name_ar}). Pin corrections go in location_overrides.json as usual.",
+ "_how": "A person's decisions on the Google Maps comparison (data/raw/google_maps_<city>.json, from collect.google_maps_serp). 'reject' = an automatic match that is wrong (our id -> why). 'same' = one of our places that Google lists under another name (our id -> Google place_id, why). 'skip' = a Google place that must not be added (place_id -> why). 'names' = a corrected name for a Google place (place_id -> {name, name_ar}). 'reject_fill' = a wrong match from the photo search (collect.google_maps_serp --fill), our id -> why. Pin corrections go in location_overrides.json as usual.",
  "reject": {
   "abha-r12": "Google's 'Fog Walkway' is the walkway, not Fog Coffee (1.4 km apart)",
   "taif-r12": "'Meshraq Restaurant' is a different restaurant from Meteora; the names only share letters",
@@ -9,13 +9,7 @@
   "ruh-tahlia": "'Cafe Bateel - Tahlia Street' is a café on the street, not the street",
   "makkah-r01": "Al Baraka Restaurant is a different restaurant near our Al Baik pin",
   "node-10596350818": "'Jeddah Waterfront Harbor' is the harbour, not The Waterfront Kitchen restaurant",
-  "node-12242157806": "Juffreys (جوفريز) and Overdose (اوفردوز) are different cafés",
-  "dmm-qatif-market": "Photo search: Google's 'Qatif Bird Market' is a different market",
-  "abh-sammaa": "Photo search: not sure the Soudah pass viewpoint (2.4 km away) is Aqabat Al-Sammaa; left without a photo",
-  "tif-earus-museum": "Photo search: 'Asalat Almadhi museum' is a different museum",
-  "node-13500739206": "Photo search: the match is the hotel's spa listing, so its photo may not show the hotel",
-  "abha-h06": "Photo search: 'Sahab Physiotherapy Centre' is not the hotel",
-  "abha-h07": "Photo search: 'Rafan serviced apartments' is a different property"
+  "node-12242157806": "Juffreys (جوفريز) and Overdose (اوفردوز) are different cafés"
  },
  "same": {
   "abha-h04": {
@@ -77,5 +71,16 @@
    "name_ar": "هيمي كافيه ومحمصة",
    "why": "Google's title mixes the branch note into the name"
   }
+ },
+ "reject_fill": {
+  "dmm-qatif-market": "Google's 'Qatif Bird Market' is a different market",
+  "abh-sammaa": "not sure the Soudah pass viewpoint (2.4 km away) is Aqabat Al-Sammaa; left without a photo",
+  "tif-earus-museum": "'Asalat Almadhi museum' is a different museum",
+  "node-13500739206": "the match is the hotel's spa listing, so its photo may not show the hotel",
+  "abha-h06": "'Sahab Physiotherapy Centre' is not the hotel",
+  "abha-h07": "'Rafan serviced apartments' is a different property",
+  "node-7273939888": "'House Of Indonesia' is a different restaurant from Wong Solo",
+  "node-6937699686": "'Sobia.Bar' is not Bufia al Badid",
+  "node-4225656789": "'Saedi Fish Restaurant' is not Shakura"
  }
 }
