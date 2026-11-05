@@ -7,7 +7,9 @@
   "taif-h06": "'Vender Hotel' is not Lavender Hotel (570 m apart, different names)",
   "ruh-bujairi": "Al Bujairi Heritage Park is the park next to the terrace, not the terrace itself; its rating is for the park",
   "ruh-tahlia": "'Cafe Bateel - Tahlia Street' is a café on the street, not the street",
-  "makkah-r01": "Al Baraka Restaurant is a different restaurant near our Al Baik pin"
+  "makkah-r01": "Al Baraka Restaurant is a different restaurant near our Al Baik pin",
+  "node-10596350818": "'Jeddah Waterfront Harbor' is the harbour, not The Waterfront Kitchen restaurant",
+  "node-12242157806": "Juffreys (جوفريز) and Overdose (اوفردوز) are different cafés"
  },
  "same": {
   "abha-h04": {
@@ -33,6 +35,10 @@
   "dammam-h04": {
    "place_id": "ChIJAR54bs37ST4RDJYZsqqoNVA",
    "why": "Braira Al Dammam Hotel, same name, inside Dammam; restores a hotel removed because OpenStreetMap did not have it"
+  },
+  "node-13809596948": {
+   "place_id": "ChIJtaHDOwDPwxUR1fARxl1MkLE",
+   "why": "'Speciality coffee Talent' in OSM is Google's 'Talent Cafe', 4 m apart"
   }
  },
  "skip": {
@@ -55,6 +61,15 @@
    "name": "Holidays Restaurant",
    "name_ar": null,
    "why": "Google's title is the name plus advertising ('best Indian food in Dammam'); no Arabic name given"
+  },
+  "ChIJF4_QGzfbwxUR8MgpbrNoOm0": {
+   "name_ar": null,
+   "why": "Google's English and Arabic titles name different restaurants (Layali Aliraq / Samad); only the English one is kept"
+  },
+  "ChIJVVVVVTjAvRURSsSZ1m8Ne1A": {
+   "name": "Hemi Cafe & Roastery",
+   "name_ar": "هيمي كافيه ومحمصة",
+   "why": "Google's title mixes the branch note into the name"
   }
  }
 }
