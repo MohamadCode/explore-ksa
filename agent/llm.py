@@ -68,8 +68,14 @@ TOOL = {
 }
 
 
+def api_key() -> str:
+    """The key as pasted into Vercel/.env, without the stray spaces, line breaks or quotes copy-paste adds
+    (a trailing newline made every call fail with 'Invalid header value')."""
+    return (os.environ.get("ANTHROPIC_API_KEY") or "").strip().strip('"').strip("'").strip()
+
+
 def available() -> bool:
-    return bool(os.environ.get("ANTHROPIC_API_KEY"))
+    return bool(api_key())
 
 
 def llm_parse(text: str, default_city: str = DEFAULT_CITY, timeout: float = 6.0) -> Intent:
@@ -82,7 +88,7 @@ def llm_parse(text: str, default_city: str = DEFAULT_CITY, timeout: float = 6.0)
         "messages": [{"role": "user", "content": text}],
     }
     req = urllib.request.Request(API_URL, data=json.dumps(body).encode(), method="POST", headers={
-        "x-api-key": os.environ["ANTHROPIC_API_KEY"],
+        "x-api-key": api_key(),
         "anthropic-version": "2023-06-01",
         "content-type": "application/json",
     })
