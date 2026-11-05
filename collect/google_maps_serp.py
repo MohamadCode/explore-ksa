@@ -494,6 +494,43 @@ def fill_targets(what: str) -> list[dict]:
     raise SystemExit(f"unknown --fill {what}")
 
 
+def fill_area(slug: str, pages: int = 2) -> dict:
+    """Jeddah's OpenStreetMap restaurants and cafés: search restaurants and cafés around each area's centre and
+    match the results to our places nearby (same name, within 300 m). Cheaper than one search per place."""
+    load_env()
+    areas = json.loads((SEED / slug / "areas.json").read_text(encoding="utf-8"))
+    targets = [x for x in site_rows() if x["city"] == slug and x["kind"] in ("restaurant", "cafe")
+               and not x.get("photo_url") and not is_chain(x)]
+    cache, used, found = _cache(), [], []
+    for a in areas:
+        for what in ("restaurants", "cafes"):
+            for page in range(pages):
+                data = fetch({"engine": "google_maps", "type": "search", "q": f"{what} near {a['name_en']}, Jeddah",
+                              "ll": f"@{a['center'][0]},{a['center'][1]},15z", "hl": "en", "gl": "sa",
+                              "start": page * 20}, cache, used)
+                found += [norm(r, "restaurant") for r in data.get("local_results") or []]
+                if len(data.get("local_results") or []) < 20:
+                    break
+    done = json.loads(FILL.read_text(encoding="utf-8")) if FILL.exists() else {}
+    hits = 0
+    for x in targets:
+        best = None
+        for g in found:
+            if not g["latlng"] or not g["latlng"][0] or not g.get("thumbnail"):
+                continue
+            km = haversine_km([x["lat"], x["lng"]], g["latlng"])
+            s = score([x.get("name"), x.get("name_ar")], g["name"] or "")
+            if s >= 0.6 and km <= FILL_KM["restaurant"] and (not best or s > best[0]):
+                best = (s, km, g)
+        if best:
+            hits += 1
+            done[x["sid"]] = {"city": slug, "kind": x["kind"], "ours_name": x.get("name_ar") or x.get("name"),
+                              "query": "area search", "score": best[0], "km": round(best[1], 2), "google": best[2]}
+    FILL.write_text(json.dumps(done, ensure_ascii=False, indent=1), encoding="utf-8")
+    return {"searches_used_now": len(used), "results": len({g["place_id"] for g in found}), "targets": len(targets),
+            "with_photo_now": hits}
+
+
 def fill(what: str) -> dict:
     """One Google Maps search per place, by its own name near its own pin. Only photo, rating and hours are
     taken: the pin stays ours, because a single-name search is weaker evidence than the city-wide match."""
@@ -543,7 +580,7 @@ def merge_fill() -> int:
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--city")
-    ap.add_argument("--fill", choices=["attractions", "hotels"], help="one name search per place still without a photo")
+    ap.add_argument("--fill", choices=["attractions", "hotels", "jeddah-food"], help="search for places still without a photo")
     ap.add_argument("--merge-fill", action="store_true", help="add accepted fill results to the site data (no searches)")
     ap.add_argument("--test", action="store_true", help="1 page of restaurants, cafes and hotels (3 searches)")
     ap.add_argument("--pages", type=int, default=1)
@@ -554,7 +591,7 @@ if __name__ == "__main__":
     a = ap.parse_args()
     OFFLINE = a.offline
     if a.fill:
-        raise SystemExit(print(a.fill, fill(a.fill)))
+        raise SystemExit(print(a.fill, fill_area("jeddah") if a.fill == "jeddah-food" else fill(a.fill)))
     if a.merge_fill:
         raise SystemExit(print("merged", merge_fill()))
     if a.export:

@@ -10,6 +10,77 @@
   "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcluDbWvhrbksM0iNLNhzWDW2PNtA9O3qTXB2jADY8TgoNOX7tZ0ALdPoGNqF9fffMHVEJvrQaVF2ypWX6gtcCeYdzyjR6gfCRLLktpx8nATGtJrkO6DHIcu-_i9GzjK_38XiWk=w1000-h1000-c-n",
   "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJBWMtMWNV4xURoV8xJXKv9oM"
  },
+ "abh-aryash": {
+  "city": "abha",
+  "from": "fill",
+  "place_id": "ChIJOVHWSACr_BUR8jlR63WPkzE",
+  "rating": 3.2,
+  "rating_count": 1401,
+  "hours": "Daily 4 PM–2 AM",
+  "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdufyucZoPr2gYhYXLOVtP2H7X38EuZth51qMcBPEuQKLqNmJBwkJ9QTv1LEljNj-yjTn1WOhjah7s-TL2p0C6eNcypI3hEd17CK4PA7gOOSx2kt7tjKU6DmJYfGngMfjqcStcEOFGhRWlE=w1000-h1000-c-n",
+  "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJOVHWSACr_BUR8jlR63WPkzE"
+ },
+ "abh-khamis-boulevard": {
+  "city": "abha",
+  "from": "fill",
+  "place_id": "ChIJty3wfptZ-xUREtu7Z5ZJsu4",
+  "rating": 4.2,
+  "rating_count": 2689,
+  "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeke_adYr5e2HoCc6Z4YaESltfgWKBBnreLeLRtxjunRFjJH7AlDouiA6potPR4GNk3s0c2MTe8b74MtV4uT5PxFG7chtWHfSjCD3aL25dGLXEKiq8dnrpYYhP2N5mG_zk0DmfY=w1000-h1000-c-n",
+  "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJty3wfptZ-xUREtu7Z5ZJsu4"
+ },
+ "abh-muftaha": {
+  "city": "abha",
+  "from": "fill",
+  "place_id": "ChIJAx9Q-4pT4xURKt9wUaSMsx0",
+  "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdgrlJ7fPpaf35fghAJpm7lx3UxveA6YDKTVRjqzlTIx-iGQRy9ASEhJK-5rKjn5SUDNNODtDhnX8PSQ5xW-whdJhXMBApmmH-oQfQqKmxRRfxfRJO7mBlofVOwtyjcssfZiE33=w1000-h1000-c-n",
+  "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJAx9Q-4pT4xURKt9wUaSMsx0"
+ },
+ "abh-mushait-palaces": {
+  "city": "abha",
+  "from": "fill",
+  "place_id": "ChIJU8pma3BZ-xURlF2BDX58k60",
+  "rating": 4.4,
+  "rating_count": 334,
+  "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf2l8h8E2QkinzILe9TFH1jR2_bDMP4ipbpzcAyg5uJE3c6pPm88sq21hArKDCGgKGrK0uTh3dgrMEg1hLsc6PuCF4aNg03wXLjyYTbeMA7XJsMjvyx2MkzwjB90K9Nc2CW_dB_=w1000-h1000-c-n",
+  "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJU8pma3BZ-xURlF2BDX58k60"
+ },
+ "abh-qatt-museum": {
+  "city": "abha",
+  "from": "fill",
+  "place_id": "ChIJN2-PwlFT4xURBhMAfbHfIFo",
+  "rating": 4.5,
+  "rating_count": 780,
+  "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfOkGP-0OoX7JgNDBw8okRvaGWA01ZJPRtWsM6DAnou2sBuT9So_k1v47kZHQA9PecYuPGM6vwB7Ys58VBX0m-SIJL9_TAD9y-rTH7udEUjKaQcCK22P_EnOoFbwLYeGKu86mIkhg=w1000-h1000-c-n",
+  "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJN2-PwlFT4xURBhMAfbHfIFo"
+ },
+ "abh-raqdi-museum": {
+  "city": "abha",
+  "from": "fill",
+  "place_id": "ChIJA3jORYRT4xURMKmVWzCPMTA",
+  "rating": 4.2,
+  "rating_count": 546,
+  "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfP1lkwi3L_X3X_8_9lMbkal-0GKS3S5RlWW8lywNsL7OxpH8sQlzWGg8d1tgLNdm7I8idgSXPE41jffe8Zm4FK6QJx7nMlcy5ZnZNqV5G4mQKVmRHTwaIJYfbvgTGpiV62QrCt=w1000-h1000-c-n",
+  "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJA3jORYRT4xURMKmVWzCPMTA"
+ },
+ "abh-rashid-mall": {
+  "city": "abha",
+  "from": "fill",
+  "place_id": "ChIJAwLBBab1-xURMMAh3ZmQSi4",
+  "rating": 4.3,
+  "rating_count": 13088,
+  "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfUKuimj0j9SHnxlOMndJXXs_4hwtGIAF7wiyeyELPVg54I4vkZQyy_XGH6fDOn6jCzRuqq9ioQchIakvU-verMeUWt_OeN-xZVVw_UGfQuhRyPyLnrWYnaBZW1SOQEUXqWEoKhC50hvQvD=w1000-h1000-c-n",
+  "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJAwLBBab1-xURMMAh3ZmQSi4"
+ },
+ "abh-rijal-center": {
+  "city": "abha",
+  "from": "fill",
+  "place_id": "ChIJOUDoawBd4xUR-TDfwYUgR8o",
+  "rating": 4.7,
+  "rating_count": 6,
+  "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfHZ6P_kDA-2WTnGJmZw6qBDq8hDK6FW1V2KPPq4LcjEohWKrVJ-PxiFYHOU6gZnjC0VDnE0RcTNFJVM2djqy5irok24RKpN9uG7ek6tpcBmTwHzbqRqbyD1-_D_Vo7dw6XhSbPxXXj-j8=w1000-h1000-c-n",
+  "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJOUDoawBd4xUR-TDfwYUgR8o"
+ },
  "abha-g00805385": {
   "city": "abha",
   "place_id": "ChIJtf7i8xNV4xURKs038R0MtL8",
@@ -665,6 +736,24 @@
   "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfv3ZFgirGZQtRwcu-0fbSDagAyonZXjMc60uqxweS86wvoV0Sb3wQM2l9hpn9a8Tbo--8QZBNXD_R-dZ-1bPUS0hquO8Q6rgy4Bqq2R6OwmxsH-jiw7CaGJaszx0euxNavukNsU_3hAAk=w1000-h1000-c-n",
   "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJY74OfwBV4xURBZq-vBdGG-8"
  },
+ "abha-h02": {
+  "city": "abha",
+  "from": "fill",
+  "place_id": "ChIJFzvtBX5b-xUR9cXXzL8ZNRM",
+  "rating": 4.5,
+  "rating_count": 776,
+  "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeXx7on4PwhB6JejJFFDTLG5ISptGz4L4xKhay-uM1nXKqjn_wEdGbJNUG52GYiSp5wL8DBVIc8IQCjB_tYIxxODmAi42juiWRAXMotABicnP3Tx5-ynYKRTq4ZCoB6C-VpwFC66-SMV4vs=w1000-h1000-c-n",
+  "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJFzvtBX5b-xUR9cXXzL8ZNRM"
+ },
+ "abha-h03": {
+  "city": "abha",
+  "from": "fill",
+  "place_id": "ChIJddoowolU4xUR3iNVr0mS0mw",
+  "rating": 3.9,
+  "rating_count": 6343,
+  "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc26BllaXSB7BUH5tReL8g__vZNCvnD-hc9dIEHitIp1DVvIvk_n1dpeggTbndvkPHxJIgoq1A1iCWXZG6YLpDfuGQJ741_CSFHfh4uIGpyPuxU7bd-cQi4xIYBSscgwSfObQLOqw=w1000-h1000-c-n",
+  "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJddoowolU4xUR3iNVr0mS0mw"
+ },
  "abha-h04": {
   "city": "abha",
   "lat": 18.2237033,
@@ -761,6 +850,31 @@
   "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc3m1TbQoW2c_0gEoime2Fwoe2zCjzytT332J1D5mRJMR409KUxEyIXbZY3IMggEXMMtpAcEe6JSU7KpfOFcUucY-vDcpE9Sn-TleC25n_oA1J_FFdkEVMqPv-xiT8DYrKIwTN_VA=w1000-h1000-c-n",
   "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJEQBSh9xT4xURIvo9Wngaatk"
  },
+ "att-alawi": {
+  "city": "jeddah",
+  "from": "fill",
+  "place_id": "ChIJ5w2oUxrPwxURyIAitLNo0ZM",
+  "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcvyDRgirXIeZVOTv_9xE2WGGxKF_bWE_vxqQKE2HxliXhp8VbscRBPC9scrN8UPOIgFBKC-UgnlhEo0PiVI45UtRhDEKcKBHmwk36JaviH0UBDDtYUoAs7-HszvFsbXl7KPsla=w1000-h1000-c-n",
+  "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJ5w2oUxrPwxURyIAitLNo0ZM"
+ },
+ "att-andalus-mall": {
+  "city": "jeddah",
+  "from": "fill",
+  "place_id": "ChIJ90-182rOwxURYcoNOZ3EX0g",
+  "rating": 4.4,
+  "rating_count": 47997,
+  "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf1-CdhMholsiOUVcGdk66CPbEMknWgQN3wZN9zOgjZ6mYZCRhaXgyapMmJe_9TTDqPW1yYlTDxYfAm_csz8NxHR_uyj-nti5uH7fwVYxapsYKahGmgTj0oYVFd-CG96fZK1kZbMvr1bg8h=w1000-h1000-c-n",
+  "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJ90-182rOwxURYcoNOZ3EX0g"
+ },
+ "att-bab-makkah": {
+  "city": "jeddah",
+  "from": "fill",
+  "place_id": "ChIJiTnErRzPwxURK2sEoKMfvBw",
+  "rating": 4.5,
+  "rating_count": 6241,
+  "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcB7XVvjUtJnO4EArK78E1GPf9GykEr4Y8-HmJr6M9uNgqwGrNaasbkg6QSlS9WiHxseUif4ITkakqjBOf3xegpKUII51KUd7lu5DBbQd7Q3I9KDhmWAAIPkym2FQkJwGrq1WOo-7AQIxH_=w1000-h1000-c-n",
+  "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJiTnErRzPwxURK2sEoKMfvBw"
+ },
  "att-fakieh": {
   "city": "jeddah",
   "lat": 21.5722026,
@@ -771,6 +885,15 @@
   "hours": "Daily 10 AM–11 PM",
   "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcrZSOKGZsC8MiG2Wyz3lhbec0pclruoe-NbM_RxcHUIukCzCjj63gADrZE2POaRiuG-LtOSB6P33QV5RDeExKL_SuCApxvyvGDHpc6YbWiFOgtN2pP2yyOVspD3KhuqjMohGtt3Q=w1000-h1000-c-n",
   "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJVWPZ8CbbwxURB8sRk21l3yU"
+ },
+ "att-flagpole": {
+  "city": "jeddah",
+  "from": "fill",
+  "place_id": "ChIJucqOxrzPwxUROIzb5ZV2B9w",
+  "rating": 4.7,
+  "rating_count": 2730,
+  "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfQIZ7oQw0YJKh_yojP5E-r0Pb8StMY0h1X10OJcCoAL7Vsipl2ahZoJziVzaX_vkgE7Y2-JMjJO3GPcNwVcuonG2dBPf_f-3zPb4ele1GEVRswxBcCAZjEHyXuvJNmpyvZRHgJBw=w1000-h1000-c-n",
+  "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJucqOxrzPwxUROIzb5ZV2B9w"
  },
  "att-fountain": {
   "city": "jeddah",
@@ -783,6 +906,15 @@
   "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdJ7BEZWJ0iRkLrGwwlof-AoefNBQXfV3KnKYxz6nDm7wVQ-WWtSkw54sL0DDCLX0Wch7o01f_wv4Guo3HQbSGRCoQnJ0qLP1I3U2AVZEflsk4fbmM90sPkxTTV7nECm7ceCrsL4A=w1000-h1000-c-n",
   "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJvxXeH-jFwxUREPc1wv14Bzg"
  },
+ "att-mall-arabia": {
+  "city": "jeddah",
+  "from": "fill",
+  "place_id": "ChIJ3VysUVbXwxURO-s5qQyc8bE",
+  "rating": 4.4,
+  "rating_count": 59385,
+  "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfLNQ1RiuKNz1S8ZzzdYRWD-jY1GoZsH3tsgNJ8sEvhISAC4wEXjpRbUwdPUYLv7PxBulbukDCfSBHeRT-ykaOXp6yfIaEMg7LXazq8GIHxpsC6tAbWHXcIsJVeFy55xaqzHNNph_fjg-wI=w1000-h1000-c-n",
+  "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJ3VysUVbXwxURO-s5qQyc8bE"
+ },
  "att-nasseef": {
   "city": "jeddah",
   "lat": 21.4841396,
@@ -794,6 +926,52 @@
   "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdkuuMnEt6oGVs40o4QQzs-mXU3UDxgQcRIqfYApDdaYD8fd50Jod0cI0UB0_K-shwWm51MGVcsf31Qty6ur5PwI30buNerJmvC5Q56NNyP4_m8oTNe_seUMj6moac8_qCpwTqRSg=w1000-h1000-c-n",
   "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJMYSoNxrPwxURB4AP9yosg2k"
  },
+ "att-obhur-beach": {
+  "city": "jeddah",
+  "from": "fill",
+  "place_id": "ChIJO1hTO8JjwRURYHO5nxXD6Bw",
+  "rating": 4.2,
+  "rating_count": 360,
+  "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeRl-p05yqoG-IX-UYSKk2BIaWaIKPfuW3q-IB4rCZ-yDmz0AsIES2Ej8VjWhxwpotpiuN7yCSQxlTmXzb7MdFJk81CK8Cbh55m1QelsvhRzy6d3rg005Db42W1tZPA10dTKSah=w1000-h1000-c-n",
+  "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJO1hTO8JjwRURYHO5nxXD6Bw"
+ },
+ "att-redsea-mall": {
+  "city": "jeddah",
+  "from": "fill",
+  "place_id": "ChIJb42zwjLawxURpcZPYzSM_uc",
+  "rating": 4.5,
+  "rating_count": 75761,
+  "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdEbbBdIjPag5BP01GJxvYcX0ulkDbssQZbRreXhZOC5lYm9QLvhK7VkERcz-kQFEc_gXtA_IFIn9FtYFkYdFs60wUnKCq1FcHXNZ-DbZUD7Oy3BEu0MjQHXZee2c6MSJA2iM7LopZ-arM=w1000-h1000-c-n",
+  "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJb42zwjLawxURpcZPYzSM_uc"
+ },
+ "att-shafii": {
+  "city": "jeddah",
+  "from": "fill",
+  "place_id": "ChIJdbQ68BrPwxURXPbE10urBcQ",
+  "rating": 4.8,
+  "rating_count": 548,
+  "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdOB37bts-FzU4ihXbr7tT8cZMfNfRdaxTlUCYO6D_JgChVbFBAT_Q77a1nMZgjK9-JHpjo0Ribk1wAx4Ys6BEQEu7MkM-l8jnXqUBP3kI6xGIEnc-qhBm9IoyHdRABPP7PxAQdvQ=w1000-h1000-c-n",
+  "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJdbQ68BrPwxURXPbE10urBcQ"
+ },
+ "att-sharbatly": {
+  "city": "jeddah",
+  "from": "fill",
+  "place_id": "ChIJh91MXVbPwxUR2UWznoltIl4",
+  "rating": 4.5,
+  "rating_count": 154,
+  "hours": "Sat Closed · Sun 9 AM–6 PM · Mon 9 AM–6 PM · Tue 9 AM–6 PM · Wed 9 AM–6 PM · Thu 9 AM–6 PM · Fri Closed",
+  "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeOKmfpSNUAd6l7zg6vYQ2qikn1ilVFsc-FyAnGpKMjJxP6D9OdnH-TE2bJ6lSn2fMka1zLnri54rqob3rxLUlkDnS0N_LCEu3oTGk2jQZYz-KBPjdcvbiobiuhJjaBzd1npsnu=w1000-h1000-c-n",
+  "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJh91MXVbPwxUR2UWznoltIl4"
+ },
+ "att-stars-avenue": {
+  "city": "jeddah",
+  "from": "fill",
+  "place_id": "ChIJs8EQ-sHawxURzAsTGS5SLfw",
+  "rating": 4,
+  "rating_count": 11465,
+  "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcq4VSqOkDAfTdIdBqIPgkNIM_At637frjEmjI131j1Op_Ai8pjGx9uHkDdKJ8AcMudLbZo0D3NKzCSuNmZNPIMhpVaaf3-zLxFaZL4MY9-VvkEWCXd0Y5CIfiF_ga4s2Ox2Ye_=w1000-h1000-c-n",
+  "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJs8EQ-sHawxURzAsTGS5SLfw"
+ },
  "att-waterfront": {
   "city": "jeddah",
   "lat": 21.6023186,
@@ -803,6 +981,16 @@
   "rating_count": 339,
   "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcMPWdz3vSsIcS1fYRhA3NnaEkwBK7LobqmaDwDNGNFKeu6HZr3qAwMY35IUhIKU0k0SnDD4hxuuV3ynxG3ahrY3-R-_bTfMSCxlTFFGnJN-aQGXpdDEGJBpqpx7gk6bJ5ecrlNI52ryqg=w1000-h1000-c-n",
   "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJXUv8J0TbwxURKS_x3RvZ37s"
+ },
+ "att-yacht-club": {
+  "city": "jeddah",
+  "from": "fill",
+  "place_id": "ChIJy70mjcHZwxURnrFZVMUNnNI",
+  "rating": 4.5,
+  "rating_count": 25443,
+  "hours": "Daily 6 AM–3 AM",
+  "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd-b-GAW3iLwXICdHFQlmStYRJf56_vew8WpUr6-PtBozlkNbqx0G4CeUvq9O9PnrzRUe4xBRlnCuv1IliBuLfMv43jHZQ7ZY227SA_Bsa3U_Q_e437fs8N1uZvXhFic0599U98=w1000-h1000-c-n",
+  "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJy70mjcHZwxURnrFZVMUNnNI"
  },
  "dammam-g0059be85": {
   "city": "dammam",
@@ -1456,6 +1644,15 @@
   "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeMH0ovR2S3i9Qe0g9PzR8udQEH4fkd6FT2cuVjzpKtqIr4sWJSPK9N8aRrDYrIoKQSsORNmIjlNTesfM0m_YnznfGOyWpQp1mjL7xvOsI-W3TuqydYbgBB_erERm_ZU8oPPeo=w1000-h1000-c-n",
   "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJxYf3H5b7ST4Robl_U_YyyeI"
  },
+ "dammam-h06": {
+  "city": "dammam",
+  "from": "fill",
+  "place_id": "ChIJj7Yqpbz7ST4RdHYp88LGZGo",
+  "rating": 3.7,
+  "rating_count": 844,
+  "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdmTB-F7CTNGc9teV0FJdTb17lH8JyDZDSUqtNtEhiQAX0R2ixa-XDEqc5Hl_WI7A0-r8Yul8B6ycCXJWwf0BtWYnhixc4xZgVmeTgbOAXFqiw5kx0tcyXzKUMRAaEWFU8VMxmcSw=w1000-h1000-c-n",
+  "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJj7Yqpbz7ST4RdHYp88LGZGo"
+ },
  "dmm-corniche": {
   "city": "dammam",
   "lat": 26.457588899999998,
@@ -1488,6 +1685,24 @@
   "hours": "Daily 12 PM–12 AM",
   "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeW9nTHARrvXFANDy-j0WfaSHt6oAXvNbUQchH6LZT_Riu0tVtJen2J7l52UhqRyDvTnD2YVBFK3S0AS93jU1Asfmb-nJYB4ljVxPyTaKhKog4_ZDSCJFhoU0SaRQGrNHvO5ABQ=w1000-h1000-c-n",
   "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJ5XedP5X7ST4Ruh7LAYx2BSw"
+ },
+ "dmm-marjan": {
+  "city": "dammam",
+  "from": "fill",
+  "place_id": "ChIJEW7qDVL5ST4RjyVHhDdlb3s",
+  "rating": 4.1,
+  "rating_count": 856,
+  "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdcQ4qzLjxCp4QOIMRTgSsHBr8iIXSjYTkmlRV9V2UzmaX7p_mP7oZQ_INIRROvP_WZMsUvGGQmTnl0P5k16E490M7I1BLwbUgbw8DooOLyHXeztwVnWGOEgRLF5h3-dY3PvdOtBg=w1000-h1000-c-n",
+  "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJEW7qDVL5ST4RjyVHhDdlb3s"
+ },
+ "dmm-tarut-castle": {
+  "city": "dammam",
+  "from": "fill",
+  "place_id": "ChIJIQQrsvABSj4R6UF45eU3GYI",
+  "rating": 4.4,
+  "rating_count": 1776,
+  "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc_BDwyJX4WSsFUW1_waOLfJwu1No6Clu82ikZC9XxaE3LI2HeV93n-eWmgGYsV7wAbZJwkH5LDAEYb5SLydcKVpcA4Q-Xoiqkip_LvO6FEzJpiCUAO7-i02od5pBgFjE_H9Q4-=w1000-h1000-c-n",
+  "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJIQQrsvABSj4R6UF45eU3GYI"
  },
  "jeddah-g01710a09": {
   "city": "jeddah",
@@ -2137,6 +2352,15 @@
   "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcXBQpxl-nwci2EmqrHiboqjQpLuJc71x4SzPDxXGXXG5Wj3aIkE572FQ7Pj4TJhCyB2teScipGJoAWokgrR7PKJrquwvAX9017zA-BB00nGjQ8Il5wumuV8CMXpVsAkJ7SlOkd=w1000-h1000-c-n",
   "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJdyf4iTzbwxURtcoLBOJTP4k"
  },
+ "khb-ajdan": {
+  "city": "khobar",
+  "from": "fill",
+  "place_id": "ChIJ0XDQ26jpST4RChDosGufh7E",
+  "rating": 4.6,
+  "rating_count": 29218,
+  "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe15Xv3LTQzektAEp91n-kEGSKxM52npBzhJ0aYlUwVz8Rk0xJYwuJH4vJX1nws4leSC8fFGRmfFvKZU5zvyPftOQLTEn55rVrhe2jbH9NHmUM8dW1Ek_q7iOkq3WY8fyTTWrnW0A=w1000-h1000-c-n",
+  "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJ0XDQ26jpST4RChDosGufh7E"
+ },
  "khb-corniche": {
   "city": "khobar",
   "lat": 26.2863486,
@@ -2148,6 +2372,15 @@
   "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdrYWFvxfSBcAWq3ZiNXUphPQWXBU7tAXOhFC92RSaN2IUbyKii4GjahbeNOkvqu9yPgl3hK7Xf4zpYyh4tWUkCJV3-9rINIX-bL00qrtnpf3AduyxR29OQXJbJE1jT_J1nbbi9=w1000-h1000-c-n",
   "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJK8-xVSzoST4Rp4Celzz399w"
  },
+ "khb-halfmoon": {
+  "city": "khobar",
+  "from": "fill",
+  "place_id": "ChIJMUC47v_eST4R5-oYZHil_Z0",
+  "rating": 4.4,
+  "rating_count": 1594,
+  "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfvBEArFWwr_MHl6ydyOljF7LG-O5lHWPaSILa-7gEixCNz0F6MJY-yPkT2u21YVuhEKTqw1bPa0ZwGVDDn47WgoveiHpDoIpfq5l5relVrV-3Or4gMoEBzquNs2GlRw_nsvfjj=w1000-h1000-c-n",
+  "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJMUC47v_eST4R5-oYZHil_Z0"
+ },
  "khb-ithra": {
   "city": "khobar",
   "lat": 26.3354262,
@@ -2158,6 +2391,15 @@
   "hours": "Sat Closed · Sun Closed · Mon Closed · Tue 9 AM–8 PM · Wed Closed · Thu Closed · Fri Closed",
   "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfhBXkfxNnkgWPxj91a34efmYXYi2-Vj6ON5aA8_6gj577D6B42atMXNLNc66IkRwfjxWGUqk0ooeO1BbdP0nHEBEJKK4PM59tCBE-k8hm297BWCcKpcgSscDmxyq7U5TrkCOCnmQ=w1000-h1000-c-n",
   "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJW_eTFRbkST4RftSJXB76nhw"
+ },
+ "khb-scitech": {
+  "city": "khobar",
+  "from": "fill",
+  "place_id": "ChIJd5IflADpST4R8tpY13wjOFQ",
+  "rating": 4.3,
+  "rating_count": 8729,
+  "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc_ATp797gKcJUuTGocg3PPTRAulFbp74mJkjbQfdy0AWxJwmm425uKmPMQfzI95xXTx03AJlE_E-DAWBZR08h4cjl6EmPNkKROtcru9TzSOZWZEjgCgZYiZ46tsrB2xCyzoees=w1000-h1000-c-n",
+  "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJd5IflADpST4R8tpY13wjOFQ"
  },
  "khb-water-tower": {
   "city": "khobar",
@@ -2895,6 +3137,43 @@
   "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeUafZVVxg9ryZJYCtZy5kg80JHfEU43riSCa69fxfBsd7U_GqNFj1kBJ0ifBs934jXI4NTyZXfXaLz64ZcXlMA9k227YqCSfpFllir9THdRXbB1lhdsium7z3ZAGw4HmndgdmZ=w1000-h1000-c-n",
   "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJuVCjmde-vRURPporyViUQdo"
  },
+ "mad-quba-walk": {
+  "city": "madinah",
+  "from": "fill",
+  "place_id": "ChIJszaKqta_vRURGA4h3m9r9gE",
+  "rating": 4.7,
+  "rating_count": 3909,
+  "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf_DpIRcxqQNI940bxIF2mKvxkD4QnRy5JS6vCSpwOCLurDkDu6lBJzYbFIfcu9PrgDXWYAMyDJyB0w-Uv-UrnxX4xuJS5ZFl19di87Yw5YgSuehx4VBlXNpccSGHW9vvECzN8N=w1000-h1000-c-n",
+  "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJszaKqta_vRURGA4h3m9r9gE"
+ },
+ "mad-rumah": {
+  "city": "madinah",
+  "from": "fill",
+  "place_id": "ChIJNzsfPH2-vRUR0lOO4Axgw4k",
+  "rating": 4.9,
+  "rating_count": 31507,
+  "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdz4ArsCjyX6m7lAVH7E3jKy9P2Uq9kMBro-GXEtg9uJC8fPXtovS7r3fdWrk6wexZhiA8eR4WWM4n3ODLy_00Tb2pUkebQdksunM6u3WxGzSnJHn0ecZM8lJ4WvdS-aoLFzEho=w1000-h1000-c-n",
+  "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJNzsfPH2-vRUR0lOO4Axgw4k"
+ },
+ "mad-seerah": {
+  "city": "madinah",
+  "from": "fill",
+  "place_id": "ChIJhbRH2yC_vRUR9JbcFou8vus",
+  "rating": 4.6,
+  "rating_count": 6405,
+  "hours": "Sat 4:30–11:30 PM · Sun 8 AM–10:30 PM · Mon 8 AM–10:30 PM · Tue 8 AM–10:30 PM · Wed 8 AM–10:30 PM · Thu 8 AM–10:30 PM · Fri 1–10:30 PM",
+  "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcs7Z_-yB0-vTuZTF-PynxLQA4A3WuCDo2GLPfzG7-O2HIHwyLHEehb1tgC_8RCB8onDudWO6VNpM0Hy5fmHdEPYQlB1Dr3pYvR8funfAsiRVIYN02-wsrGXKt2N-s0vA8iNuXo=w1000-h1000-c-n",
+  "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJhbRH2yC_vRUR9JbcFou8vus"
+ },
+ "mad-uhud": {
+  "city": "madinah",
+  "from": "fill",
+  "place_id": "ChIJNV83dX2-vRUR2ohgbOv73t4",
+  "rating": 4.8,
+  "rating_count": 1907,
+  "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLejmCd21adY0UD-oJ6P9Jh2j07jrYQLXel8cfLCwblQKLYYKBHAswtUkuDaXCwRbycpa8ZbUnm4qYiZQQ8Gj7D0s-yrdYp6Zk3bafPq4Qc1Tpr7I11CR7tY-i5hKokNqnBIraY8uV1dawuw=w1000-h1000-c-n",
+  "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJNV83dX2-vRUR2ohgbOv73t4"
+ },
  "madinah-g00c3b22d": {
   "city": "madinah",
   "place_id": "ChIJU_EN8fPBvRUR4hLrhbW3bOk",
@@ -3606,6 +3885,15 @@
   "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeUSJHeytoW-tixLwtkA80VrVuDvdFNKG5z2zp3JDsjM57xF4ahMx6njmS-bxg7lZjtXAMFDKNsUpXRiOHkaMfEvnK-Tq3XoSY-at_QjQ6oXSplvTxhGCi4I7Bt7Crf_d7yVeE7nA=w1000-h1000-c-n",
   "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJKz141RoDwhURqLVCua4Iwbg"
  },
+ "mak-mina": {
+  "city": "makkah",
+  "from": "fill",
+  "place_id": "ChIJsx7o2XIEwhURzyvKs9ZFxzc",
+  "rating": 4.8,
+  "rating_count": 3784,
+  "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf67DgSn5VKbm8pcC313-6-SsE1RnDUUH2tmdp3xPCxPEAUPWIBEvg85lh_BetXiRJUx4HpRRqM2m2aFr9mVFvnyy85mFfh2ZkDIVR7B9XuW8dNaWgzS6ocl5cFIQBj4GNuJLUK=w1000-h1000-c-n",
+  "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJsx7o2XIEwhURzyvKs9ZFxzc"
+ },
  "makkah-g02c82e48": {
   "city": "makkah",
   "place_id": "ChIJV3XLKYgbwhURUklQNW0ajGE",
@@ -4257,6 +4545,15 @@
   "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfrLgZaS-i7fRjR17aoO_bW-F_M339vc5y0G_Pm3b4aoBjnkJEgLQ0m4EQa1XkemI7A89n7yRpOztQ3rEkqluLtfUITkm7Cev-TOHdWzSKH3KrH3rD9aD0mqniwL5vGCAMEolaG=w1000-h1000-c-n",
   "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJN1Hy6rcEwhURanDxKxvnCIM"
  },
+ "makkah-h02": {
+  "city": "makkah",
+  "from": "fill",
+  "place_id": "ChIJF4qB7UwbwhURLIFJOKeOu6s",
+  "rating": 4.7,
+  "rating_count": 7467,
+  "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd87fnjA1ckF9Sj3_MtE6F0CJfCwM4YJlyH3r6BpGT35EskA7JyUdl09zyoFlPshj6-4C_8e2-Qz9hY1kvlZjaPWhvoC4_naRIrWUK4Gza7-gghYomyAbsT4V7aYar0j19UrRCspQ=w1000-h1000-c-n",
+  "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJF4qB7UwbwhURLIFJOKeOu6s"
+ },
  "makkah-h03": {
   "city": "makkah",
   "lat": 21.4188257,
@@ -4276,6 +4573,15 @@
   "rating_count": 18664,
   "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf49TJO4-9kWaLkI-UjNlFbgbg2p5MiNWYInt91IgwGNvNSAvXeSYsiWbQUJdr8ZUXrzREybnjhVpTibF2wOTv17eh3Sluanw6lIpx-yxJDbBWDMxo8Q-sqvuXHSPsPx182pL-Psg=w1000-h1000-c-n",
   "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJBX80ebYEwhUR5pf4TTD09VA"
+ },
+ "makkah-h07": {
+  "city": "makkah",
+  "from": "fill",
+  "place_id": "ChIJHRDLD7wEwhURamxMM6GVLyc",
+  "rating": 4.3,
+  "rating_count": 6432,
+  "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdy6fx0Kpalt8DkHCRAlLUMXeGa-qomFZxVWotxeZQoQ7zW37Dg8D-9VrWXpFalcN1HgAH5CL7WQk9l4pbD9uPqCbbIMgMCdhwgS-TEBjGsqMPejorozQ3bjAaydgosFOETXcNAZronCKk=w1000-h1000-c-n",
+  "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJHRDLD7wEwhURamxMM6GVLyc"
  },
  "makkah-h08": {
   "city": "makkah",
@@ -4328,6 +4634,51 @@
   "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdSxYEGQ3bpnxi2a-aWXLOtn-y6BV3Lm9hfffYsvs0GtZQ-AoY6joZFl0y7k5x0LgUA-45FvvWo9hiyvOIJUjSIm8YE9k_pPkAzqCE29iwCa5ArqdoxUVL1zbdRAFWpQ1xIvTvFlt3p8IM=w1000-h1000-c-n",
   "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJSWQxTwrbwxUR6ts8rkX-RoY"
  },
+ "node-11191584645": {
+  "city": "jeddah",
+  "from": "fill",
+  "place_id": "ChIJE5ZccnjQwxURvjl-y_1lnN8",
+  "rating": 3.8,
+  "rating_count": 893,
+  "photo_url": "https://lh5.googleusercontent.com/G2iBumQoZaARqi8A7C1r0BcdLW_L3vyLjGMmSpoeG_2XJMugH81IV9XrPhcH0H2tjw=w1000-h1000-c-n",
+  "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJE5ZccnjQwxURvjl-y_1lnN8"
+ },
+ "node-11371373570": {
+  "city": "jeddah",
+  "from": "fill",
+  "place_id": "ChIJXy581T7QwxURTYQsO_KVfD8",
+  "rating": 4,
+  "rating_count": 1663,
+  "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdm9Cotp74qnq6-n6FGujtUKpUoGC0ukeYQSAoZyMf-xMlyrwQnGVwIROSmhAI-VIiDtTIqeUQw3BTn1kEGhfbbMHvAZdzy-AS5-5kPwI62VcjYvx_X20abDstjTQClMMS902Yb9Fhw5aq4=w1000-h1000-c-n",
+  "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJXy581T7QwxURTYQsO_KVfD8"
+ },
+ "node-12193031403": {
+  "city": "jeddah",
+  "from": "fill",
+  "place_id": "ChIJETeRZ27bwxURwZTe9bn_a7Y",
+  "rating": 4.1,
+  "rating_count": 935,
+  "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLciUsKE9yPJsTHHotPDn7SXgIytZf3otc-GfDj0kMBs2JhfPymYELJqT6t_ocDlG4mys7gPNn7BZ4rcLXFyGXPB1pJTpYjQsG2SFrCTpvlhuoEDQ0lPYw5Z1N8lWaLvFe9nyMK4fjLyBrY=w1000-h1000-c-n",
+  "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJETeRZ27bwxURwZTe9bn_a7Y"
+ },
+ "node-12415652101": {
+  "city": "jeddah",
+  "from": "fill",
+  "place_id": "ChIJIyPLERzRwxURERJm-XWxoJs",
+  "rating": 4.5,
+  "rating_count": 458,
+  "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfH9CyaUXmwcOMItKH-RbRkZOxDaxkNbk3zbv7lshhcPvlC-vbDGy3kjMIjT5QIZgTypHO3AkSYq8tyMLNZJGf8NNrLsW6ufQCKVimxokT3WPT1loy61mzmDR79BVRG_lLyOAeD6NmXBLDZ=w1000-h1000-c-n",
+  "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJIyPLERzRwxURERJm-XWxoJs"
+ },
+ "node-12415671601": {
+  "city": "jeddah",
+  "from": "fill",
+  "place_id": "ChIJ4b5tJT_QwxURNhMTRXBrvCw",
+  "rating": 4.2,
+  "rating_count": 2314,
+  "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeaPdx0pYMGRcSlc_L6JRC0JLJvjOG9-zpbUbgvyukNRF0-xcsESCUIuSLahUEl6ehopoHxib2oRubRsMsDCRhgP3UZld4ktwt2MTAb5ghGojsA440d-EJpS20eN7DdU2_-CiQp=w1000-h1000-c-n",
+  "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJ4b5tJT_QwxURNhMTRXBrvCw"
+ },
  "node-12850303889": {
   "city": "jeddah",
   "lat": 21.550590099999997,
@@ -4338,6 +4689,33 @@
   "hours": "Daily 1 PM–1:30 AM",
   "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdYwdjVfQLTUtmdZp5nGepXjLC8Yz03aayPyNrRI-XKM9SBf4kMe2K9gZ_9xHyZPNzBQ-oWUK31bzH12mJzx0d8Ik3APcHO-x-9Qznfo1MgCcXyKBOUBRtUyiQe_Z45DGz7putIfw=w1000-h1000-c-n",
   "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJDf-YJh7bwxURl0MqeLVAWhw"
+ },
+ "node-12946396501": {
+  "city": "jeddah",
+  "from": "fill",
+  "place_id": "ChIJkRFL-KvPwxURZNuaojzSNz0",
+  "rating": 4.5,
+  "rating_count": 208,
+  "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcTOPVgRwKUVOwogaZGZ1MrHIZrzYAOl4IXFuYPzOUkJJ4kEVerYRRE7sQlcIeLJctV-SMlJ0NPbHMtgxtgvKFvyoBgmVPsBuK2UpD22Z2B6wgj7V9izhpE7L7iGMubd-LxnwY0=w1000-h1000-c-n",
+  "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJkRFL-KvPwxURZNuaojzSNz0"
+ },
+ "node-13481347701": {
+  "city": "jeddah",
+  "from": "fill",
+  "place_id": "ChIJxRryX7fPwxURahMID0qZ_Z4",
+  "rating": 4.1,
+  "rating_count": 758,
+  "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeoIEwWN5qOR6ZdX_G6IciGbJqMwuNTVEHzLhzCStSbVpYvifkfRM1VMIvSpqqYKu1rlgZdyOpvxVCojJsOicMuCb9OwZ9lWzo1V16bRVnnYAo0a87SL-6KGPi8w7wjKOqpxZiIBfJVSdqk=w1000-h1000-c-n",
+  "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJxRryX7fPwxURahMID0qZ_Z4"
+ },
+ "node-13640345494": {
+  "city": "jeddah",
+  "from": "fill",
+  "place_id": "ChIJDVaoBsHbwxURW6o3Ts04Mug",
+  "rating": 4.1,
+  "rating_count": 1618,
+  "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdl5jT7PY25uNr0SPKvTZiXLshzrRz417d_cyVaWIPM-frWYU9fIL6AR9AH5i5htaQCRbIm6zbmTFi6PqEgHrGTrKTnHFEmpegWb9VLG7pl4SDBTOBFC_Sd8L0igLZHP8e7sIwH=w1000-h1000-c-n",
+  "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJDVaoBsHbwxURW6o3Ts04Mug"
  },
  "node-13785446002": {
   "city": "jeddah",
@@ -4393,6 +4771,24 @@
   "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdXgttgweJ7agkJI69_m7L_pj-HaMdEB1y6PKTYcZ-Dveyu30KbumJFy2HDsBSnLvT20lhnpLySqKlq3laUfg5-4Iq9xWp6jvsGCGKDIYABoEIrL8knoyeAJpKKwrYPxJheVQAY=w1000-h1000-c-n",
   "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJv0Uh5unawxURKQlZ_jaEdTY"
  },
+ "node-4107817589": {
+  "city": "jeddah",
+  "from": "fill",
+  "place_id": "ChIJY5P01A_PwxUR0u9Hpo44Thw",
+  "rating": 4,
+  "rating_count": 4043,
+  "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdGJp4erB2OSs0P4ek048NCpdirGk-zPe39msiPez_8eKRwmOE-LnPeMymtzSfl-g4n6ehR2anFChUHwEH_HZOMWqOqY1PQe4QTTQ3V9uvnR-oOWr17GsYofiTrcwSHnMk5lp_M5kawvUAY=w1000-h1000-c-n",
+  "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJY5P01A_PwxUR0u9Hpo44Thw"
+ },
+ "node-4318199344": {
+  "city": "jeddah",
+  "from": "fill",
+  "place_id": "ChIJiw7aDH3PwxURGLGs6iP-wsA",
+  "rating": 4.5,
+  "rating_count": 411,
+  "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLet6VQgTmP4QyK827rQuY7-SixYVLXj-DqLa9VjY1AEet0l1DC4fRLnNx9Wk0MLOHBMaC68ARAPdZe8kOnc22g5V59r1eirhEJFoNVy5K-uhE7XH2_zbGVgo407j3zNz6rp-b50Urt8PVk=w1000-h1000-c-n",
+  "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJiw7aDH3PwxURGLGs6iP-wsA"
+ },
  "node-4415206891": {
   "city": "jeddah",
   "lat": 21.554820199999998,
@@ -4423,6 +4819,24 @@
   "rating_count": 4061,
   "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLekoVOYmcyCu2E1Qw28vCTX_oGf7TUistDkmQLhSWh3vJGpNLUI3_drFAVv58-FsrzfryDZKIa2tYrLIQB4vnL7RTR6MqNwhPU4gb3dRTlopYjup3oqxOSfQTIO0EDz2VWluiivOgQArRAb=w1000-h1000-c-n",
   "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJP8k1o2zQwxURhugXtXFn7EU"
+ },
+ "node-570068223": {
+  "city": "jeddah",
+  "from": "fill",
+  "place_id": "ChIJw1QJAS7PwxURH-e4lb0nFAI",
+  "rating": 4,
+  "rating_count": 3494,
+  "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfQM_DyivxQsv1WDZOPSXrEYEMgIEQtP8E6Hu4WmFqJ9NNPSfkpc4hzVwJ3vHpTzpglTajNvMBhv6_wlNwBhkIs60tfCfxnmi9A9Ac9SZl_Z_XJ85dEdxU31pTmBl8RiGXaOXB2gg=w1000-h1000-c-n",
+  "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJw1QJAS7PwxURH-e4lb0nFAI"
+ },
+ "node-6788927485": {
+  "city": "jeddah",
+  "from": "fill",
+  "place_id": "ChIJAwoudBrPwxURceF4LwTgbVI",
+  "rating": 3.1,
+  "rating_count": 220,
+  "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcMdXqMheeS25rTU0ziBsZX0__5JSoam4q98Og9D6B9oCDEsv8iu2QX1_fNZQFUATpsSPXl5p-xyMgvHQsTqOiVPAzpLDsP0XVgv4pt4v0I_ghc7kRrGo0U45eh7AAOGb_EqUzGLg=w1000-h1000-c-n",
+  "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJAwoudBrPwxURceF4LwTgbVI"
  },
  "node-9293716917": {
   "city": "jeddah",
@@ -5123,6 +5537,15 @@
   "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdAR3Nc-kEDR_1tneVIXzARh1BEfxYpltWfl-ZDqt9fSh-_4bb-fHvKPh8N2fciEHGyqmBPindgk1wo9au_ngPzefj-E_ACHoVCaNAg5Gv8BLJosNUB0Edd-FwhQZpeKZN09IU91ZFE3w8=w1000-h1000-c-n",
   "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJmZNIDYkDLz4RvkI6LbJcj7c"
  },
+ "riyadh-h02": {
+  "city": "riyadh",
+  "from": "fill",
+  "place_id": "ChIJmZNIDYkDLz4R2uGrxo7CUFE",
+  "rating": 4.6,
+  "rating_count": 7362,
+  "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdKJ52R_TFntpVvqU-zzl6RZryqpwwbD_tNX1ryYHZyQojW0YRzVlzZ5j8M0cJRc72gFv2tyoNW-5mluSQX1YEY8K4-35bMxnoSfVXGzPy0Gw7RP32gHI6hm3vBMnc1QTr1iQmy=w1000-h1000-c-n",
+  "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJmZNIDYkDLz4R2uGrxo7CUFE"
+ },
  "riyadh-h03": {
   "city": "riyadh",
   "lat": 24.6654654,
@@ -5185,6 +5608,24 @@
   "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe1QWU9BQ6C7PPe8k2SM9ZH0ztwL98TWe4skti-BTRMc583D6ievxAGVl_DlPNM59zXYHd2XWTihm1zuRqR6A4MePfRj5zHwPMKZ_JRfl8Y9oViD5yPDcgqfJ32USVMa5v2ucpc7A=w1000-h1000-c-n",
   "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJWyK3_PXjLj4RfqjCvJnbeLI"
  },
+ "ruh-faisaliah": {
+  "city": "riyadh",
+  "from": "fill",
+  "place_id": "ChIJu7NmXqoDLz4RXrYhuYUKl8o",
+  "rating": 4.6,
+  "rating_count": 6303,
+  "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcRwPaEY5sgb1o76DqKmuaxsbp7ZamxTnqlp9R6CVLY8EkoCVf7fI-50uiowvp4x5MqJ5W4wFgo7F7e_BnueGFcieGMIYb0cQcsQGAonJHin_1VCfuBhVMR6JQ1eRMpzwxZj94ISu5KAN7M=w1000-h1000-c-n",
+  "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJu7NmXqoDLz4RXrYhuYUKl8o"
+ },
+ "ruh-kafd": {
+  "city": "riyadh",
+  "from": "fill",
+  "place_id": "ChIJOd0CLiPjLj4R5LH0sQpu6OE",
+  "rating": 4.8,
+  "rating_count": 466,
+  "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcw51mdCvRMuB8FQd7TXnJ3g4aUt4Z2LSCVBbFjuzlkY3ksnB5Fp-8DaDFJmYBDVQ3h3Q_sVThInu-rM3DnBgGnZZo35GD_9BnMMfFm3auoeHwooGAxLgkH7Z6hRB0QGuQ60ak=w1000-h1000-c-n",
+  "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJOd0CLiPjLj4R5LH0sQpu6OE"
+ },
  "ruh-kingdom-sky": {
   "city": "riyadh",
   "lat": 24.711292999999998,
@@ -5206,6 +5647,34 @@
   "hours": "Sat 5–8 PM · Sun 9 AM–2 PM · Mon 9 AM–6 PM · Tue 9 AM–6 PM · Wed 9 AM–6 PM · Thu 9 AM–6 PM · Fri 5–8 PM",
   "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdE64OZcBoSGQyMk7PGFN_xcyM4v7ui8JArAz4hAzCPM0Z6BmkHZ40jSjaqjvb_EcZHLkD38D0L8h0htHZgjXfka2U-ouuMILXZQTj4Vw6RMuLf-iKXRZQbZnRAM0kNR3xDfiiTDQ=w1000-h1000-c-n",
   "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJ99RJ-FUELz4RdfqSva41Zd4"
+ },
+ "ruh-national-museum": {
+  "city": "riyadh",
+  "from": "fill",
+  "place_id": "ChIJ4cV14VUELz4RBfhtCX8cffo",
+  "rating": 4.6,
+  "rating_count": 20188,
+  "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdCbZ24J4seCvTFErDkMZvHyQQRuBNGYTG5XWINRJ5jgUsWiT4TyJsyIeCdYv_zhOkmBFmfN1tkqfVPo6VI8kaipGlciDIbqWHUCgfbv4L-bXouERUoUDfKnCO-WanEzVNXn6Arcx3IBsdP=w1000-h1000-c-n",
+  "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJ4cV14VUELz4RBfhtCX8cffo"
+ },
+ "ruh-salam-park": {
+  "city": "riyadh",
+  "from": "fill",
+  "place_id": "ChIJq5kHSc4FLz4REmwRHRMBwUU",
+  "rating": 4.4,
+  "rating_count": 12563,
+  "hours": "Sat 4–11:55 PM · Sun Closed · Mon 4–11:55 PM · Tue 4–11:55 PM · Wed 4–11:55 PM · Thu 4–11:55 PM · Fri 4–11:55 PM",
+  "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLce3AnqaMQlH-9qwQjGxMIdJtxTx7Dwug5yCAsMbzCHIMa1GTv0lC8xNcMCqrEqKwgoSM629IGghuGUkIofzKwgpBIdhKe171W7e4ElPrXtpGv7AKgRM6z7sK4ry1EhCsEeac4l_SvXYXak=w1000-h1000-c-n",
+  "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJq5kHSc4FLz4REmwRHRMBwUU"
+ },
+ "ruh-souq-zal": {
+  "city": "riyadh",
+  "from": "fill",
+  "place_id": "ChIJ0-asNKEFLz4R5VqQnFzn-ik",
+  "rating": 4.3,
+  "rating_count": 8129,
+  "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd5B3HIVbdpPNqevbWmGihoymW-s15cgrLSiXZvPNHPHkqkfKuLU3_hsW5ppQbS8_ckLyeYp1naFfvCRNlcCH7DcPjkGIHiUBZ73bsQzSXy6uL9au7uTG367oWiAAorTFAlBbljoHYHcoDU=w1000-h1000-c-n",
+  "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJ0-asNKEFLz4R5VqQnFzn-ik"
  },
  "ruh-zoo": {
   "city": "riyadh",
@@ -5876,6 +6345,33 @@
   "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfNNZAgwywXQ-gBTf3QdfYUcCoboPvUuEQIaht5JdjZ881wPcuy3cDjP1htc5c-S7apjwIsvz3usy6hL7hRkhqa_jcwWrEO85ozGTNDtVHu2Ohy7-Mq_swTbt_Ezq2awc59v__Z=w1000-h1000-c-n",
   "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJUdBCNwCJ6RURe1acYgVDGaI"
  },
+ "taif-h02": {
+  "city": "taif",
+  "from": "fill",
+  "place_id": "ChIJ7XgCJW2V6RURC-azn-UWQK8",
+  "rating": 4.2,
+  "rating_count": 5685,
+  "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeERy0mXCuXgKmXsOXuf3HLIeJOWfD3kl7iEZpTtSGMqaIobvz50ZMkZ1NAMIRSFF_Bcw9IpGV0yypCNuQa9f6V8fzpB_L9MS-P3bqbRz5ZicivcRbgByzUk5m6zYzn93_T8a-WTtn5RMw=w1000-h1000-c-n",
+  "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJ7XgCJW2V6RURC-azn-UWQK8"
+ },
+ "taif-h03": {
+  "city": "taif",
+  "from": "fill",
+  "place_id": "ChIJxS74ylmJ6RURsnjf6eFNIRQ",
+  "rating": 3.6,
+  "rating_count": 4238,
+  "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe3SV6wrE-EjgnC1UuOEJtmS5fh6ZYkC182_SzFYMGaZ-d8jzNMACz9bR9679hnXbq-ameeaLN1oY4uBCHNC_sIvt6MGUkbOIvugrH3H-3OScZtwMqufyZbpXqdFW9aKU__ER8Y=w1000-h1000-c-n",
+  "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJxS74ylmJ6RURsnjf6eFNIRQ"
+ },
+ "taif-h04": {
+  "city": "taif",
+  "from": "fill",
+  "place_id": "ChIJW2z-aKf16RURsxDnsDxhcpI",
+  "rating": 3.7,
+  "rating_count": 3893,
+  "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLei6zqA_-SURNGUk5pb5Q7Y-gN2trRaweZfroObFC2i6VH9dwo6fwHZONAy5mfE5wIlioTfS8LHJU2xzZ9xr3z0du2ZzVgwTphiVp5FOxYVp6Ub22Z1VAYa94y5_V3yJZWtUUl6=w1000-h1000-c-n",
+  "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJW2z-aKf16RURsxDnsDxhcpI"
+ },
  "taif-h05": {
   "city": "taif",
   "lat": 21.289449899999997,
@@ -5929,6 +6425,25 @@
   "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeYS3vu2FC7OiIRfI8kNoR6wbkbIxVBFcPjvV7zko2IWGHa5EjU7MpdOh0KR8OIDNIGWpo_CeeTKp1Nw55XmIvsntmWvUU9KNA1ZCb827Zsd9m4-anynt5II7qqF1MpTJsTjkUm=w1000-h1000-c-n",
   "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJF228XjiJ6RURx1IMhY73MKY"
  },
+ "tif-balad": {
+  "city": "taif",
+  "from": "fill",
+  "place_id": "ChIJw8177SCJ6RURJT0DdgEPYIk",
+  "rating": 4.5,
+  "rating_count": 5013,
+  "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcCo_0m22lkx78VKsDoxbvrBNRCGA4lGLxKIc_-uLGDmn-NsJBt9LqhkhDkt8UOcgoIVWC0orN4AYxIVTUSAOA7PQEmUEYq2XQx6bwyFq_KMZQD5qDf8ibVDKfCSBXdNg8F7ks5eFV0qUo=w1000-h1000-c-n",
+  "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJw8177SCJ6RURJT0DdgEPYIk"
+ },
+ "tif-berry-village": {
+  "city": "taif",
+  "from": "fill",
+  "place_id": "ChIJi7RuGQD16RURi85W-Pm4CSk",
+  "rating": 3.6,
+  "rating_count": 2339,
+  "hours": "Sat 7:30 AM–6:30 PM · Sun 7:30 AM–6:30 PM · Mon 7:30 AM–6:30 PM · Tue 7:30 AM–6:30 PM · Wed 7:30 AM–6:30 PM · Thu 7:30 AM–6:30 PM · Fri 7:30–11 AM, 2–6:30 PM",
+  "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf_7WfJDFn5dfgNBODHUHzgOzI7-Y_qN2a6E32E3hJ2lQg9lBYqRLqNLUIXDyshGMEZwKhEv71NA0BuqO9o7aXR2yOy-67fyri55GgcNQJFAZC4dyEDr4hSBMmKXArH61oVlTibzQ=w1000-h1000-c-n",
+  "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJi7RuGQD16RURi85W-Pm4CSk"
+ },
  "tif-city-walk": {
   "city": "taif",
   "lat": 21.2906637,
@@ -5951,6 +6466,16 @@
   "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfgBZ0NwVLzm2iGImZrDq1Wyd-eLXRyOv12yfYy2bID1HYh7_0LUxdYm5RKhpPqxY3IzaM2u0mSdNhq2acsb1qS5kK5QLIY3sVnFltZbj2-RI62xAYqEkslaN2LF_4uBW_hxsR_=w1000-h1000-c-n",
   "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJ5b_IfrOO6RUR52F5nR5u8hM"
  },
+ "tif-rose-farm": {
+  "city": "taif",
+  "from": "fill",
+  "place_id": "ChIJHzNqmfgh6hURuTqnlVAZeEs",
+  "rating": 4,
+  "rating_count": 10,
+  "hours": "Daily 6 AM–12 AM",
+  "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeayo1t24p0d7Jw5hjR_9DHw6AQSgcHcK_tfdXcmTTpISyU0lMQR7_ODNnXMinAyRewVY8FtOMng5t4zjUVIXsR-dhZcSy7yuQNyZouXWoCJ5exQv4T3398FOVZsermsag2_dr_qME3P6E=w1000-h1000-c-n",
+  "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJHzNqmfgh6hURuTqnlVAZeEs"
+ },
  "tif-ruddaf": {
   "city": "taif",
   "lat": 21.2291806,
@@ -5972,6 +6497,24 @@
   "hours": "Daily 3–10 PM",
   "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfpG1Ui5ch1ylWDySWByXqRfFN6XsYlXk473OU9KQ2s110a3C3q4OlououPvlGEhwRfVOD0gH87HzyAmfwBpByjlse9L5nM1QGSj4fDFrY-fT8GYKu43IcPYC1I7sKsWLrN6tjs=w1000-h1000-c-n",
   "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJq8Ax6z6P6RUR3qN3RSVMDmc"
+ },
+ "way-1258744123": {
+  "city": "jeddah",
+  "from": "fill",
+  "place_id": "ChIJ33312JbZwxURG_tYbipO8Ug",
+  "rating": 4.2,
+  "rating_count": 1484,
+  "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLddJZlvx93wRcSC6JIwrG04MEN0CVZYm-YB1AOazkdOvPzTnNE9tWonrSKTG9aE0A5fAxAHBFsVzTNjIQxCNrtKCgxCUUFKnjMaR-miAm9miTtdn0WtjduEo03ekM0hbbKicSF2-7nv2n2c=w1000-h1000-c-n",
+  "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJ33312JbZwxURG_tYbipO8Ug"
+ },
+ "way-1436794907": {
+  "city": "jeddah",
+  "from": "fill",
+  "place_id": "ChIJJaqMyhTPwxURiDgXUTgQxAQ",
+  "rating": 4.6,
+  "rating_count": 1784,
+  "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfXX1t4j8s7LAow9dV-JvdUOu16E1naV0VU870b7O5UXuIeEXvIUMfwxX4hbguu1BlqJPw0yae6Doyd6VnSl3k2Jcr01HiF-i1oEsUI151E5Vea_p3z29j2GvWBN6I93JwOzOIj=w1000-h1000-c-n",
+  "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJJaqMyhTPwxURiDgXUTgQxAQ"
  },
  "way-147428163": {
   "city": "jeddah",

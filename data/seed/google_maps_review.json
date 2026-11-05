@@ -9,7 +9,13 @@
   "ruh-tahlia": "'Cafe Bateel - Tahlia Street' is a café on the street, not the street",
   "makkah-r01": "Al Baraka Restaurant is a different restaurant near our Al Baik pin",
   "node-10596350818": "'Jeddah Waterfront Harbor' is the harbour, not The Waterfront Kitchen restaurant",
-  "node-12242157806": "Juffreys (جوفريز) and Overdose (اوفردوز) are different cafés"
+  "node-12242157806": "Juffreys (جوفريز) and Overdose (اوفردوز) are different cafés",
+  "dmm-qatif-market": "Photo search: Google's 'Qatif Bird Market' is a different market",
+  "abh-sammaa": "Photo search: not sure the Soudah pass viewpoint (2.4 km away) is Aqabat Al-Sammaa; left without a photo",
+  "tif-earus-museum": "Photo search: 'Asalat Almadhi museum' is a different museum",
+  "node-13500739206": "Photo search: the match is the hotel's spa listing, so its photo may not show the hotel",
+  "abha-h06": "Photo search: 'Sahab Physiotherapy Centre' is not the hotel",
+  "abha-h07": "Photo search: 'Rafan serviced apartments' is a different property"
  },
  "same": {
   "abha-h04": {
