@@ -1,0 +1,392 @@
+{
+ "city": "khobar",
+ "kinds": {
+  "attraction": {
+   "ours": 7,
+   "google": 18,
+   "coverage_pct": {
+    "rating": 100,
+    "hours": 67,
+    "thumbnail": 100,
+    "website": 6
+   },
+   "matched": [
+    {
+     "ours": "khb-corniche",
+     "ours_name": "كورنيش الخبر",
+     "score": 1.0,
+     "km": 1.3,
+     "google": {
+      "kind": "attraction",
+      "name": "Khobar Corniche",
+      "place_id": "ChIJK8-xVSzoST4Rp4Celzz399w",
+      "data_id": "0x3e49e82c55b1cf2b:0xdcf7f73c979e80a7",
+      "latlng": [
+       26.2863486,
+       50.221238
+      ],
+      "rating": 4.6,
+      "reviews": 37721,
+      "price": null,
+      "type": "Tourist attraction",
+      "address": "6921 Prince Turkey Street, Alkurnaish, Al Khobar 34414",
+      "hours": {
+       "thursday": "Open 24 hours",
+       "friday": "Open 24 hours",
+       "saturday": "Open 24 hours",
+       "sunday": "Open 24 hours",
+       "monday": "Open 24 hours",
+       "tuesday": "Open 24 hours",
+       "wednesday": "Open 24 hours"
+      },
+      "open_state": "Open 24 hours",
+      "website": null,
+      "phone": "013 804 6000",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdrYWFvxfSBcAWq3ZiNXUphPQWXBU7tAXOhFC92RSaN2IUbyKii4GjahbeNOkvqu9yPgl3hK7Xf4zpYyh4tWUkCJV3-9rINIX-bL00qrtnpf3AduyxR29OQXJbJE1jT_J1nbbi9=w1000-h1000-c-n",
+      "permanently_closed": false
+     }
+    },
+    {
+     "ours": "khb-water-tower",
+     "ours_name": "برج مياه الخبر",
+     "score": 0.62,
+     "km": 1.38,
+     "google": {
+      "kind": "attraction",
+      "name": "Al Khobar Northern Corniche",
+      "place_id": "ChIJj2PzAbLpST4RXfPQsbf8zUo",
+      "data_id": "0x3e49e9b201f3638f:0x4acdfcb7b1d0f35d",
+      "latlng": [
+       26.306751,
+       50.2274732
+      ],
+      "rating": 4.6,
+      "reviews": 4274,
+      "price": null,
+      "type": "State park",
+      "address": "864G+PX5, Corniche Rd, Alkurnaish, Al Khobar 34413",
+      "hours": {
+       "thursday": "Open 24 hours",
+       "friday": "Open 24 hours",
+       "saturday": "Open 24 hours",
+       "sunday": "Open 24 hours",
+       "monday": "Open 24 hours",
+       "tuesday": "Open 24 hours",
+       "wednesday": "Open 24 hours"
+      },
+      "open_state": "Open 24 hours",
+      "website": null,
+      "phone": null,
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfhVL0ntBOukFImpmWyBUnxG6guVBDOBOeFHIB1GKX5caByd3O0MNnfk93laFLJ5o8T3dk6_GNlV4Gu5aNQKObR5feemMrNryP3hysAi4BRExQPQG9itkh3leW3QXrwImxEDrF8=w1000-h1000-c-n",
+      "permanently_closed": false
+     }
+    },
+    {
+     "ours": "khb-ithra",
+     "ours_name": "إثراء — مركز الملك عبدالعزيز الثقافي العالمي",
+     "score": 0.95,
+     "km": 0.49,
+     "google": {
+      "kind": "attraction",
+      "name": "King Abdulaziz Center for World Culture - Ithra",
+      "place_id": "ChIJW_eTFRbkST4RftSJXB76nhw",
+      "data_id": "0x3e49e4161593f75b:0x1c9efa1e5c89d47e",
+      "latlng": [
+       26.3354262,
+       50.120959299999996
+      ],
+      "rating": 4.6,
+      "reviews": 8291,
+      "price": null,
+      "type": "Tourist attraction",
+      "address": "8386 Ring Rd, Gharb Al Dhahran, Dhahran 34461",
+      "hours": {
+       "thursday": "Closed",
+       "friday": "Closed",
+       "saturday": "Closed",
+       "sunday": "Closed",
+       "monday": "Closed",
+       "tuesday": "9 AM–8 PM",
+       "wednesday": "Closed"
+      },
+      "open_state": "Closed · Opens 9 AM Tue",
+      "website": "https://www.ithra.com/",
+      "phone": null,
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfhBXkfxNnkgWPxj91a34efmYXYi2-Vj6ON5aA8_6gj577D6B42atMXNLNc66IkRwfjxWGUqk0ooeO1BbdP0nHEBEJKK4PM59tCBE-k8hm297BWCcKpcgSscDmxyq7U5TrkCOCnmQ=w1000-h1000-c-n",
+      "permanently_closed": false
+     }
+    }
+   ],
+   "closed": [],
+   "pin_conflicts": [],
+   "near_check": [],
+   "unmatched_ours": [
+    "khb-scitech",
+    "khb-ajdan",
+    "khb-dhahran-mall",
+    "khb-halfmoon"
+   ],
+   "new": [
+    {
+     "kind": "attraction",
+     "name": "Khobar Sea Front",
+     "place_id": "ChIJD4l8RMvpST4R-77LzP1jsh8",
+     "data_id": "0x3e49e9cb447c890f:0x1fb263fdcccbbefb",
+     "latlng": [
+      26.2936317,
+      50.2254964
+     ],
+     "rating": 4.6,
+     "reviews": 18772,
+     "price": null,
+     "type": "Tourist attraction",
+     "address": "76VG+F55, Alkurnaish, Al Khobar 34414",
+     "hours": {
+      "thursday": "8 AM–3:30 PM",
+      "friday": "8 AM–3:30 PM",
+      "saturday": "8 AM–3:30 PM",
+      "sunday": "8 AM–3:30 PM",
+      "monday": "8 AM–3:30 PM",
+      "tuesday": "8 AM–3:30 PM",
+      "wednesday": "8 AM–3:30 PM"
+     },
+     "open_state": "Closed · Opens 8 AM",
+     "website": null,
+     "phone": "013 804 6000",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcIZjgjRhi5bPod_7MFq_Zkhz3_f4EYL0Pt8XN-mjTcxVMR8czgUlmhs6PEjVFAeKkfzml22nUsyfN5MzyrVh3avzqL-FcuLh0WDmHnE4V5bhiaKjnNH9sV4yOSy2K9ZqNYqoaO3A=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "Duck Lake",
+     "place_id": "ChIJzWr0FAfpST4RBjiT9JZNl0Q",
+     "data_id": "0x3e49e90714f46acd:0x44974d96f4933806",
+     "latlng": [
+      26.319379599999998,
+      50.2298633
+     ],
+     "rating": 4.6,
+     "reviews": 11365,
+     "price": null,
+     "type": "Tourist attraction",
+     "address": "طريق, Alkurnaish, Al Khobar 34412",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdusw28V3FebCezz9-FBvROzla7ecCcGEDPEpN_ND5DF6GJ2TAd9leJEnh5B7Rwkr5ylvLLPTGxWmeS2JJaxWcxNAtLfcp4jwEGnLpCrUcb_q4vWe_rzxPXTn5p98QX9IqKGAYrrw=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "New Corniche Khobar",
+     "place_id": "ChIJcaiibazpST4R65N714KOaUg",
+     "data_id": "0x3e49e9ac6da2a871:0x48698e82d77b93eb",
+     "latlng": [
+      26.3127402,
+      50.229214299999995
+     ],
+     "rating": 4.6,
+     "reviews": 10878,
+     "price": null,
+     "type": "Park",
+     "address": "867H+3MW, طريق, Alkurnaish, Al Khobar 34413",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcOjDny2yugzcvrcdqVkWqTYjaJnPTnCvpa-wO1ZtYh7mHKCdnsKPH5OMf8tRbWbzDrIOJrpMdinGA8DIXnq_57GygxLkGfgJJCG6gu0MKl9vALy5o8jPYxeoaXCAlh2QH70DZQ=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "Dugheither Leisure Island",
+     "place_id": "ChIJnTMui0rDST4RqKwNwb1FzVo",
+     "data_id": "0x3e49c34a8b2e339d:0x5acd45bdc10daca8",
+     "latlng": [
+      26.2724065,
+      50.2206811
+     ],
+     "rating": 4.4,
+     "reviews": 4672,
+     "price": null,
+     "type": "Tourist attraction",
+     "address": "76CC+X77, طريق الكورنيش،،, Al Sahil, Al Khobar 34611",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeQNvO-oBP8giqsLirv1QJsm6amlJie33zOeYN6o1iOivVw0IAf363ds6Gu4IjSfNSmgDtUkgeTmP0gZdqed86oboUYPF_mqEfaG-GRdymMqkiPgaUn5TL0-W8MtCrQxw0PkNJf=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "حديقة الأمير سعود بن جلوي",
+     "place_id": "ChIJQ2bkET3oST4RxDQmEA2D4es",
+     "data_id": "0x3e49e83d11e46643:0xebe1830d102634c4",
+     "latlng": [
+      26.2835084,
+      50.205452799999996
+     ],
+     "rating": 4.3,
+     "reviews": 2546,
+     "price": null,
+     "type": "Park",
+     "address": "76M4+C54, Custodian of The Two Holy Mosques Rd, Al Khobar Al Shamalia, Al Khobar 34443",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": "013 804 6000",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcigSh8jRopIRXr1cNCE7DcUVWl5_1jbyrcwX96sEsmVhQacjCetc1_iMF1uF66w9IV4DXHg0TIU6OqcvGsGQcm0SNBVJumWsV4jxu_W0vzztBafqXOhML0aFuB4dleOH20iOTxxA=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "Shubaili Beach",
+     "place_id": "ChIJl9G57L7DST4RfGI5dgSCrqA",
+     "data_id": "0x3e49c3beecb9d197:0xa0ae82047639627c",
+     "latlng": [
+      26.2113423,
+      50.218341099999996
+     ],
+     "rating": 4.3,
+     "reviews": 1430,
+     "price": null,
+     "type": "Tourist attraction",
+     "address": "6669+G8P, إشبيلية،, Unnamed Road, Al Khobar 34711،",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe9jPWE6Y5CnwvUvbrX0crWSGhwbLbj96YkqOvZhTp75h07Qw121Q9sB0tExbVUnM6w6AfHpM6roZGBjHorivrofziF-WplB7uP7_yK-EWeDzglF5VTbExNV4EZ5pb11qlL2us4=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "I Love Khobar",
+     "place_id": "ChIJxRzhDDXoST4Ro6yTPV9ZVIE",
+     "data_id": "0x3e49e8350ce11cc5:0x8154595f3d93aca3",
+     "latlng": [
+      26.2942651,
+      50.2215894
+     ],
+     "rating": 4.6,
+     "reviews": 1131,
+     "price": null,
+     "type": "Tourist attraction",
+     "address": "76VC+PJ4, Prince Turkey Street, Alkurnaish, Al Khobar 34414",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcgtdGyrIsWsrwq8J4evBvF6Wfevin6Hti7z74hzIxp5DPbZO7Mb_T8MowCJOMagTEOOHOtWugUoCtQsUSuPjQEpe9MWM-wA2FZ3TQG3idXi5P13cee-cio8oXpgwHDmjDiHDIM=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "Unification Square",
+     "place_id": "ChIJqUy5ka3pST4RX35beVT1-wM",
+     "data_id": "0x3e49e9ad91b94ca9:0x3fbf554795b7e5f",
+     "latlng": [
+      26.3091425,
+      50.2278775
+     ],
+     "rating": 4.5,
+     "reviews": 814,
+     "price": null,
+     "type": "Tourist attraction",
+     "address": "865H+M52, Corniche Rd, Alkurnaish, Al Khobar 34413",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcdCrRk22gM1RUBJPWjn6mZWtvF4JxCVGgTDWxVc4lJXF5sPFxpco8e1i0BEuZPK-D1bzHSh3CipaAsVnk-VOK0zY8vx-ODE7pZs9P5zCMGLyyCo3NB-8PsE6Eb8-lTb6kzgVCW=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "North Dammam New Beach",
+     "place_id": "ChIJ35MlAP7pST4R8X7avhCKWzg",
+     "data_id": "0x3e49e9fe002593df:0x385b8a10beda7ef1",
+     "latlng": [
+      26.3391527,
+      50.2277273
+     ],
+     "rating": 4.4,
+     "reviews": 105,
+     "price": null,
+     "type": "Tourist attraction",
+     "address": "86QH+M3, Alkurnaish, Al Khobar 34411",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLddprhMHpU83_A9WicgYT2rGZ_gJlB7rebvQBwIuKkB6xJtkm0BFgWOIttjXUvHHPFPvB539hl6o9z8xvV-qIeu7WPLnu_CHDcHKWfpNj8vOo5_u8NtHeQ2ULbvBxKI2tNh=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "Khobar Corniche Artificial Lake",
+     "place_id": "ChIJhU36PtzpST4RMPhuAxORvkk",
+     "data_id": "0x3e49e9dc3efa4d85:0x49be9113036ef830",
+     "latlng": [
+      26.3010247,
+      50.2263161
+     ],
+     "rating": 4.8,
+     "reviews": 96,
+     "price": null,
+     "type": "Tourist attraction",
+     "address": "862G+CG4, Corniche Rd, Alkurnaish, Al Khobar 34413",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcQQrk2wSGdZ7MpcgzEnvT2_xYzXFBpY4nhxYAga7P1sSmt-5d-tk9T7IPbdpDO6yZ09qqBWzGsZeGd4Z_jK0Wawoj6kL3IPClg1DA7QQDicjJ6wPXexA0_C2z_miAN2Y-JLKfW=w1000-h1000-c-n",
+     "permanently_closed": false
+    }
+   ]
+  }
+ },
+ "searches_used_now": 1
+}

@@ -1,20 +1,50 @@
-abha: 9 new searches used
-  restaurant ours  11 | google  64 | matched   6 | new (>= 4.0, >= 50 reviews)  39 | closed 0 | pin conflicts 0 | nearby to check 4 | fields % {'rating': 100, 'hours': 84, 'thumbnail': 97, 'website': 53}
-  cafe       ours   8 | google  67 | matched   3 | new (>= 4.0, >= 50 reviews)  53 | closed 0 | pin conflicts 1 | nearby to check 1 | fields % {'rating': 100, 'hours': 93, 'thumbnail': 99, 'website': 49}
-  hotel      ours   7 | google  59 | matched   0 | new (>= 4.0, >= 50 reviews)  37 | closed 0 | pin conflicts 2 | nearby to check 3 | fields % {'rating': 97, 'hours': 0, 'thumbnail': 98, 'website': 47}
+riyadh: 12 new searches used
+  restaurant ours  16 | google  59 | matched   1 | new (>= 4.0, >= 50 reviews)  55 | closed 0 | pin conflicts 0 | nearby to check 3 | fields % {'rating': 100, 'hours': 100, 'thumbnail': 100, 'website': 81}
+  cafe       ours   7 | google  64 | matched   0 | new (>= 4.0, >= 50 reviews)  45 | closed 0 | pin conflicts 2 | nearby to check 4 | fields % {'rating': 100, 'hours': 95, 'thumbnail': 98, 'website': 67}
+  hotel      ours   9 | google  55 | matched   6 | new (>= 4.0, >= 50 reviews)  34 | closed 0 | pin conflicts 0 | nearby to check 1 | fields % {'rating': 100, 'hours': 0, 'thumbnail': 100, 'website': 87}
 
 exit 0
-abha: 1 new searches used
-  attraction ours  13 | google  20 | matched   1 | new (>= 4.0, >= 50 reviews)  14 | closed 0 | pin conflicts 3 | nearby to check 1 | fields % {'rating': 100, 'hours': 65, 'thumbnail': 100, 'website': 0}
+riyadh: 1 new searches used
+  attraction ours  14 | google  20 | matched   5 | new (>= 4.0, >= 50 reviews)   9 | closed 0 | pin conflicts 0 | nearby to check 1 | fields % {'rating': 100, 'hours': 90, 'thumbnail': 100, 'website': 40}
 
 exit 0
-taif: 9 new searches used
-  restaurant ours  11 | google  62 | matched   3 | new (>= 4.0, >= 50 reviews)  47 | closed 0 | pin conflicts 0 | nearby to check 11 | fields % {'rating': 100, 'hours': 95, 'thumbnail': 100, 'website': 45}
-  cafe       ours   3 | google  66 | matched   0 | new (>= 4.0, >= 50 reviews)  53 | closed 0 | pin conflicts 0 | nearby to check 0 | fields % {'rating': 100, 'hours': 92, 'thumbnail': 98, 'website': 56}
-  hotel      ours   7 | google  56 | matched   4 | new (>= 4.0, >= 50 reviews)  36 | closed 0 | pin conflicts 0 | nearby to check 0 | fields % {'rating': 100, 'hours': 0, 'thumbnail': 100, 'website': 55}
+makkah: 12 new searches used
+  restaurant ours  19 | google  72 | matched   3 | new (>= 4.0, >= 50 reviews)  50 | closed 0 | pin conflicts 0 | nearby to check 21 | fields % {'rating': 100, 'hours': 97, 'thumbnail': 99, 'website': 47}
+  cafe       ours   7 | google  69 | matched   1 | new (>= 4.0, >= 50 reviews)  50 | closed 0 | pin conflicts 3 | nearby to check 39 | fields % {'rating': 100, 'hours': 91, 'thumbnail': 99, 'website': 57}
+  hotel      ours   9 | google  57 | matched   4 | new (>= 4.0, >= 50 reviews)  40 | closed 0 | pin conflicts 2 | nearby to check 14 | fields % {'rating': 100, 'hours': 0, 'thumbnail': 100, 'website': 74}
 
 exit 0
-taif: 1 new searches used
-  attraction ours  12 | google  20 | matched   3 | new (>= 4.0, >= 50 reviews)   9 | closed 0 | pin conflicts 1 | nearby to check 0 | fields % {'rating': 100, 'hours': 75, 'thumbnail': 100, 'website': 5}
+makkah: 1 new searches used
+  attraction ours  11 | google  13 | matched   3 | new (>= 4.0, >= 50 reviews)   7 | closed 0 | pin conflicts 1 | nearby to check 0 | fields % {'rating': 100, 'hours': 77, 'thumbnail': 100, 'website': 38}
+
+exit 0
+madinah: 12 new searches used
+  restaurant ours   8 | google  69 | matched   0 | new (>= 4.0, >= 50 reviews)  45 | closed 0 | pin conflicts 2 | nearby to check 14 | fields % {'rating': 100, 'hours': 96, 'thumbnail': 100, 'website': 51}
+  cafe       ours   8 | google  66 | matched   1 | new (>= 4.0, >= 50 reviews)  26 | closed 0 | pin conflicts 0 | nearby to check 3 | fields % {'rating': 100, 'hours': 91, 'thumbnail': 100, 'website': 65}
+  hotel      ours   8 | google  57 | matched   7 | new (>= 4.0, >= 50 reviews)  26 | closed 0 | pin conflicts 0 | nearby to check 8 | fields % {'rating': 100, 'hours': 0, 'thumbnail': 100, 'website': 74}
+
+exit 0
+madinah: 1 new searches used
+  attraction ours  10 | google  17 | matched   3 | new (>= 4.0, >= 50 reviews)   8 | closed 0 | pin conflicts 0 | nearby to check 0 | fields % {'rating': 100, 'hours': 100, 'thumbnail': 100, 'website': 41}
+
+exit 0
+dammam: 12 new searches used
+  restaurant ours   8 | google  73 | matched   0 | new (>= 4.0, >= 50 reviews)  55 | closed 0 | pin conflicts 2 | nearby to check 3 | fields % {'rating': 100, 'hours': 100, 'thumbnail': 100, 'website': 63}
+  cafe       ours   3 | google  59 | matched   0 | new (>= 4.0, >= 50 reviews)  25 | closed 0 | pin conflicts 0 | nearby to check 1 | fields % {'rating': 100, 'hours': 93, 'thumbnail': 100, 'website': 64}
+  hotel      ours   8 | google  59 | matched   2 | new (>= 4.0, >= 50 reviews)  23 | closed 0 | pin conflicts 2 | nearby to check 6 | fields % {'rating': 98, 'hours': 0, 'thumbnail': 97, 'website': 61}
+
+exit 0
+dammam: 1 new searches used
+  attraction ours   7 | google  20 | matched   1 | new (>= 4.0, >= 50 reviews)  10 | closed 0 | pin conflicts 3 | nearby to check 0 | fields % {'rating': 100, 'hours': 65, 'thumbnail': 95, 'website': 25}
+
+exit 0
+khobar: 12 new searches used
+  restaurant ours  15 | google  70 | matched   2 | new (>= 4.0, >= 50 reviews)  55 | closed 0 | pin conflicts 0 | nearby to check 7 | fields % {'rating': 100, 'hours': 94, 'thumbnail': 99, 'website': 80}
+  cafe       ours   6 | google  67 | matched   0 | new (>= 4.0, >= 50 reviews)  57 | closed 0 | pin conflicts 0 | nearby to check 4 | fields % {'rating': 100, 'hours': 99, 'thumbnail': 100, 'website': 82}
+  hotel      ours   7 | google  55 | matched   3 | new (>= 4.0, >= 50 reviews)  36 | closed 0 | pin conflicts 4 | nearby to check 2 | fields % {'rating': 100, 'hours': 0, 'thumbnail': 100, 'website': 80}
+
+exit 0
+khobar: 1 new searches used
+  attraction ours   7 | google  18 | matched   3 | new (>= 4.0, >= 50 reviews)  10 | closed 0 | pin conflicts 0 | nearby to check 0 | fields % {'rating': 100, 'hours': 67, 'thumbnail': 100, 'website': 6}
 
 exit 0

@@ -1,0 +1,375 @@
+{
+ "city": "dammam",
+ "kinds": {
+  "attraction": {
+   "ours": 7,
+   "google": 20,
+   "coverage_pct": {
+    "rating": 100,
+    "hours": 65,
+    "thumbnail": 95,
+    "website": 25
+   },
+   "matched": [
+    {
+     "ours": "dmm-felwah-museum",
+     "ours_name": "متحف الفلوة والجوهرة للتراث",
+     "score": 1.0,
+     "km": 0.0,
+     "google": {
+      "kind": "attraction",
+      "name": "Alfelwah and Aljowharah Museum",
+      "place_id": "ChIJI1YwfU37ST4R1XtdJ6TUO20",
+      "data_id": "0x3e49fb4d7d305623:0x6d3bd4a4275d7bd5",
+      "latlng": [
+       26.3997988,
+       50.1108712
+      ],
+      "rating": 4.5,
+      "reviews": 404,
+      "price": null,
+      "type": "Tourist attraction",
+      "address": "8061 8 الدمام _ حي النزهة 55 الشارع التاسع, 32252",
+      "hours": {
+       "thursday": "Closed",
+       "friday": "Closed",
+       "saturday": "Closed",
+       "sunday": "Closed",
+       "monday": "Closed",
+       "tuesday": "5–10 PM",
+       "wednesday": "Closed"
+      },
+      "open_state": "Closed · Opens 5 PM Tue",
+      "website": "https://instagram.com/alf.aljmuseum",
+      "phone": null,
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcpb5kEKQbJT9g0TQPWBJuZCbO50Rmczz2IpMthzFRhCaZqek5et4atVvoQm-tEdFHNNCIvAZt5zehmOFcqjAyFE4NpaT6iJA15NF3XmdLlfZzYbXohHGmpQT_MBdlW_6LDZoGsgw=w1000-h1000-c-n",
+      "permanently_closed": false
+     }
+    }
+   ],
+   "closed": [],
+   "pin_conflicts": [
+    {
+     "ours": "dmm-corniche",
+     "ours_name": "كورنيش الدمام",
+     "google_name": "Dammam Corniche",
+     "km": 2.0,
+     "ours_latlng": [
+      26.442,
+      50.112
+     ],
+     "google_latlng": [
+      26.457588899999998,
+      50.1017626
+     ]
+    },
+    {
+     "ours": "dmm-corniche",
+     "ours_name": "كورنيش الدمام",
+     "google_name": "Dammam South Corniche",
+     "km": 12.5,
+     "ours_latlng": [
+      26.442,
+      50.112
+     ],
+     "google_latlng": [
+      26.4005486,
+      50.2289313
+     ]
+    },
+    {
+     "ours": "dmm-heritage-village",
+     "ours_name": "القرية التراثية",
+     "google_name": "Heritage Village",
+     "km": 5.5,
+     "ours_latlng": [
+      26.446,
+      50.099
+     ],
+     "google_latlng": [
+      26.4919366,
+      50.1206131
+     ]
+    }
+   ],
+   "near_check": [],
+   "unmatched_ours": [
+    "dmm-corniche",
+    "dmm-marjan",
+    "dmm-heritage-village",
+    "dmm-tarut-castle",
+    "dmm-darin",
+    "dmm-qatif-market"
+   ],
+   "new": [
+    {
+     "kind": "attraction",
+     "name": "Dammam Corniche",
+     "place_id": "ChIJMXb-7PX7ST4Rs4d7kMqS-bc",
+     "data_id": "0x3e49fbf5ecfe7631:0xb7f992ca907b87b3",
+     "latlng": [
+      26.457588899999998,
+      50.1017626
+     ],
+     "rating": 4.4,
+     "reviews": 23920,
+     "price": null,
+     "type": "Tourist attraction",
+     "address": "F452+2PJ, As Salam, Dammam 32416",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": "https://www.eamana.gov.sa/",
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf9EETxLD9Q5y8AktWi1LrKwjjlddd1RlZuq9oyj3iH7oxT-AMOWn4NDYFEabUlj1vZyr2cziWvxpBfDFljrzUqDjwtuyD-Dn74dMU31napkhZN43rd53lx4LKlBh4vtzvpr1mG=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "Heritage Village",
+     "place_id": "ChIJ5XedP5X7ST4Ruh7LAYx2BSw",
+     "data_id": "0x3e49fb953f9d77e5:0x2c05768c01cb1eba",
+     "latlng": [
+      26.4919366,
+      50.1206131
+     ],
+     "rating": 4.3,
+     "reviews": 15434,
+     "price": null,
+     "type": "Tourist attraction",
+     "address": "Corniche Walk Way, Ash Shati Al Gharbi, Dammam 32411",
+     "hours": {
+      "thursday": "12 PM–12 AM",
+      "friday": "12 PM–12 AM",
+      "saturday": "12 PM–12 AM",
+      "sunday": "12 PM–12 AM",
+      "monday": "12 PM–12 AM",
+      "tuesday": "12 PM–12 AM",
+      "wednesday": "12 PM–12 AM"
+     },
+     "open_state": "Closed · Opens 12 PM",
+     "website": "https://easymenu.site/restaurants/Heritage_village?fbclid=PAdGRleAOOrDIBpuA5dDwsVgy7qj3oBW1wncPLRFdRHF8WKWoUy9E39eNoO-MYBXmBg6YTsg_aem_AUja0lS7a8tpAdEZoYUmYqTh4GHzhoXEHDYpwAmi-QSn8In6iQmmlzRHypbblMJ60iQ",
+     "phone": "055 843 2232",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfdlaDzyVDu49hTzdpb4YAyEA8FxWswzB3SAw58Zer6h5wMXlOU7_a3ZpFhIQ-GzNG-FLW7HH8MVC6981HFKgQhw2SdaPLimz6ZIZF82ZJ0V48Tn5R85_6GFR4kdNZRl8Wrwr8=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "King Abdullah Park",
+     "place_id": "ChIJ5aaJHF35ST4Rdlg7S8roVMk",
+     "data_id": "0x3e49f95d1c89a6e5:0xc954e8ca4b3b5876",
+     "latlng": [
+      26.487410699999998,
+      50.1192138
+     ],
+     "rating": 4.4,
+     "reviews": 9982,
+     "price": null,
+     "type": "Park",
+     "address": "F4P9+XM8, Ash Shati Al Gharbi, Dammam 32411",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf2-GKvyDDaaEHh7AECPhZ7Ka-com8_dWRcmydPfe8zZG8pQZOSnGtVnAJKl6CTdimFSPYvXDNA9fejwKeZND1safoISfZ5ZLDcfnGziX7BvGijoZ1ov40MDn5GQUr2WwOMiCjGsg=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "Adventure World",
+     "place_id": "ChIJSQPeIXH7ST4RHziAK6oHEQE",
+     "data_id": "0x3e49fb7121de0349:0x11107aa2b80381f",
+     "latlng": [
+      26.4320098,
+      50.1138343
+     ],
+     "rating": 4.2,
+     "reviews": 5792,
+     "price": null,
+     "type": "Tourist attraction",
+     "address": "حي, Prince Mansour St, Muhammed Ibn Saud, Dammam 32241",
+     "hours": {
+      "thursday": "3 PM–12 AM",
+      "friday": "3 PM–12 AM",
+      "saturday": "3 PM–12 AM",
+      "sunday": "3 PM–12 AM",
+      "monday": "3 PM–12 AM",
+      "tuesday": "3 PM–12 AM",
+      "wednesday": "3 PM–12 AM"
+     },
+     "open_state": "Closed · Opens 3 PM",
+     "website": "http://www.awsaudi.com/",
+     "phone": "056 566 4712",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcHc8MTYGDwciQekybawSMphzaQS3U2WS0uKZq1WlkW24ZqrCmYxzBonTbj1s4aK9W9GdwAAKOomt5s3QrymIVuN85nI935PHH3bDCFXPt2sxcorZbAs-mpCcnEVXN3vMMFrrZw1A=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "Muraikabat Mountain Park",
+     "place_id": "ChIJfZ5MyGD7ST4R1YDvCQ_wBPM",
+     "data_id": "0x3e49fb60c84c9e7d:0xf304f00f09ef80d5",
+     "latlng": [
+      26.4170579,
+      50.1056111
+     ],
+     "rating": 4.3,
+     "reviews": 4098,
+     "price": null,
+     "type": "Tourist attraction",
+     "address": "C484+R6H, Al Bairuni St, Al Muraikabat, Dammam 32253",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdUQ3jDWeWsTbvF6PG5pMY01UNYDnjgxpOLtoHn9634ZSmQ71kxvdN15mOZCDjdybI7EZRFLZjKPBJ9YrEggOecHaZWHIigM_qIL6VNMSWcxXi92bgVLeYXYrTVVIRa4IM3zNd7=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "King Fahad Park",
+     "place_id": "ChIJd0ocF0D7ST4RJSld20G8NYE",
+     "data_id": "0x3e49fb40171c4a77:0x8135bc41db5d2925",
+     "latlng": [
+      26.4198554,
+      50.120447299999995
+     ],
+     "rating": 4.1,
+     "reviews": 2479,
+     "price": null,
+     "type": "Park",
+     "address": "3059 طريق الملك فهد بن عبد العزيز, Aliskan, Dammam 32236",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdjYlhigL3x-2YZI4p8crUOtpqfmmFicASOeglCJYUIds1IDM9YNJB1rfQleWx_l-_IeB79A73H53Xppz3SJt0FA-I4mRpCmkI55mYGNI__jAx5QtbgrtIuHdCaN2h8h0qCr-nEmg=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "Dammam Landmark",
+     "place_id": "ChIJ9Wd-r0j5ST4Rc3prhBkLc_M",
+     "data_id": "0x3e49f948af7e67f5:0xf3730b19846b7a73",
+     "latlng": [
+      26.497555499999997,
+      50.130390899999995
+     ],
+     "rating": 4.5,
+     "reviews": 585,
+     "price": null,
+     "type": "Historical landmark",
+     "address": "F4XJ+25C, Ash Shati Ash Sharqi, Dammam 32411",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": "+961 5 556 565",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdjh6Q1mDRat7mXT6lITqs4YBR2MMLuNCiAOMWVhyBHIpxrSDxWQE9cBwjx4-a4eUeS7D0tq2_3NsHDoCbRstGz1MqTrNFzpYx3-EsJ47x9byLAyjABJPWgbAF9hXDjXrEr1tB3=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "Sails Roundabout",
+     "place_id": "ChIJvx6xl5L7ST4RjQp0PclylKk",
+     "data_id": "0x3e49fb9297b11ebf:0xa99472c93d740a8d",
+     "latlng": [
+      26.455847,
+      50.1120081
+     ],
+     "rating": 4.2,
+     "reviews": 199,
+     "price": null,
+     "type": "Tourist attraction",
+     "address": "F446+8RJ, Ash Shati Al Gharbi, Dammam 32415",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": "056 739 4555",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe0GIf93qcukX4D7n1KEVwnA2P1h-T_qlxwjVN_CCQUhjvPXQOOCyUMiDhpjOxjEcFpoQn4Sn8lxy1K6yuh7seqqkEknFZmJNXNVUbEokNRQIHDumWdXQ0vgFhlrSJqPKGlq2eQ5w=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "بوابة الواجهة البحرية",
+     "place_id": "ChIJW4NaMz75ST4RLkqRAqaP7ns",
+     "data_id": "0x3e49f93e335a835b:0x7bee8fa602914a2e",
+     "latlng": [
+      26.4867502,
+      50.1196115
+     ],
+     "rating": 4.5,
+     "reviews": 153,
+     "price": null,
+     "type": "Tourist attraction",
+     "address": "F4P9+PR5, Ash Shati Al Gharbi, Dammam 32412",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfcos2VEGMzwGboYbbl1_zQESx88r6TEkVm960H0vxY-pl2kC3fP9eKta1TZjMpNZ0aTv0ayF3UHmH-MuMqcGkzIW-tnhU-fYfUfs9rus-Xc-yahgh000peCXm9W6qvffCQtnc=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "Majlis AlAmmamrah",
+     "place_id": "ChIJcSyu-cH5ST4RZ1C3aKP2lGI",
+     "data_id": "0x3e49f9c1f9ae2c71:0x6294f6a368b75067",
+     "latlng": [
+      26.488125999999998,
+      50.13142
+     ],
+     "rating": 4.5,
+     "reviews": 52,
+     "price": null,
+     "type": "Tourist attraction",
+     "address": "الشرقي،, EMAD7732، 7732 7ب، 3676، حي الشاطئ, Dammam 32411",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdPXUe6lSzeZ3GET1s4CyvKR2QvpT-CD0T2K88UWSUewi3o4sRPM7Wzx_9j37_2pC4HQtZ2WIaBJMEGrdbdvKADwDjLDyaUC9x2LmllVSv4heJl-rVKuYUSqvDpouOcotDrs7k=w1000-h1000-c-n",
+     "permanently_closed": false
+    }
+   ]
+  }
+ },
+ "searches_used_now": 1
+}

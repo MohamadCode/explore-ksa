@@ -1,0 +1,470 @@
+{
+ "city": "riyadh",
+ "kinds": {
+  "attraction": {
+   "ours": 14,
+   "google": 20,
+   "coverage_pct": {
+    "rating": 100,
+    "hours": 90,
+    "thumbnail": 100,
+    "website": 40
+   },
+   "matched": [
+    {
+     "ours": "ruh-bujairi",
+     "ours_name": "مطل البجيري",
+     "score": 0.61,
+     "km": 0.29,
+     "google": {
+      "kind": "attraction",
+      "name": "Al Bujairi Heritage Park",
+      "place_id": "ChIJowJ5_5fhLj4RPVF-DSyuKl4",
+      "data_id": "0x3e2ee197ff7902a3:0x5e2aae2c0d7e513d",
+      "latlng": [
+       24.736093399999998,
+       46.574162
+      ],
+      "rating": 4.4,
+      "reviews": 13298,
+      "price": null,
+      "type": "National park",
+      "address": "7296 Wadi Hanifah, Al Bujairi, 3134, Riyadh 13711",
+      "hours": {
+       "thursday": "10 AM–12 AM",
+       "friday": "10 AM–12 AM",
+       "saturday": "10 AM–11 PM",
+       "sunday": "10 AM–11 PM",
+       "monday": "10 AM–11 PM",
+       "tuesday": "10 AM–11 PM",
+       "wednesday": "10 AM–11 PM"
+      },
+      "open_state": "Closed · Opens 10 AM",
+      "website": null,
+      "phone": null,
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdozc2-KamaVRnf9lz5XQSKlxpbHvOaZRmDXjejxmVoWpvu1PWh5Ir5PKkJ4LOeX3oXEB9K0KU1gS-hLnXRGpgVOjVjRUmj3fs_Ohd8c1swPdUfwYPZsl886jJI9qBCboPzZjVU0g=w1000-h1000-c-n",
+      "permanently_closed": false
+     }
+    },
+    {
+     "ours": "ruh-murabba-palace",
+     "ours_name": "قصر المربع",
+     "score": 0.95,
+     "km": 0.34,
+     "google": {
+      "kind": "attraction",
+      "name": "Murabba Historical Palace",
+      "place_id": "ChIJ99RJ-FUELz4RdfqSva41Zd4",
+      "data_id": "0x3e2f0455f849d4f7:0xde6535aebd92fa75",
+      "latlng": [
+       24.646551799999997,
+       46.709168999999996
+      ],
+      "rating": 4.6,
+      "reviews": 1669,
+      "price": null,
+      "type": "Tourist attraction",
+      "address": "JPW5+6P9, 2722 King Saud Rd, Al Murabba, Riyadh 12631",
+      "hours": {
+       "thursday": "9 AM–6 PM",
+       "friday": "5–8 PM",
+       "saturday": "5–8 PM",
+       "sunday": "9 AM–2 PM",
+       "monday": "9 AM–6 PM",
+       "tuesday": "9 AM–6 PM",
+       "wednesday": "9 AM–6 PM"
+      },
+      "open_state": "Closed · Opens 9 AM",
+      "website": "https://www.darah.org.sa/",
+      "phone": null,
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdE64OZcBoSGQyMk7PGFN_xcyM4v7ui8JArAz4hAzCPM0Z6BmkHZ40jSjaqjvb_EcZHLkD38D0L8h0htHZgjXfka2U-ouuMILXZQTj4Vw6RMuLf-iKXRZQbZnRAM0kNR3xDfiiTDQ=w1000-h1000-c-n",
+      "permanently_closed": false
+     }
+    },
+    {
+     "ours": "ruh-zoo",
+     "ours_name": "حديقة حيوانات الرياض",
+     "score": 1.0,
+     "km": 1.01,
+     "google": {
+      "kind": "attraction",
+      "name": "Riyadh Zoo",
+      "place_id": "ChIJCWiDV5cFLz4RgycD1WJtVEo",
+      "data_id": "0x3e2f059757836809:0x4a546d62d5032783",
+      "latlng": [
+       24.6751702,
+       46.737432399999996
+      ],
+      "rating": 4.2,
+      "reviews": 49777,
+      "price": null,
+      "type": "Tourist attraction",
+      "address": "Al Malaz, Riyadh 12832",
+      "hours": {
+       "thursday": "8:30 AM–4:30 PM",
+       "friday": "1–4:30 PM",
+       "saturday": "8:30 AM–4:30 PM",
+       "sunday": "Closed",
+       "monday": "8:30 AM–4:30 PM",
+       "tuesday": "8:30 AM–4:30 PM",
+       "wednesday": "8:30 AM–4:30 PM"
+      },
+      "open_state": "Closed · Opens 8:30 AM",
+      "website": "https://riyadhzoo.ncw.gov.sa/",
+      "phone": null,
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf6sDFfj9wfn-bzKuYn2PO6Wpd6yYjgFsrRpbCnIUz78dov6BoJ43IIzk1x1IkRKzBhM0KXEdj2btM8DX6b7h3UfhBsK2ErJZM9IxxvG8Eqk57acXoxTvWzuD8lUG1hDBD0CFP96w=w1000-h1000-c-n",
+      "permanently_closed": false
+     }
+    },
+    {
+     "ours": "ruh-kingdom-sky",
+     "ours_name": "جسر برج المملكة",
+     "score": 0.96,
+     "km": 0.01,
+     "google": {
+      "kind": "attraction",
+      "name": "Kingdom Center Sky Bridge",
+      "place_id": "ChIJdZk8tiznLj4RBSsfYbEvl9I",
+      "data_id": "0x3e2ee72cb63c9975:0xd2972fb1611f2b05",
+      "latlng": [
+       24.711292999999998,
+       46.6744619
+      ],
+      "rating": 4.3,
+      "reviews": 1394,
+      "price": null,
+      "type": "Tourist attraction",
+      "address": "Kingdom Centre, Al Olaya, Riyadh 12214",
+      "hours": {
+       "thursday": "12–11 PM",
+       "friday": "4–11 PM",
+       "saturday": "12–11 PM",
+       "sunday": "12–11 PM",
+       "monday": "12–11 PM",
+       "tuesday": "12–11 PM",
+       "wednesday": "12–11 PM"
+      },
+      "open_state": "Closed · Opens 12 PM",
+      "website": "https://kingdomcentre.com.sa/shopping/sky-bridge/",
+      "phone": null,
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdT6j3oTFRNuf87Q-4hMRi54l-TdTSf9SNlUDl_LoBPP9aByaOxoiMoeVR3FXfz3-3e3XaClXL1QkTq22OVRgoXHTUQOTmuCbnAH99fuFZe774SOO93T1YZ7N-lXvBOaU19Si8sTpILMkY=w1000-h1000-c-n",
+      "permanently_closed": false
+     }
+    },
+    {
+     "ours": "ruh-boulevard",
+     "ours_name": "بوليفارد رياض سيتي",
+     "score": 0.8,
+     "km": 0.48,
+     "google": {
+      "kind": "attraction",
+      "name": "Boulevard City",
+      "place_id": "ChIJWyK3_PXjLj4RfqjCvJnbeLI",
+      "data_id": "0x3e2ee3f5fcb7225b:0xb278db99bcc2a87e",
+      "latlng": [
+       24.769368,
+       46.6045514
+      ],
+      "rating": 4.6,
+      "reviews": 73181,
+      "price": null,
+      "type": "Tourist attraction",
+      "address": "Hittin, Riyadh 13516",
+      "hours": {
+       "thursday": "4 PM–4 AM",
+       "friday": "4 PM–4 AM",
+       "saturday": "4 PM–4 AM",
+       "sunday": "4 PM–4 AM",
+       "monday": "4 PM–4 AM",
+       "tuesday": "4 PM–4 AM",
+       "wednesday": "4 PM–4 AM"
+      },
+      "open_state": "Closed · Opens 4 PM",
+      "website": "http://blvdcity.com/",
+      "phone": "9200 16131",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe1QWU9BQ6C7PPe8k2SM9ZH0ztwL98TWe4skti-BTRMc583D6ievxAGVl_DlPNM59zXYHd2XWTihm1zuRqR6A4MePfRj5zHwPMKZ_JRfl8Y9oViD5yPDcgqfJ32USVMa5v2ucpc7A=w1000-h1000-c-n",
+      "permanently_closed": false
+     }
+    }
+   ],
+   "closed": [],
+   "pin_conflicts": [],
+   "near_check": [
+    {
+     "ours": "ruh-masmak",
+     "ours_name": "قصر المصمك",
+     "google_name": "Al Masmak Palace Museum",
+     "m": 8,
+     "score": 0.51
+    }
+   ],
+   "unmatched_ours": [
+    "ruh-turaif",
+    "ruh-masmak",
+    "ruh-souq-zal",
+    "ruh-justice-square",
+    "ruh-salam-park",
+    "ruh-national-museum",
+    "ruh-faisaliah",
+    "ruh-tahlia",
+    "ruh-kafd"
+   ],
+   "new": [
+    {
+     "kind": "attraction",
+     "name": "Boulevard World",
+     "place_id": "ChIJ4TqxoXPjLj4Rj0-3CepNlxY",
+     "data_id": "0x3e2ee373a1b13ae1:0x16974dea09b74f8f",
+     "latlng": [
+      24.7740278,
+      46.599771
+     ],
+     "rating": 4.7,
+     "reviews": 49859,
+     "price": null,
+     "type": "Tourist attraction",
+     "address": "7199 الحوي, Al Aqiq, 2662, Riyadh 13516",
+     "hours": {
+      "thursday": "4 PM–1 AM",
+      "friday": "4 PM–1 AM",
+      "saturday": "4 PM–1 AM",
+      "sunday": "4 PM–1 AM",
+      "monday": "4 PM–1 AM",
+      "tuesday": "4 PM–1 AM",
+      "wednesday": "4 PM–1 AM"
+     },
+     "open_state": "Closed · Opens 4 PM",
+     "website": "https://blvdworld.sa/",
+     "phone": "9200 16131",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc2jxyba3-9CIe3UI11z2DH9Zyzj_AXFSmOrybYvEQYgoWzaHpTlYBiYe5wgTCzjINU2V-AINSSWbxQ-HwYILw6Eo51SqNL2ds6S6XDeSDAPkMcBJizOgMluUjYfZAYlWHsSXdz=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "King Abdullah Park",
+     "place_id": "ChIJN1RXRTsELz4RvVlDwc69vqI",
+     "data_id": "0x3e2f043b45575437:0xa2bebdcec14359bd",
+     "latlng": [
+      24.6663657,
+      46.737159399999996
+     ],
+     "rating": 4.3,
+     "reviews": 44471,
+     "price": null,
+     "type": "Tourist attraction",
+     "address": "Al Ameen Abdullah Al Ali Al Naeem St, Al Malaz, Riyadh 12836",
+     "hours": {
+      "thursday": "1 PM–12 AM",
+      "friday": "1 PM–12 AM",
+      "saturday": "1 PM–12 AM",
+      "sunday": "1 PM–12 AM",
+      "monday": "1 PM–12 AM",
+      "tuesday": "1 PM–12 AM",
+      "wednesday": "1 PM–12 AM"
+     },
+     "open_state": "Closed · Opens 1 PM",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdRBc2gmVRlo3gzhlBIFv6-8Rv_Sj6ifYmJSsvQq0alDXljn3L-On7JB7NSEEPIqGgtSVWNI3Qg4WS6gfL5O36dadvwOfDqCrworVDByapZnH1hEfxSY_zr6fI_5mF3CpNFbPO5=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "Riyadh Season",
+     "place_id": "ChIJScHVRqbjLj4RKeh9UWzp5AM",
+     "data_id": "0x3e2ee3a646d5c149:0x3e4e96c517de829",
+     "latlng": [
+      24.768653,
+      46.6046208
+     ],
+     "rating": 4.5,
+     "reviews": 18254,
+     "price": null,
+     "type": "Tourist attraction",
+     "address": "6871 سويد بن حارثة،, Hittin, Riyadh 13516،",
+     "hours": {
+      "thursday": "4 PM–12 AM",
+      "friday": "4 PM–12 AM",
+      "saturday": "4 PM–12 AM",
+      "sunday": "4 PM–12 AM",
+      "monday": "4 PM–12 AM",
+      "tuesday": "4 PM–12 AM",
+      "wednesday": "4 PM–12 AM"
+     },
+     "open_state": "Closed · Opens 4 PM",
+     "website": "https://riyadhseason.com/",
+     "phone": "054 892 9234",
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd89zXD_ZkvCTy-ODNQR-VFITeHwbaDBe93MM3V_tbxoEbaH_YHk9jUJG7fw5VHbtjqxz8xcy8pVN7gqMHcAHZMRJo_5q6lOTpoXAaM9ifBPI2culgVnYe-E0Tm2deB8wDU2ts=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "Al Masmak Palace Museum",
+     "place_id": "ChIJJYr7j6YFLz4RfirEhjemb0M",
+     "data_id": "0x3e2f05a68ffb8a25:0x436fa63786c42a7e",
+     "latlng": [
+      24.631214699999997,
+      46.7133804
+     ],
+     "rating": 4.6,
+     "reviews": 5998,
+     "price": null,
+     "type": "Tourist attraction",
+     "address": "3153 Al Thumairi St, 3153 6937, Riyadh 12634",
+     "hours": {
+      "thursday": "3–9 PM",
+      "friday": "3–9 PM",
+      "saturday": "3–9 PM",
+      "sunday": "Closed",
+      "monday": "Closed",
+      "tuesday": "3–9 PM",
+      "wednesday": "3–9 PM"
+     },
+     "open_state": "Closed · Opens 3 PM",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeytuPKJadyvefHpY3zNLFHP7ayXccowEqlbrh6UK6nDVao8XfaZ8HtVR_delA66wnVEklo74r_UlBU_C3YsUtrQMFwG5X5JZhVr2llXsjgqe-a4ydpp9w1dEllmMp-leTiaZhwYw=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "Riyadh Water Tower",
+     "place_id": "ChIJLQRu8FQELz4RL8VSVkb6-kU",
+     "data_id": "0x3e2f0454f06e042d:0x45fafa465652c52f",
+     "latlng": [
+      24.645208699999998,
+      46.7123713
+     ],
+     "rating": 4.3,
+     "reviews": 2765,
+     "price": null,
+     "type": "Tourist attraction",
+     "address": "حي, 8466 King Saud Rd, Al Futah, 2979, Riyadh 12632",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc0OtmYjsfz7C5o98ennD8XnIjXy6F7Vzl70_GCxCfYM8PFJg95sYi0icd6d2fZg0WSMq4h60IRSgw9m-uVSK1bzsZ1Mvjar2RoBTw3KSMe2XFm6V-Hrosa8FsxZan30ttF_oGrOQ=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "Al-Olaya Park",
+     "place_id": "ChIJc7T8jVMDLz4Ro3LuO5QeIow",
+     "data_id": "0x3e2f03538dfcb473:0x8c221e943bee72a3",
+     "latlng": [
+      24.680487,
+      46.682565499999995
+     ],
+     "rating": 4.3,
+     "reviews": 1368,
+     "price": null,
+     "type": "Park",
+     "address": "3971 Abi Bakr Al Baqilani, Al Olaya, 7836 الشيخ حمد ال ثاني، العليا، الرياض 12333 3704،, Riyadh 12311",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf9Ns2oqEfMzb1s27cMz0PwGHn1Z1ioyvEsvRjHxu6eny3eg6WZG11dFoxV6eog0EF6B6paXHzJ-F7qGmXtyhcbJjyH5lek9Jy5ge_EndTzhVrLYYU2lJF3_49h_dns2tlgfcgg=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "Edge of the World Tours",
+     "place_id": "ChIJryTj_CpFKT4Rq8Pz196fq-A",
+     "data_id": "0x3e29452afce324af:0xe0ab9fded7f3c3ab",
+     "latlng": [
+      24.7071154,
+      46.688570999999996
+     ],
+     "rating": 4.5,
+     "reviews": 372,
+     "price": null,
+     "type": "Tourist attraction",
+     "address": "PM4Q+RCW, Musa Ibn Nusair St, As Sulimaniyah, Riyadh 12241",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": "https://edgeoftheworldtrip.com/",
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfi2TSZX4f1wWbVxYeMkGaQvNfjOMazgGTPQ5L5BqOdtQJWzjytBSNlg4a05tUhPjMz5sNdpJORPNXaUidsnJBg2oksLNIkAxQmUYcdVcUaqlqIZyjMV4Em2jbIrEaySSxHDanGqw=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "SEVEN Al Hamra",
+     "place_id": "ChIJdyNgp9wDLz4RS1ItFfNWzSE",
+     "data_id": "0x3e2f03dca7602377:0x21cd56f3152d524b",
+     "latlng": [
+      24.7625198,
+      46.7397612
+     ],
+     "rating": 4.6,
+     "reviews": 250,
+     "price": null,
+     "type": "Tourist attraction",
+     "address": "QP7Q+2W2, Al Hamra, Riyadh 13216",
+     "hours": null,
+     "open_state": null,
+     "website": "https://seven.sa/entertainment-destinations/al-hamra/",
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf6R_zkpVTnV035ZiUTp9gFkny3YrTr997VF8ZKZU5Y-W2a1bsc9tGHv7sNLxnEuGTSvPNSJ8nZUmmIi8eVuDsJff9plB47bSiSFNzR8MddZRIlp2JcmxYbkXP_bmc9jhnR4L_Hh-1IrSA=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "I ️Riyadh",
+     "place_id": "ChIJHbjoQ2wDLz4RRMH9vLM9lOA",
+     "data_id": "0x3e2f036c43e8b81d:0xe0943db3bcfdc144",
+     "latlng": [
+      24.6890297,
+      46.6738577
+     ],
+     "rating": 4.6,
+     "reviews": 53,
+     "price": null,
+     "type": "Tourist attraction",
+     "address": "Al Olaya, 7535 التخصصي، 3082, Saudi Arabia, Riyadh 12313",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfucoVuJYSRWn-6X2shGaf4vNUkZhKhXAWqErwmR-24fS1W-c89A88Zkcs15bc4vsINAK6smMhvfRRX6XPru1YS2IJNQS7tuS0VnO-G5JtiLetD67Ai5s_nGDH6HkZatm9Ugn4J=w1000-h1000-c-n",
+     "permanently_closed": false
+    }
+   ]
+  }
+ },
+ "searches_used_now": 1
+}

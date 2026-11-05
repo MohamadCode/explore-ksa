@@ -1,0 +1,340 @@
+{
+ "city": "makkah",
+ "kinds": {
+  "attraction": {
+   "ours": 11,
+   "google": 13,
+   "coverage_pct": {
+    "rating": 100,
+    "hours": 77,
+    "thumbnail": 100,
+    "website": 38
+   },
+   "matched": [
+    {
+     "ours": "mak-haram",
+     "ours_name": "المسجد الحرام",
+     "score": 1.0,
+     "km": 0.16,
+     "google": {
+      "kind": "attraction",
+      "name": "Masjid al-Haram",
+      "place_id": "ChIJk7Q_TbcEwhURhUcJjk_50VU",
+      "data_id": "0x15c204b74d3fb493:0x55d1f94f8e094785",
+      "latlng": [
+       21.423658,
+       39.8253597
+      ],
+      "rating": 4.9,
+      "reviews": 521929,
+      "price": null,
+      "type": "Tourist attraction",
+      "address": "Al Haram, Makkah 24231",
+      "hours": {
+       "thursday": "Open 24 hours",
+       "friday": "Open 24 hours",
+       "saturday": "Open 24 hours",
+       "sunday": "Open 24 hours",
+       "monday": "Open 24 hours",
+       "tuesday": "Open 24 hours",
+       "wednesday": "Open 24 hours"
+      },
+      "open_state": "Open 24 hours",
+      "website": "https://alharamain.gov.sa/public/?page=masjid-haram-ar",
+      "phone": null,
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdi90RZI64hCFfEv2hGyXaAzGNldhqwudzX8CV1CrpY-qnSzLDJ3GQa9pSrqhfwIl9qlRf75PGZhnZ2r55r0DUQEdER180Pl5725vfyOPXYNegyTGGFj9N10idgJ07bQyAzFJc0_g=w1000-h1000-c-n",
+      "permanently_closed": false
+     }
+    },
+    {
+     "ours": "mak-clock-museum",
+     "ours_name": "متحف ساعة مكة",
+     "score": 0.84,
+     "km": 0.07,
+     "google": {
+      "kind": "attraction",
+      "name": "Clock Tower Museum",
+      "place_id": "ChIJcb-Wz_0FwhURotVP8DimaQY",
+      "data_id": "0x15c205fdcf96bf71:0x669a638f04fd5a2",
+      "latlng": [
+       21.4183125,
+       39.8254375
+      ],
+      "rating": 4.6,
+      "reviews": 2895,
+      "price": null,
+      "type": "Museum",
+      "address": "CR9G+85, Al Haram, Makkah 24231",
+      "hours": {
+       "thursday": "9 AM–11:30 PM",
+       "friday": "2–11:30 PM",
+       "saturday": "9 AM–11:30 PM",
+       "sunday": "9 AM–11:30 PM",
+       "monday": "9 AM–11:30 PM",
+       "tuesday": "9 AM–11:30 PM",
+       "wednesday": "9 AM–11:30 PM"
+      },
+      "open_state": "Closed · Opens 9 AM",
+      "website": "https://ctm.elm.sa/?utm_source=googlemaps",
+      "phone": null,
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeND8FDI9ftHqh98ZIG69Z5TVMTqCd6otjNYnKHXVtD9bBLYPdHZCM9xIxRk4Gt_iRY626WJHoVCHm6nyq2C0pqjjN5n2AUbN7iStzP31FmbIK-aQH_oXhMGeTNcnHtFrPyt78q7Q=w1000-h1000-c-n",
+      "permanently_closed": false
+     }
+    },
+    {
+     "ours": "mak-hira-district",
+     "ours_name": "حي حراء الثقافي",
+     "score": 1.0,
+     "km": 0.71,
+     "google": {
+      "kind": "attraction",
+      "name": "Hira Cultural District",
+      "place_id": "ChIJKz141RoDwhURqLVCua4Iwbg",
+      "data_id": "0x15c2031ad5783d2b:0xb8c108aeb942b5a8",
+      "latlng": [
+       21.4561875,
+       39.8690625
+      ],
+      "rating": 4.7,
+      "reviews": 12493,
+      "price": null,
+      "type": "Tourist attraction",
+      "address": "FV49+FJ, 6389, 3427, Makkah 24239",
+      "hours": {
+       "thursday": "7 AM–11:30 PM",
+       "friday": "3:30 PM–1 AM",
+       "saturday": "7 AM–11:30 PM",
+       "sunday": "7 AM–11:30 PM",
+       "monday": "7 AM–11:30 PM",
+       "tuesday": "7 AM–11:30 PM",
+       "wednesday": "7 AM–11:30 PM"
+      },
+      "open_state": "Closed · Opens 7 AM",
+      "website": "http://hiradistrict.com/",
+      "phone": "055 985 0986",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeUSJHeytoW-tixLwtkA80VrVuDvdFNKG5z2zp3JDsjM57xF4ahMx6njmS-bxg7lZjtXAMFDKNsUpXRiOHkaMfEvnK-Tq3XoSY-at_QjQ6oXSplvTxhGCi4I7Bt7Crf_d7yVeE7nA=w1000-h1000-c-n",
+      "permanently_closed": false
+     }
+    }
+   ],
+   "closed": [],
+   "pin_conflicts": [
+    {
+     "ours": "mak-architecture",
+     "ours_name": "معرض عمارة الحرمين الشريفين",
+     "google_name": "Exhibition of the Two Holy Mosques Architecture",
+     "km": 3.3,
+     "ours_latlng": [
+      21.4505,
+      39.7808
+     ],
+     "google_latlng": [
+      21.433782,
+      39.754360999999996
+     ]
+    }
+   ],
+   "near_check": [],
+   "unmatched_ours": [
+    "mak-jinn",
+    "mak-hira",
+    "mak-thawr",
+    "mak-arafat",
+    "mak-mina",
+    "mak-muzdalifah",
+    "mak-kiswa",
+    "mak-architecture"
+   ],
+   "new": [
+    {
+     "kind": "attraction",
+     "name": "The Clock Towers",
+     "place_id": "ChIJb_EzJcgEwhURWcrugGT_DMo",
+     "data_id": "0x15c204c82533f16f:0xca0cff6480eeca59",
+     "latlng": [
+      21.4191164,
+      39.8255149
+     ],
+     "rating": 4.7,
+     "reviews": 72166,
+     "price": null,
+     "type": "Tourist attraction",
+     "address": "الملاوي, Al Haram, Makkah 24236",
+     "hours": null,
+     "open_state": null,
+     "website": "https://theclocktowers.com/",
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdCpTbaHZCA0WZxFlWQLWcrmBxtcsErmEfBTlVQCGdA6j-vXjcoCiZmtelbsduBy9XJKe4Ztp6j44pKO1FlPEW6Lbh6Qpb0I4RFss7z9EXfOg7MrFjQKLMWQ3RjAtIUK9EQxGh6bxAxhzNS=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "Zamzam Well",
+     "place_id": "ChIJzcgWT7cEwhURSLFoY3pTDbc",
+     "data_id": "0x15c204b74f16c8cd:0xb70d537a6368b148",
+     "latlng": [
+      21.4225687,
+      39.8265271
+     ],
+     "rating": 4.8,
+     "reviews": 19442,
+     "price": null,
+     "type": "Historical landmark",
+     "address": "4256 King Abdul Aziz - 38 Rd, Al Haram, Makkah 24231",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdXq-hWL-vE6LNAuuMvxdcx5MRVtMgDWAOwJ67lJG55wjHIU8973fj_90ES4YAHNh51HU8UBGKmn4-GoACLLftHT01AU-LvWkLu4wrSLwZas-isAKOZOL3UHInDVvkw7dZGovs=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "Tuwa Well",
+     "place_id": "ChIJ4Z2ftVIbwhURbZm4845r2Bw",
+     "data_id": "0x15c21b52b59f9de1:0x1cd86b8ef3b8996d",
+     "latlng": [
+      21.4316188,
+      39.8166566
+     ],
+     "rating": 4.5,
+     "reviews": 389,
+     "price": null,
+     "type": "Historical landmark",
+     "address": "8241 Jabal Al Kaabah, 3279, Jarwal, Makkah 24231",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdkPuI79UnqrQkfh22HosMJsXV5BCHEusa9zoMkT02XrtiEM207XEsE5HDAVNWD3g1_-gyInlFJmTAllqK3NBUfVF1uBYl-xbOa_WXghoLZ7gjmMRPfttR5B8tQ0NR-BaEYeFo=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "Pigeon Square",
+     "place_id": "ChIJHfbqcskEwhURXON4YnSZpX4",
+     "data_id": "0x15c204c972eaf61d:0x7ea599746278e35c",
+     "latlng": [
+      21.4157035,
+      39.823095099999996
+     ],
+     "rating": 4.7,
+     "reviews": 300,
+     "price": null,
+     "type": "Tourist attraction",
+     "address": "3972, 6496, Al Hajlah, Makkah 24231",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdg05InCA7IDtDB5wo8uR1ZdIKd7CXM7dYiWl-qMBITJSWQG5uqKkSjYRUBG8N25AXpwA27cdatpk_DwrE7zRnYu42p-PHs-uRY1f6V7G2lOuI2RviFMW1eFDuVl4TqcIBAI3wMkQ=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "Qasr Bin Sulaiman historical",
+     "place_id": "ChIJdQsZVk0bwhURExkQXIJW-qM",
+     "data_id": "0x15c21b4d56190b75:0xa3fa56825c101913",
+     "latlng": [
+      21.4294744,
+      39.815978
+     ],
+     "rating": 4.4,
+     "reviews": 164,
+     "price": null,
+     "type": "Tourist attraction",
+     "address": "8091 Beir Tawa, 3253, Jarwal, Makkah 24231",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcK99G2vz90JnmdKm8Pbo_LxFlScFQDyvC7Z2ALrW3Yu9_RE0PCcbGny7HFhM_KGdeG0IBkviOhJzxmvEJaKwLBcJ4Pn2jXEiwtkHxwaAUJZcXGKspqfl_375F5P6n-B_mGbyxnWQ=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "View point",
+     "place_id": "ChIJmfLGBoMHwhURjcErJYYu-bE",
+     "data_id": "0x15c2078306c6f299:0xb1f92e86252bc18d",
+     "latlng": [
+      21.3546726,
+      39.916030299999996
+     ],
+     "rating": 4.5,
+     "reviews": 102,
+     "price": null,
+     "type": "Tourist attraction",
+     "address": "9W38+VC6, Makkah 24373",
+     "hours": null,
+     "open_state": null,
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLejfxPiVsVja-fhCv-iC-bi1DdNd02rf-XdpF6t0MMgBGAXQfJ5qRms-RG493iUN1JbMBfg7CTcYlKzbW9lD05Xim3fP9oXbhdvRPSBWuONMpR5CN89y96SBDXtSA7Wwoyb_EU=w1000-h1000-c-n",
+     "permanently_closed": false
+    },
+    {
+     "kind": "attraction",
+     "name": "Suleiman's historic Palace",
+     "place_id": "ChIJTd1g4KwEwhURnZlRb7lsEdA",
+     "data_id": "0x15c204ace060dd4d:0xd0116cb96f51999d",
+     "latlng": [
+      21.4327167,
+      39.817900099999996
+     ],
+     "rating": 4.1,
+     "reviews": 99,
+     "price": null,
+     "type": "Tourist attraction",
+     "address": "CRM9+35J, Omar Ibn Abd Al Aziz, Jarwal, Makkah 24231",
+     "hours": {
+      "thursday": "Open 24 hours",
+      "friday": "Open 24 hours",
+      "saturday": "Open 24 hours",
+      "sunday": "Open 24 hours",
+      "monday": "Open 24 hours",
+      "tuesday": "Open 24 hours",
+      "wednesday": "Open 24 hours"
+     },
+     "open_state": "Open 24 hours",
+     "website": null,
+     "phone": null,
+     "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc2iNT5LtIOZRXwp8Qw60yTbufgrXZjGPLEN3PI63vhIFKAmsEfGWyCvnNdNrlkyrsMTJyPoaTOeF1o5Vg3FFPZo4KBonY4NORIaFJkEC1WKHP-ELkXqT_UkLldbU3HTuNTR5bH=w1000-h1000-c-n",
+     "permanently_closed": false
+    }
+   ]
+  }
+ },
+ "searches_used_now": 1
+}
