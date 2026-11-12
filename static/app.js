@@ -71,9 +71,10 @@
   const hoursOf = (x) => (EN() ? x.hours_en : x.hours_ar) || "";
 
   // ------------------------------------------------------------------ links out (Google Maps, Booking.com)
-  /* Jeddah's coordinates come from OpenStreetMap and are exact → pass coordinates. The other cities'
-     coordinates are approximate → pass the place's name and city and let Google find the real spot. */
-  const gq = (x) => (x.city === "jeddah" ? `${x.lat},${x.lng}` : `${x.name || x.name_ar}, ${CITIES[x.city].name_en}`);
+  /* Directions always use the place's coordinates. Every pin is now checked (OpenStreetMap, Visit Saudi,
+     Google Maps; docs/data_verification.md), and a name Google cannot find ("Deep Fries, Taif") used to
+     break the whole route: Google Maps opened with no route and stayed on the visitor's own city. */
+  const gq = (x) => (Number.isFinite(x.lat) && Number.isFinite(x.lng) ? `${+x.lat.toFixed(6)},${+x.lng.toFixed(6)}` : `${x.name || x.name_ar}, ${CITIES[x.city].name_en}`);
   const areaQ = (a) => `${a.name_en}, ${CITIES[a.city].name_en}, Saudi Arabia`;
   const hl = () => (EN() ? "en" : "ar");
   const gSearch = (x) => `https://www.google.com/maps/search/?api=1&query=${enc(`${x.name || x.name_ar}, ${CITIES[x.city].name_en}`)}&hl=${hl()}`;
