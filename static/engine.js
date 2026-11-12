@@ -241,6 +241,12 @@
   const WALK_KM = 1.2;
   const INTEREST_TAG_WEIGHTS = { heritage: { heritage: 3, culture: 1.5, museum: 1 }, sea: { sea: 3, night: 0.5 }, beach: { beach: 3.5, sea: 1 }, art: { art: 3, museum: 1.5, culture: 1 }, shopping: { shopping: 3 }, family: { family: 1.5, indoor: 0.5 }, relax: { relax: 2, sea: 1 }, night: { night: 2 }, religious: { religious: 3, heritage: 1 }, nature: { nature: 3, relax: 1 } };
   const ORDER = ["morning", "lunch", "afternoon", "evening", "dinner"];
+  /* Lunch moves after the second stop when eating between the two would mean driving out of an area and
+     back into it (Rijal Almaa, Al Shafa), if that saves at least this much straight-line distance. */
+  const ORDER_LATE = ["morning", "afternoon", "lunch", "evening", "dinner"];
+  const LATE_LUNCH_SAVES_KM = 10.0;
+  const LATE_TIME = { afternoon: "11:30", lunch: "14:00" };
+  const LATE_SLOT_AR = { afternoon: "قبل الظهر" };
   const NOT_A_MEAL = ["ايسكريم", "آيس", "ice cream", "juice", "عصير", "icepresso", "آيسبريسو", "donut"];
   const ll = (x) => [x.lat, x.lng];
   function tierOrder(tier) {
@@ -392,9 +398,11 @@
         const after = day.afternoon || day.evening || morning;
         const evening = day.evening || after;
         if (morning) {
-          const anchor = [(morning.lat + after.lat) / 2, (morning.lng + after.lng) / 2];
-          const r = this.pickMeal("lunch", it, anchor, target, usedFood, previous[`d${d}-lunch`]);
-          usedFood.add(r.id); items.lunch = { kind: "restaurant", ref: r, level: target, anchor };
+          let anchor = [(morning.lat + after.lat) / 2, (morning.lng + after.lng) / 2];
+          let r = this.pickMeal("lunch", it, anchor, target, usedFood, previous[`d${d}-lunch`]);
+          let late = false;
+          if (day.morning && day.afternoon) [r, anchor, late] = this.lateLunch(it, day, hotel, r, anchor, target, usedFood, previous[`d${d}-lunch`]);
+          usedFood.add(r.id); items.lunch = { kind: "restaurant", ref: r, level: target, anchor, late };
         }
         if (evening) {
           const anchor = [evening.lat, evening.lng];
@@ -407,13 +415,26 @@
       this.price(plan, it);
       return plan;
     }
+    /* Two daytime stops with no restaurant near them: compare "stop, lunch, stop" with "stop, stop, lunch"
+       and keep the shorter day (same rule as agent/planner.py). Returns [restaurant, anchor, late]. */
+    lateLunch(it, day, hotel, r, anchor, level, used, previousId) {
+      const m = ll(day.morning), a = ll(day.afternoon);
+      const nxt = day.evening || hotel;
+      const tail = nxt ? [ll(nxt)] : [];
+      const anchor2 = tail.length ? [(a[0] + tail[0][0]) / 2, (a[1] + tail[0][1]) / 2] : a;
+      const r2 = this.pickMeal("lunch", it, anchor2, level, used, previousId);
+      const km = (pts) => pts.slice(1).reduce((sum, q, i) => sum + haversineKm(pts[i], q), 0);
+      if (km([m, ll(r), a, ...tail]) - km([m, a, ll(r2), ...tail]) > LATE_LUNCH_SAVES_KM) return [r2, anchor2, true];
+      return [r, anchor, false];
+    }
+    order(items) { return items.lunch && items.lunch.late && items.afternoon ? ORDER_LATE : ORDER; }
     price(plan, it) {
       const n = it.travelers, cars = Math.ceil(n / 4), hotel = plan.hotel;
       const hotelRate = hotel ? hotel.price_per_night : 0, hotelSrc = hotel ? (hotel.price_source || "estimate") : null;
       const totals = { hotel: hotelRate * plan.nights * plan.rooms, food: 0, activities: 0, transport: 0 };
       for (const items of plan.days) {
         let prev = hotel ? ll(hotel) : null;
-        for (const s of ORDER) {
+        for (const s of this.order(items)) {
           const entry = items[s]; if (!entry) continue;
           const ref = entry.ref;
           if (entry.kind === "attraction") { entry.cost = (ref.entry_fee || 0) * n; totals.activities += entry.cost; }
@@ -521,12 +542,12 @@
         if (plan.total > 0.95 * it.budget_sar) { Object.assign(plan, { days: snap.days, hotel: snap.hotel, tier: snap.tier, totals: snap.totals, total: snap.total }); return; }
       }
     }
-    itemOut(entry, slot, n) {
+    itemOut(entry, slot, n, late) {
       const ref = entry.ref, isAttr = entry.kind === "attraction";
       const feeUnknown = isAttr && ref.entry_fee === null;
       const estimate = (isAttr && !!ref.fee_is_estimate) || (!isAttr && (ref.price_source || "").includes("estimate"));
-      return {
-        slot, slot_ar: SLOT_AR[slot], time: SLOT_TIME[slot], kind: entry.kind, id: ref.id,
+      const out = {
+        slot, slot_ar: (late && LATE_SLOT_AR[slot]) || SLOT_AR[slot], time: (late && LATE_TIME[slot]) || SLOT_TIME[slot], kind: entry.kind, id: ref.id,
         name: this.s.displayName(ref), name_latin: ref.name, type_ar: ref.type_ar || ref.cuisine_ar,
         area_id: ref.area_id, area_ar: this.s.areaName(ref.area_id), lat: ref.lat, lng: ref.lng,
         cost: pyRound(entry.cost), per_person: n ? pyRound(entry.cost / n) : 0,
@@ -535,12 +556,15 @@
         desc_ar: ref.desc_ar || `${ref.cuisine_ar || "مطعم"} في ${this.s.areaName(ref.area_id)}`,
         why_ar: ref.why_ar || null, hours: ref.hours_ar || ref.hours || null, tags: ref.tags || [], leg: entry.leg || null,
       };
+      if (late && slot === "afternoon") out.before_lunch = true;  // the interface labels it "late morning"
+      return out;
     }
     render(plan, it, previous) {
       const n = it.travelers, daysOut = [], flat = {};
       plan.days.forEach((items, idx) => {
         const d = idx + 1;
-        const out = ORDER.filter((s) => items[s]).map((s) => this.itemOut(items[s], s, n));
+        const order = this.order(items);
+        const out = order.filter((s) => items[s]).map((s) => this.itemOut(items[s], s, n, order === ORDER_LATE));
         out.forEach((o) => { flat[`d${d}-${o.slot}`] = o.id; });
         const dayTotal = out.reduce((sum, o) => sum + o.cost + ((o.leg || {}).cost || 0), 0);
         const ret = items._return || null;

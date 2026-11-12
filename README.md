@@ -24,7 +24,7 @@ The script creates a private Python environment, installs Flask, starts the serv
 ```bash
 pip install -r requirements.txt
 python app.py                 # http://localhost:5000
-python -m unittest -v         # 60 tests, incl. a 2,000-scenario planner sweep over all eight cities
+python -m unittest -v         # 63 tests, incl. a 2,000-scenario planner sweep over all eight cities
 ```
 
 **Showing it to colleagues on the same Wi-Fi:** the server prints a second address such as
@@ -135,6 +135,9 @@ Schema = the report's ER diagram (CITY, ATTRACTION, HOTEL, RESTAURANT, USER, ITI
    attractions by interest + time of day + proximity → hotel near the stops → restaurants near each stop
    at an affordable price level → walk/ride legs → repair until within budget → spend leftover (by style).
    Each city has its own default interests (e.g. religious + heritage in Makkah and Madinah).
+   Lunch normally sits between the morning and afternoon stops. If the nearest restaurant is far from both
+   (Rijal Almaa near Abha, Al Shafa near Taif), the two stops are done together and lunch follows on the way
+   back, so the day never drives out of an area and back into it (Abha day 1: 123 km → 68 km).
 4. **Re-balance** — lock one category (e.g. luxury hotel) or change the budget: the other categories are
    re-fitted and the reply lists exactly what changed. If it cannot fit, it says by how much.
 5. **Reply** (`agent/writer.py`, T6) — for a new request Claude writes a short reply in the interface language
@@ -143,9 +146,9 @@ Schema = the report's ER diagram (CITY, ATTRACTION, HOTEL, RESTAURANT, USER, ITI
    is one of the plan's and no other place in the city is named; otherwise, or if the API is slow or fails, the
    template reply is shown. The page then notes that Claude wrote the reply and what was checked.
 
-Tests (`tests/test_agent.py`, 60 tests): budget never exceeded when a plan is reported feasible; totals add up;
-no duplicate stops; every stop is in the requested city; lunch stays near the morning stop; same request =
-same plan; city detection; LLM failure falls back; responses well under the 3 s requirement.
+Tests (`tests/test_agent.py`, 63 tests): budget never exceeded when a plan is reported feasible; totals add up;
+no duplicate stops; every stop is in the requested city; lunch stays near the morning stop; no day returns to
+a far place it already left; same request = same plan; city detection; LLM failure falls back; responses well under the 3 s requirement.
 
 ## Step 3 — Interface
 

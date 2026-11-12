@@ -247,6 +247,41 @@ class TestPlannerInvariants(unittest.TestCase):
         self.assertEqual(far, [], f"lunch far from morning stop: {far}")
 
 
+class TestDayRoute(unittest.TestCase):
+    """A day never leaves a place, drives far away and comes back to it."""
+    FAR_KM, BACK_KM = 12, 6
+
+    def returns(self, day):
+        p = [(i["lat"], i["lng"]) for i in day["items"]]
+        n = range(len(p))
+        return any(haversine_km(p[i], p[j]) > self.FAR_KM and haversine_km(p[j], p[k]) > self.FAR_KM
+                   and haversine_km(p[i], p[k]) < self.BACK_KM for i in n for j in n for k in n if i < j < k)
+
+    def test_no_day_returns_to_a_far_place(self):
+        for city in load_cities():
+            for msg in ("يومين لعائلة بميزانية 3000 ريال", "رحلة 3 أيام بميزانية 2000 ريال",
+                        "رحلة 4 أيام لشخصين بميزانية 9000 ريال", "يوم عائلي بميزانية 1200 ريال"):
+                for day in core.handle(msg, city=city)["plan"]["days"]:
+                    self.assertFalse(self.returns(day), (city, msg, [i["name"] for i in day["items"]]))
+
+    def test_rijal_almaa_stops_stay_together_and_lunch_follows(self):
+        day = core.handle("يومين في أبها لعائلة بميزانية 3000 ريال", city="abha")["plan"]["days"][0]
+        self.assertEqual([i["slot"] for i in day["items"]], ["morning", "afternoon", "lunch", "evening", "dinner"])
+        first, second, lunch = day["items"][:3]
+        self.assertEqual(first["area_id"], "abh-rijal")
+        self.assertEqual(second["area_id"], "abh-rijal")
+        self.assertTrue(second["before_lunch"])
+        self.assertEqual((second["time"], lunch["time"]), ("11:30", "14:00"))
+        self.assertLess(sum((i["leg"] or {}).get("km", 0) for i in day["items"]), 80)  # was 123 km
+
+    def test_ordinary_days_keep_lunch_between_the_stops(self):
+        for city in ("jeddah", "riyadh", "makkah", "madinah"):
+            for day in core.handle("يومين لعائلة بميزانية 3000 ريال", city=city)["plan"]["days"]:
+                slots = [i["slot"] for i in day["items"]]
+                self.assertEqual(slots, [x for x in ("morning", "lunch", "afternoon", "evening", "dinner") if x in slots])
+                self.assertFalse(any(i.get("before_lunch") for i in day["items"]))
+
+
 class TestRebalancing(unittest.TestCase):
     def setUp(self):
         self.first = core.handle("رحلة عائلية 3 أيام بميزانية 4000 ريال")

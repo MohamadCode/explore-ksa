@@ -842,7 +842,7 @@
       const type = x.id ? typeOf(x) : it.type_ar;
       const blurb = it.kind === "attraction" ? (EN() ? x.why_en || x.desc_en : it.why_ar || it.desc_ar) : "";
       return legHTML(it.leg) + `<li class="stop-item">
-        <div class="when"><span class="time">${it.time}</span><span class="slot">${esc(EN() ? SLOT_EN[it.slot] : it.slot_ar)}</span></div>
+        <div class="when"><span class="time">${it.time}</span><span class="slot">${esc(EN() ? (it.before_lunch ? "Late morning" : SLOT_EN[it.slot]) : it.slot_ar)}</span></div>
         <div class="what">${x.photo_url ? `<button type="button" class="stop-photo" data-place="${it.id}" aria-label="${esc(itemName(it))}"><img src="${esc(x.photo_url)}" alt="" loading="lazy"></button>` : ""}<button type="button" class="nm linkish-plain" data-place="${it.id}"><span class="n">${n}</span>${bidi(itemName(it))}</button>
           <span class="meta">${esc(type || "")} · ${esc(areaName(it.area_id))} · ${esc(L.minutes(it.duration_min))}</span>
           ${blurb ? `<p class="desc">${esc(blurb)}</p>` : ""}</div>

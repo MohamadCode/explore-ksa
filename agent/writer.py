@@ -78,7 +78,8 @@ def plan_facts(it, plan: dict, store, lang: str) -> tuple[dict, dict]:
         items = []
         for i in d["items"]:
             nm = _name(store, i["id"], i.get("name_latin") if lang == "en" else i["name"], lang)
-            row = {"place": ref(i["id"], nm), "kind": i["kind"], "time": i.get("time"), "slot": i.get("slot"),
+            row = {"place": ref(i["id"], nm), "kind": i["kind"], "time": i.get("time"),
+                   "slot": "late_morning" if i.get("before_lunch") else i.get("slot"),
                    "area": _area(store, i.get("area_id"), i.get("area_ar"), lang), "type": i.get("type_ar"),
                    "cost_sar": round(i.get("cost") or 0)}
             if i.get("why_ar"):

@@ -69,6 +69,9 @@ def main():
         diffs += [f"intent.{k}" for k in INTENT_KEYS if p["intent"].get(k) != j["intent"].get(k)]
         if "plan" in p:
             diffs += [f"plan.{k}" for k in PLAN_KEYS if p["plan"].get(k) != j["plan"].get(k)]
+            # the order of each day and its times (lunch can come after the second stop)
+            route = lambda plan: [[(i["slot"], i["time"], i["slot_ar"], i["id"]) for i in d["items"]] for d in plan["days"]]
+            diffs += ["plan.selection"] if route(p["plan"]) != [[tuple(x) for x in d] for d in route(j["plan"])] else []
         if "places" in p:
             diffs += ["places"] if [x["id"] for x in p["places"]] != [x["id"] for x in j["places"]] else []
         if diffs:

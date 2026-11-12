@@ -30,6 +30,12 @@ STYLE_HOTEL = {"economy": "economy", "balanced": "midscale", "premium": "luxury"
 STYLE_MAX_TIER = {"economy": "midscale", "balanced": "upscale", "premium": "luxury"}
 STYLE_FOOD = {"economy": (1, 2), "balanced": (2, 3), "premium": (3, 4)}  # (target level, max level)
 WALK_KM = 1.2
+# Lunch normally sits between the morning and afternoon stops. When that would mean driving out of an area
+# and back into it (Rijal Almaa or Al Shafa: no restaurant in the data for 15-20 km), lunch moves after the
+# second stop instead, if that saves at least this much straight-line distance.
+LATE_LUNCH_SAVES_KM = 10.0
+LATE_TIME = {"afternoon": "11:30", "lunch": "14:00"}
+LATE_SLOT_AR = {"afternoon": "قبل الظهر"}
 DEFAULT_INTERESTS = ["heritage", "sea"]  # Jeddah; each city has its own in data/seed/cities.json
 
 INTEREST_TAG_WEIGHTS = {
@@ -258,8 +264,12 @@ class Planner:
             if morning:
                 anchor = ((morning["lat"] + after["lat"]) / 2, (morning["lng"] + after["lng"]) / 2)
                 r = self._pick_meal("lunch", it, anchor, target, used_food, previous.get(f"d{d}-lunch"))
+                late = False
+                if "morning" in day and "afternoon" in day:
+                    r, anchor, late = self._late_lunch(it, day, hotel, r, anchor, target, used_food,
+                                                       previous.get(f"d{d}-lunch"))
                 used_food.add(r["id"])
-                items["lunch"] = {"kind": "restaurant", "ref": r, "level": target, "anchor": anchor}
+                items["lunch"] = {"kind": "restaurant", "ref": r, "level": target, "anchor": anchor, "late": late}
             if evening:
                 anchor = (evening["lat"], evening["lng"])
                 r = self._pick_meal("dinner", it, anchor, target, used_food, previous.get(f"d{d}-dinner"))
@@ -271,8 +281,28 @@ class Planner:
         self._price(plan, it)
         return plan
 
+    def _late_lunch(self, it, day, hotel, r, anchor, level, used, previous_id):
+        """Two daytime stops with no restaurant near them: compare "stop, lunch, stop" with
+        "stop, stop, lunch" and keep the shorter day. Returns (restaurant, anchor, late)."""
+        loc = lambda x: (x["lat"], x["lng"])
+        m, a = loc(day["morning"]), loc(day["afternoon"])
+        nxt = day.get("evening") or hotel  # where the day goes after the two stops
+        tail = [loc(nxt)] if nxt else []
+        anchor2 = ((a[0] + tail[0][0]) / 2, (a[1] + tail[0][1]) / 2) if tail else a
+        r2 = self._pick_meal("lunch", it, anchor2, level, used, previous_id)
+        km = lambda pts: sum(haversine_km(p, q) for p, q in zip(pts, pts[1:]))
+        if km([m, loc(r), a] + tail) - km([m, a, loc(r2)] + tail) > LATE_LUNCH_SAVES_KM:
+            return r2, anchor2, True
+        return r, anchor, False
+
     # ------------------------------------------------------------------ pricing
     ORDER = ("morning", "lunch", "afternoon", "evening", "dinner")
+    ORDER_LATE = ("morning", "afternoon", "lunch", "evening", "dinner")
+
+    def _order(self, items):
+        """The day's sequence; lunch comes after the second stop when it was planned that way."""
+        late = (items.get("lunch") or {}).get("late") and "afternoon" in items
+        return self.ORDER_LATE if late else self.ORDER
 
     def _price(self, plan, it):
         n = it.travelers
@@ -281,7 +311,7 @@ class Planner:
         hotel_rate, hotel_src = self.rates.nightly_rate(hotel) if hotel else (0, None)
         totals = {"hotel": hotel_rate * plan["nights"] * plan["rooms"], "food": 0, "activities": 0, "transport": 0}
         for d, items in enumerate(plan["days"], start=1):
-            seq = [items[s] for s in self.ORDER if s in items]
+            seq = [items[s] for s in self._order(items) if s in items]
             prev = (hotel["lat"], hotel["lng"]) if hotel else None
             for entry in seq:
                 ref = entry["ref"]
@@ -425,13 +455,14 @@ class Planner:
                 return
 
     # ------------------------------------------------------------------ output
-    def _item_out(self, entry, slot, n):
+    def _item_out(self, entry, slot, n, late=False):
         ref = entry["ref"]
         is_attr = entry["kind"] == "attraction"
         fee_unknown = is_attr and ref["entry_fee"] is None
         estimate = (is_attr and bool(ref["fee_is_estimate"])) or (not is_attr and "estimate" in (ref["price_source"] or ""))
-        return {
-            "slot": slot, "slot_ar": SLOT_AR[slot], "time": SLOT_TIME[slot],
+        out = {
+            "slot": slot, "slot_ar": (late and LATE_SLOT_AR.get(slot)) or SLOT_AR[slot],
+            "time": (late and LATE_TIME.get(slot)) or SLOT_TIME[slot],
             "kind": entry["kind"], "id": ref["id"], "name": self.s.display_name(ref), "name_latin": ref.get("name"),
             "type_ar": ref.get("type_ar") or ref.get("cuisine_ar"),
             "area_id": ref.get("area_id"), "area_ar": self.s.area_name(ref.get("area_id")),
@@ -443,12 +474,16 @@ class Planner:
             "why_ar": ref.get("why_ar"), "hours": ref.get("hours_ar") or ref.get("hours"),
             "tags": ref.get("tags", []), "leg": entry.get("leg"),
         }
+        if late and slot == "afternoon":
+            out["before_lunch"] = True  # the interface labels it "late morning"
+        return out
 
     def _render(self, plan, it, previous):
         n = it.travelers
         days_out, flat = [], {}
         for d, items in enumerate(plan["days"], start=1):
-            out = [self._item_out(items[s], s, n) for s in self.ORDER if s in items]
+            order = self._order(items)
+            out = [self._item_out(items[s], s, n, order is self.ORDER_LATE) for s in order if s in items]
             for o in out:
                 flat[f"d{d}-{o['slot']}"] = o["id"]
             day_total = sum(o["cost"] + ((o["leg"] or {}).get("cost") or 0) for o in out)
