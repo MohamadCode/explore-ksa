@@ -173,10 +173,13 @@ Centre's night-blue and Najdi mud, with Kingdom Centre and Al Faisaliah; Jeddah 
 the King Fahd Fountain; Dammam — Gulf navy and dhow teak, with a dhow and Tarut Castle; Al Khobar — Water Tower blue
 and Corniche sunset. The line drawings are in `static/skylines.js`.
 
-**Maps** — an interactive street map (Leaflet 1.9.4, OpenStreetMap/CARTO tiles, `static/vendor/leaflet/`) with
-pan/zoom and street names, a "Google Maps ↗" button on every map, and Google Maps links on every place. With no
-internet the maps fall back automatically to the built-in vector map. Jeddah links use exact coordinates;
-the other cities search Google by place name (their stored coordinates are approximate).
+**Maps** — an interactive vector street map (MapLibre GL JS 4.7.1 in `static/vendor/maplibre/`, map from
+OpenFreeMap: OpenStreetMap data, no API key). Street and district names follow the interface language
+(Arabic or English), light and dark themes are real map styles in the site's own land and water colours, a
+**3D** button tilts the map and raises the buildings, and the plan and transport maps have a **Play the day**
+button that flies from stop to stop. Every map has a "Google Maps ↗" button, and every place a Google Maps
+link that uses its coordinates. Without WebGL, or if the map server can't be reached, the maps fall back
+automatically to the built-in vector map.
 
 **Translations** — interface strings in `static/i18n.js`; place data has `_en` fields from
 `data/seed/<city>/en.json` and the `*_en` keys in `cities.json`. The agent's reply is built in English in the
@@ -205,4 +208,4 @@ Python is the source of truth; `python tests/parity.py` checks both give identic
 - Deploy to Vercel (the app is a single Flask entry point; `.vercelignore` already excludes raw data and tests).
 - Save itineraries (ITINERARY/ITINERARY_ITEM tables are ready), user accounts (JWT per the report).
 
-Map data: © OpenStreetMap contributors (ODbL), tiles © CARTO; Gulf coastline © Natural Earth (public domain). Leaflet © Volodymyr Agafonkin (BSD-2).
+Map data: © OpenStreetMap contributors (ODbL); vector tiles and styles © OpenMapTiles, served by OpenFreeMap (MIT); Gulf coastline © Natural Earth (public domain). MapLibre GL JS (BSD-3); Arabic map labels shaped with mapbox-gl-rtl-text (BSD-2).

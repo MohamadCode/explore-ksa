@@ -1,6 +1,6 @@
 """
 Bundle the interface into ONE self-contained HTML file (no server, no Python needed): CSS, data,
-offline engine, Leaflet, map, translations and app are inlined and EJ_MODE is set to "static". Double-click to open.
+offline engine, MapLibre, map, translations and app are inlined and EJ_MODE is set to "static". Double-click to open.
 Run:  python tools/build_preview.py   →  dist/explore-ksa-preview.html
 """
 import re
@@ -12,8 +12,8 @@ html = (S / "index.html").read_text("utf-8")
 title = re.search(r"<title>.*?</title>", html).group(0)
 fonts = re.search(r'<link rel="stylesheet" href="https://fonts.googleapis.com[^>]+>', html).group(0)
 app = html.split("<!--APP-->")[1].split("<!--/APP-->")[0]
-css = (S / "vendor/leaflet/leaflet.css").read_text("utf-8") + "\n" + (S / "styles.css").read_text("utf-8") + "\n" + (S / "design.css").read_text("utf-8")
-js = "\n".join((S / f).read_text("utf-8") for f in ("vendor/leaflet/leaflet.js", "data.js", "i18n.js", "scenes.js", "city-photos.js", "engine.js", "map.js", "app.js"))
+css = (S / "vendor/maplibre/maplibre-gl.css").read_text("utf-8") + "\n" + (S / "styles.css").read_text("utf-8") + "\n" + (S / "design.css").read_text("utf-8")
+js = "\n".join((S / f).read_text("utf-8") for f in ("vendor/maplibre/maplibre-gl.js", "data.js", "i18n.js", "scenes.js", "city-photos.js", "engine.js", "map.js", "app.js"))
 assert "</script" not in js.lower(), "a script contains </script>"
 out = f"""<!doctype html>
 <html lang="ar" dir="rtl" data-city="jeddah">

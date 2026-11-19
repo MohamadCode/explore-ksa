@@ -669,7 +669,7 @@
     $("#tr-go").href = to ? gDir(to.q, from && from.q, tr.mode) : "#";
     const stops = [from, to].filter(Boolean).map((s, i, arr) => ({ ...s, n: i + 1, label: s.label, walk: tr.mode === "walking" && i > 0, hotel: false }));
     const route = stops.length === 2 ? stops : [];
-    EJMap.render($("#tr-map"), { ...mapBase(), areas: mapAreas(cityAreas()), areaSize: 12, minSpanKm: 2, fit: stops.length ? stops.map((s) => [s.lat, s.lng]) : null,
+    EJMap.render($("#tr-map"), { ...mapBase(), tour: "route", areas: mapAreas(cityAreas()), areaSize: 12, minSpanKm: 2, fit: stops.length ? stops.map((s) => [s.lat, s.lng]) : null,
       route, points: stops.length === 1 ? [{ id: "x", lat: stops[0].lat, lng: stops[0].lng, r: 8, cls: "pt-attr", label: stops[0].label }] : [] });
   }
 
@@ -885,9 +885,9 @@
       const p = r.plan, d = p.days[state.plan.day];
       const hn = p.hotel && (BY_ID[p.hotel.id] ? nm(BY_ID[p.hotel.id]) : p.hotel.name);
       const stops = []; if (p.hotel) stops.push({ lat: p.hotel.lat, lng: p.hotel.lng, hotel: true, label: hn });
-      d.items.forEach((it, i) => stops.push({ lat: it.lat, lng: it.lng, n: i + 1, label: itemName(it), walk: it.leg && it.leg.mode === "walk" }));
+      d.items.forEach((it, i) => stops.push({ lat: it.lat, lng: it.lng, n: i + 1, label: `${it.time} · ${itemName(it)}`, walk: it.leg && it.leg.mode === "walk" }));
       if (p.hotel && d.return_leg) stops.push({ lat: p.hotel.lat, lng: p.hotel.lng, hotel: true, skipMarker: true, walk: d.return_leg.mode === "walk" });
-      EJMap.render(box, { ...mapBase(), fit: stops.map((s) => [s.lat, s.lng]), minSpanKm: 1.5, route: stops, areas: mapAreas(cityAreas()), areaSize: 12 });
+      EJMap.render(box, { ...mapBase(), fit: stops.map((s) => [s.lat, s.lng]), minSpanKm: 1.5, route: stops, tour: "day", areas: mapAreas(cityAreas()), areaSize: 12 });
       const dist = d.items.reduce((s, it) => s + (it.leg ? it.leg.km : 0), 0) + (d.return_leg ? d.return_leg.km : 0);
       $("#plan-map-cap").textContent = L.routeCap(String(d.day).padStart(2, "0"), km(dist));
     } else if (r.places) {
