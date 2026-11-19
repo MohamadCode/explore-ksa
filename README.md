@@ -176,7 +176,8 @@ and Corniche sunset. The line drawings are in `static/skylines.js`.
 **Maps** — an interactive vector street map (MapLibre GL JS 4.7.1 in `static/vendor/maplibre/`, map from
 OpenFreeMap: OpenStreetMap data, no API key). Street and district names follow the interface language
 (Arabic or English), light and dark themes are real map styles in the site's own land and water colours, a
-**3D** button tilts the map and raises the buildings, and the plan and transport maps have a **Play the day**
+**3D** button tilts the map and raises the buildings where OpenStreetMap has them (dense in places like
+Al-Balad and central Riyadh, sparse or missing in many districts, and mostly without real heights), and the plan and transport maps have a **Play the day**
 button that flies from stop to stop. Every map has a "Google Maps ↗" button, and every place a Google Maps
 link that uses its coordinates. Without WebGL, or if the map server can't be reached, the maps fall back
 automatically to the built-in vector map.
