@@ -22,20 +22,24 @@ document.documentElement.dataset.mode = document.documentElement.dataset.theme |
       <span class="brand-mark" data-i18n="brand">اكتشف المملكة</span>
       <span class="brand-sub" data-i18n="brandSub"></span>
     </a>
-    <nav class="nav" aria-label="sections">
+    <nav class="nav nav-home" aria-label="home">
       <a href="#home" data-view="home" data-i18n="nav.home"></a>
-      <a href="#places" data-view="places" data-i18n="nav.places"></a>
-      <a href="#food" data-view="food" data-i18n="nav.food"></a>
-      <a href="#stay" data-view="stay" data-i18n="nav.stay"></a>
-      <a href="#transport" data-view="transport" data-i18n="nav.transport"></a>
-      <a href="#plan" data-view="plan" data-i18n="nav.plan"></a>
     </nav>
+    <!-- wide screens: the cities sit in the top bar (app.js moves #cities here); phones keep them in the row below -->
+    <div class="cities-top" id="cities-top"></div>
     <div class="top-acts">
       <button type="button" class="theme-btn" id="theme-btn"></button>
       <button type="button" class="lang-btn" id="lang-btn" data-i18n="langBtn" data-i18n-aria="langAria">English</button>
     </div>
   </div>
   <div class="cities-bar">
+    <nav class="nav nav-sec" aria-label="sections">
+      <a href="#places" data-view="places" data-i18n="nav.places"></a>
+      <a href="#food" data-view="food" data-i18n="nav.food"></a>
+      <a href="#stay" data-view="stay" data-i18n="nav.stay"></a>
+      <a href="#transport" data-view="transport" data-i18n="nav.transport"></a>
+      <a href="#plan" data-view="plan" data-i18n="nav.plan"></a>
+    </nav>
     <div class="cities" id="cities" role="tablist" data-i18n-aria="cityAria"></div>
   </div>
 </header>

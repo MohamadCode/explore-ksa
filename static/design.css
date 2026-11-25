@@ -58,7 +58,19 @@ main { padding-bottom: 0; }
 .theme-btn, .lang-btn { background: transparent; border-color: var(--rule); }
 .lang-btn { font-weight: 400; }
 .cities-bar { pointer-events: auto; width: max-content; max-width: calc(100% - 24px); margin: 8px auto 0; padding: 6px 8px; background: var(--paper); border-radius: 999px; box-shadow: 0 12px 34px -16px rgba(0, 0, 0, .35); }
-body[data-view="home"] .cities-bar, body[data-view="ksa"] .cities-bar { display: none; }
+/* Wide screens: cities in the top bar, sections (Places … Plan your trip) in the row below.
+   Phones: sections in the bottom tab bar, cities in the row below the top bar (hidden on the home pages). */
+.cities-top { display: flex; min-width: 0; }
+.cities-top .cities { overflow-x: auto; }
+.top-in .cities button { padding: 8px 12px; }
+.top-in .cities .cn { font-size: .875rem; }
+.nav-home { margin: 0; }
+.cities-bar .nav-sec { gap: 2px; }
+.cities-bar .nav-sec a { padding: 4px 14px; }
+@media (max-width: 960px) {
+  .cities-top { display: none; }
+  body[data-view="home"] .cities-bar, body[data-view="ksa"] .cities-bar { display: none; }
+}
 .cities { gap: 4px; margin-bottom: 0; }
 .cities button { border: 0; border-radius: 999px; padding: 4px 14px; background: none; }
 .cities button:first-child { padding-inline-start: 14px; }

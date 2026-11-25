@@ -253,6 +253,15 @@
     const list = Object.keys(CP).map((s) => `<li><a href="${esc(CP[s].page)}" target="_blank" rel="noopener">${esc(s === "ksa" ? (EN() ? "Kingdom" : "المملكة") : cityName(CITIES[s]))}</a>: ${esc(CP[s].author)}, ${esc(CP[s].license)}</li>`).join("");
     el.innerHTML = list ? `<strong>${EN() ? "City photos (Wikimedia Commons)" : "صور المدن (ويكيميديا كومنز)"}</strong><ul>${list}</ul>` : "";
   }
+  // Wide screens: the city tabs live in the top bar and the section links in the row below; phones keep the
+  // cities in the row below the top bar (sections are in the bottom tab bar there).
+  const WIDE = window.matchMedia("(min-width: 961px)");
+  function placeCities() {
+    const list = $("#cities"), slot = WIDE.matches ? $("#cities-top") : $(".cities-bar");
+    if (list && slot && list.parentElement !== slot) slot.appendChild(list);
+  }
+  placeCities();
+  (WIDE.addEventListener ? WIDE.addEventListener("change", placeCities) : WIDE.addListener(placeCities));
   function renderCityChrome() {
     const c = C(), L = T();
     document.documentElement.dataset.city = c.slug;
