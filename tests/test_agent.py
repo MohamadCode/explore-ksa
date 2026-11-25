@@ -659,3 +659,33 @@ class TestReplyWriter(unittest.TestCase):
         with mock.patch.dict(os.environ, {"ANTHROPIC_API_KEY": ""}):
             r = self.w.write(self.it, dict(self.resp), self.store, "ar")
         self.assertNotIn("reply_ai", r)
+
+
+class TestHotelLinks(unittest.TestCase):
+    """Booking.com / Expedia ids come from the exact hotel's own links, never from a name search."""
+
+    def test_ids_from_booking_site_urls(self):
+        from collect.hotel_links import ids_from
+        self.assertEqual(ids_from("https://www.booking.com/searchresults.en.html?dest_id=5766371&highlighted_hotels=5766371"
+                                  "&dest_type=hotel&checkin=2026-12-20"), {"booking_id": "5766371"})
+        self.assertEqual(ids_from("https://www.expedia.com/Hotel-Search?selected=44377495&startDate=2026-12-20"), {"expedia_id": "44377495"})
+        self.assertEqual(ids_from("https://www.hotels.com/Hotel-Search?selected=44377495"), {"expedia_id": "44377495"})
+        self.assertEqual(ids_from("https://www.expedia.com/Jeddah-Hotels-Lahdat.h44377495.Hotel-Information"), {"expedia_id": "44377495"})
+        # a city search names no hotel: no id
+        self.assertEqual(ids_from("https://www.booking.com/searchresults.html?ss=Jeddah&dest_type=city&dest_id=-3092186"), {})
+        self.assertEqual(ids_from("https://www.agoda.com/partners/partnersearch.aspx?site_id=1"), {})
+
+    def test_collected_ids_reach_the_page_data(self):
+        import json
+        from pathlib import Path
+        root = Path(__file__).resolve().parent.parent
+        links = json.loads((root / "data/seed/hotel_links.json").read_text(encoding="utf-8"))
+        page = (root / "static/data.js").read_text(encoding="utf-8")
+        import sqlite3
+        hotel_ids = {r[0] for r in sqlite3.connect(root / "data/explore_ksa.db").execute("SELECT hotel_id FROM hotel")}
+        for hid, v in links.items():
+            self.assertIn(hid, hotel_ids)
+            for k in ("booking_id", "expedia_id"):
+                if v.get(k):
+                    self.assertTrue(v[k].isdigit(), (hid, k))
+                    self.assertIn(f'"{k}":"{v[k]}"', page.replace(" ", ""), (hid, k))

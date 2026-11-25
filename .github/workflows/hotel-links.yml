@@ -1,0 +1,49 @@
+# Collects each hotel's Booking.com and Expedia id (collect/hotel_links.py) with the SerpApi key from the
+# repository secret SERPAPI_API_KEY. The key is never written to a file, printed or committed.
+#
+# Start a run by changing .github/hotel-links-run.json on main, e.g.
+#   {"limit": 5}              5 hotels (5 searches) to test
+#   {"limit": 0}              every hotel not collected yet (about 210 searches)
+#   {"limit": 0, "pace": 20}  seconds between searches (20 = 180 an hour, under the Starter plan's 200)
+# Hotels already in data/seed/hotel_links.json are skipped, so a stopped run can simply be started again.
+name: Hotel Booking.com and Expedia ids
+
+on:
+  push:
+    branches: [main]
+    paths: [".github/hotel-links-run.json"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hotel-links
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Look up the hotels
+        env:
+          SERPAPI_API_KEY: ${{ secrets.SERPAPI_API_KEY }}
+        run: |
+          LIMIT=$(python -c 'import json;print(json.load(open(".github/hotel-links-run.json")).get("limit",5))')
+          PACE=$(python -c 'import json;print(json.load(open(".github/hotel-links-run.json")).get("pace",20))')
+          python -u -m collect.hotel_links --limit "$LIMIT" --pace "$PACE" 2>&1 | tee data/raw/hotel_links_last_run.txt || true
+          python -m collect.export_static
+          tail -5 data/raw/hotel_links_last_run.txt >> "$GITHUB_STEP_SUMMARY"
+      - name: Commit the results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
+          git add data/seed/hotel_links.json data/raw/hotel_links_raw.json data/raw/hotel_links_last_run.txt static/data.js
+          git diff --cached --quiet && exit 0
+          git commit -m "Hotel Booking.com/Expedia ids: $(tail -1 data/raw/hotel_links_last_run.txt)"
+          git pull --rebase origin main && git push origin HEAD:main

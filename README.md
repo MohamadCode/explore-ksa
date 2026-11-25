@@ -24,7 +24,7 @@ The script creates a private Python environment, installs Flask, starts the serv
 ```bash
 pip install -r requirements.txt
 python app.py                 # http://localhost:5000
-python -m unittest -v         # 63 tests, incl. a 2,000-scenario planner sweep over all eight cities
+python -m unittest -v         # 65 tests, incl. a 2,000-scenario planner sweep over all eight cities
 ```
 
 **Showing it to colleagues on the same Wi-Fi:** the server prints a second address such as
@@ -146,7 +146,7 @@ Schema = the report's ER diagram (CITY, ATTRACTION, HOTEL, RESTAURANT, USER, ITI
    is one of the plan's and no other place in the city is named; otherwise, or if the API is slow or fails, the
    template reply is shown. The page then notes that Claude wrote the reply and what was checked.
 
-Tests (`tests/test_agent.py`, 63 tests): budget never exceeded when a plan is reported feasible; totals add up;
+Tests (`tests/test_agent.py`, 65 tests): budget never exceeded when a plan is reported feasible; totals add up;
 no duplicate stops; every stop is in the requested city; lunch stays near the morning stop; no day returns to
 a far place it already left; same request = same plan; city detection; LLM failure falls back; responses well under the 3 s requirement.
 
@@ -163,7 +163,7 @@ Pages for every city:
 | Home | the city's landmark drawing and theme, opening map, the four city sections, areas, ready-made days, food, events, the eight cities |
 | Places to visit (`#…/places`) | attractions with category chips (heritage, religious, sea, family, museums, shopping, evenings), list + map + detail |
 | Food & drinks (`#…/food`) | restaurants and cafés, list + map + detail with nearby places |
-| Stay (`#…/stay`) | hotels by level, each with **Booking.com** and **Google Hotels** links |
+| Stay (`#…/stay`) | hotels by level, each with **Booking.com** and **Google Hotels** links that open that exact hotel |
 | Getting around (`#…/transport`) | the city's public transport (Riyadh Metro & Bus/Darb, Makkah Bus, Madinah Bus, Jeddah Buses, SAPTCO Eastern Bus, Haramain train, Riyadh–Dammam train, Uber/Careem) with official links, plus a route planner that opens **Google Maps directions** (public transport / car / walking) |
 | Plan your trip | request → understood chips → itinerary → budget ledger → route map → live controls; "open the day's route in Google Maps" and "book this hotel" |
 
@@ -197,9 +197,15 @@ Python is the source of truth; `python tests/parity.py` checks both give identic
   metro/bus routes where Google has the city's timetable.
 - **Later:** live times need the operators' GTFS feeds or a partner API; none is public today, so this needs an
   agreement with RCRC (Riyadh), the Makkah/Madinah bus operators or SAPTCO.
-- **Hotels:** Booking.com search links now (no account needed). Live prices and availability come from the
-  Booking.com Demand API once an affiliate account is approved — `collect/hotel_rates.py` already has the
-  adapter (`BOOKING_API_TOKEN`). Agoda and Almosafer have similar affiliate programmes.
+- **Hotels:** the Booking.com and Expedia buttons open the exact hotel, with the chosen dates, guests and
+  rooms. Each hotel's Booking.com and Expedia id comes from Google's own "book on …" links for that hotel
+  (`collect/hotel_links.py`: one SerpApi Google Maps lookup per hotel by its stored Google place id, then the
+  link is followed once to read the id; saved in `data/seed/hotel_links.json` with the date it was checked).
+  A hotel that Google lists on neither site gets no button for that site instead of a city-wide search; the
+  Google Hotels button opens every hotel. Run it with the GitHub Actions workflow `hotel-links.yml`
+  (change `.github/hotel-links-run.json` on `main`). Live prices and availability inside the page come from
+  the "Show live prices" button, or from the Booking.com Demand API once an affiliate account is approved
+  (`collect/hotel_rates.py`, `BOOKING_API_TOKEN`).
 - **Google Maps embedded inside the page** (instead of OpenStreetMap) needs a Google Maps JavaScript API key
   with billing enabled; the links to Google Maps need no key.
 

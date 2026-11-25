@@ -84,12 +84,23 @@
     const mid = q.slice(1, -1);
     return `https://www.google.com/maps/dir/?api=1&origin=${enc(q[0])}&destination=${enc(q[q.length - 1])}${mid.length ? `&waypoints=${enc(mid.join("|"))}` : ""}&travelmode=${mode}&hl=${hl()}`;
   };
-  // Booking-site search links. `st` (optional) = { in, out, adults, rooms } from the price panel.
-  // Formats checked by hand: Booking.com and Expedia accept dates in the link; Google Hotels opens the hotel's own price page.
-  const hotelQ = (h) => `${h.name || h.name_ar}, ${CITIES[h.city].name_en}`;
-  const bookingUrl = (h, adults = 2, rooms = 1, st = null) => `https://www.booking.com/searchresults.html?ss=${enc(hotelQ(h))}${st ? `&checkin=${st.in}&checkout=${st.out}` : ""}&group_adults=${st ? st.adults : adults}&no_rooms=${st ? st.rooms : rooms}&lang=${EN() ? "en-gb" : "ar"}`;
+  // Booking-site links that open the exact hotel. `st` (optional) = { in, out, adults, rooms } from the price panel.
+  // The ids come from Google's own "book on ..." links for each hotel (collect/hotel_links.py,
+  // data/seed/hotel_links.json); the formats are the ones those links redirect to. A hotel with no id
+  // on a site gets no button for that site (null), never a city-wide search.
+  const bookingUrl = (h, adults = 2, rooms = 1, st = null) => {
+    const q = `${st ? `checkin=${st.in}&checkout=${st.out}&` : ""}group_adults=${st ? st.adults : adults}&no_rooms=${st ? st.rooms : rooms}&lang=${EN() ? "en-gb" : "ar"}`;
+    if (h.booking_id) return `https://www.booking.com/searchresults.html?dest_id=${h.booking_id}&dest_type=hotel&highlighted_hotels=${h.booking_id}&${q}`;
+    if (h.booking_page) return `https://www.booking.com/hotel/sa/${h.booking_page}.html?${q}`;
+    return null;
+  };
   const gHotelsUrl = (h, st = null) => `https://www.google.com/travel/search?q=${enc(`${h.name || h.name_ar} ${CITIES[h.city].name_en}`)}${st ? `&checkin=${st.in}&checkout=${st.out}&adults=${st.adults}` : ""}&hl=${hl()}`;
-  const expediaUrl = (h, st) => `https://www.expedia.com/Hotel-Search?destination=${enc(hotelQ(h))}&startDate=${st.in}&endDate=${st.out}&adults=${st.adults}&rooms=${st.rooms}`;
+  const expediaUrl = (h, st) => {
+    if (!h.expedia_id) return null;
+    // rm1=a2&rm2=a2…: adults per room, spread as evenly as Expedia allows
+    const rooms = Array.from({ length: st.rooms }, (_, i) => `rm${i + 1}=a${Math.max(1, Math.floor(st.adults / st.rooms) + (i < st.adults % st.rooms ? 1 : 0))}`).join("&");
+    return `https://www.expedia.com/h${h.expedia_id}.Hotel-Information?chkin=${st.in}&chkout=${st.out}&${rooms}`;
+  };
   const isoDay = (d) => d.toLocaleDateString("en-CA");
   const addDays = (iso, n) => { const d = new Date(`${iso}T12:00:00`); d.setDate(d.getDate() + n); return isoDay(d); };
   const stay = { in: addDays(isoDay(new Date()), 1), out: addDays(isoDay(new Date()), 2), adults: 2, rooms: 1 };
@@ -457,7 +468,7 @@
   }
   function rowLinks(x) {
     const L = T();
-    if (x.kind === "hotel") return `<div class="r-acts">${ext(bookingUrl(x), L.booking)}${ext(gHotelsUrl(x), L.gHotels)}</div>`;
+    if (x.kind === "hotel") return `<div class="r-acts">${bookingUrl(x) ? ext(bookingUrl(x), L.booking) : ""}${ext(gHotelsUrl(x), L.gHotels)}</div>`;
     return `<div class="r-acts">${ext(gSearch(x), L.gmaps)}${ext(gDir(gq(x)), L.directions)}</div>`;
   }
   function renderExplore() {
@@ -511,7 +522,7 @@
       ["google", L.google, L.googleNote, gHotelsUrl(x, stay)],
       ["booking", "Booking.com", "", bookingUrl(x, 2, 1, stay)],
       ["expedia", "Expedia", "", expediaUrl(x, stay)],
-    ];
+    ].filter((r) => r[3]);
   }
   function compareRows(x) {
     const L = T().cmp;
@@ -831,7 +842,7 @@
       const nights = EN() ? L.cnt.nights(h.nights) : `${h.nights} ${h.nights === 1 ? "ليلة" : h.nights === 2 ? "ليلتان" : "ليالٍ"}`;
       hotel = `<div class="hotel-line"><span>${L.stay(bidi(hx ? nm(hx) : h.name), esc(L.tiers[h.tier]), esc(hx ? areaName(hx.area_id) : h.area_ar))}</span>
         <span>${sar(h.nightly)} × ${esc(nights)}${h.rooms > 1 ? esc(L.rooms(h.rooms)) : ""} = ${sar(h.total)}${h.price_note ? ` · ${esc(L.estimate)}` : ""}</span>
-        ${hx ? `<span class="hotel-acts">${ext(bookingUrl(hx, p.travelers, h.rooms), L.bookHotel)}</span>` : ""}</div>`;
+        ${hx ? `<span class="hotel-acts">${ext(bookingUrl(hx, p.travelers, h.rooms) || gHotelsUrl(hx), L.bookHotel)}</span>` : ""}</div>`;
     }
     let n = 0;
     const lis = d.items.map((it) => {

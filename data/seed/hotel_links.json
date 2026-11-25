@@ -1,0 +1,94 @@
+{
+ "h-dammam-gf06c625b": {
+  "name": "Rotana Corniche",
+  "city": "dammam",
+  "expedia_id": "48642088",
+  "booking_id": "6375317",
+  "via": "google maps price links (saved search)",
+  "checked": "2026-11-25"
+ },
+ "h-jeddah-g7e389b2e": {
+  "name": "Ramada by Wyndham Continental Jeddah",
+  "city": "jeddah",
+  "booking_id": "73111",
+  "via": "google maps price links (saved search)",
+  "checked": "2026-11-25"
+ },
+ "h-makkah-h02": {
+  "name": "Raffles Makkah Palace",
+  "city": "makkah",
+  "expedia_id": "3800117",
+  "booking_id": "269018",
+  "via": "google maps price links (saved search)",
+  "checked": "2026-11-25"
+ },
+ "h-node-11371373570": {
+  "name": "Ruve Hotel",
+  "city": "jeddah",
+  "via": "google maps price links (saved search)",
+  "checked": "2026-11-25"
+ },
+ "h-node-12193031403": {
+  "name": "Three Points Hotel",
+  "city": "jeddah",
+  "booking_id": "4457864",
+  "expedia_id": "33312540",
+  "via": "google maps price links (saved search)",
+  "checked": "2026-11-25"
+ },
+ "h-node-12415652101": {
+  "name": "Savoye Hotel",
+  "city": "jeddah",
+  "expedia_id": "101239326",
+  "booking_id": "10988379",
+  "via": "google maps price links (saved search)",
+  "checked": "2026-11-25"
+ },
+ "h-node-12415671601": {
+  "name": "Boudl Al Tahlia",
+  "city": "jeddah",
+  "booking_id": "298518",
+  "expedia_id": "8280178",
+  "via": "google maps price links (saved search)",
+  "checked": "2026-11-25"
+ },
+ "h-node-12946396501": {
+  "name": "فندق وست لاند",
+  "city": "jeddah",
+  "booking_id": "10513371",
+  "via": "google maps price links (saved search)",
+  "checked": "2026-11-25"
+ },
+ "h-node-13481347701": {
+  "name": "فندق لحظات (البلد)",
+  "city": "jeddah",
+  "booking_id": "5766371",
+  "expedia_id": "44377495",
+  "via": "google maps price links (saved search)",
+  "checked": "2026-11-25"
+ },
+ "h-riyadh-h02": {
+  "name": "Al Faisaliah Hotel",
+  "city": "riyadh",
+  "booking_id": "23198",
+  "expedia_id": "399789",
+  "via": "google maps price links (saved search)",
+  "checked": "2026-11-25"
+ },
+ "h-way-1258744123": {
+  "name": "The Jeddah EDITION",
+  "city": "jeddah",
+  "expedia_id": "104894420",
+  "booking_id": "11742437",
+  "via": "google maps price links (saved search)",
+  "checked": "2026-11-25"
+ },
+ "h-way-1436794907": {
+  "name": "Holiday Inn Jeddah Corniche by IHG",
+  "city": "jeddah",
+  "booking_id": "11175399",
+  "expedia_id": "100638044",
+  "via": "google maps price links (saved search)",
+  "checked": "2026-11-25"
+ }
+}

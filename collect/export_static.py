@@ -99,6 +99,10 @@ def main():
         cities.append({**pick(c, CITY_FIELDS), "sea": sea_for(slug),
                        "counts": {"attractions": len(v.attractions), "hotels": len(v.hotels),
                                   "restaurants": len(v.restaurants)}})
+    # Booking.com / Expedia ids per hotel (collect/hotel_links.py): the buttons open the exact hotel.
+    links = ROOT / "data" / "seed" / "hotel_links.json"
+    booking_ids = {hid: {k: v[k] for k in ("booking_id", "booking_page", "expedia_id") if v.get(k)}
+                   for hid, v in (json.loads(links.read_text(encoding="utf-8")) if links.exists() else {}).items()}
     data = {
         "cities": cities,
         "areas": [{"id": a["area_id"], "city": a["city"], "name_ar": a["name_ar"], "name_en": a["name_en"],
@@ -108,7 +112,7 @@ def main():
         "attractions": [{**pick(a, ATTR_FIELDS), **(pics.get(a["id"]) or gpics.get(a["id"], {})),
                          **{f"{k}_en": v for k, v in en[a["city"]]["attractions"].get(a["id"], {}).items()}}
                         for a in s.attractions],
-        "hotels": [{**pick(h, HOTEL_FIELDS), **gpics.get(h["id"][2:], {})} for h in s.hotels],
+        "hotels": [{**pick(h, HOTEL_FIELDS), **gpics.get(h["id"][2:], {}), **booking_ids.get(h["id"], {})} for h in s.hotels],
         "restaurants": [{**pick(r, REST_FIELDS), **gpics.get(r["id"][2:], {})} for r in s.restaurants],
         "events": [{"id": e["event_id"], "city": e["city"],
                     **{k: e[k] for k in ("name_ar", "name_en", "season_ar", "months", "venue_ar", "desc_ar", "area_id")},
