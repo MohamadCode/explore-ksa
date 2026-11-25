@@ -6,6 +6,7 @@ re-balances when one category changes, picks the right city and rejects unsuppor
 in < 3 s (§4.3 performance). The planner sweep runs for every city.
 """
 import itertools
+import json
 import time
 import unittest
 from unittest import mock
@@ -658,6 +659,55 @@ class TestReplyWriter(unittest.TestCase):
         import os
         with mock.patch.dict(os.environ, {"ANTHROPIC_API_KEY": ""}):
             r = self.w.write(self.it, dict(self.resp), self.store, "ar")
+        self.assertNotIn("reply_ai", r)
+
+
+class TestReplyLanguage(unittest.TestCase):
+    """An English page never gets an Arabic reply (and an Arabic page never gets an English one)."""
+
+    def setUp(self):
+        from agent import writer
+        self.w = writer
+        self.store = get_store()
+        self.resp = core.handle("need to go Abha", city="abha", lang="en")
+        self.it = rule_parse("need to go Abha", "abha")
+
+    def test_english_facts_have_no_arabic(self):
+        for city, msg in (("abha", "need to go Abha"), ("jeddah", "2 days in Jeddah for a family, 3000 SAR"),
+                          ("riyadh", "which places suit families in Riyadh?")):
+            r = core.handle(msg, city=city, lang="en")
+            it = rule_parse(msg, city)
+            facts = (self.w.plan_facts(it, r["plan"], self.store, "en") if r.get("plan")
+                     else self.w.recommend_facts(it, r["places"], self.store, "en"))[0]
+            text = json.dumps(facts, ensure_ascii=False)
+            self.assertFalse(self.w.ARABIC.search(text), (city, msg, text[:300]))
+
+    def test_the_language_is_asked_for_in_the_message(self):
+        seen = []
+        self.w.write(self.it, dict(self.resp), self.store, "en", fetch=lambda body: seen.append(body) or "Your day starts at [[P1]].")
+        self.assertIn("English only", seen[0]["messages"][0]["content"])
+
+    def test_arabic_reply_on_english_page_is_retried_then_dropped(self):
+        calls = []
+        def fetch(body):
+            calls.append(body)
+            return "مرحباً! تبدأ الجولة في [[P1]]."
+        r = self.w.write(self.it, dict(self.resp), self.store, "en", fetch=fetch)
+        self.assertEqual(len(calls), 2)                       # asked once more
+        self.assertIn("wrong language", calls[1]["messages"][0]["content"])
+        self.assertNotIn("reply_ai", r)                       # still Arabic: the English template is shown
+        self.assertEqual(r["reply_check"], "rejected")
+
+    def test_retry_in_english_is_used(self):
+        answers = iter(["مرحباً! تبدأ الجولة في [[P1]].", "Your day starts at [[P1]]."])
+        r = self.w.write(self.it, dict(self.resp), self.store, "en", fetch=lambda body: next(answers))
+        self.assertEqual(r["reply_source"], "claude")
+        self.assertTrue(r["reply_ai"].startswith("Your day starts at"))
+
+    def test_english_reply_on_arabic_page_is_dropped(self):
+        resp = core.handle("يوم في أبها", city="abha")
+        it = rule_parse("يوم في أبها", "abha")
+        r = self.w.write(it, dict(resp), self.store, "ar", fetch=lambda body: "Your day starts at [[P1]].")
         self.assertNotIn("reply_ai", r)
 
 

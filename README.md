@@ -24,7 +24,7 @@ The script creates a private Python environment, installs Flask, starts the serv
 ```bash
 pip install -r requirements.txt
 python app.py                 # http://localhost:5000
-python -m unittest -v         # 65 tests, incl. a 2,000-scenario planner sweep over all eight cities
+python -m unittest -v         # 70 tests, incl. a 2,000-scenario planner sweep over all eight cities
 ```
 
 **Showing it to colleagues on the same Wi-Fi:** the server prints a second address such as
@@ -143,10 +143,11 @@ Schema = the report's ER diagram (CITY, ATTRACTION, HOTEL, RESTAURANT, USER, ITI
 5. **Reply** (`agent/writer.py`, T6) — for a new request Claude writes a short reply in the interface language
    from the plan (or the suggestions). It must write places as `[[P1]]` references, which are replaced with the
    exact names, and use only the plan's numbers. The reply is shown only if every reference exists, every number
-   is one of the plan's and no other place in the city is named; otherwise, or if the API is slow or fails, the
-   template reply is shown. The page then notes that Claude wrote the reply and what was checked.
+   is one of the plan's, no other place in the city is named and it is in the interface language (an English page
+   gets no Arabic letters; the facts sent for an English page are English only, and a reply in the wrong language
+   is asked for once more); otherwise, or if the API is slow or fails, the template reply is shown. The page then notes that Claude wrote the reply and what was checked.
 
-Tests (`tests/test_agent.py`, 65 tests): budget never exceeded when a plan is reported feasible; totals add up;
+Tests (`tests/test_agent.py`, 70 tests): budget never exceeded when a plan is reported feasible; totals add up;
 no duplicate stops; every stop is in the requested city; lunch stays near the morning stop; no day returns to
 a far place it already left; same request = same plan; city detection; LLM failure falls back; responses well under the 3 s requirement.
 
