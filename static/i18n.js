@@ -167,7 +167,7 @@
       photoBy: (a) => `Photo: ${a}`, photoGoogle: "Photo from Google Maps",
       how: [["Say what you want", "The city, how many days, your budget, who's coming and what you like."], ["We read your request", "You see the budget, days and interests we understood, so you can check them."], ["You get a costed plan", "Places, restaurants and a hotel from our database, kept within your budget, ready to adjust."]],
       startsH: "Or start from a ready-made day",
-      ksa: { h: "Your trip in Saudi starts with one sentence",
+      ksa: { h: "Your trip in Kingdom of Saudi Arabia starts with one sentence",
         lede: "Write where you're going, for how long, your budget and what you like. We line up places, restaurants and a hotel at a cost that stays within your budget. Eight cities, from the Red Sea to the Gulf and the Sarawat mountains.",
         label: "Describe your trip", ph: "Example: 2 days in Riyadh for two, 2500 SAR, we like history",
         citiesH: "Cities on Explore Saudi", howH: "How it works", srcH: "Where our data comes from",
