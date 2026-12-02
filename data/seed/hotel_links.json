@@ -1,4 +1,24 @@
 {
+ "h-abha-g11f2fb04": {
+  "name": "Eva Inn Hotel",
+  "city": "abha",
+  "booking_id": "10643710",
+  "via": "google maps price links",
+  "checked": "2026-12-02"
+ },
+ "h-abha-g214c8cdf": {
+  "name": "Citadines Abha",
+  "city": "abha",
+  "expedia_id": "82482743",
+  "via": "google maps price links",
+  "checked": "2026-12-02"
+ },
+ "h-abha-g28a78ebd": {
+  "name": "Golden Balcony Hotel",
+  "city": "abha",
+  "via": "google maps price links",
+  "checked": "2026-12-02"
+ },
  "h-dammam-gf06c625b": {
   "name": "Rotana Corniche",
   "city": "dammam",

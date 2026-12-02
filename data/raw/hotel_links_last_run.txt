@@ -1,0 +1,5 @@
+3 hotels to look up (3 searches), 75s apart
+    1/3 abha     Eva Inn Hotel                          -> Eva Inn Hotel - Downtown Abha          {'booking_id': '10643710'}
+    2/3 abha     Citadines Abha                         -> Citadines Abha                         {'expedia_id': '82482743'}
+    3/3 abha     Golden Balcony Hotel                   -> فندق جولدن بلكون - Golden Balcony Hote {}
+looked up 3 now; 15 hotels done in all: Booking.com 12, Expedia 10
