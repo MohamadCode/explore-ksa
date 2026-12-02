@@ -84,14 +84,41 @@ def name_score(ours: list[str], theirs: str) -> float:
     return round(best, 2)
 
 
-def pick_property(data: dict, names: list[str]) -> dict | None:
+def _km(a: tuple, b: tuple) -> float:
+    import math
+    (la1, lo1), (la2, lo2) = a, b
+    p = math.pi / 180
+    h = math.sin((la2 - la1) * p / 2) ** 2 + math.cos(la1 * p) * math.cos(la2 * p) * math.sin((lo2 - lo1) * p / 2) ** 2
+    return 12742 * math.asin(math.sqrt(h))
+
+
+NEAR_KM = 0.25      # a hotel this close to our pin is the same hotel even if Google spells it differently
+SAME_AREA_KM = 0.8  # closer than this, a partly matching name is enough
+TOO_FAR_KM = 3.0    # further than this it is another branch or another city, whatever the name says
+
+
+def _fit(p: dict, names: list[str], here: tuple | None) -> tuple | None:
+    """(rank, property) if p is our hotel, else None. Google often names a hotel differently from us
+    (English vs Arabic, "Braira Al Wezarat" vs "فندق بريرا الوزارات"), so its map position counts too."""
+    score = name_score(names, p.get("name", ""))
+    gps = p.get("gps_coordinates") or {}
+    km = None
+    if here and gps.get("latitude") is not None and gps.get("longitude") is not None:
+        km = _km(here, (gps["latitude"], gps["longitude"]))
+    if km is not None and km > TOO_FAR_KM:
+        return None
+    if score >= 0.6 or (km is not None and (km <= NEAR_KM or (km <= SAME_AREA_KM and score >= 0.35))):
+        return (round(score, 2) + (1 - min(km, 1.0) if km is not None else 0), p)
+    return None
+
+
+def pick_property(data: dict, names: list[str], here: tuple | None = None) -> dict | None:
     """Google answers either with the hotel itself, or with a list to choose from."""
     if data.get("name") and (data.get("prices") or data.get("featured_prices") or data.get("property_token")):
-        return data if name_score(names, data["name"]) >= 0.6 else None
-    scored = [(name_score(names, p.get("name", "")), i, p) for i, p in enumerate(data.get("properties") or [])
-              if p.get("type", "hotel") == "hotel"]
-    scored = [s for s in scored if s[0] >= 0.6]
-    return max(scored, key=lambda s: (s[0], -s[1]))[2] if scored else None
+        return data if _fit(data, names, here) else None
+    fits = [(f[0], -i, f[1]) for i, p in enumerate(data.get("properties") or [])
+            if p.get("type", "hotel") == "hotel" and (f := _fit(p, names, here))]
+    return max(fits, key=lambda f: (f[0], f[1]))[2] if fits else None
 
 
 # ---------------------------------------------------------------- offers
@@ -157,7 +184,8 @@ def live_prices(hotel: dict, city_en: str, check_in: str, check_out: str, adults
     base = {"engine": "google_hotels", "check_in_date": check_in, "check_out_date": check_out, "adults": adults,
             "currency": "SAR", "gl": "sa", "hl": "ar" if lang == "ar" else "en"}
     data = fetch({**base, "q": f"{hotel.get('name') or hotel.get('name_ar')} {city_en}"})
-    prop = pick_property(data, names)
+    here = (hotel["lat"], hotel["lng"]) if hotel.get("lat") and hotel.get("lng") else None
+    prop = pick_property(data, names, here)
     if not prop:
         raise PriceError("not_found", 404)
     offers = offers_of(prop, nights)

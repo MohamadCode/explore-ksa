@@ -502,6 +502,29 @@ class TestLivePrices(unittest.TestCase):
                                 fetch=lambda p: {"properties": [{"type": "hotel", "name": "Hilton Garden Inn Riyadh"}]})
         self.assertEqual(e.exception.reason, "not_found")
 
+    def test_hotel_named_differently_on_google_is_found_by_its_position(self):
+        hotel = {"id": "h-riyadh-ge788875f", "name": "فندق بريرا الوزارات", "name_ar": "فندق بريرا الوزارات",
+                 "city": "riyadh", "lat": 24.67411, "lng": 46.718036}
+        answer = {"properties": [
+            {"type": "hotel", "name": "Braira Olaya", "gps_coordinates": {"latitude": 24.6985, "longitude": 46.6853},
+             "prices": [{"source": "Agoda", "rate_per_night": {"extracted_lowest": 300}}]},
+            {"type": "hotel", "name": "Braira Al Wizarat Hotel", "gps_coordinates": {"latitude": 24.6743, "longitude": 46.7182},
+             "prices": [{"source": "Booking.com", "rate_per_night": {"extracted_lowest": 520}},
+                        {"source": "Agoda", "rate_per_night": {"extracted_lowest": 505}}]}]}
+        cin, cout = self.stay()
+        r = self.lp.live_prices(hotel, "Riyadh", cin, cout, 2, fetch=lambda p: answer)
+        self.assertEqual((r["matched_name"], r["cheapest"]), ("Braira Al Wizarat Hotel", "Agoda"))
+
+    def test_same_name_in_another_place_is_not_shown(self):
+        hotel = {"id": "h-abha-h01", "name": "Braira Hotel", "name_ar": "فندق بريرا", "city": "abha",
+                 "lat": 18.2258343, "lng": 42.4887325}
+        cin, cout = self.stay()
+        with self.assertRaises(self.lp.PriceError) as e:
+            self.lp.live_prices(hotel, "Abha", cin, cout, 2, fetch=lambda p: {"properties": [
+                {"type": "hotel", "name": "Braira Hotel", "gps_coordinates": {"latitude": 26.47, "longitude": 50.12},
+                 "prices": [{"source": "Agoda", "rate_per_night": {"extracted_lowest": 300}}]}]})
+        self.assertEqual(e.exception.reason, "not_found")
+
     def test_bad_dates_and_missing_key(self):
         with self.assertRaises(self.lp.PriceError):
             self.lp.check_stay("2020-01-01", "2020-01-03", 2)

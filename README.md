@@ -24,7 +24,7 @@ The script creates a private Python environment, installs Flask, starts the serv
 ```bash
 pip install -r requirements.txt
 python app.py                 # http://localhost:5000
-python -m unittest -v         # 70 tests, incl. a 2,000-scenario planner sweep over all eight cities
+python -m unittest -v         # 72 tests, incl. a 2,000-scenario planner sweep over all eight cities
 ```
 
 **Showing it to colleagues on the same Wi-Fi:** the server prints a second address such as
@@ -41,7 +41,7 @@ Optional keys — copy `.env.example` to `.env`:
 | Key | What it switches on |
 |---|---|
 | `ANTHROPIC_API_KEY` | Claude reads the request (better understanding of free Arabic) and writes the reply from the finished plan, checked against it. Without it, the rule-based Saudi-dialect parser and the template reply are used. Optional `EXPLORE_LLM_MODEL` picks the model (default Claude Haiku 4.5). |
-| `SERPAPI_API_KEY` | **Live hotel prices**: the hotel panel gets a "Show live prices" button that lists every booking site's price for the chosen dates (Booking.com, Agoda, Expedia, Trip.com, the hotel's own site…), cheapest first, from Google Hotels via [SerpApi](https://serpapi.com/google-hotels-api). Free plan: 250 searches a month; answers are cached 6 h and `LIVE_PRICES_DAILY_CAP` (default 60) protects the quota. Without the key the panel keeps its search links. |
+| `SERPAPI_API_KEY` | **Live hotel prices**: the hotel panel gets a "Show live prices" button that lists every booking site's price for the chosen dates (Booking.com, Agoda, Expedia, Trip.com, the hotel's own site…), cheapest first, from Google Hotels via [SerpApi](https://serpapi.com/google-hotels-api). Free plan: 250 searches a month; answers are cached 6 h and `LIVE_PRICES_DAILY_CAP` (default 60) protects the quota. Google often names a hotel differently from our data (English instead of Arabic, for example), so the hotel is matched by name or by its position on the map (within 250 m, or 800 m with a partly matching name); a hotel of the same name more than 3 km away is never shown. Without the key the panel keeps its search links. |
 | `GOOGLE_MAPS_API_KEY` | `python -m collect.google_places` adds ratings, Google price levels, opening hours, photos — and verifies the coordinates of the hand-curated cities. |
 | `BOOKING_API_TOKEN` + `BOOKING_AFFILIATE_ID` | Live hotel prices from the Booking.com Demand API (requires an approved Booking.com affiliate account). |
 
@@ -147,7 +147,7 @@ Schema = the report's ER diagram (CITY, ATTRACTION, HOTEL, RESTAURANT, USER, ITI
    gets no Arabic letters; the facts sent for an English page are English only, and a reply in the wrong language
    is asked for once more); otherwise, or if the API is slow or fails, the template reply is shown. The page then notes that Claude wrote the reply and what was checked.
 
-Tests (`tests/test_agent.py`, 70 tests): budget never exceeded when a plan is reported feasible; totals add up;
+Tests (`tests/test_agent.py`, 72 tests): budget never exceeded when a plan is reported feasible; totals add up;
 no duplicate stops; every stop is in the requested city; lunch stays near the morning stop; no day returns to
 a far place it already left; same request = same plan; city detection; LLM failure falls back; responses well under the 3 s requirement.
 
