@@ -1,5 +1,213 @@
-3 hotels to look up (3 searches), 75s apart
-    1/3 abha     Eva Inn Hotel                          -> Eva Inn Hotel - Downtown Abha          {'booking_id': '10643710'}
-    2/3 abha     Citadines Abha                         -> Citadines Abha                         {'expedia_id': '82482743'}
-    3/3 abha     Golden Balcony Hotel                   -> فندق جولدن بلكون - Golden Balcony Hote {}
-looked up 3 now; 15 hotels done in all: Booking.com 12, Expedia 10
+211 hotels to look up (211 searches), 75s apart
+    1/211 abha     فندق فصل الصيف امان - المنسك           -> فندق فصل الصيف امان - المنسك           {'booking_id': '8012279'}
+    2/211 abha     فندق دبليو سويتس - سما أبها            -> فندق دبليو سويتس - سما أبها            {'booking_id': '12413104'}
+    3/211 abha     Msharef Al Moden Suites                -> Msharef Al Moden Suites                {}
+    4/211 abha     Boudl Abha                             -> Boudl Abha                             {'expedia_id': '6511276', 'booking_id': '298535'}
+    5/211 abha     فندق جاردن ميلينيوم - أبها             -> فندق جاردن ميلينيوم - أبها             {'booking_id': '8527827', 'expedia_id': '112723031'}
+    6/211 abha     الحياة إن للشقق الفندقية               -> الحياة إن للشقق الفندقية               {}
+    7/211 abha     فندق ريف سويت للاجنحة الفندقية         -> فندق ريف سويت للاجنحة الفندقية         {}
+    8/211 abha     Garden In Hotel Suites                 -> Garden In Hotel Suites                 {}
+    9/211 abha     June hotel                             -> June hotel                             {'booking_id': '11350537'}
+   10/211 abha     Rhenium Hotel                          -> Rhenium Hotel - Abha                   {'booking_id': '14542724', 'expedia_id': '118219501'}
+   11/211 abha     Pearly Hotel                           -> فندق بيرلي Pearly Hotel                {'booking_id': '8542022', 'expedia_id': '127366858'}
+   12/211 abha     Al Qasar                               -> Al Qasar                               {'booking_id': '14006940'}
+   13/211 abha     Aber Abha Hotel                        -> Aber Abha Hotel ( فندق عابر ابها )     {'booking_id': '9622059', 'expedia_id': '73491084'}
+   14/211 abha     فندق امان ابها - المعالي               -> فندق امان ابها - المعالي               {'booking_id': '14227091', 'expedia_id': '117746724'}
+   15/211 abha     EWAA EXPRESS HOTEL                     -> EWAA EXPRESS HOTEL                     {'booking_id': '13050887'}
+   16/211 abha     Ferbion hotel apartment Abha           -> فربيون للشقق الفندقية ابها - Ferbion h {'booking_id': '16869308'}
+   17/211 abha     STwin hotel                            -> STwin hotel                            {'booking_id': '10401959'}
+   18/211 abha     Braira Hotel                           -> فندق بريرا                             {'booking_id': '14058030'}
+   19/211 abha     Mercure Hotel                          -> Mercure Hotel Khamis Mushait           {'booking_id': '13673304', 'expedia_id': '113374497'}
+   20/211 abha     ABHA PALACE                            -> Abha Palace Hotel                      {}
+   21/211 abha     W Suites hotel                         -> دبليو سويتس ـ شقق فندقية - طريق السودة {'booking_id': '7512930'}
+   22/211 dammam   Naviti Warwick Dammam                  -> Naviti Warwick Dammam                  {'expedia_id': '36309096'}
+   23/211 dammam   Beach View Hotel                       -> Beach View Hotel                       {'booking_id': '14640334'}
+   24/211 dammam   Reef Alsharqia Serviced Apartments     -> ريف الشرقية للشقق المخدومة Reef Alshar {}
+   25/211 dammam   OYO 560 Al Eairy Apartment Dammam 4    -> OYO 560 Al Eairy Apartment Dammam 4    {}
+   26/211 dammam   فندق إس مسكن                           -> فندق إس ريزيدنس                        {'booking_id': '9606101', 'expedia_id': '104292623'}
+   27/211 dammam   First Grand Hotel                      -> First Grand Hotel                      {'expedia_id': '118333154', 'booking_id': '14385995'}
+   28/211 dammam   Wyndham Garden Dammam                  -> Wyndham Garden Dammam                  {'booking_id': '4264314', 'expedia_id': '29469158'}
+   29/211 dammam   Dammam Palace Hotel                    -> Dammam Palace Hotel                    {'expedia_id': '3612826'}
+   30/211 dammam   Time Dammam Residence                  -> Time Dammam Residence                  {}
+   31/211 dammam   Honest                                 -> Honest                                 {'booking_id': '13983925'}
+   32/211 dammam   Residence Inn by Marriott Dammam       -> Residence Inn by Marriott Dammam       {'booking_id': '8264563'}
+   33/211 dammam   KARIM DAMMAM                           -> فندق كارم الدمام KARIM DAMMAM          {'expedia_id': '124266471', 'booking_id': '15511697'}
+   34/211 dammam   Boudl Corniche                         -> Boudl Corniche                         {'booking_id': '3422260'}
+   35/211 dammam   Golden Tulip Corniche Dammam           -> Golden Tulip Corniche Dammam           {'booking_id': '861672', 'expedia_id': '7172729'}
+   36/211 dammam   أونيسن للشقق المخدومة                  -> أونيسن للشقق المخدومة                  {}
+   37/211 dammam   Wow                                    -> Wow                                    {'booking_id': '14880222'}
+   38/211 dammam   تريبر إن للشقق الفندقيه                -> تريبر إن للشقق الفندقيه                {'expedia_id': '66926332', 'booking_id': '5356354'}
+   39/211 dammam   Sheraton Dammam Hotel & Towers         -> Sheraton Dammam Hotel & Convention Cen {'expedia_id': '260323', 'booking_id': '41671'}
+   40/211 dammam   Park Inn by Radisson Dammam            -> Park Inn by Radisson Dammam            {'booking_id': '1303969'}
+   41/211 dammam   Novotel Dammam Business Park           -> Novotel Dammam Business Park           {'expedia_id': '4436797', 'booking_id': '316357'}
+   42/211 dammam   Braira Dammam                          -> Braira Al Dammam Hotel                 {'booking_id': '3375704', 'expedia_id': '24160478'}
+   43/211 dammam   Boudl Alshatea                         -> Boudl Al Shatea                        {}
+   44/211 dammam   Watheer                                -> Watheer Hotel Suite Dammam             {}
+   45/211 jeddah   Holiday Inn Jeddah Gateway by IHG      -> Holiday Inn Jeddah Gateway by IHG      {'expedia_id': '8370091', 'booking_id': '1240073'}
+   46/211 jeddah   Jeddah Marriott Hotel Madinah Road     -> Jeddah Marriott Hotel Madinah Road     {'booking_id': '8342395', 'expedia_id': '76636239'}
+   47/211 jeddah   Al Nawras Resort                       -> Al Nawras Resort                       {'expedia_id': '902429', 'booking_id': '173283'}
+   48/211 jeddah   Radisson Blu Hotel, Jeddah Corniche    -> Radisson Blu Hotel, Jeddah Corniche    {'booking_id': '2783875', 'expedia_id': '20417929'}
+   49/211 jeddah   The Ritz-Carlton Jeddah                -> The Ritz-Carlton Jeddah                {'booking_id': '2143716', 'expedia_id': '16339476'}
+   50/211 jeddah   Park Inn by Radisson Jeddah Madinah Ro -> Park Inn by Radisson Jeddah Madinah Ro {'expedia_id': '18721755', 'booking_id': '2372372'}
+   51/211 jeddah   ibis Jeddah Malik Road                 -> ibis Jeddah Malik Road                 {'booking_id': '4570098', 'expedia_id': '33919474'}
+   52/211 jeddah   Aparthotel Adagio Jeddah City Center   -> Aparthotel Adagio Jeddah City Center   {'booking_id': '6044845', 'expedia_id': '49166398'}
+   53/211 jeddah   Grand Hotel                            -> Grand Hotel (Trident formerly)         {'booking_id': '73213'}
+   54/211 jeddah   Clarion Hotel Jeddah Airport           -> Clarion Hotel Jeddah Airport           {'booking_id': '7713211'}
+   55/211 jeddah   بلاتينيوم السبعين للشقق المخدومة       -> بلاتينيوم السبعين للشقق المخدومة       {'booking_id': '1138166', 'expedia_id': '20016487'}
+   56/211 jeddah   Mövenpick Hotel Tahlia Jeddah          -> Mövenpick Hotel Tahlia Jeddah          {'booking_id': '3836381', 'expedia_id': '29119801'}
+   57/211 jeddah   Warwick Jeddah                         -> Warwick Jeddah                         {'booking_id': '2399184', 'expedia_id': '23236692'}
+   58/211 jeddah   Radisson Blu Hotel, Jeddah Al Salam    -> Radisson Blu Hotel, Jeddah Al Salam    {'expedia_id': '18644035', 'booking_id': '2334646'}
+   59/211 jeddah   فندق الدار البيضاء                     -> فندق الدار البيضاء                     {'booking_id': '322638', 'expedia_id': '31569550'}
+   60/211 jeddah   InterContinental Jeddah by IHG         -> InterContinental Jeddah by IHG         {'booking_id': '43766', 'expedia_id': '2539133'}
+   61/211 jeddah   Crowne Plaza Jeddah Hotel              -> Crowne Plaza Jeddah Hotel              {}
+   62/211 jeddah   Casablanca Grand Hotel                 -> Casablanca Grand Hotel                 {'booking_id': '1994018'}
+   63/211 jeddah   Hyatt House Jeddah Sari Street         -> Hyatt House Jeddah Sari Street         {'expedia_id': '22551853', 'booking_id': '4314135'}
+   64/211 jeddah   Joudyan Red Sea Mall Hotel             -> JOUDYAN Red Sea Mall Jeddah By ELAF    {'booking_id': '247361'}
+   65/211 jeddah   Rose White Hotel                       -> ROSE WHITE HOTEL                       {}
+   66/211 jeddah   Seafront                               -> Seafront - سي فرونت                    {'booking_id': '7265918'}
+   67/211 jeddah   Mercure Jeddah Al Hamra                -> Mercure Jeddah Al Hamra                {}
+   68/211 jeddah   Red Sea Palace Hotel                   -> Red Sea Palace Hotel                   {}
+   69/211 jeddah   فندق اليت الكورنيش                     -> فندق اليت الحمراء - الكورنيش           {}
+   70/211 jeddah   Novotel                                -> Novotel Jeddah Tahlia                  {'booking_id': '1939572'}
+   71/211 jeddah   Sunset Hotel                           -> Sunset Jeddah                          {'expedia_id': '83123149', 'booking_id': '1640044'}
+   72/211 jeddah   Le Meridien                            -> Le Méridien Jeddah                     {}
+   73/211 jeddah   فندق النصر                             -> Al Nassr Royal Hotel ️ ️ ️فندق النصر ر {}
+   74/211 jeddah   Ibis Jeddah City Center                -> ibis Jeddah City Center                {'expedia_id': '48642112', 'booking_id': '6044848'}
+   75/211 jeddah   Shangri-La Jeddah                      -> Shangri-La Jeddah                      {'booking_id': '7784694', 'expedia_id': '71748526'}
+   76/211 jeddah   Rosewood                               -> Rosewood Jeddah Hotel                  {'expedia_id': '1157438', 'booking_id': '75898'}
+   77/211 jeddah   Jeddah Hilton                          -> Jeddah Hilton                          {'booking_id': '74787', 'expedia_id': '699323'}
+   78/211 jeddah   Waldorf Astoria Jeddah - Qasr Al Sharq -> Waldorf Astoria Jeddah - Qasr Al Sharq {'booking_id': '45913', 'expedia_id': '2211850'}
+   79/211 jeddah   The Hotel Galleria Jeddah, Curio Colle -> The Hotel Galleria Jeddah, Curio Colle {'expedia_id': '20182087', 'booking_id': '2346892'}
+   80/211 jeddah   Park Hyatt Jeddah                      -> Park Hyatt Jeddah – Marina, Club and S {'expedia_id': '2674194', 'booking_id': '183810'}
+   81/211 jeddah   Radisson Blu                           -> Radisson Blu Hotel, Jeddah Plaza       {'expedia_id': '11672905'}
+   82/211 jeddah   Sheraton Hotel Jeddah                  -> Sheraton Jeddah Hotel                  {'expedia_id': '19272', 'booking_id': '44388'}
+   83/211 khobar   Grand Hyatt Al Khobar Hotel and Reside -> Grand Hyatt Al Khobar Hotel and Reside {'booking_id': '6565950', 'expedia_id': '55184295'}
+   84/211 khobar   Dar Rayhaan by Rotana                  -> Dar Rayhaan by Rotana                  {'booking_id': '11746373', 'expedia_id': '102944190'}
+   85/211 khobar   Holiday Inn & Suites Al Khobar by IHG  -> Holiday Inn & Suites Al Khobar by IHG  {'expedia_id': '89687053', 'booking_id': '9328901'}
+   86/211 khobar   منتجع بودل جاردينيا                    -> منتجع بودل جاردينيا                    {'booking_id': '299893'}
+   87/211 khobar   Crowne Plaza al Khobar by IHG          -> Crowne Plaza al Khobar by IHG          {'booking_id': '257758', 'expedia_id': '1759868'}
+   88/211 khobar   voco al Khobar by IHG                  -> voco al Khobar by IHG                  {'expedia_id': '42061674', 'booking_id': '5754074'}
+   89/211 khobar   Hilton Garden Inn Al Khobar            -> Hilton Garden Inn Al Khobar            {'booking_id': '2693641', 'expedia_id': '19673944'}
+   90/211 khobar   Enala Hotel Khobar                     -> Enala Hotel Khobar                     {'expedia_id': '95198221', 'booking_id': '9911590'}
+   91/211 khobar   InterContinental al Khobar by IHG      -> InterContinental al Khobar by IHG      {'expedia_id': '1942650', 'booking_id': '78728'}
+   92/211 khobar   Hilton Al Khobar King Fahd Causeway    -> Hilton Al Khobar King Fahd Causeway    {'expedia_id': '103125609', 'booking_id': '11825199'}
+   93/211 khobar   The proud hotel                        -> The proud hotel                        {'expedia_id': '78467719'}
+   94/211 khobar   Somerset Downtown Al Khobar by The Asc -> Somerset Downtown Al Khobar            {'booking_id': '7607535'}
+   95/211 khobar   DoubleTree by Hilton Dhahran           -> DoubleTree by Hilton Dhahran           {'booking_id': '362719'}
+   96/211 khobar   Centro Corniche by Rotana              -> Centro Corniche by Rotana              {'expedia_id': '45242447', 'booking_id': '5945564'}
+   97/211 khobar   Warwick Al Khobar                      -> Warwick Al Khobar                      {}
+   98/211 khobar   Aloft by Marriott Dhahran              -> Aloft by Marriott Dhahran              {'booking_id': '1908399', 'expedia_id': '15990214'}
+   99/211 khobar   Normas Hotel                           -> Normas Hotel                           {'expedia_id': '26892399', 'booking_id': '3660105'}
+  100/211 khobar   Radisson Hotel Al Khobar               -> Radisson Hotel Al Khobar               {'expedia_id': '2602678', 'booking_id': '44397'}
+  101/211 khobar   Ascott Corniche Al Khobar              -> Ascott Corniche Al Khobar              {}
+  102/211 khobar   نافيتي ورويك                           -> نافيتي ورويك الخبر                     {'expedia_id': '20611355'}
+  103/211 khobar   Kempinski Al Othman Hotel              -> Kempinski Al Othman Hotel Al Khobar    {'booking_id': '1881270', 'expedia_id': '12380703'}
+  104/211 khobar   Sofitel Al Khobar The Corniche         -> Sofitel Al Khobar The Corniche         {'booking_id': '174568', 'expedia_id': '3447418'}
+  105/211 khobar   Le Méridien Al Khobar                  -> Le Méridien Al Khobar                  {'expedia_id': '177895', 'booking_id': '246619'}
+  106/211 khobar   Mövenpick Hotel Al Khobar              -> Mövenpick Al Khobar                    {'expedia_id': '1760175', 'booking_id': '74782'}
+  107/211 khobar   Holiday Inn Al Khobar Corniche         -> Holiday Inn AlKhobar - Corniche        {'booking_id': '185351'}
+  108/211 khobar   Golden Tulip Khobar                    -> Golden Tulip                           {}
+  109/211 madinah  InterContinental Dar al Hijra Ic Madin -> InterContinental Dar al Hijra Ic Madin {'expedia_id': '124784', 'booking_id': '79385'}
+  110/211 madinah  New ELAF Taiba Hotel I                 -> New ELAF Taiba Hotel I فندق إيلاف طيبة {'booking_id': '243391'}
+  111/211 madinah  Taiba Front Hotel                      -> Taiba Front Hotel                      {'booking_id': '369135'}
+  112/211 madinah  InterContinental Dar al Iman Madinah b -> InterContinental Dar al Iman Madinah b {'booking_id': '250494', 'expedia_id': '2537849'}
+  113/211 madinah  Grand Millenium Al Haram Hotel         -> Grand Millenium Al Haram Hotel         {'booking_id': '309333'}
+  114/211 madinah  اعمار ايليت                            -> Hotel emaar elite madina               {'expedia_id': '98476611'}
+  115/211 madinah  New Madinah Hotel                      -> New Madinah Hotel                      {'expedia_id': '91758439', 'booking_id': '238658'}
+  116/211 madinah  Sofitel Shahd Al Madinah               -> Sofitel Shahd Al Madinah               {'booking_id': '279869', 'expedia_id': '4143410'}
+  117/211 madinah  Madinah Hilton                         -> Madinah Hilton                         {'booking_id': '46427', 'expedia_id': '903564'}
+  118/211 madinah  Diwan Rose Hotel                       -> Diwan Rose Hotel                       {'booking_id': '8548265'}
+  119/211 madinah  Al Eiman Royal Hotel                   -> Al Eiman Royal Hotel                   {'booking_id': '450236'}
+  120/211 madinah  Mysk Al Balad Hotel Madinah            -> Mysk Al Balad Hotel Madinah            {'booking_id': '8403943'}
+  121/211 madinah  Tabah Towers Hotel                     -> Tabah Towers Hotel                     {'booking_id': '9488379'}
+  122/211 madinah  MIAS HOTEL                             -> MIAS HOTEL                             {'booking_id': '8636710'}
+  123/211 madinah  Emaar Royal Hotel Medina               -> Emaar Royal Hotel Medina               {'expedia_id': '9840311'}
+  124/211 madinah  Emaar Mektan Hotel                     -> Emaar Mektan Hotel                     {'expedia_id': '98473791'}
+  125/211 madinah  Jayden Hotel                           -> Jayden Hotel - One Star Property       {'expedia_id': '108686352', 'booking_id': '9654157'}
+  126/211 madinah  Millennium Taiba Hotel                 -> Millennium Taiba Hotel                 {'booking_id': '14489058', 'expedia_id': '92397967'}
+  127/211 madinah  ASTONEAST TAIBA HOTEL                  -> ASTONEAST TAIBA HOTEL                  {'booking_id': '7176298', 'expedia_id': '126407697'}
+  128/211 madinah  Nozol Royal Inn                        -> Nozol Royal Inn                        {'booking_id': '1041898'}
+  129/211 madinah  Dar Al Taqwa Hotel                     -> Dar Al-Taqwa Hotel Madinah             {'booking_id': '298606'}
+  130/211 madinah  Anwar Al Madinah Mövenpick             -> Anwar Al Madinah Mövenpick             {'booking_id': '247343', 'expedia_id': '2770302'}
+  131/211 madinah  Pullman Zamzam Madinah                 -> Pullman Zamzam Madinah                 {'expedia_id': '9093635', 'booking_id': '1279337'}
+  132/211 madinah  Crowne Plaza Madinah                   -> Crowne Plaza Madinah by IHG            {'expedia_id': '5475292', 'booking_id': '547153'}
+  133/211 madinah  Saja Al Madinah                        -> Saja by Warwick, Madinah | فندق سجى ور {'expedia_id': '19710557', 'booking_id': '2602063'}
+  134/211 makkah   InterContinental Dar al Tawhid Makkah  -> InterContinental Dar al Tawhid Makkah  {'booking_id': '278695', 'expedia_id': '889208'}
+  135/211 makkah   Tilal Jabal Al Kabah Hotel             -> Tilal Jabal Al Kabah Hotel فندق تلال ج {'expedia_id': '22812504'}
+  136/211 makkah   Jabal Omar Hyatt Regency Makkah        -> Jabal Omar Hyatt Regency Makkah        {'expedia_id': '10487328', 'booking_id': '1396427'}
+  137/211 makkah   Address Jabal Omar Makkah Hotel        -> Address Jabal Omar Makkah Hotel (فندق  {'booking_id': '9293559'}
+  138/211 makkah   Hilton Hotel & Convention Jabal Omar M -> Hilton Hotel & Convention Jabal Omar M {'booking_id': '2258749', 'expedia_id': '18236503'}
+  139/211 makkah   Makarem Um Al Qura Hotel               -> Makarem Um Al Qura Hotel               {'expedia_id': '4441095', 'booking_id': '247347'}
+  140/211 makkah   Jabal Omar Marriott Hotel, Makkah      -> Jabal Omar Marriott Hotel, Makkah      {'booking_id': '1426844'}
+  141/211 makkah   DoubleTree by Hilton Jabal Omar Makkah -> DoubleTree by Hilton Jabal Omar Makkah {'expedia_id': '36772421', 'booking_id': '5148243'}
+  142/211 makkah   M Hotel Makkah by Millennium           -> M Hotel Makkah by Millennium           {'expedia_id': '16627623', 'booking_id': '2029146'}
+  143/211 makkah   DoubleTree by Hilton Makkah Aziziyah   -> DoubleTree by Hilton Makkah Aziziyah   {'expedia_id': '66420719', 'booking_id': '7209409'}
+  144/211 makkah   Makarem Ajyad Makkah Hotel             -> Makarem Ajyad Makkah Hotel             {'expedia_id': '4571602', 'booking_id': '247346'}
+  145/211 makkah   Almassa Grand Hotel                    -> Almassa Grand Hotel                    {}
+  146/211 makkah   Emaar Grand Hotel Mecca                -> Emaar Grand Hotel Mecca                {'booking_id': '544911', 'expedia_id': '97190099'}
+  147/211 makkah   فندق فيوليت                            -> Violet Hotel                           {'booking_id': '4338921'}
+  148/211 makkah   Swissôtel Al Maqam Makkah              -> Swissôtel Al Maqam Makkah              {'booking_id': '1970986', 'expedia_id': '16249642'}
+  149/211 makkah   Grand Makkah hotel Araek group         -> Grand Makkah hotel Araek group         {'booking_id': '7397770'}
+  150/211 makkah   شيراتون مكة جبل الكعبة                 -> Sheraton Makkah Jabal Al Kaaba Hotel   {'booking_id': '2718655', 'expedia_id': '20175738'}
+  151/211 makkah   voco Makkah by IHG                     -> voco Makkah by IHG                     {'booking_id': '5779764', 'expedia_id': '42434613'}
+  152/211 makkah   Conrad Jabal Omar Makkah               -> Conrad Jabal Omar Makkah               {'expedia_id': '11439879', 'booking_id': '1442850'}
+  153/211 makkah   Al Safwah Royale Orchid                -> Al Safwah Royale Orchid                {'booking_id': '311291'}
+  154/211 makkah   Fairmont Makkah Clock Royal Tower      -> Makkah Clock Royal Tower - A Fairmont  {'expedia_id': '4039860', 'booking_id': '269009'}
+  155/211 makkah   Swissôtel Makkah                       -> Swissôtel Makkah                       {'booking_id': '401077', 'expedia_id': '5293767'}
+  156/211 makkah   Hilton Suites Makkah                   -> Hilton Suites Jabal Omar Makkah        {'booking_id': '571831', 'expedia_id': '6282080'}
+  157/211 makkah   Le Méridien Makkah                     -> Le Méridien Makkah                     {'expedia_id': '1061353', 'booking_id': '238661'}
+  158/211 makkah   ibis Styles Makkah                     -> ibis Styles Hotel Makkah               {'expedia_id': '16902362', 'booking_id': '2064365'}
+  159/211 makkah   Al Kiswah Towers Hotel                 -> Al Kiswah Towers Hotel                 {'booking_id': '2665827', 'expedia_id': '31705294'}
+  160/211 riyadh   Sheraton Riyadh Hotel & Towers         -> Sheraton Riyadh Hotel & Towers         {'expedia_id': '7449', 'booking_id': '79497'}
+  161/211 riyadh   Aloft by Marriott Riyadh               -> Aloft by Marriott Riyadh               {'booking_id': '1908401'}
+  162/211 riyadh   InterContinental Riyadh by IHG         -> InterContinental Riyadh by IHG         {'expedia_id': '2912'}
+  163/211 riyadh   Mövenpick Hotel and Residences Riyadh  -> Mövenpick Hotel and Residences Riyadh  {'expedia_id': '71769331', 'booking_id': '7886346'}
+  164/211 riyadh   Crowne Plaza Riyadh Rdc Hotel & Conven -> Crowne Plaza Riyadh Rdc Hotel & Conven {'booking_id': '2570643', 'expedia_id': '8328717'}
+  165/211 riyadh   Courtyard by Marriott Riyadh Diplomati -> Courtyard by Marriott Riyadh Diplomati {'expedia_id': '5213475', 'booking_id': '398721'}
+  166/211 riyadh   DoubleTree by Hilton Riyadh            -> DoubleTree by Hilton Riyadh - Al Muroj {'expedia_id': '8458622', 'booking_id': '1097668'}
+  167/211 riyadh   Gloria Inn Hotel                       -> Gloria Inn Hotel                       {'expedia_id': '15879865'}
+  168/211 riyadh   Crowne Plaza Riyadh Palace             -> Crowne Plaza Riyadh Palace             {'booking_id': '246437'}
+  169/211 riyadh   فندق التنفيذيين - العليا               -> فندق التنفيذيين - العليا               {'booking_id': '191611', 'expedia_id': '3625680'}
+  170/211 riyadh   Four Points by Sheraton Riyadh Khaldia -> Four Points by Sheraton Riyadh Khaldia {}
+  171/211 riyadh   JOUDYAN OLAYA by ELAF                  -> JOUDYAN OLAYA by ELAF - Riyadh         {'booking_id': '8561881'}
+  172/211 riyadh   Hilton Garden Inn Riyadh Financial Dis -> Hilton Garden Inn Riyadh Financial Dis {'booking_id': '6894221', 'expedia_id': '59831625'}
+  173/211 riyadh   Park Inn by Radisson Riyadh            -> Park Inn by Radisson Riyadh            {'booking_id': '6384526', 'expedia_id': '49256495'}
+  174/211 riyadh   Radisson Blu Hotel, Riyadh Convention  -> Radisson Blu Hotel, Riyadh Convention  {'expedia_id': '90232083', 'booking_id': '9443807'}
+  175/211 riyadh   فندق بريرا الوزارات                    -> Braira Al Wezarat Hotel                {'booking_id': '2971013', 'expedia_id': '22401286'}
+  176/211 riyadh   Centro Waha by Rotana                  -> Centro Waha by Rotana                  {'booking_id': '2399724', 'expedia_id': '19414052'}
+  177/211 riyadh   Riyadh Marriott Hotel                  -> Riyadh Marriott Hotel                  {'booking_id': '74591'}
+  178/211 riyadh   Holiday Inn Riyadh                     -> Holiday Inn Riyadh - al Qasr by IHG    {'expedia_id': '1844925', 'booking_id': '187743'}
+  179/211 riyadh   Hilton Riyadh Olaya                    -> Hilton Riyadh Olaya                    {'booking_id': '9104005', 'expedia_id': '96306049'}
+  180/211 riyadh   Four Seasons Hotel Riyadh at Kingdom C -> Four Seasons Hotel Riyadh At Kingdom C {'expedia_id': '907151', 'booking_id': '418602'}
+  181/211 riyadh   The Ritz-Carlton, Riyadh               -> The Ritz-Carlton, Riyadh               {'booking_id': '351478', 'expedia_id': '4718588'}
+  182/211 riyadh   Hyatt Regency Riyadh Olaya             -> Hyatt Regency Riyadh Olaya             {'booking_id': '2118504', 'expedia_id': '16292453'}
+  183/211 riyadh   Narcissus Hotel                        -> Narcissus Hotel Riyadh                 {'expedia_id': '7115895'}
+  184/211 riyadh   Novotel Riyadh Al Anoud                -> Novotel Riyadh Al Anoud                {'expedia_id': '2232437', 'booking_id': '48066'}
+  185/211 taif     Royal Diamond Hotel                    -> Royal Diamond Hotel                    {'expedia_id': '115936053', 'booking_id': '10233942'}
+  186/211 taif     Taif Iridium Hotel                     -> Taif Iridium Hotel                     {'booking_id': '4094777'}
+  187/211 taif     Meral Oasis Hotel Villas               -> Meral Oasis Hotel Villas               {'booking_id': '1102726', 'expedia_id': '17311591'}
+  188/211 taif     فندق فيوري                             -> فندق سفن جاردن                         {'booking_id': '7921218'}
+  189/211 taif     فندق كيان الطائف                       -> فندق كيان الطائف                       {'booking_id': '5560850'}
+  190/211 taif     Boudl Al Taif                          -> Boudl Al Taif                          {'booking_id': '386313', 'expedia_id': '6569330'}
+  191/211 taif     Seven Garden Hotel                     -> Seven Garden Hotel                     {'expedia_id': '108760852', 'booking_id': '6412169'}
+  192/211 taif     Swiss International Taif               -> Swiss International Taif - Hotel       {}
+  193/211 taif     InterContinental Taif by IHG           -> InterContinental Taif by IHG           {'booking_id': '184900', 'expedia_id': '25522'}
+  194/211 taif     Vender Hotel                           -> فندق فندر | Vender Hotel               {'expedia_id': '108484522'}
+  195/211 taif     Awaliv International Hotel             -> Awaliv International Hotel             {}
+  196/211 taif     Naseem Al Shafa Hotel                  -> نسيم الشفا للشقق الفندقية Naseem Al Sh {}
+  197/211 taif     فندق ياز                               -> فندق ياز                               {}
+  198/211 taif     Sudfah Hotel                           -> Sudfah Hotel                           {}
+  199/211 taif     Armada Residence Hotel                 -> فندق ارمادا ريزيدنس Armada Residence H {'booking_id': '12264916', 'expedia_id': '124306256'}
+  200/211 taif     Luxury Suites Hotel                    -> Luxury Suites Hotel                    {'booking_id': '14720082', 'expedia_id': '118496736'}
+  201/211 taif     Bellevue Park Hotel                    -> فندق بلفيو بارك الخمسين                {'booking_id': '9710175'}
+  202/211 taif     سفن جاردنز - وادي وج                   -> سفن جاردنز - وادي وج                   {'expedia_id': '137836175'}
+  203/211 taif     فندق ذكرى                              -> فندق ذكرى                              {'booking_id': '14476511', 'expedia_id': '124889876'}
+  204/211 taif     Armada Residence Hotel Apartments      -> شقق ارمادا ريزيدنس الفندقية Armada Res {'booking_id': '15005065', 'expedia_id': '123385713'}
+  205/211 taif     Warwick Taif Hotel                     -> Warwick Taif Hotel                     {'expedia_id': '112422294'}
+  206/211 taif     Gazella Resort                         -> Gazelle Resort                         {'booking_id': '14268232'}
+  207/211 taif     Le Meridien Al Hada                    -> Le Méridien Al Hada                    {}
+  208/211 taif     Ramada Al Hada                         -> Ramada by Wyndham Al Hada              {}
+  209/211 taif     Remaj Hotel                            -> Remaj Hotel                            {'booking_id': '5447311'}
+  210/211 taif     Lavender Hotel                         -> لافندر للشقق المخدومة                  {}
+  211/211 taif     Iris boutique hotel                    -> Iris boutiqe hotel                     {'booking_id': '6867734', 'expedia_id': '66173487'}
+looked up 211 now; 226 hotels done in all: Booking.com 177, Expedia 140
