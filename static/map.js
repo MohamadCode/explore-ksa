@@ -229,7 +229,7 @@
     } else if (m._style !== style) {
       m._style = style; m._lang = null; m.setStyle(style, { diff: false });
     }
-    if (m._gbtn) m._gbtn.textContent = opts.gmapsLabel || "Google Maps ↗";
+    if (m._gbtn) { m._gbtn.textContent = opts.gmapsLabel || "Google Maps ↗"; m._gbtn.parentElement.style.display = opts.gmaps === false ? "none" : ""; }
     if (m._btn3d) m._btn3d.title = m._3d ? t("d2") : t("d3");
     const ready = () => {
       m._wait = false;

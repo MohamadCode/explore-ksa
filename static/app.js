@@ -284,7 +284,6 @@
     }).join("");
     $("#h-region").textContent = cf(c, "region") || "";
     $("#h-city").textContent = cityName();
-    $("#h-coord").textContent = cf(c, "coord");
     $("#h-headline").textContent = cf(c, "headline");
     $("#h-lede").textContent = cf(c, "lede");
     $("#home-label").textContent = L.homeAsk(cityName());
@@ -347,6 +346,31 @@
   // Photos chosen by the team for areas that have no place photo of their own (static/img/areas/<area id>.jpg).
   const AREA_PHOTOS = Object.fromEntries(["rawdah", "mak-aziziyah", "khb-center", "tif-shafa"].map((id) => [id, `/static/img/areas/${id}.jpg`]));
   const photoCredit = (x) => x.photo_src === "google" ? `<a href="${esc(x.photo_page || "https://maps.google.com")}" target="_blank" rel="noopener">${esc(T().photoGoogle)}</a>` : `${esc(T().photoBy(x.photo_credit))} · ${x.photo_license_url ? `<a href="${esc(x.photo_license_url)}" target="_blank" rel="noopener">${esc(x.photo_license)}</a>` : esc(x.photo_license)} · <a href="${esc(x.photo_page)}" target="_blank" rel="noopener">Wikimedia Commons</a>`;
+  // The city guide grid shows one photo split across all its tiles, like one picture cut into a grid:
+  // each tile gets the same image, sized to cover the whole grid and shifted by the tile's own position.
+  let mosaicSlug = null;
+  function paintSecMosaic(slug) {
+    mosaicSlug = slug;
+    const box = $("#sections"), x = CP[slug];
+    if (!box) return;
+    const tiles = box.querySelectorAll(".sec-art, .sec-body");
+    if (!x || !x.w || !x.h) { tiles.forEach((t) => { t.style.backgroundImage = ""; }); return; }
+    const b = box.getBoundingClientRect();
+    if (!b.width || !b.height) return;
+    const k = Math.max(b.width / x.w, b.height / x.h), bw = x.w * k, bh = x.h * k;
+    const [px, py] = (x.pos || "50% 50%").split(" ").map((v) => parseFloat(v) / 100);
+    const ox = (b.width - bw) * px, oy = (b.height - bh) * py;
+    const url = `url("${x.src.replace(/"/g, "%22")}")`, shade = "linear-gradient(rgba(12, 12, 12, .58), rgba(12, 12, 12, .58))";
+    tiles.forEach((t) => {
+      const r = t.getBoundingClientRect(), pos = `${(ox - (r.left - b.left)).toFixed(1)}px ${(oy - (r.top - b.top)).toFixed(1)}px`, size = `${bw.toFixed(1)}px ${bh.toFixed(1)}px`;
+      const body = t.classList.contains("sec-body");
+      t.style.backgroundImage = body ? `${shade}, ${url}` : url;
+      t.style.backgroundSize = body ? `auto, ${size}` : size;
+      t.style.backgroundPosition = body ? `0 0, ${pos}` : pos;
+      t.style.backgroundRepeat = "no-repeat";
+    });
+  }
+  if (window.ResizeObserver) new ResizeObserver(() => { if (mosaicSlug) paintSecMosaic(mosaicSlug); }).observe(document.documentElement);
   let homeToken = 0;
   function renderHome() {
     const c = C(), L = T(), areas = cityAreas(), attrs = cityAttractions(), rests = cityRestaurants(), hotels = cityHotels();
@@ -355,8 +379,9 @@
       ["places", L.cnt.attraction(attrs.length)], ["food", L.cnt.food(rests.length)],
       ["stay", L.cnt.hotel(hotels.length)], ["transport", L.transportCount((c.transport || []).length)],
     ];
-    $("#sections").innerHTML = secs.map(([v, n], i) => `<li class="sec sec-${v}" data-sky="${c.slug}"><a href="${hashFor(v)}"><span class="sec-art" aria-hidden="true">${cpImg(c.slug, "tile-photo", ["18% 50%", "50% 25%", "82% 55%", "50% 85%"][i])}</span><span class="sec-art sec-art2" aria-hidden="true">${cpImg(c.slug, "tile-photo", ["78% 40%", "20% 70%", "30% 30%", "75% 20%"][i])}</span><span class="sec-ico" aria-hidden="true">${ICONS[v]}</span>
+    $("#sections").innerHTML = secs.map(([v, n]) => `<li class="sec sec-${v}" data-sky="${c.slug}"><a href="${hashFor(v)}"><span class="sec-art" aria-hidden="true"></span><span class="sec-art sec-art2" aria-hidden="true"></span><span class="sec-ico" aria-hidden="true">${ICONS[v]}</span>
       <span class="sec-body"><span class="sec-t">${esc(L.nav[v])}</span><span class="sec-d">${esc(L.secDesc[v])}</span><span class="sec-n">${esc(n)}</span></span></a></li>`).join("");
+    paintSecMosaic(c.slug);
 
     $("#areas-list").innerHTML = areas.map((a, i) => {
       const own = attrs.filter((x) => x.area_id === a.id);
@@ -634,7 +659,6 @@
     if (x.stars) facts.push([F.stars, F.starsV(x.stars)]);
     if (x.location_note) facts.push([F.location, esc(L.approx)]);
     if (x.source_url) facts.push([F.source, ext(localized(x.source_url), x.source_name || hostOf(x.source_url))]);
-    facts.push([F.coords, `<bdi dir="ltr">${x.lat.toFixed(4)}° N, ${x.lng.toFixed(4)}° E</bdi>`]);
     const credit = x.photo_url ? `<figcaption>${photoCredit(x)}</figcaption>` : "";
     const photo = x.photo_ref && serverOK ? `<img class="photo" alt="" src="/api/photo/${encodeURI(x.photo_ref)}">`
       : x.photo_url ? `<figure class="photo-fig"><img class="photo" alt="${esc(nm(x))}" src="${esc(x.photo_url)}" loading="lazy">${credit}</figure>` : "";
@@ -907,12 +931,12 @@
       const stops = []; if (p.hotel) stops.push({ lat: p.hotel.lat, lng: p.hotel.lng, hotel: true, label: hn });
       d.items.forEach((it, i) => stops.push({ lat: it.lat, lng: it.lng, n: i + 1, label: `${it.time} · ${itemName(it)}`, walk: it.leg && it.leg.mode === "walk" }));
       if (p.hotel && d.return_leg) stops.push({ lat: p.hotel.lat, lng: p.hotel.lng, hotel: true, skipMarker: true, walk: d.return_leg.mode === "walk" });
-      EJMap.render(box, { ...mapBase(), fit: stops.map((s) => [s.lat, s.lng]), minSpanKm: 1.5, route: stops, tour: "day", areas: mapAreas(cityAreas()), areaSize: 12 });
+      EJMap.render(box, { ...mapBase(), gmaps: false, fit: stops.map((s) => [s.lat, s.lng]), minSpanKm: 1.5, route: stops, tour: "day", areas: mapAreas(cityAreas()), areaSize: 12 });
       const dist = d.items.reduce((s, it) => s + (it.leg ? it.leg.km : 0), 0) + (d.return_leg ? d.return_leg.km : 0);
       $("#plan-map-cap").textContent = L.routeCap(String(d.day).padStart(2, "0"), km(dist));
     } else if (r.places) {
       const pts = []; r.places.forEach((x) => { pts.push({ id: x.id, lat: x.lat, lng: x.lng, r: 7, cls: "pt-attr", label: nm(BY_ID[x.id] || x) }); pts.push({ id: x.nearby_restaurant.id, lat: x.nearby_restaurant.lat, lng: x.nearby_restaurant.lng, r: 4, cls: "pt", label: nm(BY_ID[x.nearby_restaurant.id] || x.nearby_restaurant) }); });
-      EJMap.render(box, { ...mapBase(), fit: pts.map((q) => [q.lat, q.lng]), points: pts, areas: mapAreas(cityAreas()), areaSize: 12, onSelect: (id) => openPlace(id) });
+      EJMap.render(box, { ...mapBase(), gmaps: false, fit: pts.map((q) => [q.lat, q.lng]), points: pts, areas: mapAreas(cityAreas()), areaSize: 12, onSelect: (id) => openPlace(id) });
       $("#plan-map-cap").textContent = L.recCap;
     }
   }
