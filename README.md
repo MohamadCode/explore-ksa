@@ -26,7 +26,7 @@ A bilingual AI trip planner that turns a free-text request in Arabic or English 
 
 | Name | Major | Role |
 |---|---|---|
-| Ali Alwosaibi | Computer Science | Team leader |
+| [Ali Alwosaibi](https://github.com/AliWosaibi20) | Computer Science | Team leader |
 | [Mohammed Manla](https://github.com/MohamadCode) | Computer Science | Front end, maps and hotel price comparison |
 | Meshari Aljohani | Computer Science | Team member |
 | Mohammed Alghamdi | Computer Science | Team member |
