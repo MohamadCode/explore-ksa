@@ -11,7 +11,7 @@
   const D = {
     ar: {
       brand: "اكتشف المملكة", brandSub: "دليل ومخطط رحلات · Explore Kingdom of Saudi Arabia", brandAria: "اكتشف المملكة العربية السعودية — الرئيسية",
-      title: "اكتشف المملكة العربية السعودية", langBtn: "English", langAria: "Switch to English", themeToLight: "الوضع الفاتح", themeToDark: "الوضع الداكن",
+      title: "اكتشف المملكة العربية السعودية", langBtn: "English", langAria: "Switch to English", ghAria: "الكود على GitHub", themeToLight: "الوضع الفاتح", themeToDark: "الوضع الداكن",
       nav: { home: "الرئيسية", places: "الأماكن السياحية", food: "المطاعم والمشروبات", stay: "السكن", transport: "المواصلات", plan: "خطط رحلتك" },
       tab: { home: "الرئيسية", places: "أماكن", food: "مطاعم", stay: "سكن", transport: "تنقّل", plan: "خطط" },
       cityAria: "المدينة",
@@ -109,7 +109,7 @@
     },
     en: {
       brand: "Explore Saudi", brandSub: "Guide & trip planner · اكتشف المملكة العربية السعودية", brandAria: "Explore Kingdom of Saudi Arabia — home",
-      title: "Explore Kingdom of Saudi Arabia", langBtn: "العربية", langAria: "التبديل إلى العربية", themeToLight: "Light mode", themeToDark: "Dark mode",
+      title: "Explore Kingdom of Saudi Arabia", langBtn: "العربية", langAria: "التبديل إلى العربية", ghAria: "Source code on GitHub", themeToLight: "Light mode", themeToDark: "Dark mode",
       nav: { home: "Home", places: "Places to visit", food: "Food & drinks", stay: "Stay", transport: "Getting around", plan: "Plan your trip" },
       tab: { home: "Home", places: "Places", food: "Food", stay: "Stay", transport: "Transit", plan: "Plan" },
       cityAria: "City",
