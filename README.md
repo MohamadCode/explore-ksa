@@ -12,7 +12,7 @@ A bilingual AI trip planner that turns a free-text request in Arabic or English 
 ![Vercel](https://img.shields.io/badge/deployed%20on-Vercel-000000?logo=vercel&logoColor=white)
 ![Tests](https://img.shields.io/badge/tests-72%20passing-2E7D32)
 
-![Scrolling through the Riyadh home page](docs/screenshots/home-scroll-v2.gif)
+![Scrolling through the Riyadh home page](docs/screenshots/home-scroll-v3.gif)
 
 ## Highlights
 
