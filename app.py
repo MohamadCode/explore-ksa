@@ -43,6 +43,12 @@ def index():
     return send_from_directory(ROOT / "static", "index.html")
 
 
+@app.get("/robots.txt")
+def robots():
+    # Every crawler may read the site, including the link-preview bots (LinkedIn, WhatsApp, X, Slack).
+    return Response("User-agent: *\nAllow: /\n", mimetype="text/plain")
+
+
 @app.get("/static/<path:name>")
 def static_files(name):
     return send_from_directory(ROOT / "static", name)
