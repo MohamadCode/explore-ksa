@@ -203,6 +203,8 @@
     document.body.dataset.view = v;
     $$(".view").forEach((s) => { s.hidden = s.dataset.view !== sec; });
     $$(".nav a, .tabbar a").forEach((a) => { if (a.dataset.view === v) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
+    // A city is only marked as selected while you are inside it, never on the Kingdom page.
+    $$("#cities button[data-city]").forEach((b) => b.setAttribute("aria-selected", String(v !== "ksa" && b.dataset.city === state.city)));
     document.documentElement.dataset.city = v === "ksa" ? "ksa" : state.city;
     document.title = v === "ksa" ? T().title : v === "home" ? `${cityName()} · ${T().title}` : `${cityName()} · ${T().nav[v]} · ${T().title}`;
     if (v === "ksa") renderKsa();
@@ -267,7 +269,7 @@
     document.documentElement.dataset.city = c.slug;
     $("#cities").innerHTML = CITY_ORDER.map((s) => {
       const x = CITIES[s];
-      return `<button type="button" role="tab" data-city="${s}" aria-selected="${s === state.city}"><span class="cn">${esc(EN() ? x.name_en : x.name_ar)}</span><span class="cr">${esc(EN() ? x.name_ar : x.name_en)}</span></button>`;
+      return `<button type="button" role="tab" data-city="${s}" aria-selected="${state.view !== "ksa" && s === state.city}"><span class="cn">${esc(EN() ? x.name_en : x.name_ar)}</span><span class="cr">${esc(EN() ? x.name_ar : x.name_en)}</span></button>`;
     }).join("");
     $$(".nav a, .tabbar a, a.brand").forEach((a) => { a.href = hashFor(a.dataset.view); });
     $$("[data-go]").forEach((a) => { a.href = hashFor(a.dataset.go); });
@@ -963,7 +965,7 @@
     document.addEventListener("click", (e) => {
       const t = e.target.closest("button[data-city],[data-try],[data-place],[data-area],[data-day],[data-step],[data-tier],[data-food],[data-filter],#tr-mode [data-mode]");
       if (!t) return;
-      if (t.dataset.city) { e.preventDefault(); if (state.view === "ksa") { location.hash = hashFor("home", t.dataset.city); return; } if (t.dataset.city !== state.city) { location.hash = hashFor(t.closest("#city-cards") ? "home" : state.view, t.dataset.city); } return; }
+      if (t.dataset.city) { e.preventDefault(); if (state.view === "ksa") { location.hash = hashFor("home", t.dataset.city); return; } if (t.dataset.city !== state.city) { location.hash = hashFor(t.closest("#city-cards") ? "home" : state.view, t.dataset.city); } else if (state.view !== "home") { location.hash = hashFor("home"); } return; }
       if (t.dataset.try) { goPlan(t.dataset.try); return; }
       if (t.dataset.place) { openPlace(t.dataset.place); return; }
       if (t.dataset.area) { e.preventDefault(); state.area = t.dataset.area; state.selected = null; if (state.view === "places") renderExplore(); else { state.keepSelection = true; go("places"); } return; }
