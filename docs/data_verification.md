@@ -118,6 +118,13 @@ by hand (`reject_fill` in `data/seed/google_maps_review.json`), for example a ph
 "Sahab" and a bird market for Qatif's Thursday market. Attractions without a photo went from 54 to 15,
 hotels from 49 to 22. Chains (Al Baik, Kudu, Al Romansiah and others) are left without a branch photo on purpose.
 
+Update, December 2026: these Google photo links stopped working (Google returns "403 Forbidden" for them after a
+few weeks), so the site no longer uses them. Places now show a free Wikimedia Commons photo where one exists and
+a placeholder with an icon of their kind otherwise. `collect/wiki_photos.py` takes a photo either from the
+attraction's Wikidata ID or from a Wikipedia article whose title matches the place's name and whose pin is close
+to ours (1 km for attractions, 400 m for hotels, 200 m for restaurants). Every such match is listed in
+`data/raw/wiki_matches.json` and was checked by hand. This gives 21 places a photo.
+
 ## Still open
 
 - 45 Abha/Taif places and one Dammam museum rest on a single source (the official Visit Saudi pin), because

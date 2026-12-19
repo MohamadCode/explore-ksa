@@ -1,0 +1,62 @@
+{
+ "att-nasseef": {
+  "names": [
+   "Nassif House",
+   "بيت نصيف"
+  ],
+  "lang": "en",
+  "title": "Nasseef House",
+  "dist": 14,
+  "score": 0.88,
+  "wikidata": "Q6967597",
+  "file": "Naseef House 3.jpg"
+ },
+ "ruh-faisaliah": {
+  "names": [
+   "Al Faisaliah Tower",
+   "برج الفيصلية"
+  ],
+  "lang": "en",
+  "title": "Al Faisaliah Tower",
+  "dist": 105,
+  "score": 1.0,
+  "wikidata": "Q2303314",
+  "file": "Al faisliyah center (458038211).jpg"
+ },
+ "mak-clock-museum": {
+  "names": [
+   "Makkah Clock Tower Museum",
+   "متحف ساعة مكة"
+  ],
+  "lang": "en",
+  "title": "The Clock Towers",
+  "dist": 134,
+  "score": 1.0,
+  "wikidata": "Q189476",
+  "file": "Abraj-al-Bait-Towers.JPG"
+ },
+ "mad-hejaz-railway": {
+  "names": [
+   "Hejaz Railway Museum",
+   "متحف سكة حديد الحجاز"
+  ],
+  "lang": "en",
+  "title": "Hejaz Railway Museum",
+  "dist": 105,
+  "score": 1.0,
+  "wikidata": "Q5701241",
+  "file": "Madinah Museum.JPG"
+ },
+ "h-riyadh-h02": {
+  "names": [
+   "Al Faisaliah Hotel",
+   "فندق الفيصلية"
+  ],
+  "lang": "en",
+  "title": "Al Faisaliah Tower",
+  "dist": 61,
+  "score": 1.0,
+  "wikidata": "Q2303314",
+  "file": "Al faisliyah center (458038211).jpg"
+ }
+}

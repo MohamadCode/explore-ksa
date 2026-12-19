@@ -573,6 +573,13 @@ input[type="range"] { width: 100%; accent-color: var(--sea); }
 .r-body { display: grid; gap: 2px; min-width: 0; }
 .r-thumb { width: 84px; height: 64px; border-radius: var(--radius); object-fit: cover; background: var(--land); display: block; }
 .r-glyph { display: grid; place-items: center; background: var(--sea-wash); }
+/* Placeholder tile for places without a photo: theme colours only, so it follows light and dark mode */
+.ph { display: grid; place-items: center; background: linear-gradient(135deg, var(--land), var(--sea-wash)); border: 1px solid var(--rule); color: var(--ink); }
+.ph svg { width: 26px; height: 26px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; opacity: .42; }
+.photo-ph { width: 100%; aspect-ratio: 16 / 6; border-radius: var(--radius); }
+.photo-ph svg { width: 44px; height: 44px; }
+.stop-ph { width: 132px; height: 88px; border-radius: var(--radius); }
+@media (max-width: 520px) { .stop-ph { width: 112px; height: 76px; } }
 .r-glyph svg { width: 24px; height: 24px; fill: none; stroke: var(--sea); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; opacity: .7; }
 @media (prefers-reduced-motion: reduce) { .area-photo img { transition: none; } }
 @media (max-width: 520px) { .row.with-thumb button { grid-template-columns: 68px minmax(0, 1fr); } .r-thumb { width: 68px; height: 56px; } }

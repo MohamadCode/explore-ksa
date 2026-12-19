@@ -74,15 +74,6 @@ def photos():
             for k, v in json.loads(f.read_text("utf-8")).items()}
 
 
-def google_photos():
-    """Google Maps photos (via SerpApi, collect/google_maps_serp.py): shown from Google's own link with credit."""
-    f = RAW / "google_maps_enrich.json"
-    if not f.exists():
-        return {}
-    return {k: {"photo_url": v["photo_url"], "photo_src": "google", "photo_page": v.get("maps_url")}
-            for k, v in json.loads(f.read_text("utf-8")).items() if v.get("photo_url")}
-
-
 def english(slug):
     f = ROOT / "data" / "seed" / slug / "en.json"
     return json.loads(f.read_text("utf-8")) if f.exists() else {"areas": {}, "attractions": {}, "events": {}}
@@ -91,8 +82,10 @@ def english(slug):
 def main():
     s = Store()
     en = {slug: english(slug) for slug in s.cities}
+    # Only Wikimedia Commons photos are exported. The Google Maps photo links collected through SerpApi
+    # (data/raw/google_maps_enrich.json) are temporary: Google stops serving them after a few weeks,
+    # so the site shows a placeholder for places without a free photo instead.
     pics = photos()
-    gpics = google_photos()
     cities = []
     for slug, c in s.cities.items():
         v = s.for_city(slug)
@@ -109,11 +102,11 @@ def main():
                    "lede_ar": a["lede_ar"], "lat": a["lat"], "lng": a["lng"], "order": a["sort"],
                    "words": a["words"], "plan_word": a["plan_word"],
                    "lede_en": en[a["city"]]["areas"].get(a["area_id"])} for a in s.areas.values()],
-        "attractions": [{**pick(a, ATTR_FIELDS), **(pics.get(a["id"]) or gpics.get(a["id"], {})),
+        "attractions": [{**pick(a, ATTR_FIELDS), **pics.get(a["id"], {}),
                          **{f"{k}_en": v for k, v in en[a["city"]]["attractions"].get(a["id"], {}).items()}}
                         for a in s.attractions],
-        "hotels": [{**pick(h, HOTEL_FIELDS), **gpics.get(h["id"][2:], {}), **booking_ids.get(h["id"], {})} for h in s.hotels],
-        "restaurants": [{**pick(r, REST_FIELDS), **gpics.get(r["id"][2:], {})} for r in s.restaurants],
+        "hotels": [{**pick(h, HOTEL_FIELDS), **pics.get(h["id"], {}), **booking_ids.get(h["id"], {})} for h in s.hotels],
+        "restaurants": [pick(r, REST_FIELDS) for r in s.restaurants],
         "events": [{"id": e["event_id"], "city": e["city"],
                     **{k: e[k] for k in ("name_ar", "name_en", "season_ar", "months", "venue_ar", "desc_ar", "area_id")},
                     **pick(e, EVENT_FIELDS),

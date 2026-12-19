@@ -62,8 +62,9 @@ Google Maps data (fallback for the official Places API, which needs a Google Clo
 time): `collect/google_maps_serp.py` runs Google Maps searches through SerpApi from a GitHub Actions workflow
 (`.github/workflows/google-maps.yml`, key in the repository secret `SERPAPI_API_KEY`). It adds up to 55 restaurants
 and cafés and 20 hotels to every city (rated 4.0 or more with 50+ reviews, still open, inside the
-city), and gives matched places of ours a rating, opening hours and a photo. A person's decisions are in
-`data/seed/google_maps_review.json`. The site credits every such rating and photo to Google Maps.
+city), and gives matched places of ours a rating and opening hours. A person's decisions are in
+`data/seed/google_maps_review.json`. The site credits every such rating to Google Maps. The photo links it
+returns are temporary (Google stops serving them after a few weeks), so they are not exported to the site.
 
 Each city has its own areas, curated attractions with Arabic descriptions, annual events, restaurants,
 cafés and hotels across price tiers, its own example requests and ready-made days, and its own map.
@@ -85,7 +86,8 @@ python -m collect.osm_collect     # Jeddah: real places + coordinates from OpenS
 python -m collect.visitsaudi --sitemap --section aseer taif   # official Visit Saudi pages (name, pin, description), cached
 python -m collect.osm_verify      # check every hand-placed place against OpenStreetMap → data/raw/location_report.csv
 python -m collect.visitsaudi --check   # re-open every official source link used in the data
-python -m collect.wiki_photos     # free Wikimedia Commons photos (with credit) for attractions with a Wikidata ID
+python -m collect.wiki_photos     # free Wikimedia Commons photos (with credit): attractions with a Wikidata ID, then
+                                  # attractions, hotels and restaurants whose name matches a nearby Wikipedia article
 python -m collect.build_db        # → data/explore_ksa.db (all eight cities)
 python tools/make_sea.py          # Gulf coastline polygons for Dammam & Khobar maps (needs shapely, once)
 python -m collect.export_static   # → static/data.js (map + UI data)

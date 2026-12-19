@@ -518,11 +518,10 @@
     const f = state.filter[v];
     const unit = kind === "attraction" ? L.cnt.place : kind === "hotel" ? L.cnt.hotel : f === "cafe" ? L.cnt.cafe : f === "restaurant" ? L.cnt.restaurant : L.cnt.food;
     $("#count").textContent = list.length ? `${unit(list.length)}${L.in(state.area ? areaName(state.area) : cityName())}` : L.noResults;
-    const thumbs = list.some((x) => x.photo_url);
     $("#rows").innerHTML = list.slice(0, state.shown).map((x) => {
       const desc = descOf(x);
-      const thumb = !thumbs ? "" : x.photo_url ? `<img class="r-thumb" src="${esc(x.photo_url)}" alt="" loading="lazy">` : `<span class="r-thumb r-glyph" aria-hidden="true">${ICONS[viewOfKind(x.kind)]}</span>`;
-      return `<li class="row${thumbs ? " with-thumb" : ""}"><button type="button" data-place="${x.id}">${thumb}<span class="r-body">
+      const thumb = x.photo_url ? `<img class="r-thumb" src="${esc(x.photo_url)}" alt="" loading="lazy" data-ph="${esc(x.kind)}" data-ph-class="r-thumb">` : ph(x.kind, "r-thumb");
+      return `<li class="row with-thumb"><button type="button" data-place="${x.id}">${thumb}<span class="r-body">
         <span class="r-top"><span class="r-name">${bidi(nm(x))}</span><span class="r-cost">${esc(costLine(x))}</span></span>
         <span class="r-meta">${esc(typeOf(x))} · ${esc(areaName(x.area_id))}${x.stars ? ` · ${"★".repeat(x.stars)}` : ""}${x.rating ? ` · ★ ${x.rating}` : ""}</span>
         ${desc ? `<span class="r-desc">${esc(desc)}</span>` : ""}</span></button>${rowLinks(x)}</li>`;
@@ -536,6 +535,18 @@
     });
   }
   const viewOfKind = (k) => (k === "attraction" ? "places" : k === "hotel" ? "stay" : "food");
+  // A place with no photo (or whose photo stops loading) shows a tile with an icon of its kind instead.
+  const CUP = '<svg viewBox="0 0 24 24"><path d="M4 9h13v4a6 6 0 0 1-6 6h-1a6 6 0 0 1-6-6V9zM17 10.5h1.5a2.5 2.5 0 0 1 0 5H16M8.5 3.5v2.5M12.5 3.5v2.5"/></svg>';
+  const phIcon = (kind) => (kind === "cafe" ? CUP : ICONS[viewOfKind(kind)]);
+  const ph = (kind, cls) => `<span class="ph ${cls}" aria-hidden="true">${phIcon(kind)}</span>`;
+  document.addEventListener("error", (e) => {
+    const img = e.target;
+    if (!(img instanceof HTMLImageElement) || !img.dataset.ph) return;
+    const fig = img.closest(".photo-fig");
+    const tmp = document.createElement("div");
+    tmp.innerHTML = ph(img.dataset.ph, img.dataset.phClass || "");
+    (fig || img).replaceWith(tmp.firstChild);
+  }, true);
   function openPlace(id) {
     const x = BY_ID[id]; if (!x) return;
     if (x.city !== state.city) applyCity(x.city);
@@ -661,7 +672,7 @@
     if (x.source_url) facts.push([F.source, ext(localized(x.source_url), x.source_name || hostOf(x.source_url))]);
     const credit = x.photo_url ? `<figcaption>${photoCredit(x)}</figcaption>` : "";
     const photo = x.photo_ref && serverOK ? `<img class="photo" alt="" src="/api/photo/${encodeURI(x.photo_ref)}">`
-      : x.photo_url ? `<figure class="photo-fig"><img class="photo" alt="${esc(nm(x))}" src="${esc(x.photo_url)}" loading="lazy">${credit}</figure>` : "";
+      : x.photo_url ? `<figure class="photo-fig"><img class="photo" alt="${esc(nm(x))}" src="${esc(x.photo_url)}" loading="lazy" data-ph="${esc(x.kind)}" data-ph-class="photo-ph">${credit}</figure>` : ph(x.kind, "photo-ph");
     const area = AREAS[x.area_id];
     const latin = EN() ? x.name_ar : x.name;
     const desc = descOf(x) || `${typeOf(x)}${L.in(areaName(x.area_id))}.`;
@@ -887,7 +898,7 @@
       const blurb = it.kind === "attraction" ? (EN() ? x.why_en || x.desc_en : it.why_ar || it.desc_ar) : "";
       return legHTML(it.leg) + `<li class="stop-item">
         <div class="when"><span class="time">${it.time}</span><span class="slot">${esc(EN() ? (it.before_lunch ? "Late morning" : SLOT_EN[it.slot]) : it.slot_ar)}</span></div>
-        <div class="what">${x.photo_url ? `<button type="button" class="stop-photo" data-place="${it.id}" aria-label="${esc(itemName(it))}"><img src="${esc(x.photo_url)}" alt="" loading="lazy"></button>` : ""}<button type="button" class="nm linkish-plain" data-place="${it.id}"><span class="n">${n}</span>${bidi(itemName(it))}</button>
+        <div class="what"><button type="button" class="stop-photo" data-place="${it.id}" aria-label="${esc(itemName(it))}">${x.photo_url ? `<img src="${esc(x.photo_url)}" alt="" loading="lazy" data-ph="${esc(it.kind)}" data-ph-class="stop-ph">` : ph(it.kind, "stop-ph")}</button><button type="button" class="nm linkish-plain" data-place="${it.id}"><span class="n">${n}</span>${bidi(itemName(it))}</button>
           <span class="meta">${esc(type || "")} · ${esc(areaName(it.area_id))} · ${esc(L.minutes(it.duration_min))}</span>
           ${blurb ? `<p class="desc">${esc(blurb)}</p>` : ""}</div>
         <div class="cost">${cost}</div></li>`;
